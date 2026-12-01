@@ -1,21 +1,7 @@
 {
- "generated_at": "2026-11-30T08:56:07.976356Z",
+ "generated_at": "2026-12-01T16:35:11.264013Z",
  "instructions": "Zie taken/UITLEGGEN.md. Schrijf per artikel data/enrichment/<id>.json.",
  "items": [
-  {
-   "id": "bb504824b5c6",
-   "title": "Ransomwaregroep claimt hack van systemen marktonderzoeker Ipsos",
-   "url": "https://www.security.nl/posting/962870/Ransomwaregroep+claimt+hack+van+systemen+marktonderzoeker+Ipsos?channel=rss",
-   "source_id": "security_nl",
-   "source_name": "Security.NL",
-   "published_at": "2026-11-24T10:30:00Z",
-   "excerpt": "Een ransomwaregroep genaamd Qilin beweert dat het marktonderzoeksbureau Ipsos heeft gehackt, waarbij allerlei bestanden en ...",
-   "preliminary_score": 88,
-   "preliminary_topics": [
-    "incidents_breaches",
-    "ransomware"
-   ]
-  },
   {
    "id": "ce27cf3482e1",
    "title": "DIVD publiceert onderzoek naar hack: 'Aanvaller voerde ARP spoofing-aanval uit'",
@@ -29,6 +15,20 @@
     "vulnerabilities_cve",
     "incidents_breaches",
     "incident_response"
+   ]
+  },
+  {
+   "id": "bb504824b5c6",
+   "title": "Ransomwaregroep claimt hack van systemen marktonderzoeker Ipsos",
+   "url": "https://www.security.nl/posting/962870/Ransomwaregroep+claimt+hack+van+systemen+marktonderzoeker+Ipsos?channel=rss",
+   "source_id": "security_nl",
+   "source_name": "Security.NL",
+   "published_at": "2026-11-24T10:30:00Z",
+   "excerpt": "Een ransomwaregroep genaamd Qilin beweert dat het marktonderzoeksbureau Ipsos heeft gehackt, waarbij allerlei bestanden en ...",
+   "preliminary_score": 87,
+   "preliminary_topics": [
+    "incidents_breaches",
+    "ransomware"
    ]
   },
   {
@@ -75,33 +75,32 @@
    ]
   },
   {
-   "id": "3c050bdd70ef",
-   "title": "easyDNS data breach exposes customer personal info, AWS keys",
-   "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+   "id": "f5fdefde0bb0",
+   "title": "Japan's largest power company JERA hacked, operations unaffected",
+   "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
    "source_id": "bleepingcomputer",
    "source_name": "BleepingComputer",
-   "published_at": "2026-11-30T08:53:56Z",
-   "excerpt": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+   "published_at": "2026-12-01T14:18:36Z",
+   "excerpt": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
    "preliminary_score": 84,
    "preliminary_topics": [
-    "incidents_breaches",
-    "cloud_attacks"
+    "incidents_breaches"
    ]
   },
   {
-   "id": "3d5994da4325",
-   "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-   "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+   "id": "73a48b4594df",
+   "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+   "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
    "source_id": "the_hacker_news",
    "source_name": "The Hacker News",
-   "published_at": "2026-11-30T05:46:07Z",
-   "excerpt": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a",
+   "published_at": "2026-12-01T09:37:01Z",
+   "excerpt": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware has been distributed via spear-phishing attacks to family members and",
    "preliminary_score": 84,
    "preliminary_topics": [
-    "vulnerabilities_cve",
-    "exploited_vulnerabilities",
-    "ransomware",
-    "vulnerability_management"
+    "threat_intelligence",
+    "phishing_identity",
+    "malware",
+    "incident_response"
    ]
   },
   {
@@ -119,32 +118,33 @@
    ]
   },
   {
-   "id": "51941945c4da",
-   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-   "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+   "id": "3c050bdd70ef",
+   "title": "easyDNS data breach exposes customer personal info, AWS keys",
+   "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
    "source_id": "bleepingcomputer",
    "source_name": "BleepingComputer",
-   "published_at": "2026-11-28T15:32:49Z",
-   "excerpt": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+   "published_at": "2026-11-30T08:53:56Z",
+   "excerpt": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
    "preliminary_score": 83,
    "preliminary_topics": [
     "incidents_breaches",
-    "malware"
+    "cloud_attacks"
    ]
   },
   {
-   "id": "ef26ebb6c833",
-   "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-   "source_id": "microsoft_threat_intel",
-   "source_name": "Microsoft Threat Intelligence",
-   "published_at": "2026-11-25T18:09:06Z",
-   "excerpt": "The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation. The post What defenders need to know about ARTEX, the agentic AI framework threat actors abuse appeared first on Microsoft Security Blog .",
-   "preliminary_score": 82,
+   "id": "3d5994da4325",
+   "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+   "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-11-30T05:46:07Z",
+   "excerpt": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a",
+   "preliminary_score": 83,
    "preliminary_topics": [
+    "vulnerabilities_cve",
     "exploited_vulnerabilities",
-    "threat_intelligence",
-    "web_software_security"
+    "ransomware",
+    "vulnerability_management"
    ]
   }
  ]
