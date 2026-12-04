@@ -1,22 +1,7 @@
 {
- "generated_at": "2026-12-02T21:58:43.355978Z",
+ "generated_at": "2026-12-04T01:25:19.066750Z",
  "instructions": "Zie taken/UITLEGGEN.md. Schrijf per artikel data/enrichment/<id>.json.",
  "items": [
-  {
-   "id": "ce27cf3482e1",
-   "title": "DIVD publiceert onderzoek naar hack: 'Aanvaller voerde ARP spoofing-aanval uit'",
-   "url": "https://www.security.nl/posting/963124/DIVD+publiceert+onderzoek+naar+hack%3A+%27Aanvaller+voerde+ARP+spoofing-aanval+uit%27?channel=rss",
-   "source_id": "security_nl",
-   "source_name": "Security.NL",
-   "published_at": "2026-11-25T14:40:10Z",
-   "excerpt": "Het Dutch Institute for Vulnerability Disclosure (DIVD) heeft het rapport gepubliceerd van het forensisch onderzoek dat naar ...",
-   "preliminary_score": 87,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "incidents_breaches",
-    "incident_response"
-   ]
-  },
   {
    "id": "bb504824b5c6",
    "title": "Ransomwaregroep claimt hack van systemen marktonderzoeker Ipsos",
@@ -32,6 +17,21 @@
    ]
   },
   {
+   "id": "ce27cf3482e1",
+   "title": "DIVD publiceert onderzoek naar hack: 'Aanvaller voerde ARP spoofing-aanval uit'",
+   "url": "https://www.security.nl/posting/963124/DIVD+publiceert+onderzoek+naar+hack%3A+%27Aanvaller+voerde+ARP+spoofing-aanval+uit%27?channel=rss",
+   "source_id": "security_nl",
+   "source_name": "Security.NL",
+   "published_at": "2026-11-25T14:40:10Z",
+   "excerpt": "Het Dutch Institute for Vulnerability Disclosure (DIVD) heeft het rapport gepubliceerd van het forensisch onderzoek dat naar ...",
+   "preliminary_score": 86,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "incidents_breaches",
+    "incident_response"
+   ]
+  },
+  {
    "id": "94ff71af64ed",
    "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
    "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
@@ -39,10 +39,24 @@
    "source_name": "Unit 42 (Palo Alto Networks)",
    "published_at": "2026-12-02T15:00:42Z",
    "excerpt": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems appeared first on Unit 42 .",
-   "preliminary_score": 85,
+   "preliminary_score": 84,
    "preliminary_topics": [
     "attack_techniques",
     "ransomware",
+    "malware"
+   ]
+  },
+  {
+   "id": "b5b13cc9c989",
+   "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "source_id": "microsoft_threat_intel",
+   "source_name": "Microsoft Threat Intelligence",
+   "published_at": "2026-12-03T02:34:26Z",
+   "excerpt": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices. The post Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor appeared first on Microsoft Security Blog .",
+   "preliminary_score": 84,
+   "preliminary_topics": [
+    "attack_techniques",
     "malware"
    ]
   },
@@ -54,7 +68,7 @@
    "source_name": "NCSC-NL beveiligingsadviezen",
    "published_at": "2026-11-26T13:56:03Z",
    "excerpt": "Drupal heeft een nieuwe kwetsbaarheid verholpen in Drupal core, specifiek in het install.php bestand en in versies tot 10.6.23 en van 11.0.0 tot 11.4.14. Het install.php bestand bevatte kwetsbaarheden die konden leiden tot overname van de site indien het bestand toegankelijk bleef na de SA-CORE-2026-017 advisory, warvoor het NCSC de eerdere advisory NCSC-2026-0507 heeft gepubliceerd. Daarnaast is er een Improper Check for Unusual or Exceptional Conditions kwetsbaarheid aanwezig in de genoemde versies, die Forceful Browsing aanvallen mogelijk maakt. Deze kwetsbaarheden betreffen authenticatieomzeiling en ongeautoriseerde toegang binnen Drupal core. Drupal maakt melding van misbruik van deze nieuwe kwetsbaarheid, ook in systemen die weliswaar gepatched zijn naar het niveau van SA-CORE-2026-017, maar door het niet volledig uitvoeren van de geadviseerde systeem-hardening kwetsbaar bleven.",
-   "preliminary_score": 85,
+   "preliminary_score": 84,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "web_software_security",
@@ -76,74 +90,61 @@
    ]
   },
   {
-   "id": "478f9d8298aa",
-   "title": "Foxconn confirms security breach after hackers demand $15 million",
-   "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+   "id": "2f61aa8ff50c",
+   "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
+   "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
+   "source_id": "huntress_blog",
+   "source_name": "Huntress blog",
+   "published_at": "2026-12-03T14:00:00Z",
+   "excerpt": "Huntress is tracking an active device code phishing campaign resulting in hundreds of rogue device registrations in M365 environments",
+   "preliminary_score": 84,
+   "preliminary_topics": [
+    "threat_intelligence",
+    "phishing_identity"
+   ]
+  },
+  {
+   "id": "5a31efeaa633",
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
    "source_id": "bleepingcomputer",
    "source_name": "BleepingComputer",
-   "published_at": "2026-12-02T19:28:48Z",
-   "excerpt": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+   "published_at": "2026-12-04T01:08:48Z",
+   "excerpt": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
    "preliminary_score": 84,
    "preliminary_topics": [
-    "incidents_breaches",
-    "ransomware",
-    "threat_intelligence"
+    "incidents_breaches"
    ]
   },
   {
-   "id": "a3ec891cb2cd",
-   "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-   "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-02T15:30:43Z",
-   "excerpt": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later. Two of them could be",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "vulnerabilities_cve"
-   ]
-  },
-  {
-   "id": "be3ee2adc242",
-   "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-   "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-02T14:57:04Z",
-   "excerpt": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are listed below - CVE-2026-137285 (CVSS score: 10.0) - A hard-coded credentials vulnerability that",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "vulnerability_management"
-   ]
-  },
-  {
-   "id": "4eefd27f1967",
-   "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-   "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-02T13:30:23Z",
-   "excerpt": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix",
+   "id": "d3e69e3a3e1f",
+   "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+   "source_id": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "published_at": "2026-12-03T21:04:26Z",
+   "excerpt": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
    "preliminary_score": 84,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "attack_techniques",
-    "vulnerability_management"
+    "siem_detection",
+    "web_software_security"
    ]
   },
   {
-   "id": "9d15f9df97e1",
-   "title": "Lek in adblocker uBlock Origin maakt cross site scripting-aanval mogelijk",
-   "url": "https://www.security.nl/posting/961862/Lek+in+adblocker+uBlock+Origin+maakt+cross+site+scripting-aanval+mogelijk?channel=rss",
-   "source_id": "security_nl",
-   "source_name": "Security.NL",
-   "published_at": "2026-11-16T10:31:31Z",
-   "excerpt": "Een kwetsbaarheid in de populaire adblocker uBlock Origin maakt cross site scripting (XSS) mogelijk, waardoor er gevoelige ...",
-   "preliminary_score": 83,
+   "id": "a6e8cbd7c6ce",
+   "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+   "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-03T17:24:41Z",
+   "excerpt": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion",
+   "preliminary_score": 84,
    "preliminary_topics": [
-    "vulnerabilities_cve",
-    "attack_techniques"
+    "threat_intelligence",
+    "malware",
+    "supply_chain"
    ]
   }
  ]
