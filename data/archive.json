@@ -592,14 +592,6 @@
    "fetched_at": "2026-11-03T21:07:37.989788Z",
    "excerpt": "Summary Project Zero compared two automated tools used by Google to find vulnerabilities in Chrome’s JavaScript engine, V8, on a regular basis. Fuzzilli is a generative JavaScript engine fuzzer and BigSleep is an LLM-based bug finding system. In the past six months, BigSleep found more vulnerabilities than Fuzzilli (45 versus 37) with a 25% overlap in the specific bugs reported. Since this comparison methodology has a tendency to underestimate overlap, we also performed dedicated experiments to test theoretical overlap in vulnerabilities reported since 2023. These experiments estimated overlap at roughly 60%. Regardless of which value is accurate, a substantial portion of vulnerabilities were discoverable by only LLMs or only fuzzing. While it is extremely promising that LLMs have become able to find so many vulnerabilities so quickly, fuzzing and LLMs are still complementary approaches. We recommend vendors perform both fuzzing and agentic analysis of their code to maximize the number of vulnerabilities that get reported before they impact users."
   },
-  "project_zero:163b6c2cf9aa": {
-   "source_id": "project_zero",
-   "title": "How to fix a bug in a fix",
-   "url": "https://projectzero.google/2026/10/emergency-patching.html",
-   "published_raw": "2026-10-06T00:00:00-07:00",
-   "fetched_at": "2026-11-03T21:07:37.989788Z",
-   "excerpt": "Project Zero often works with software vendors to remediate the vulnerabilities we report and provide broader guidance on making software more secure. Some vendors express concern about potential scenarios in which they are unable to fix vulnerabilities that are causing immediate user harm, due to limitations in their patch delivery systems. Since Project Zero encounters a wide array of systems designed to protect users in the case of exceptional exploitation scenarios, both through vendor discussions and security reviews, we want to share what we’ve learned. This post provides an overview of systems in use by large vendors that allow them to remediate small volumes of vulnerabilities much faster than their typical update process. Our goal is to provide a reference for vendors seeking to implement or enhance the capabilities of such systems, and to encourage vendors to consider how they would fix an urgent vulnerability before they receive one."
-  },
   "google_threat_intel:30b15a7c5706": {
    "source_id": "google_threat_intel",
    "title": "Shutting the Door on the XCPE Botnet",
@@ -855,14 +847,6 @@
    "published_raw": "2026-10-15T00:00:00Z",
    "fetched_at": "2026-11-03T21:07:40.181305Z",
    "excerpt": "We evaluate Jev's prompt injection detection and show how counterfeit classification policies can steer its decisions and bypass LangChain's tool-risk gating."
-  },
-  "datadog_security_labs:0efd4d593294": {
-   "source_id": "datadog_security_labs",
-   "title": "Beyond valid credentials: How exposed AWS keys are tested for Amazon Bedrock access",
-   "url": "https://securitylabs.datadoghq.com/articles/beyond-valid-credentials-how-exposed-aws-keys-are-tested-for-amazon-bedrock-access/",
-   "published_raw": "2026-10-06T00:00:00Z",
-   "fetched_at": "2026-11-03T21:07:40.181305Z",
-   "excerpt": "In this post, we share LLM-specific validation patterns that attackers use to test exposed AWS credentials for Amazon Bedrock access."
   },
   "huntress_blog:e808ee03c7b1": {
    "source_id": "huntress_blog",
@@ -11295,7 +11279,407 @@
    "published_raw": "Thu, 03 Dec 2026 09:29:48 +0000",
    "fetched_at": "2026-12-04T01:25:26.593299Z",
    "excerpt": "<p>The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B.</p>\n<p>The post <a href=\"https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/\">Aikido Security&#8217;s Valuation Climbs to $4B With $370M Funding Round</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "security_nl:566c687ff3d4": {
+   "source_id": "security_nl",
+   "title": "Website hardwarefabrikant G.Skill verspreidde Windows-backdoor",
+   "url": "https://www.security.nl/posting/964550/Website+hardwarefabrikant+G_Skill+verspreidde+Windows-backdoor?channel=rss",
+   "published_raw": "Sat, 05 Dec 2026 09:06:00 +0100",
+   "fetched_at": "2026-12-05T08:20:48.534439Z",
+   "excerpt": "Aanvallers zijn erin geslaagd om de website van hardwarefabrikant G.Skill te hacken en vervolgens te gebruiken voor het ..."
+  },
+  "security_nl:79a58ca133d1": {
+   "source_id": "security_nl",
+   "title": "Cadeaukaarten ook dit weekend als gevolg van hack niet te gebruiken",
+   "url": "https://www.security.nl/posting/964546/Cadeaukaarten+ook+dit+weekend+als+gevolg+van+hack+niet+te+gebruiken?channel=rss",
+   "published_raw": "Sat, 05 Dec 2026 08:45:07 +0100",
+   "fetched_at": "2026-12-05T08:20:48.534439Z",
+   "excerpt": "Cadeaukaarten van allerlei bedrijven zijn ook dit weekend nog niet te gebruiken als gevolg van een hack van het bedrijf ..."
+  },
+  "security_nl:cdac01497bfb": {
+   "source_id": "security_nl",
+   "title": "Datalek Veilig Thuis Zuid-Limburg raakt grote groep kwetsbare mensen",
+   "url": "https://www.security.nl/posting/964545/Datalek+Veilig+Thuis+Zuid-Limburg+raakt+grote+groep+kwetsbare+mensen?channel=rss",
+   "published_raw": "Sat, 05 Dec 2026 08:32:16 +0100",
+   "fetched_at": "2026-12-05T08:20:48.534439Z",
+   "excerpt": "Veilig Thuis Zuid-Limburg is getroffen door een datalek, waarbij de persoonlijke gegevens van een grote groep kwetsbare mensen ..."
+  },
+  "security_nl:5d15e57e49bb": {
+   "source_id": "security_nl",
+   "title": "AP: privacywet biedt geen mogelijkheid om camerabril uit schappen te halen",
+   "url": "https://www.security.nl/posting/964477/AP%3A+privacywet+biedt+geen+mogelijkheid+om+camerabril+uit+schappen+te+halen?channel=rss",
+   "published_raw": "Fri, 04 Dec 2026 16:01:53 +0100",
+   "fetched_at": "2026-12-05T08:20:48.534439Z",
+   "excerpt": "De AVG biedt geen mogelijkheid om rechttoe rechtaan producten zoals camerabrillen uit de schappen te halen. Dat zegt Sven ..."
+  },
+  "security_nl:7e42b4c51045": {
+   "source_id": "security_nl",
+   "title": "Kabinet komt met wet die politie online meer gegevens laat verzamelen",
+   "url": "https://www.security.nl/posting/964455/Kabinet+komt+met+wet+die+politie+online+meer+gegevens+laat+verzamelen?channel=rss",
+   "published_raw": "Fri, 04 Dec 2026 14:48:00 +0100",
+   "fetched_at": "2026-12-05T08:20:48.534439Z",
+   "excerpt": "Het kabinet heeft een wetsvoorstel naar de Tweede Kamer gestuurd dat politie online meer gegevens laat verzamelen en de ..."
+  },
+  "security_nl:b1e4506472f2": {
+   "source_id": "security_nl",
+   "title": "Brave biedt desktopgebruikers twintig gratis e-mail-aliassen",
+   "url": "https://www.security.nl/posting/964452/Brave+biedt+desktopgebruikers+twintig+gratis+e-mail-aliassen?channel=rss",
+   "published_raw": "Fri, 04 Dec 2026 14:27:22 +0100",
+   "fetched_at": "2026-12-05T08:20:48.534439Z",
+   "excerpt": "De makers van de Brave-browser bieden desktopgebruikers voortaan de mogelijkheid om twintig gratis e-mail-aliassen te ..."
+  },
+  "security_nl:ea1154c50ed2": {
+   "source_id": "security_nl",
+   "title": "JetBrains TeamCity-lek dag na uitkomen patch misbruikt bij aanvallen",
+   "url": "https://www.security.nl/posting/964449/JetBrains+TeamCity-lek+dag+na+uitkomen+patch+misbruikt+bij+aanvallen?channel=rss",
+   "published_raw": "Fri, 04 Dec 2026 14:19:40 +0100",
+   "fetched_at": "2026-12-05T08:20:48.534439Z",
+   "excerpt": "Een kritieke kwetsbaarheid in TeamCity is een dag na het uitkomen van de patch misbruikt bij aanvallen, zo meldt ..."
+  },
+  "security_nl:4249cbb51398": {
+   "source_id": "security_nl",
+   "title": "Google Chrome zegt binnenkort vertrouwen op in P-256 CA keys",
+   "url": "https://www.security.nl/posting/964420/Google+Chrome+zegt+binnenkort+vertrouwen+op+in+P-256+CA+keys?channel=rss",
+   "published_raw": "Fri, 04 Dec 2026 12:23:00 +0100",
+   "fetched_at": "2026-12-05T08:20:48.534439Z",
+   "excerpt": "Google Chrome zal binnenkort geen certificaten meer vertrouwen die zijn uitgegeven door certificaatautoriteiten (CA's) die ..."
+  },
+  "security_nl:2a9b23de4c93": {
+   "source_id": "security_nl",
+   "title": "Forumsoftware vBulletin komt met patch voor kritiek vBulletin2Shell-lek",
+   "url": "https://www.security.nl/posting/964401/Forumsoftware+vBulletin+komt+met+patch+voor+kritiek+vBulletin2Shell-lek?channel=rss",
+   "published_raw": "Fri, 04 Dec 2026 10:48:56 +0100",
+   "fetched_at": "2026-12-05T08:20:48.534439Z",
+   "excerpt": "Voor de populaire forumsoftware vBulletin zijn updates verschenen die een kritieke kwetsbaarheid verhelpen, met de naam ..."
+  },
+  "security_nl:7d49e8c12a86": {
+   "source_id": "security_nl",
+   "title": "Woolworths waarschuwt voor datalek met gegevens van 14 miljoen klanten",
+   "url": "https://www.security.nl/posting/964394/Woolworths+waarschuwt+voor+datalek+met+gegevens+van+14+miljoen+klanten?channel=rss",
+   "published_raw": "Fri, 04 Dec 2026 10:20:25 +0100",
+   "fetched_at": "2026-12-05T08:20:48.534439Z",
+   "excerpt": "Supermarktketen Woolworths waarschuwt voor een groot datalek waarbij aanvallers toegang hebben gekregen tot de persoonlijke ..."
+  },
+  "security_nl:e25e66202038": {
+   "source_id": "security_nl",
+   "title": "Acronis meldt opnieuw misbruik van lek in backup-plug-in voor cPanel & WHM",
+   "url": "https://www.security.nl/posting/964386/Acronis+meldt+opnieuw+misbruik+van+lek+in+backup-plug-in+voor+cPanel+%26+WHM?channel=rss",
+   "published_raw": "Fri, 04 Dec 2026 09:44:00 +0100",
+   "fetched_at": "2026-12-05T08:20:48.534439Z",
+   "excerpt": "Leverancier van back-upsoftware Acronis waarschuwt dat een kwetsbaarheid in de Acronis backup-plug-in voor cPanel & WHM wordt ..."
+  },
+  "security_nl:444de30145f8": {
+   "source_id": "security_nl",
+   "title": "Kritiek Linux Netfilter-lek laat aanvaller firewall rules omzeilen",
+   "url": "https://www.security.nl/posting/964383/Kritiek+Linux+Netfilter-lek+laat+aanvaller+firewall+rules+omzeilen?channel=rss",
+   "published_raw": "Fri, 04 Dec 2026 09:28:57 +0100",
+   "fetched_at": "2026-12-05T08:20:48.534439Z",
+   "excerpt": "Een kritieke kwetsbaarheid in het Netfilter-onderdeel van de Linux-kernel maakt het mogelijk voor aanvallers om firewalls rules ..."
+  },
+  "ncsc_nl_advisories:721fc24599ba": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0531 [1.00] [M/H] Kwetsbaarheden verholpen in Zimbra Collaboration Suite",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0531",
+   "published_raw": "Fri, 04 Dec 2026 13:08:37 +0000",
+   "fetched_at": "2026-12-05T08:20:49.025713Z",
+   "excerpt": "Zimbra heeft meerdere kwetsbaarheden verholpen in Zimbra Collaboration Suite, specifiek in versies 10.1.0 tot en met 10.1.21. De kwetsbaarheden betreffen onder andere cross-site scripting (XSS), authorization bypass, privilege escalation, authenticatieproblemen, en denial-of-service (DoS) in verschillende onderdelen van Zimbra Collaboration Suite.\n\n- XSS-kwetsbaarheden maken het mogelijk voor aanvallers om kwaadaardige JavaScript-code te injecteren en uit te voeren binnen de context van gebruikerssessies, wat kan leiden tot ongeautoriseerde toegang tot mailboxgegevens en het uitvoeren van acties namens de gebruiker.\n- Authorization bypass-kwetsbaarheden stellen geauthenticeerde gebruikers in staat om acties uit te voeren waarvoor zij normaal geen toestemming hebben, zoals het versturen van e-mails namens anderen, toegang tot mailboxinhoud van andere gebruikers, en het manipuleren van gedeelde bestanden.\n- Privilege escalation-kwetsbaarheden maken het mogelijk voor de Unix zimbra-gebruiker om root-privileges te verkrijgen via onveilige sudo-configuraties, manipulatie van scripts en configuratiebestanden, en onvoldoende restricties op JVM-argumenten.\n- Authenticatieproblemen omvatten het omzeilen van tweede-factor authenticatie, het voorspellen van wachtwoordherstelcodes, en het misbruiken van OAuth-extensies om externe accounts aan mailboxen te koppelen zonder toestemming.\n- DoS-kwetsbaarheden betreffen resource-uitputting via de GraphQL-service en AutoDiscover-endpoint, wat kan leiden tot uitval van mailboxdiensten.\n- Andere kwetsbaarheden omvatten LDAP-filterinjectie, SMTP-commandoinjectie, en server-side request forgery (SSRF) via OnlyOffice-integratie.\n\nDe kwetsbaarheden zijn specifiek voor Zimbra Collaboration Suite en sommige extensies zoals OnlyOffice, Network HSM, en archivering. Exploitatie kan plaatsvinden door zowel geauthenticeerde als niet-geauthenticeerde aanvallers, afhankelijk van de kwetsbaarheid. Sommige kwetsbaarheden vereisen interactie van gebruikers, terwijl andere op afstand en zonder interactie kunnen worden misbruikt.\n\nDe kwetsbaarheden beïnvloeden de integriteit, vertrouwelijkheid en beschikbaarheid van mailboxgegevens en systeemcomponenten binnen de getroffen versies van Zimbra Collaboration Suite."
+  },
+  "huntress_blog:efea57f79513": {
+   "source_id": "huntress_blog",
+   "title": "Huntress Selected to Help Protect America's Critical Infrastructure",
+   "url": "https://www.huntress.com/blog/huntress-blue-team-resilient-si",
+   "published_raw": "2026-12-04T21:00:00Z",
+   "fetched_at": "2026-12-05T08:20:53.508786Z",
+   "excerpt": "Huntress was named a Blue Team provider for the TSA’s Resilient SI initiative—alongside CrowdStrike, Palo Alto Networks, and Cloudflare—providing 24/7 cybersecurity for US critical infrastructure."
+  },
+  "huntress_blog:d80d30a1b12b": {
+   "source_id": "huntress_blog",
+   "title": "ClickFix Incident Response: A No-Shame Playbook | Huntress",
+   "url": "https://www.huntress.com/blog/clickfix-incident-response",
+   "published_raw": "2026-12-04T14:00:00Z",
+   "fetched_at": "2026-12-05T08:20:53.508786Z",
+   "excerpt": "ClickFix incident response starts with one click. See Huntress data on repeat clicks, a real fake-Docker lure, and what users should do next."
+  },
+  "huntress_blog:9b86fc813f8c": {
+   "source_id": "huntress_blog",
+   "title": "Operation Broken Ledger: Scrambaiters Take on Cybercrime",
+   "url": "https://www.huntress.com/blog/operation-broken-ledger",
+   "published_raw": "2026-12-03T18:00:00Z",
+   "fetched_at": "2026-12-05T08:20:53.508786Z",
+   "excerpt": "Operation Broke Ledger put 60+ scrambaiters, hackers, and law enforcement in Tampa for a week. See what Huntress learned fighting cybercrime as a network."
+  },
+  "crowdstrike_blog:077c5544fd75": {
+   "source_id": "crowdstrike_blog",
+   "title": "Falcon Exposure Management Introduces Compensating Control Awareness",
+   "url": "https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/",
+   "published_raw": "Dec 04, 2026 00:00:00-0600",
+   "fetched_at": "2026-12-05T08:20:53.640159Z",
+   "excerpt": ""
+  },
+  "bleepingcomputer:a7cf0014dc34": {
+   "source_id": "bleepingcomputer",
+   "title": "G.SKILL website hacked to distribute malware in software downloads",
+   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "published_raw": "Fri, 04 Dec 2026 16:56:42 -0500",
+   "fetched_at": "2026-12-05T08:20:53.718479Z",
+   "excerpt": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]"
+  },
+  "bleepingcomputer:be0ef1d1b4a8": {
+   "source_id": "bleepingcomputer",
+   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "published_raw": "Fri, 04 Dec 2026 14:18:19 -0500",
+   "fetched_at": "2026-12-05T08:20:53.718479Z",
+   "excerpt": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]"
+  },
+  "bleepingcomputer:e6ddc7b2e994": {
+   "source_id": "bleepingcomputer",
+   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+   "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "published_raw": "Fri, 04 Dec 2026 13:09:49 -0500",
+   "fetched_at": "2026-12-05T08:20:53.718479Z",
+   "excerpt": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]"
+  },
+  "bleepingcomputer:fb2194c8e103": {
+   "source_id": "bleepingcomputer",
+   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+   "published_raw": "Fri, 04 Dec 2026 10:00:10 -0500",
+   "fetched_at": "2026-12-05T08:20:53.718479Z",
+   "excerpt": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]"
+  },
+  "bleepingcomputer:248bc332bac4": {
+   "source_id": "bleepingcomputer",
+   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+   "published_raw": "Fri, 04 Dec 2026 09:15:23 -0500",
+   "fetched_at": "2026-12-05T08:20:53.718479Z",
+   "excerpt": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]"
+  },
+  "bleepingcomputer:aa52e36969d4": {
+   "source_id": "bleepingcomputer",
+   "title": "OpenEMR healthcare software bugs exploited for credential theft",
+   "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+   "published_raw": "Fri, 04 Dec 2026 08:05:24 -0500",
+   "fetched_at": "2026-12-05T08:20:53.718479Z",
+   "excerpt": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]"
+  },
+  "bleepingcomputer:2edec6904f0c": {
+   "source_id": "bleepingcomputer",
+   "title": "Hackers now exploiting critical Veeam flaws patched in August",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+   "published_raw": "Fri, 04 Dec 2026 05:50:25 -0500",
+   "fetched_at": "2026-12-05T08:20:53.718479Z",
+   "excerpt": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]"
+  },
+  "bleepingcomputer:f11d512f26db": {
+   "source_id": "bleepingcomputer",
+   "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+   "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+   "published_raw": "Fri, 04 Dec 2026 04:44:22 -0500",
+   "fetched_at": "2026-12-05T08:20:53.718479Z",
+   "excerpt": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]"
+  },
+  "bleepingcomputer:fd98b7b66db7": {
+   "source_id": "bleepingcomputer",
+   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+   "published_raw": "Fri, 04 Dec 2026 03:38:40 -0500",
+   "fetched_at": "2026-12-05T08:20:53.718479Z",
+   "excerpt": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]"
+  },
+  "bleepingcomputer:e7f177f212b7": {
+   "source_id": "bleepingcomputer",
+   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+   "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+   "published_raw": "Fri, 04 Dec 2026 02:37:14 -0500",
+   "fetched_at": "2026-12-05T08:20:53.718479Z",
+   "excerpt": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]"
+  },
+  "the_record:bad1ff8f8e4f": {
+   "source_id": "the_record",
+   "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+   "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+   "published_raw": "Fri, 04 Dec 2026 21:00:00 GMT",
+   "fetched_at": "2026-12-05T08:20:53.791394Z",
+   "excerpt": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration."
+  },
+  "the_record:d5b6592f6215": {
+   "source_id": "the_record",
+   "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+   "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+   "published_raw": "Fri, 04 Dec 2026 17:30:00 GMT",
+   "fetched_at": "2026-12-05T08:20:53.791394Z",
+   "excerpt": "The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI development or deployment."
+  },
+  "the_record:8c7df99845ca": {
+   "source_id": "the_record",
+   "title": "DoorDash says AI tools used to steal user data",
+   "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+   "published_raw": "Fri, 04 Dec 2026 16:47:00 GMT",
+   "fetched_at": "2026-12-05T08:20:53.791394Z",
+   "excerpt": "DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to “full” bank account details, payment card information or passwords."
+  },
+  "the_record:a16a22d07765": {
+   "source_id": "the_record",
+   "title": "Texas investigating cyberattack on state environmental agency",
+   "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+   "published_raw": "Fri, 04 Dec 2026 15:00:00 GMT",
+   "fetched_at": "2026-12-05T08:20:53.791394Z",
+   "excerpt": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices."
+  },
+  "the_record:fe635416898a": {
+   "source_id": "the_record",
+   "title": "Polish public health institute restricts IT access after cyber incident",
+   "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+   "published_raw": "Fri, 04 Dec 2026 14:13:00 GMT",
+   "fetched_at": "2026-12-05T08:20:53.791394Z",
+   "excerpt": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services."
+  },
+  "the_hacker_news:bf5b1116b5d1": {
+   "source_id": "the_hacker_news",
+   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "published_raw": "Sat, 05 Dec 2026 11:25:22 +0530",
+   "fetched_at": "2026-12-05T08:20:53.902838Z",
+   "excerpt": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.\n\nThe spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics"
+  },
+  "the_hacker_news:a1ce6eda0fee": {
+   "source_id": "the_hacker_news",
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "published_raw": "Sat, 05 Dec 2026 11:21:09 +0530",
+   "fetched_at": "2026-12-05T08:20:53.902838Z",
+   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-80325 (CVSS score: 9.3)"
+  },
+  "the_hacker_news:7609e1ac9654": {
+   "source_id": "the_hacker_news",
+   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+   "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+   "published_raw": "Fri, 04 Dec 2026 21:46:11 +0530",
+   "fetched_at": "2026-12-05T08:20:53.902838Z",
+   "excerpt": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.\n\nThe plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown.\n\nEAGERBEE ("
+  },
+  "the_hacker_news:ee7a72690946": {
+   "source_id": "the_hacker_news",
+   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+   "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+   "published_raw": "Fri, 04 Dec 2026 17:32:04 +0530",
+   "fetched_at": "2026-12-05T08:20:53.902838Z",
+   "excerpt": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed.\n\nOperation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors"
+  },
+  "the_hacker_news:6b07480ef2f1": {
+   "source_id": "the_hacker_news",
+   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+   "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "published_raw": "Fri, 04 Dec 2026 17:06:14 +0530",
+   "fetched_at": "2026-12-05T08:20:53.902838Z",
+   "excerpt": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions.\n\nThe company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse.\n\nIts"
+  },
+  "the_hacker_news:2bfe74fb19d5": {
+   "source_id": "the_hacker_news",
+   "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+   "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+   "published_raw": "Fri, 04 Dec 2026 16:31:47 +0530",
+   "fetched_at": "2026-12-05T08:20:53.902838Z",
+   "excerpt": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down.\n\nThe opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl"
+  },
+  "the_hacker_news:2ce1bfce29ed": {
+   "source_id": "the_hacker_news",
+   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "published_raw": "Fri, 04 Dec 2026 15:26:39 +0530",
+   "fetched_at": "2026-12-05T08:20:53.902838Z",
+   "excerpt": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.\n\nFrom that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a"
+  },
+  "the_hacker_news:d90d73473f8a": {
+   "source_id": "the_hacker_news",
+   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+   "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+   "published_raw": "Fri, 04 Dec 2026 12:56:58 +0530",
+   "fetched_at": "2026-12-05T08:20:53.902838Z",
+   "excerpt": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday.\n\nThe technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix.\n\nZimbra released version 10.1.22 the same day, but the"
+  },
+  "the_hacker_news:f826bc33c8c8": {
+   "source_id": "the_hacker_news",
+   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+   "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+   "published_raw": "Fri, 04 Dec 2026 12:38:57 +0530",
+   "fetched_at": "2026-12-05T08:20:53.902838Z",
+   "excerpt": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme.\n\nAs part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms"
+  },
+  "the_hacker_news:00eb51171ea8": {
+   "source_id": "the_hacker_news",
+   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "published_raw": "Fri, 04 Dec 2026 09:49:14 +0530",
+   "fetched_at": "2026-12-05T08:20:53.902838Z",
+   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been"
+  },
+  "securityweek:dc00b031b3a2": {
+   "source_id": "securityweek",
+   "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+   "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+   "published_raw": "Fri, 04 Dec 2026 15:13:53 +0000",
+   "fetched_at": "2026-12-05T08:20:54.246159Z",
+   "excerpt": "<p>Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw.</p>\n<p>The post <a href=\"https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/\">In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:5dce1dd077d1": {
+   "source_id": "securityweek",
+   "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+   "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+   "published_raw": "Fri, 04 Dec 2026 13:18:36 +0000",
+   "fetched_at": "2026-12-05T08:20:54.246159Z",
+   "excerpt": "<p>Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility.</p>\n<p>The post <a href=\"https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/\">Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:c2afb23ff2c4": {
+   "source_id": "securityweek",
+   "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+   "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+   "published_raw": "Fri, 04 Dec 2026 11:50:11 +0000",
+   "fetched_at": "2026-12-05T08:20:54.246159Z",
+   "excerpt": "<p>The attackers accessed names, email addresses, phone numbers, and delivery locations.</p>\n<p>The post <a href=\"https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/\">DoorDash User Information Compromised in AI-Assisted Attack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:a34077d90dbd": {
+   "source_id": "securityweek",
+   "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+   "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+   "published_raw": "Fri, 04 Dec 2026 11:34:01 +0000",
+   "fetched_at": "2026-12-05T08:20:54.246159Z",
+   "excerpt": "<p>The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines.</p>\n<p>The post <a href=\"https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/\">Acquia Data Breach Puts Customer Credentials at Risk</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:541f575e9fb0": {
+   "source_id": "securityweek",
+   "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+   "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+   "published_raw": "Fri, 04 Dec 2026 10:51:24 +0000",
+   "fetched_at": "2026-12-05T08:20:54.246159Z",
+   "excerpt": "<p>Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it.</p>\n<p>The post <a href=\"https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/\">JetBrains TeamCity Vulnerability Exploited One Day After Disclosure</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:862266725fc8": {
+   "source_id": "securityweek",
+   "title": "UK Advances Targeted Ransomware Payment Ban",
+   "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+   "published_raw": "Fri, 04 Dec 2026 10:42:06 +0000",
+   "fetched_at": "2026-12-05T08:20:54.246159Z",
+   "excerpt": "<p>Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks.</p>\n<p>The post <a href=\"https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/\">UK Advances Targeted Ransomware Payment Ban</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:7824ee5d2303": {
+   "source_id": "securityweek",
+   "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+   "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+   "published_raw": "Fri, 04 Dec 2026 08:54:17 +0000",
+   "fetched_at": "2026-12-05T08:20:54.246159Z",
+   "excerpt": "<p>This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million.</p>\n<p>The post <a href=\"https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/\">F5 Bets $700 Million on AI Agent Security With Zenity Deal</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:8b953907104b": {
+   "source_id": "securityweek",
+   "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+   "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+   "published_raw": "Fri, 04 Dec 2026 08:02:45 +0000",
+   "fetched_at": "2026-12-05T08:20:54.246159Z",
+   "excerpt": "<p>A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure.</p>\n<p>The post <a href=\"https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/\">Another Acronis Backup Plugin Zero-Day Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
   }
  },
- "updated_at": "2026-12-04T01:25:19.066750Z"
+ "updated_at": "2026-12-05T08:20:48.491892Z"
 }

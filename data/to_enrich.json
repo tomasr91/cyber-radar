@@ -1,21 +1,7 @@
 {
- "generated_at": "2026-12-04T01:25:19.066750Z",
+ "generated_at": "2026-12-05T08:20:48.491892Z",
  "instructions": "Zie taken/UITLEGGEN.md. Schrijf per artikel data/enrichment/<id>.json.",
  "items": [
-  {
-   "id": "bb504824b5c6",
-   "title": "Ransomwaregroep claimt hack van systemen marktonderzoeker Ipsos",
-   "url": "https://www.security.nl/posting/962870/Ransomwaregroep+claimt+hack+van+systemen+marktonderzoeker+Ipsos?channel=rss",
-   "source_id": "security_nl",
-   "source_name": "Security.NL",
-   "published_at": "2026-11-24T10:30:00Z",
-   "excerpt": "Een ransomwaregroep genaamd Qilin beweert dat het marktonderzoeksbureau Ipsos heeft gehackt, waarbij allerlei bestanden en ...",
-   "preliminary_score": 86,
-   "preliminary_topics": [
-    "incidents_breaches",
-    "ransomware"
-   ]
-  },
   {
    "id": "ce27cf3482e1",
    "title": "DIVD publiceert onderzoek naar hack: 'Aanvaller voerde ARP spoofing-aanval uit'",
@@ -32,32 +18,17 @@
    ]
   },
   {
-   "id": "94ff71af64ed",
-   "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
-   "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
-   "source_id": "unit42",
-   "source_name": "Unit 42 (Palo Alto Networks)",
-   "published_at": "2026-12-02T15:00:42Z",
-   "excerpt": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems appeared first on Unit 42 .",
-   "preliminary_score": 84,
+   "id": "bb504824b5c6",
+   "title": "Ransomwaregroep claimt hack van systemen marktonderzoeker Ipsos",
+   "url": "https://www.security.nl/posting/962870/Ransomwaregroep+claimt+hack+van+systemen+marktonderzoeker+Ipsos?channel=rss",
+   "source_id": "security_nl",
+   "source_name": "Security.NL",
+   "published_at": "2026-11-24T10:30:00Z",
+   "excerpt": "Een ransomwaregroep genaamd Qilin beweert dat het marktonderzoeksbureau Ipsos heeft gehackt, waarbij allerlei bestanden en ...",
+   "preliminary_score": 85,
    "preliminary_topics": [
-    "attack_techniques",
-    "ransomware",
-    "malware"
-   ]
-  },
-  {
-   "id": "b5b13cc9c989",
-   "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
-   "source_id": "microsoft_threat_intel",
-   "source_name": "Microsoft Threat Intelligence",
-   "published_at": "2026-12-03T02:34:26Z",
-   "excerpt": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices. The post Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor appeared first on Microsoft Security Blog .",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "attack_techniques",
-    "malware"
+    "incidents_breaches",
+    "ransomware"
    ]
   },
   {
@@ -76,20 +47,6 @@
    ]
   },
   {
-   "id": "18035ec21cb3",
-   "title": "PHP komt vanmiddag met geplande kritieke beveiligingsupdate",
-   "url": "https://www.security.nl/posting/962266/PHP+komt+vanmiddag+met+geplande+kritieke+beveiligingsupdate?channel=rss",
-   "source_id": "security_nl",
-   "source_name": "Security.NL",
-   "published_at": "2026-11-19T08:26:21Z",
-   "excerpt": "De PHP Foundation komt vanmiddag met een geplande beveiligingsupdate die meerdere kritieke kwetsbaarheden in de programmeertaal ...",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "web_software_security"
-   ]
-  },
-  {
    "id": "2f61aa8ff50c",
    "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
    "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
@@ -104,6 +61,65 @@
    ]
   },
   {
+   "id": "a1ce6eda0fee",
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-05T05:51:09Z",
+   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
+   "preliminary_score": 84,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "exploited_vulnerabilities",
+    "vulnerability_management",
+    "cloud_attacks"
+   ]
+  },
+  {
+   "id": "94ff71af64ed",
+   "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+   "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+   "source_id": "unit42",
+   "source_name": "Unit 42 (Palo Alto Networks)",
+   "published_at": "2026-12-02T15:00:42Z",
+   "excerpt": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems appeared first on Unit 42 .",
+   "preliminary_score": 83,
+   "preliminary_topics": [
+    "attack_techniques",
+    "ransomware",
+    "malware"
+   ]
+  },
+  {
+   "id": "b5b13cc9c989",
+   "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "source_id": "microsoft_threat_intel",
+   "source_name": "Microsoft Threat Intelligence",
+   "published_at": "2026-12-03T02:34:26Z",
+   "excerpt": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices. The post Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor appeared first on Microsoft Security Blog .",
+   "preliminary_score": 83,
+   "preliminary_topics": [
+    "attack_techniques",
+    "malware"
+   ]
+  },
+  {
+   "id": "18035ec21cb3",
+   "title": "PHP komt vanmiddag met geplande kritieke beveiligingsupdate",
+   "url": "https://www.security.nl/posting/962266/PHP+komt+vanmiddag+met+geplande+kritieke+beveiligingsupdate?channel=rss",
+   "source_id": "security_nl",
+   "source_name": "Security.NL",
+   "published_at": "2026-11-19T08:26:21Z",
+   "excerpt": "De PHP Foundation komt vanmiddag met een geplande beveiligingsupdate die meerdere kritieke kwetsbaarheden in de programmeertaal ...",
+   "preliminary_score": 83,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "web_software_security"
+   ]
+  },
+  {
    "id": "5a31efeaa633",
    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
@@ -111,7 +127,7 @@
    "source_name": "BleepingComputer",
    "published_at": "2026-12-04T01:08:48Z",
    "excerpt": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-   "preliminary_score": 84,
+   "preliminary_score": 83,
    "preliminary_topics": [
     "incidents_breaches"
    ]
@@ -124,27 +140,12 @@
    "source_name": "BleepingComputer",
    "published_at": "2026-12-03T21:04:26Z",
    "excerpt": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
-   "preliminary_score": 84,
+   "preliminary_score": 83,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "attack_techniques",
     "siem_detection",
     "web_software_security"
-   ]
-  },
-  {
-   "id": "a6e8cbd7c6ce",
-   "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-   "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-03T17:24:41Z",
-   "excerpt": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "threat_intelligence",
-    "malware",
-    "supply_chain"
    ]
   }
  ]
