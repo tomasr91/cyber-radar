@@ -456,14 +456,6 @@
    "fetched_at": "2026-11-03T21:07:37.572416Z",
    "excerpt": "<blockquote>Before we begin, yes - it&apos;s confusing. There are more vulnerabilities with watchTowr IDs in this blog post than there are CVE IDs (assigned by PaperCut), due to PaperCut bundling vulnerabilities and then patch bypasses for those same vulnerabilities into singular CVE IDs.</blockquote><p>Paper! It still exists.</p><p>We have</p>"
   },
-  "watchtowr_labs:e758b2ab926d": {
-   "source_id": "watchtowr_labs",
-   "title": "You Won’t Hear About These, Even In Myths (Atlassian Jira, Confluence (and more) Pre-Auth Arbitrary File Read CVE-2026-21589)",
-   "url": "https://labs.watchtowr.com/you-wont-hear-about-these-even-in-myths-atlassian-jira-confluence-and-more-pre-auth-arbitrary-file-read-cve-2026-21589/",
-   "published_raw": "Tue, 06 Oct 2026 17:01:36 GMT",
-   "fetched_at": "2026-11-03T21:07:37.572416Z",
-   "excerpt": "<p>Welcome back to yet another episode of &quot;security was taken seriously&quot;.</p><p>Being who we are (and constantly being exposed to what we see&#x2026;), we recognize we have been doomed to eternal damnation as we keep on watching security best practices crumble behind &#x201c;secure by design&#x201d;</p>"
-  },
   "cisco_talos:5b0ac3b976a1": {
    "source_id": "cisco_talos",
    "title": "Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer",
@@ -783,14 +775,6 @@
    "published_raw": "Wed, 07 Oct 2026 22:00:16 +0000",
    "fetched_at": "2026-11-03T21:07:40.082335Z",
    "excerpt": "<p>Unit 42 details how threat actors leverage Web3 infrastructure and open-source supply chain attacks to breach enterprise cloud environments</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/web3-cloud-supply-chain-attacks/\">Evolution of Web3 in Cloud Supply Chain Attacks</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>"
-  },
-  "unit42:5c07cdbef377": {
-   "source_id": "unit42",
-   "title": "Blinder Tunnel Campaign Targets Iraqi Infrastructure",
-   "url": "https://unit42.paloaltonetworks.com/blinder-tunnel-targets-critical-infrastructure/",
-   "published_raw": "Tue, 06 Oct 2026 10:00:33 +0000",
-   "fetched_at": "2026-11-03T21:07:40.082335Z",
-   "excerpt": "<p>Analysis of Blinder Tunnel, an Iran-nexus campaign using fake Dubai Airports recruitment lures and GitHub C2 malware to target critical infrastructure.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/blinder-tunnel-targets-critical-infrastructure/\">Blinder Tunnel Campaign Targets Iraqi Infrastructure</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>"
   },
   "datadog_security_labs:cd7b22559e95": {
    "source_id": "datadog_security_labs",
@@ -11679,7 +11663,103 @@
    "published_raw": "Fri, 04 Dec 2026 08:02:45 +0000",
    "fetched_at": "2026-12-05T08:20:54.246159Z",
    "excerpt": "<p>A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure.</p>\n<p>The post <a href=\"https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/\">Another Acronis Backup Plugin Zero-Day Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "security_nl:04ac570c5555": {
+   "source_id": "security_nl",
+   "title": "AP kritisch op wetsvoorstel proactieve dienstverlening overheid",
+   "url": "https://www.security.nl/posting/964554/AP+kritisch+op+wetsvoorstel+proactieve+dienstverlening+overheid?channel=rss",
+   "published_raw": "Sat, 05 Dec 2026 09:54:31 +0100",
+   "fetched_at": "2026-12-06T08:04:12.458199Z",
+   "excerpt": "De Autoriteit Persoonsgegevens (AP) is kritisch op een wetsvoorstel van het kabinet dat proactieve dienstverlening door de ..."
+  },
+  "security_nl:5c77248832a9": {
+   "source_id": "security_nl",
+   "title": "Nederland en Frankrijk spreken gezamenlijk steun uit voor leeftijdsverificatie",
+   "url": "https://www.security.nl/posting/964494/Nederland+en+Frankrijk+spreken+gezamenlijk+steun+uit+voor+leeftijdsverificatie?channel=rss",
+   "published_raw": "Sat, 05 Dec 2026 09:38:16 +0100",
+   "fetched_at": "2026-12-06T08:04:12.458199Z",
+   "excerpt": "Nederland en Frankrijk hebben een gezamenlijke verklaring afgegeven waarin ze hun steun voor online leeftijdsverificatie ..."
+  },
+  "security_nl:51b91b6877d2": {
+   "source_id": "security_nl",
+   "title": "Kabinet onderzoekt of huidige wetgeving volstaat voor aanpak camerabril",
+   "url": "https://www.security.nl/posting/964551/Kabinet+onderzoekt+of+huidige+wetgeving+volstaat+voor+aanpak+camerabril?channel=rss",
+   "published_raw": "Sat, 05 Dec 2026 09:24:54 +0100",
+   "fetched_at": "2026-12-06T08:04:12.458199Z",
+   "excerpt": "Het kabinet onderzoekt of camerabrillen binnen de huidige wetgeving zijn aan te pakken en waar eventuele lacunes zitten, zo ..."
+  },
+  "bleepingcomputer:c620185f8eba": {
+   "source_id": "bleepingcomputer",
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "published_raw": "Sat, 05 Dec 2026 15:33:30 -0500",
+   "fetched_at": "2026-12-06T08:04:17.626477Z",
+   "excerpt": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]"
+  },
+  "bleepingcomputer:8a5a88edbfe9": {
+   "source_id": "bleepingcomputer",
+   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "published_raw": "Sat, 05 Dec 2026 14:29:11 -0500",
+   "fetched_at": "2026-12-06T08:04:17.626477Z",
+   "excerpt": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]"
+  },
+  "bleepingcomputer:6e9e8a3946ee": {
+   "source_id": "bleepingcomputer",
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "published_raw": "Sat, 05 Dec 2026 10:05:15 -0500",
+   "fetched_at": "2026-12-06T08:04:17.626477Z",
+   "excerpt": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]"
+  },
+  "bleepingcomputer:e237119b584d": {
+   "source_id": "bleepingcomputer",
+   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+   "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+   "published_raw": "Sat, 05 Dec 2026 09:10:19 -0500",
+   "fetched_at": "2026-12-06T08:04:17.626477Z",
+   "excerpt": "[...]"
+  },
+  "the_hacker_news:50afcaf81d82": {
+   "source_id": "the_hacker_news",
+   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "published_raw": "Sat, 05 Dec 2026 23:42:30 +0530",
+   "fetched_at": "2026-12-06T08:04:17.712547Z",
+   "excerpt": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.\n\n\"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to"
+  },
+  "the_hacker_news:adfec11ac3ac": {
+   "source_id": "the_hacker_news",
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "published_raw": "Sat, 05 Dec 2026 22:58:53 +0530",
+   "fetched_at": "2026-12-06T08:04:17.712547Z",
+   "excerpt": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.\n\nThe campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them."
+  },
+  "the_hacker_news:615036abdf2c": {
+   "source_id": "the_hacker_news",
+   "title": "The State of Cybersecurity in the Age of AI",
+   "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "published_raw": "Sat, 05 Dec 2026 16:46:48 +0530",
+   "fetched_at": "2026-12-06T08:04:17.712547Z",
+   "excerpt": "Insights and innovations from the companies shaping what comes next\n\nFeaturing:\n\nCybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations"
+  },
+  "the_hacker_news:d4d78b40951e": {
+   "source_id": "the_hacker_news",
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "published_raw": "Sat, 05 Dec 2026 16:34:59 +0530",
+   "fetched_at": "2026-12-06T08:04:17.712547Z",
+   "excerpt": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.\n\nThe vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -\n\n\n  CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which"
+  },
+  "securityweek:d256ccd11961": {
+   "source_id": "securityweek",
+   "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+   "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "published_raw": "Sat, 05 Dec 2026 18:48:22 +0000",
+   "fetched_at": "2026-12-06T08:04:17.967394Z",
+   "excerpt": "<p>She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions.</p>\n<p>The post <a href=\"https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/\">British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
   }
  },
- "updated_at": "2026-12-05T08:20:48.491892Z"
+ "updated_at": "2026-12-06T08:04:12.423695Z"
 }

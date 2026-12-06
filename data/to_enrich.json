@@ -1,22 +1,7 @@
 {
- "generated_at": "2026-12-05T08:20:48.491892Z",
+ "generated_at": "2026-12-06T08:04:12.423695Z",
  "instructions": "Zie taken/UITLEGGEN.md. Schrijf per artikel data/enrichment/<id>.json.",
  "items": [
-  {
-   "id": "ce27cf3482e1",
-   "title": "DIVD publiceert onderzoek naar hack: 'Aanvaller voerde ARP spoofing-aanval uit'",
-   "url": "https://www.security.nl/posting/963124/DIVD+publiceert+onderzoek+naar+hack%3A+%27Aanvaller+voerde+ARP+spoofing-aanval+uit%27?channel=rss",
-   "source_id": "security_nl",
-   "source_name": "Security.NL",
-   "published_at": "2026-11-25T14:40:10Z",
-   "excerpt": "Het Dutch Institute for Vulnerability Disclosure (DIVD) heeft het rapport gepubliceerd van het forensisch onderzoek dat naar ...",
-   "preliminary_score": 86,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "incidents_breaches",
-    "incident_response"
-   ]
-  },
   {
    "id": "bb504824b5c6",
    "title": "Ransomwaregroep claimt hack van systemen marktonderzoeker Ipsos",
@@ -32,63 +17,18 @@
    ]
   },
   {
-   "id": "8687b8b0c089",
-   "title": "NCSC-2026-0524 [1.00] [H/H] Kwetsbaarheid verholpen in Drupal core",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0524",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-11-26T13:56:03Z",
-   "excerpt": "Drupal heeft een nieuwe kwetsbaarheid verholpen in Drupal core, specifiek in het install.php bestand en in versies tot 10.6.23 en van 11.0.0 tot 11.4.14. Het install.php bestand bevatte kwetsbaarheden die konden leiden tot overname van de site indien het bestand toegankelijk bleef na de SA-CORE-2026-017 advisory, warvoor het NCSC de eerdere advisory NCSC-2026-0507 heeft gepubliceerd. Daarnaast is er een Improper Check for Unusual or Exceptional Conditions kwetsbaarheid aanwezig in de genoemde versies, die Forceful Browsing aanvallen mogelijk maakt. Deze kwetsbaarheden betreffen authenticatieomzeiling en ongeautoriseerde toegang binnen Drupal core. Drupal maakt melding van misbruik van deze nieuwe kwetsbaarheid, ook in systemen die weliswaar gepatched zijn naar het niveau van SA-CORE-2026-017, maar door het niet volledig uitvoeren van de geadviseerde systeem-hardening kwetsbaar bleven.",
-   "preliminary_score": 84,
+   "id": "ce27cf3482e1",
+   "title": "DIVD publiceert onderzoek naar hack: 'Aanvaller voerde ARP spoofing-aanval uit'",
+   "url": "https://www.security.nl/posting/963124/DIVD+publiceert+onderzoek+naar+hack%3A+%27Aanvaller+voerde+ARP+spoofing-aanval+uit%27?channel=rss",
+   "source_id": "security_nl",
+   "source_name": "Security.NL",
+   "published_at": "2026-11-25T14:40:10Z",
+   "excerpt": "Het Dutch Institute for Vulnerability Disclosure (DIVD) heeft het rapport gepubliceerd van het forensisch onderzoek dat naar ...",
+   "preliminary_score": 85,
    "preliminary_topics": [
     "vulnerabilities_cve",
-    "web_software_security",
-    "security_market"
-   ]
-  },
-  {
-   "id": "2f61aa8ff50c",
-   "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
-   "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
-   "source_id": "huntress_blog",
-   "source_name": "Huntress blog",
-   "published_at": "2026-12-03T14:00:00Z",
-   "excerpt": "Huntress is tracking an active device code phishing campaign resulting in hundreds of rogue device registrations in M365 environments",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "threat_intelligence",
-    "phishing_identity"
-   ]
-  },
-  {
-   "id": "a1ce6eda0fee",
-   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-05T05:51:09Z",
-   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "exploited_vulnerabilities",
-    "vulnerability_management",
-    "cloud_attacks"
-   ]
-  },
-  {
-   "id": "94ff71af64ed",
-   "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
-   "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
-   "source_id": "unit42",
-   "source_name": "Unit 42 (Palo Alto Networks)",
-   "published_at": "2026-12-02T15:00:42Z",
-   "excerpt": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems appeared first on Unit 42 .",
-   "preliminary_score": 83,
-   "preliminary_topics": [
-    "attack_techniques",
-    "ransomware",
-    "malware"
+    "incidents_breaches",
+    "incident_response"
    ]
   },
   {
@@ -106,6 +46,21 @@
    ]
   },
   {
+   "id": "8687b8b0c089",
+   "title": "NCSC-2026-0524 [1.00] [H/H] Kwetsbaarheid verholpen in Drupal core",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0524",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-11-26T13:56:03Z",
+   "excerpt": "Drupal heeft een nieuwe kwetsbaarheid verholpen in Drupal core, specifiek in het install.php bestand en in versies tot 10.6.23 en van 11.0.0 tot 11.4.14. Het install.php bestand bevatte kwetsbaarheden die konden leiden tot overname van de site indien het bestand toegankelijk bleef na de SA-CORE-2026-017 advisory, warvoor het NCSC de eerdere advisory NCSC-2026-0507 heeft gepubliceerd. Daarnaast is er een Improper Check for Unusual or Exceptional Conditions kwetsbaarheid aanwezig in de genoemde versies, die Forceful Browsing aanvallen mogelijk maakt. Deze kwetsbaarheden betreffen authenticatieomzeiling en ongeautoriseerde toegang binnen Drupal core. Drupal maakt melding van misbruik van deze nieuwe kwetsbaarheid, ook in systemen die weliswaar gepatched zijn naar het niveau van SA-CORE-2026-017, maar door het niet volledig uitvoeren van de geadviseerde systeem-hardening kwetsbaar bleven.",
+   "preliminary_score": 83,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "web_software_security",
+    "security_market"
+   ]
+  },
+  {
    "id": "18035ec21cb3",
    "title": "PHP komt vanmiddag met geplande kritieke beveiligingsupdate",
    "url": "https://www.security.nl/posting/962266/PHP+komt+vanmiddag+met+geplande+kritieke+beveiligingsupdate?channel=rss",
@@ -120,32 +75,75 @@
    ]
   },
   {
-   "id": "5a31efeaa633",
-   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-   "source_id": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "published_at": "2026-12-04T01:08:48Z",
-   "excerpt": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+   "id": "2f61aa8ff50c",
+   "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
+   "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
+   "source_id": "huntress_blog",
+   "source_name": "Huntress blog",
+   "published_at": "2026-12-03T14:00:00Z",
+   "excerpt": "Huntress is tracking an active device code phishing campaign resulting in hundreds of rogue device registrations in M365 environments",
    "preliminary_score": 83,
    "preliminary_topics": [
-    "incidents_breaches"
+    "threat_intelligence",
+    "phishing_identity"
    ]
   },
   {
-   "id": "d3e69e3a3e1f",
-   "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+   "id": "a7cf0014dc34",
+   "title": "G.SKILL website hacked to distribute malware in software downloads",
+   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
    "source_id": "bleepingcomputer",
    "source_name": "BleepingComputer",
-   "published_at": "2026-12-03T21:04:26Z",
-   "excerpt": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+   "published_at": "2026-12-04T21:56:42Z",
+   "excerpt": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+   "preliminary_score": 83,
+   "preliminary_topics": [
+    "incidents_breaches",
+    "malware"
+   ]
+  },
+  {
+   "id": "be0ef1d1b4a8",
+   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "source_id": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "published_at": "2026-12-04T19:18:19Z",
+   "excerpt": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
    "preliminary_score": 83,
    "preliminary_topics": [
     "vulnerabilities_cve",
-    "attack_techniques",
-    "siem_detection",
-    "web_software_security"
+    "exploited_vulnerabilities"
+   ]
+  },
+  {
+   "id": "a1ce6eda0fee",
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-05T05:51:09Z",
+   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
+   "preliminary_score": 83,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "exploited_vulnerabilities",
+    "vulnerability_management",
+    "cloud_attacks"
+   ]
+  },
+  {
+   "id": "c620185f8eba",
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "source_id": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "published_at": "2026-12-05T20:33:30Z",
+   "excerpt": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+   "preliminary_score": 83,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "incidents_breaches"
    ]
   }
  ]
