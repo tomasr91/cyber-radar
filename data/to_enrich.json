@@ -1,21 +1,7 @@
 {
- "generated_at": "2026-12-06T08:04:12.423695Z",
+ "generated_at": "2026-12-07T08:51:31.263669Z",
  "instructions": "Zie taken/UITLEGGEN.md. Schrijf per artikel data/enrichment/<id>.json.",
  "items": [
-  {
-   "id": "bb504824b5c6",
-   "title": "Ransomwaregroep claimt hack van systemen marktonderzoeker Ipsos",
-   "url": "https://www.security.nl/posting/962870/Ransomwaregroep+claimt+hack+van+systemen+marktonderzoeker+Ipsos?channel=rss",
-   "source_id": "security_nl",
-   "source_name": "Security.NL",
-   "published_at": "2026-11-24T10:30:00Z",
-   "excerpt": "Een ransomwaregroep genaamd Qilin beweert dat het marktonderzoeksbureau Ipsos heeft gehackt, waarbij allerlei bestanden en ...",
-   "preliminary_score": 85,
-   "preliminary_topics": [
-    "incidents_breaches",
-    "ransomware"
-   ]
-  },
   {
    "id": "ce27cf3482e1",
    "title": "DIVD publiceert onderzoek naar hack: 'Aanvaller voerde ARP spoofing-aanval uit'",
@@ -32,17 +18,77 @@
    ]
   },
   {
-   "id": "b5b13cc9c989",
-   "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
-   "source_id": "microsoft_threat_intel",
-   "source_name": "Microsoft Threat Intelligence",
-   "published_at": "2026-12-03T02:34:26Z",
-   "excerpt": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices. The post Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor appeared first on Microsoft Security Blog .",
-   "preliminary_score": 83,
+   "id": "bb504824b5c6",
+   "title": "Ransomwaregroep claimt hack van systemen marktonderzoeker Ipsos",
+   "url": "https://www.security.nl/posting/962870/Ransomwaregroep+claimt+hack+van+systemen+marktonderzoeker+Ipsos?channel=rss",
+   "source_id": "security_nl",
+   "source_name": "Security.NL",
+   "published_at": "2026-11-24T10:30:00Z",
+   "excerpt": "Een ransomwaregroep genaamd Qilin beweert dat het marktonderzoeksbureau Ipsos heeft gehackt, waarbij allerlei bestanden en ...",
+   "preliminary_score": 84,
    "preliminary_topics": [
-    "attack_techniques",
+    "incidents_breaches",
+    "ransomware"
+   ]
+  },
+  {
+   "id": "89e46487d62a",
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "source_id": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "published_at": "2026-12-07T08:30:41Z",
+   "excerpt": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+   "preliminary_score": 84,
+   "preliminary_topics": [
+    "exploited_vulnerabilities",
+    "attack_techniques"
+   ]
+  },
+  {
+   "id": "a4330164b881",
+   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-07T08:28:10Z",
+   "excerpt": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
+   "preliminary_score": 84,
+   "preliminary_topics": [
+    "threat_intelligence",
+    "phishing_identity",
     "malware"
+   ]
+  },
+  {
+   "id": "21cec637880a",
+   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-07T06:16:21Z",
+   "excerpt": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
+   "preliminary_score": 84,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "exploited_vulnerabilities",
+    "vulnerability_management",
+    "web_software_security"
+   ]
+  },
+  {
+   "id": "a8d91b3007ea",
+   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-07T05:42:14Z",
+   "excerpt": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
+   "preliminary_score": 84,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "vulnerability_management",
+    "web_software_security"
    ]
   },
   {
@@ -75,64 +121,6 @@
    ]
   },
   {
-   "id": "2f61aa8ff50c",
-   "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
-   "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
-   "source_id": "huntress_blog",
-   "source_name": "Huntress blog",
-   "published_at": "2026-12-03T14:00:00Z",
-   "excerpt": "Huntress is tracking an active device code phishing campaign resulting in hundreds of rogue device registrations in M365 environments",
-   "preliminary_score": 83,
-   "preliminary_topics": [
-    "threat_intelligence",
-    "phishing_identity"
-   ]
-  },
-  {
-   "id": "a7cf0014dc34",
-   "title": "G.SKILL website hacked to distribute malware in software downloads",
-   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-   "source_id": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "published_at": "2026-12-04T21:56:42Z",
-   "excerpt": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
-   "preliminary_score": 83,
-   "preliminary_topics": [
-    "incidents_breaches",
-    "malware"
-   ]
-  },
-  {
-   "id": "be0ef1d1b4a8",
-   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-   "source_id": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "published_at": "2026-12-04T19:18:19Z",
-   "excerpt": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
-   "preliminary_score": 83,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "exploited_vulnerabilities"
-   ]
-  },
-  {
-   "id": "a1ce6eda0fee",
-   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-05T05:51:09Z",
-   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
-   "preliminary_score": 83,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "exploited_vulnerabilities",
-    "vulnerability_management",
-    "cloud_attacks"
-   ]
-  },
-  {
    "id": "c620185f8eba",
    "title": "Mixpanel discloses new security breach impacting customers",
    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
@@ -143,6 +131,19 @@
    "preliminary_score": 83,
    "preliminary_topics": [
     "vulnerabilities_cve",
+    "incidents_breaches"
+   ]
+  },
+  {
+   "id": "a33930df7425",
+   "title": "Liberty Mutual investigates data breach after hackers email customers",
+   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "source_id": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "published_at": "2026-12-06T21:01:30Z",
+   "excerpt": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+   "preliminary_score": 83,
+   "preliminary_topics": [
     "incidents_breaches"
    ]
   }

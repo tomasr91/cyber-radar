@@ -768,14 +768,6 @@
    "fetched_at": "2026-11-03T21:07:40.082335Z",
    "excerpt": "<p>Unit 42 dissects a cyberattack targeting a European bank's IT infrastructure, delivering concrete defense strategies to help organizations detect and counter comparable threats.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/noise-inside-network-third-party-risk/\">The Noise Inside the Network: How an Unsophisticated Attack Exposed a Third-Party Risk</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>"
   },
-  "unit42:0440d30269fc": {
-   "source_id": "unit42",
-   "title": "Evolution of Web3 in Cloud Supply Chain Attacks",
-   "url": "https://unit42.paloaltonetworks.com/web3-cloud-supply-chain-attacks/",
-   "published_raw": "Wed, 07 Oct 2026 22:00:16 +0000",
-   "fetched_at": "2026-11-03T21:07:40.082335Z",
-   "excerpt": "<p>Unit 42 details how threat actors leverage Web3 infrastructure and open-source supply chain attacks to breach enterprise cloud environments</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/web3-cloud-supply-chain-attacks/\">Evolution of Web3 in Cloud Supply Chain Attacks</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>"
-  },
   "datadog_security_labs:cd7b22559e95": {
    "source_id": "datadog_security_labs",
    "title": "Node2Shell: Reproducing CVE-2026-111497 in the Node.js Brotli decoder",
@@ -11759,7 +11751,127 @@
    "published_raw": "Sat, 05 Dec 2026 18:48:22 +0000",
    "fetched_at": "2026-12-06T08:04:17.967394Z",
    "excerpt": "<p>She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions.</p>\n<p>The post <a href=\"https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/\">British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "security_nl:f23b89041eaa": {
+   "source_id": "security_nl",
+   "title": "Microsoft waarschuwt voor misbruik van kritiek Exchange Server-lek",
+   "url": "https://www.security.nl/posting/964699/Microsoft+waarschuwt+voor+misbruik+van+kritiek+Exchange+Server-lek?channel=rss",
+   "published_raw": "Mon, 07 Dec 2026 09:39:01 +0100",
+   "fetched_at": "2026-12-07T08:51:31.304072Z",
+   "excerpt": "Microsoft waarschuwt voor een kritieke kwetsbaarheid in Exchange Server waar aanvallers misbruik van maken. Via het ..."
+  },
+  "security_nl:d880605e0812": {
+   "source_id": "security_nl",
+   "title": "GL.iNet opende reverse shell op routers van klanten in reactie op aanval",
+   "url": "https://www.security.nl/posting/964650/GL_iNet+opende+reverse+shell+op+routers+van+klanten+in+reactie+op+aanval?channel=rss",
+   "published_raw": "Sun, 06 Dec 2026 11:48:00 +0100",
+   "fetched_at": "2026-12-07T08:51:31.304072Z",
+   "excerpt": "Routerfabrikant GL.iNet heeft in een reactie op een aanval een reverse shell op de routers van klanten geopend, zonder die ..."
+  },
+  "security_nl:0afe94fffdb9": {
+   "source_id": "security_nl",
+   "title": "Gehackt cadeaukaartplatform waarschuwt klanten van wie gegevens zijn gelekt",
+   "url": "https://www.security.nl/posting/964643/Gehackt+cadeaukaartplatform+waarschuwt+klanten+van+wie+gegevens+zijn+gelekt?channel=rss",
+   "published_raw": "Sun, 06 Dec 2026 09:51:18 +0100",
+   "fetched_at": "2026-12-07T08:51:31.304072Z",
+   "excerpt": "Cadeaukaartplatform Intersolve, dat onlangs werd gehackt, heeft mensen gewaarschuwd van wie de persoonsgegevens zijn gelekt. ..."
+  },
+  "security_nl:9fe07c849968": {
+   "source_id": "security_nl",
+   "title": "Nederlandse universiteiten getroffen door datalek bij plagiaatsoftware Turnitin",
+   "url": "https://www.security.nl/posting/964640/Nederlandse+universiteiten+getroffen+door+datalek+bij+plagiaatsoftware+Turnitin?channel=rss",
+   "published_raw": "Sun, 06 Dec 2026 09:39:48 +0100",
+   "fetched_at": "2026-12-07T08:51:31.304072Z",
+   "excerpt": "Nederlandse universiteiten en hogescholen zijn getroffen door een datalek bij plagiaatsoftware Turnitin. Aanvallers wisten ..."
+  },
+  "security_nl:bf6be3aa1a68": {
+   "source_id": "security_nl",
+   "title": "AI-bedrijven: gevonden crypto-kwetsbaarheden geen direct gevaar",
+   "url": "https://www.security.nl/posting/964636/AI-bedrijven%3A+gevonden+crypto-kwetsbaarheden+geen+direct+gevaar?channel=rss",
+   "published_raw": "Sun, 06 Dec 2026 09:14:41 +0100",
+   "fetched_at": "2026-12-07T08:51:31.304072Z",
+   "excerpt": "AI-bedrijven Anthropic en OpenAI stellen in een gezamenlijke verklaring dat ze kwetsbaarheden hebben gevonden in 'sommige ..."
+  },
+  "bleepingcomputer:89e46487d62a": {
+   "source_id": "bleepingcomputer",
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "published_raw": "Mon, 07 Dec 2026 03:30:41 -0500",
+   "fetched_at": "2026-12-07T08:51:40.578386Z",
+   "excerpt": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]"
+  },
+  "bleepingcomputer:e5d7161e0e1d": {
+   "source_id": "bleepingcomputer",
+   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "published_raw": "Sun, 06 Dec 2026 16:27:55 -0500",
+   "fetched_at": "2026-12-07T08:51:40.578386Z",
+   "excerpt": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]"
+  },
+  "bleepingcomputer:a33930df7425": {
+   "source_id": "bleepingcomputer",
+   "title": "Liberty Mutual investigates data breach after hackers email customers",
+   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "published_raw": "Sun, 06 Dec 2026 16:01:30 -0500",
+   "fetched_at": "2026-12-07T08:51:40.578386Z",
+   "excerpt": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]"
+  },
+  "bleepingcomputer:2885dc19223c": {
+   "source_id": "bleepingcomputer",
+   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "published_raw": "Sun, 06 Dec 2026 13:36:49 -0500",
+   "fetched_at": "2026-12-07T08:51:40.578386Z",
+   "excerpt": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]"
+  },
+  "bleepingcomputer:b2ea951bbf45": {
+   "source_id": "bleepingcomputer",
+   "title": "FBI urges automated defenses against AI-powered cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "published_raw": "Sun, 06 Dec 2026 12:23:14 -0500",
+   "fetched_at": "2026-12-07T08:51:40.578386Z",
+   "excerpt": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]"
+  },
+  "bleepingcomputer:90a9181d9a4c": {
+   "source_id": "bleepingcomputer",
+   "title": "Monash IVF data breach exposes fertility, patient data",
+   "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "published_raw": "Sun, 06 Dec 2026 10:13:25 -0500",
+   "fetched_at": "2026-12-07T08:51:40.578386Z",
+   "excerpt": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]"
+  },
+  "the_hacker_news:a4330164b881": {
+   "source_id": "the_hacker_news",
+   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "published_raw": "Mon, 07 Dec 2026 13:58:10 +0530",
+   "fetched_at": "2026-12-07T08:51:40.999862Z",
+   "excerpt": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka.\n\nTargets of the spear-phishing attacks primarily include government entities, telecommunications"
+  },
+  "the_hacker_news:21cec637880a": {
+   "source_id": "the_hacker_news",
+   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "published_raw": "Mon, 07 Dec 2026 11:46:21 +0530",
+   "fetched_at": "2026-12-07T08:51:40.999862Z",
+   "excerpt": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.\n\nA specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met.\n\nThe flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects"
+  },
+  "the_hacker_news:a8d91b3007ea": {
+   "source_id": "the_hacker_news",
+   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "published_raw": "Mon, 07 Dec 2026 11:12:14 +0530",
+   "fetched_at": "2026-12-07T08:51:40.999862Z",
+   "excerpt": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions.\n\nThe vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication.\n\nAt a high level, the issue allows authorization rules on the API to be bypassed,"
+  },
+  "securityweek:ccb482b6b288": {
+   "source_id": "securityweek",
+   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+   "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+   "published_raw": "Mon, 07 Dec 2026 07:48:45 +0000",
+   "fetched_at": "2026-12-07T08:51:41.235295Z",
+   "excerpt": "<p>The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf.</p>\n<p>The post <a href=\"https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/\">Microsoft Warns of Exploited Exchange Zero-Day</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
   }
  },
- "updated_at": "2026-12-06T08:04:12.423695Z"
+ "updated_at": "2026-12-07T08:51:31.263669Z"
 }
