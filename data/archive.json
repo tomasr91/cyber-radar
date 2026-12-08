@@ -568,14 +568,6 @@
    "fetched_at": "2026-11-03T21:07:37.824805Z",
    "excerpt": "Microsoft has released its monthly security update for October 2026, which includes 1415 vulnerabilities affecting a range of products, including 85 that Microsoft marked as \"critical.\""
   },
-  "cisco_talos:718b518ad6ef": {
-   "source_id": "cisco_talos",
-   "title": "Making sure the checks get printed",
-   "url": "https://blog.talosintelligence.com/making-sure-the-checks-get-printed/",
-   "published_raw": "Thu, 08 Oct 2026 18:00:29 GMT",
-   "fetched_at": "2026-11-03T21:07:37.824805Z",
-   "excerpt": "Pierre's debut newsletter explores the messy, real-world side of risk management and how to keep vital systems running when a perfect patch isn't an option."
-  },
   "project_zero:843f0669e299": {
    "source_id": "project_zero",
    "title": "Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines",
@@ -11871,7 +11863,519 @@
    "published_raw": "Mon, 07 Dec 2026 07:48:45 +0000",
    "fetched_at": "2026-12-07T08:51:41.235295Z",
    "excerpt": "<p>The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf.</p>\n<p>The post <a href=\"https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/\">Microsoft Warns of Exploited Exchange Zero-Day</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "security_nl:88156b684970": {
+   "source_id": "security_nl",
+   "title": "EFF: apps voor vinden van verborgen camera's werken niet",
+   "url": "https://www.security.nl/posting/964860/EFF%3A+apps+voor+vinden+van+verborgen+camera%27s+werken+niet?channel=rss",
+   "published_raw": "Tue, 08 Dec 2026 11:43:47 +0100",
+   "fetched_at": "2026-12-08T11:12:05.623201Z",
+   "excerpt": "Apps voor het vinden van verborgen camera's werken over het algemeen niet, zo stelt de Amerikaanse burgerrechtenbeweging EFF op ..."
+  },
+  "security_nl:28a790d2a884": {
+   "source_id": "security_nl",
+   "title": "Minister: inzet virtual agents door politie niet zomaar uit te breiden",
+   "url": "https://www.security.nl/posting/964856/Minister%3A+inzet+virtual+agents+door+politie+niet+zomaar+uit+te+breiden?channel=rss",
+   "published_raw": "Tue, 08 Dec 2026 11:24:35 +0100",
+   "fetched_at": "2026-12-08T11:12:05.623201Z",
+   "excerpt": "De inzet van virtual agents door de politie is niet zomaar uit te breiden, wat mede komt doordat dit arbeidsintensief is, aldus ..."
+  },
+  "security_nl:4f889127f7ca": {
+   "source_id": "security_nl",
+   "title": "WhatsApp lanceert AI-model dat berichten lokaal op fraude controleert",
+   "url": "https://www.security.nl/posting/964844/WhatsApp+lanceert+AI-model+dat+berichten+lokaal+op+fraude+controleert?channel=rss",
+   "published_raw": "Tue, 08 Dec 2026 10:46:04 +0100",
+   "fetched_at": "2026-12-08T11:12:05.623201Z",
+   "excerpt": "WhatsApp heeft een nieuwe feature geïntroduceerd die berichten van gebruikers analyseert om hen te waarschuwen voor mogelijke ..."
+  },
+  "security_nl:fd07e5fb9411": {
+   "source_id": "security_nl",
+   "title": "Brussel wijst Amazon en Microsoft aan als allereerste cloudpoortwachters",
+   "url": "https://www.security.nl/posting/964838/Brussel+wijst+Amazon+en+Microsoft+aan+als+allereerste+cloudpoortwachters?channel=rss",
+   "published_raw": "Tue, 08 Dec 2026 10:28:40 +0100",
+   "fetched_at": "2026-12-08T11:12:05.623201Z",
+   "excerpt": "De Europese Commissie heeft voor het eerst twee bedrijven onder de Europese Digital Markets Act (DMA) aangewezen als ..."
+  },
+  "security_nl:7a65cb840c76": {
+   "source_id": "security_nl",
+   "title": "Action waarschuwt klanten voor datalek na incident bij verzendpartner",
+   "url": "https://www.security.nl/posting/964835/Action+waarschuwt+klanten+voor+datalek+na+incident+bij+verzendpartner?channel=rss",
+   "published_raw": "Tue, 08 Dec 2026 10:07:00 +0100",
+   "fetched_at": "2026-12-08T11:12:05.623201Z",
+   "excerpt": "Winkelketen Action heeft klanten gewaarschuwd voor een datalek, nadat een verzendpartner met een beveiligingsincident te maken ..."
+  },
+  "security_nl:459adafda7fe": {
+   "source_id": "security_nl",
+   "title": "Cadeaukaarten veel bedrijven ook vandaag niet te gebruiken",
+   "url": "https://www.security.nl/posting/964834/Cadeaukaarten+veel+bedrijven+ook+vandaag+niet+te+gebruiken?channel=rss",
+   "published_raw": "Tue, 08 Dec 2026 09:47:47 +0100",
+   "fetched_at": "2026-12-08T11:12:05.623201Z",
+   "excerpt": "Cadeaukaarten van honderden bedrijven zijn ook vandaag niet te gebruiken of aan te schaffen, zo heeft Intersolve bekendgemaakt. ..."
+  },
+  "security_nl:054ad971f246": {
+   "source_id": "security_nl",
+   "title": "Fortra trekt wegens cyberaanval alle Cobalt Strike-licenties in",
+   "url": "https://www.security.nl/posting/964832/Fortra+trekt+wegens+cyberaanval+alle+Cobalt+Strike-licenties+in?channel=rss",
+   "published_raw": "Tue, 08 Dec 2026 09:28:38 +0100",
+   "fetched_at": "2026-12-08T11:12:05.623201Z",
+   "excerpt": "Cybersecuritybedrijf Fortra heeft wegens een cyberaanval besloten om van alle klanten de Cobalt Strike-licentie in te trekken ..."
+  },
+  "security_nl:504c2727cb81": {
+   "source_id": "security_nl",
+   "title": "Staatssecretaris: AI mag nooit denkwerk van leerlingen overnemen",
+   "url": "https://www.security.nl/posting/964793/Staatssecretaris%3A+AI+mag+nooit+denkwerk+van+leerlingen+overnemen?channel=rss",
+   "published_raw": "Mon, 07 Dec 2026 16:51:42 +0100",
+   "fetched_at": "2026-12-08T11:12:05.623201Z",
+   "excerpt": "AI mag nooit het denkwerk van leerlingen overnemen dat zij zelf moeten kunnen, zo stelt staatssecretaris Tielen van Onderwijs ..."
+  },
+  "security_nl:b257033daab4": {
+   "source_id": "security_nl",
+   "title": "Mac-firewall Little Snitch lanceert nieuwe versie met Research Assistant",
+   "url": "https://www.security.nl/posting/964774/Mac-firewall+Little+Snitch+lanceert+nieuwe+versie+met+Research+Assistant?channel=rss",
+   "published_raw": "Mon, 07 Dec 2026 15:44:41 +0100",
+   "fetched_at": "2026-12-08T11:12:05.623201Z",
+   "excerpt": "De makers van de populaire Mac-firewall Little Snitch hebben na ruim twee jaar een nieuwe versie gelanceerd, die onder andere ..."
+  },
+  "security_nl:05481169d7d4": {
+   "source_id": "security_nl",
+   "title": "FBI: veel AI-aanvallen maken misbruik van configuratiefouten",
+   "url": "https://www.security.nl/posting/964727/FBI%3A+veel+AI-aanvallen+maken+misbruik+van+configuratiefouten?channel=rss",
+   "published_raw": "Mon, 07 Dec 2026 15:07:00 +0100",
+   "fetched_at": "2026-12-08T11:12:05.623201Z",
+   "excerpt": "Bij veel aanvallen uitgevoerd door AI-frameworks wordt misbruik gemaakt van 'low-level' configuratiefouten, zo stelt de FBI. De ..."
+  },
+  "security_nl:9b5ef13c0ba2": {
+   "source_id": "security_nl",
+   "title": "TeamViewer waarschuwt voor kritiek RCE-lek: 'Alle gebruikers direct updaten'",
+   "url": "https://www.security.nl/posting/964758/TeamViewer+waarschuwt+voor+kritiek+RCE-lek%3A+%27Alle+gebruikers+direct+updaten%27?channel=rss",
+   "published_raw": "Mon, 07 Dec 2026 14:32:00 +0100",
+   "fetched_at": "2026-12-08T11:12:05.623201Z",
+   "excerpt": "TeamViewer waarschuwt voor een kritieke kwetsbaarheid waardoor aanvallers op afstand code op kwetsbare systemen kunnen ..."
+  },
+  "security_nl:3a285e4f5990": {
+   "source_id": "security_nl",
+   "title": "Maaltijdbezorgdienst DoorDash lekt gegevens van 274 miljoen gebruikers",
+   "url": "https://www.security.nl/posting/964749/Maaltijdbezorgdienst+DoorDash+lekt+gegevens+van+274+miljoen+gebruikers?channel=rss",
+   "published_raw": "Mon, 07 Dec 2026 13:50:34 +0100",
+   "fetched_at": "2026-12-08T11:12:05.623201Z",
+   "excerpt": "Maaltijdbezorgdienst DoorDash heeft de persoonlijke gegevens van 274 miljoen gebruikers gelekt. Het gaat e-mailadressen, namen, ..."
+  },
+  "security_nl:b42800a8d555": {
+   "source_id": "security_nl",
+   "title": "Meta: 1,5 miljoen Australische accounts verwijderd wegens socialmediaverbod",
+   "url": "https://www.security.nl/posting/964741/Meta%3A+1%2C5+miljoen+Australische+accounts+verwijderd+wegens+socialmediaverbod?channel=rss",
+   "published_raw": "Mon, 07 Dec 2026 13:35:29 +0100",
+   "fetched_at": "2026-12-08T11:12:05.623201Z",
+   "excerpt": "Sinds een jaar geleden in Australië een socialmediaverbod van kracht werd heeft Meta 1,5 miljoen Australische accounts ..."
+  },
+  "security_nl:2a148e9c74ee": {
+   "source_id": "security_nl",
+   "title": "LG hervat wereldwijde productie van accu's na stillegging door cyberaanval",
+   "url": "https://www.security.nl/posting/964728/LG+hervat+wereldwijde+productie+van+accu%27s+na+stillegging+door+cyberaanval?channel=rss",
+   "published_raw": "Mon, 07 Dec 2026 12:18:14 +0100",
+   "fetched_at": "2026-12-08T11:12:05.623201Z",
+   "excerpt": "LG Energy Solution, een grote accufabrikant voor elektrische auto's, heeft de wereldwijde productie deels hervat nadat die ..."
+  },
+  "security_nl:978d9cb5e4e1": {
+   "source_id": "security_nl",
+   "title": "WordPress-sites gehackt via supplychain-aanval op plug-in-aanbieder",
+   "url": "https://www.security.nl/posting/964725/WordPress-sites+gehackt+via+supplychain-aanval+op+plug-in-aanbieder?channel=rss",
+   "published_raw": "Mon, 07 Dec 2026 11:41:37 +0100",
+   "fetched_at": "2026-12-08T11:12:05.623201Z",
+   "excerpt": "Een onbekend aantal WordPress-sites is gehackt via een supplychain-aanval op plug-in-aanbieder ExtendThemes. Aanvallers wisten ..."
+  },
+  "security_nl:0247afd84537": {
+   "source_id": "security_nl",
+   "title": "AP vreest dat AI voor nieuwe tweedeling in samenleving zorgt",
+   "url": "https://www.security.nl/posting/964712/AP+vreest+dat+AI+voor+nieuwe+tweedeling+in+samenleving+zorgt?channel=rss",
+   "published_raw": "Mon, 07 Dec 2026 11:03:00 +0100",
+   "fetched_at": "2026-12-08T11:12:05.623201Z",
+   "excerpt": "De Autoriteit Persoonsgegevens (AP) maakt zich zorgen over de ontwikkeling en het gebruik van AI en stelt dat dit tot een ..."
+  },
+  "security_nl:f2406ef7bc1b": {
+   "source_id": "security_nl",
+   "title": "'Data 1,2 miljoen Belgen gelekt door niet geïnstalleerde update uit 2023'",
+   "url": "https://www.security.nl/posting/964710/%27Data+1%2C2+miljoen+Belgen+gelekt+door+niet+ge%C3%AFnstalleerde+update+uit+2023%27?channel=rss",
+   "published_raw": "Mon, 07 Dec 2026 10:37:23 +0100",
+   "fetched_at": "2026-12-08T11:12:05.623201Z",
+   "excerpt": "De aanvaller die recentelijk bij een it-leverancier de gegevens van 1,2 miljoen Belgen wist te stelen maakte gebruik van een ..."
+  },
+  "security_nl:2a8c68631ac0": {
+   "source_id": "security_nl",
+   "title": "Congreslid VS: onvermijdelijk dat AI geheime backdoors gaat vinden",
+   "url": "https://www.security.nl/posting/964703/Congreslid+VS%3A+onvermijdelijk+dat+AI+geheime+backdoors+gaat+vinden?channel=rss",
+   "published_raw": "Mon, 07 Dec 2026 10:05:56 +0100",
+   "fetched_at": "2026-12-08T11:12:05.623201Z",
+   "excerpt": "Het is onvermijdelijk dat AI geheime backdoors gaat vinden, als dat al niet is gebeurd. Dat stelt het Amerikaanse congreslid ..."
+  },
+  "ncsc_nl_advisories:94c32494dca6": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0536 [1.01] [M/H] Kwetsbaarheden verholpen in Microsoft Exchange Server",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0536",
+   "published_raw": "Tue, 08 Dec 2026 08:08:41 +0000",
+   "fetched_at": "2026-12-08T11:12:06.540989Z",
+   "excerpt": "Microsoft heeft kwetsbaarheden verholpen in Microsoft Exchange Server. De kwetsbaarheden bevinden zich in Outlook on the web binnen Microsoft Exchange Server. Een cross-site scripting (XSS) kwetsbaarheid maakt het mogelijk voor niet-geauthenticeerde aanvallers om kwaadaardige scripts uit te voeren via speciaal opgemaakte e-mails. Hierdoor kan een aanvaller e-mails lezen of verzenden namens de getroffen gebruiker. Daarnaast is er een tweede XSS-kwetsbaarheid die onbevoegde netwerkspoofing aanvallen mogelijk maakt. Deze kwetsbaarheden beïnvloeden de beveiliging van e-mailcommunicatie door de integriteit van gebruikerssessies aan te tasten en manipulatie van netwerkverkeer binnen de getroffen Exchange Server omgeving mogelijk te maken."
+  },
+  "ncsc_nl_advisories:490a6c48e697": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0535 [1.00] [M/H] Kwetsbaarheden verholpen in TeamViewer Remote, Tensor en ONE clients",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0535",
+   "published_raw": "Mon, 07 Dec 2026 13:25:56 +0000",
+   "fetched_at": "2026-12-08T11:12:06.540989Z",
+   "excerpt": "TeamViewer heeft kwetsbaarheden verholpen in de TeamViewer Remote, Tensor en ONE clients. Er zijn meerdere kwetsbaarheden ontdekt die ongeauthenticeerde remote code execution mogelijk maken. Deze kwetsbaarheden vormen samen een keten die op afstand kan worden misbruikt zonder voorafgaande authenticatie. De kwetsbaarheden zijn aanwezig in verschillende TeamViewer producten die gebruikt worden voor remote toegang."
+  },
+  "ncsc_nl_advisories:2b8c53badf36": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0534 [1.00] [M/H] Kwetsbaarheid verholpen in JetBrains TeamCity",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0534",
+   "published_raw": "Mon, 07 Dec 2026 09:16:08 +0000",
+   "fetched_at": "2026-12-08T11:12:06.540989Z",
+   "excerpt": "JetBrains heeft een kwetsbaarheid verholpen in TeamCity. De kwetsbaarheid bevindt zich in de authenticatie tijdens de agent-registratiefase. Een aanvaller kan de authenticatiemechanismen omzeilen en ongeautoriseerde controle verkrijgen over build agents die normaal gesproken geautoriseerd zijn. Hierdoor kunnen ongeautoriseerde acties worden uitgevoerd binnen de buildomgeving, wat de integriteit van het buildproces kan beïnvloeden. De kwetsbaarheid betreft specifiek de agent-registratieworkflow, die essentieel is voor veilige communicatie tussen de server en build agents."
+  },
+  "ncsc_nl_advisories:3a345f5d7efd": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0533 [1.00] [M/H] Kwetsbaarheid verholpen in IBM Aspera HTTP Gateway",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0533",
+   "published_raw": "Mon, 07 Dec 2026 09:15:23 +0000",
+   "fetched_at": "2026-12-08T11:12:06.540989Z",
+   "excerpt": "IBM heeft een kwetsbaarheid verholpen in IBM Aspera HTTP Gateway (versies 1.4.1 tot en met 2.3.5). De kwetsbaarheid ontstaat door onjuiste validatie van gebruikersinvoer. Hierdoor kunnen niet-geauthenticeerde gebruikers willekeurige commando's uitvoeren met verhoogde privileges op de getroffen systemen. Dit betreft meerdere versies van IBM Aspera HTTP Gateway."
+  },
+  "ncsc_nl_advisories:befdfcec5dfa": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0532 [1.00] [M/H] Kwetsbaarheden verholpen in Veeam Backup & Replication",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0532",
+   "published_raw": "Mon, 07 Dec 2026 09:14:59 +0000",
+   "fetched_at": "2026-12-08T11:12:06.540989Z",
+   "excerpt": "Veeam heeft meerdere kwetsbaarheden verholpen in Veeam Backup & Replication. De kwetsbaarheden betreffen verschillende componenten van Veeam Backup & Replication en gerelateerde producten zoals Veeam Agent voor Linux en Mac, Veeam Backup Enterprise Manager, en de Veeam Software Appliance. De issues maken het mogelijk voor geauthenticeerde gebruikers met beperkte rechten, zoals Backup Operator, Backup Viewer, Restore Operator en Backup Administrator, om acties uit te voeren die normaal niet toegestaan zijn. Dit omvat het uitvoeren van arbitrary code of scripts met SYSTEM- of root-privileges, privilege escalatie, het omzeilen van autorisatiecontroles, het uitlezen en manipuleren van opgeslagen SSH- en NTLM-credentials, en het uitvoeren van path traversal aanvallen. Sommige kwetsbaarheden stellen een aanvaller in staat om zonder authenticatie of met lage privileges toegang te krijgen tot gevoelige informatie, zoals certificaatmetadata, restore sessiegegevens en interne netwerkservices. Daarnaast is er een kwetsbaarheid in de updatecomponent die het uitvoeren van root-commando's mogelijk maakt voordat digitale handtekeningen worden gevalideerd. Verder kunnen gebruikers met beperkte rechten configuraties wijzigen, zoals antivirusinstellingen, en kunnen lokale gebruikers via onveilige bestandspermissies en symbolische linkafhandeling privileges verhogen. De kwetsbaarheden zijn specifiek voor Veeam Backup & Replication en aanverwante componenten en vereisen in veel gevallen lokale of geauthenticeerde toegang om te worden misbruikt."
+  },
+  "unit42:d3765bc1be73": {
+   "source_id": "unit42",
+   "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+   "url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+   "published_raw": "Mon, 07 Dec 2026 23:00:42 +0000",
+   "fetched_at": "2026-12-08T11:12:12.595019Z",
+   "excerpt": "<p>Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/\">Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>"
+  },
+  "datadog_security_labs:e84a79eec3fa": {
+   "source_id": "datadog_security_labs",
+   "title": "Age of Entitlement: Securing Entra's access packages",
+   "url": "https://securitylabs.datadoghq.com/articles/entra-access-packages-part-3-security/",
+   "published_raw": "2026-12-07T00:00:00Z",
+   "fetched_at": "2026-12-08T11:12:12.683034Z",
+   "excerpt": "This post concludes our series on Entra's ID Governance access packages by outlining the steps a team can take in their Entra tenant to reduce the likelihood of privilege escalation through access packages."
+  },
+  "huntress_blog:4be87f493429": {
+   "source_id": "huntress_blog",
+   "title": "ARTEX Intrusions: Noisy Signs Defenders Can Spot | Huntress",
+   "url": "https://www.huntress.com/blog/detecting-artex-intrusions",
+   "published_raw": "2026-12-07T14:00:00Z",
+   "fetched_at": "2026-12-08T11:12:12.744736Z",
+   "excerpt": "Huntress breaks down ARTEX-assisted intrusions with 270+ commands in an hour, zz strings, leaked intent IDs, and how defenders can detect and stop them."
+  },
+  "crowdstrike_blog:b171198d223d": {
+   "source_id": "crowdstrike_blog",
+   "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
+   "published_raw": "Dec 07, 2026 00:00:00-0600",
+   "fetched_at": "2026-12-08T11:12:12.966574Z",
+   "excerpt": ""
+  },
+  "crowdstrike_blog:1f8c866ac202": {
+   "source_id": "crowdstrike_blog",
+   "title": "CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/",
+   "published_raw": "Dec 07, 2026 00:00:00-0600",
+   "fetched_at": "2026-12-08T11:12:12.966574Z",
+   "excerpt": ""
+  },
+  "bleepingcomputer:6a829ce31bfc": {
+   "source_id": "bleepingcomputer",
+   "title": "Australia Post discloses data breach affecting 5 million customers",
+   "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+   "published_raw": "Tue, 08 Dec 2026 04:57:06 -0500",
+   "fetched_at": "2026-12-08T11:12:13.047657Z",
+   "excerpt": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]"
+  },
+  "bleepingcomputer:e8614aa00726": {
+   "source_id": "bleepingcomputer",
+   "title": "Woolworths shuts down website, online shopping after new breach",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+   "published_raw": "Tue, 08 Dec 2026 03:38:40 -0500",
+   "fetched_at": "2026-12-08T11:12:13.047657Z",
+   "excerpt": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]"
+  },
+  "bleepingcomputer:ce2dbcb0d7c8": {
+   "source_id": "bleepingcomputer",
+   "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+   "published_raw": "Tue, 08 Dec 2026 02:36:09 -0500",
+   "fetched_at": "2026-12-08T11:12:13.047657Z",
+   "excerpt": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]"
+  },
+  "bleepingcomputer:8e124ead158e": {
+   "source_id": "bleepingcomputer",
+   "title": "AARP takes systems offline over AI-related security concerns",
+   "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+   "published_raw": "Mon, 07 Dec 2026 20:25:53 -0500",
+   "fetched_at": "2026-12-08T11:12:13.047657Z",
+   "excerpt": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]"
+  },
+  "bleepingcomputer:bb9252079714": {
+   "source_id": "bleepingcomputer",
+   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "published_raw": "Mon, 07 Dec 2026 17:32:02 -0500",
+   "fetched_at": "2026-12-08T11:12:13.047657Z",
+   "excerpt": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]"
+  },
+  "bleepingcomputer:c3df9ff6b85e": {
+   "source_id": "bleepingcomputer",
+   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "published_raw": "Mon, 07 Dec 2026 17:15:18 -0500",
+   "fetched_at": "2026-12-08T11:12:13.047657Z",
+   "excerpt": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]"
+  },
+  "bleepingcomputer:0da525be6fb7": {
+   "source_id": "bleepingcomputer",
+   "title": "LG Energy Solution cyberattack disrupts global production",
+   "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "published_raw": "Mon, 07 Dec 2026 15:30:40 -0500",
+   "fetched_at": "2026-12-08T11:12:13.047657Z",
+   "excerpt": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]"
+  },
+  "bleepingcomputer:949d228714d1": {
+   "source_id": "bleepingcomputer",
+   "title": "HashiCorp GitHub breach exposes keys used to publish software",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "published_raw": "Mon, 07 Dec 2026 13:25:28 -0500",
+   "fetched_at": "2026-12-08T11:12:13.047657Z",
+   "excerpt": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]"
+  },
+  "bleepingcomputer:d44854eb80c6": {
+   "source_id": "bleepingcomputer",
+   "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+   "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+   "published_raw": "Mon, 07 Dec 2026 10:00:10 -0500",
+   "fetched_at": "2026-12-08T11:12:13.047657Z",
+   "excerpt": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]"
+  },
+  "bleepingcomputer:0d7a8e26c346": {
+   "source_id": "bleepingcomputer",
+   "title": "DoorDash hack allegedly exposed 274 million email addresses",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+   "published_raw": "Mon, 07 Dec 2026 09:51:42 -0500",
+   "fetched_at": "2026-12-08T11:12:13.047657Z",
+   "excerpt": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]"
+  },
+  "bleepingcomputer:d706c8832b41": {
+   "source_id": "bleepingcomputer",
+   "title": "TeamViewer urges customers to patch max severity RCE chain",
+   "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+   "published_raw": "Mon, 07 Dec 2026 07:21:42 -0500",
+   "fetched_at": "2026-12-08T11:12:13.047657Z",
+   "excerpt": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]"
+  },
+  "bleepingcomputer:c73281a50b2b": {
+   "source_id": "bleepingcomputer",
+   "title": "NRG Energy discloses data breach exposing customer information",
+   "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+   "published_raw": "Mon, 07 Dec 2026 06:18:27 -0500",
+   "fetched_at": "2026-12-08T11:12:13.047657Z",
+   "excerpt": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]"
+  },
+  "bleepingcomputer:bda1357c45e7": {
+   "source_id": "bleepingcomputer",
+   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+   "published_raw": "Mon, 07 Dec 2026 04:34:17 -0500",
+   "fetched_at": "2026-12-08T11:12:13.047657Z",
+   "excerpt": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]"
+  },
+  "the_record:b528e656b0ea": {
+   "source_id": "the_record",
+   "title": "State Department confirms cyberattack on diplomat payment system",
+   "url": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system",
+   "published_raw": "Tue, 08 Dec 2026 00:00:00 GMT",
+   "fetched_at": "2026-12-08T11:12:13.147994Z",
+   "excerpt": "The State Department said it recently discovered a cyberattack on the SHIFTS system used by U.S. embassies to distribute funds for housing, transportation and pay."
+  },
+  "the_record:0f7f2092f5ab": {
+   "source_id": "the_record",
+   "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
+   "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
+   "published_raw": "Mon, 07 Dec 2026 20:44:00 GMT",
+   "fetched_at": "2026-12-08T11:12:13.147994Z",
+   "excerpt": "A year into Australia's trailblazing ban of social media usage by children under 16, Meta says it's blocked more than a million accounts."
+  },
+  "the_record:1e1c5e767d5c": {
+   "source_id": "the_record",
+   "title": "UN Refugee Agency says 660,000 impacted by data breach",
+   "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+   "published_raw": "Mon, 07 Dec 2026 16:22:00 GMT",
+   "fetched_at": "2026-12-08T11:12:13.147994Z",
+   "excerpt": "A UNHCR spokesperson told Recorded Future News that the data includes “names, email, employment and other personal details and, for some people, information about their health and the care they received.”"
+  },
+  "the_record:784b61805197": {
+   "source_id": "the_record",
+   "title": "Greece takes tax portal offline amid investigation into cyberattack",
+   "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+   "published_raw": "Mon, 07 Dec 2026 14:32:00 GMT",
+   "fetched_at": "2026-12-08T11:12:13.147994Z",
+   "excerpt": "Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens’ personal data was leaked."
+  },
+  "the_record:70d763dd112b": {
+   "source_id": "the_record",
+   "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+   "url": "https://therecord.media/reddit-online-safety-uk-fine",
+   "published_raw": "Mon, 07 Dec 2026 14:30:00 GMT",
+   "fetched_at": "2026-12-08T11:12:13.147994Z",
+   "excerpt": "The social media platform Reddit has agreed to abandon its appeal to overturn a nearly $19 million fine from the U.K.’s data protection regulator for allegedly failing to protect children from harm."
+  },
+  "the_hacker_news:8ca80c056943": {
+   "source_id": "the_hacker_news",
+   "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+   "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+   "published_raw": "Tue, 08 Dec 2026 14:18:17 +0530",
+   "fetched_at": "2026-12-08T11:12:13.361093Z",
+   "excerpt": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products.\n\nThe move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found.\n\nSo far, \"we have not identified evidence that"
+  },
+  "the_hacker_news:00a61c71635b": {
+   "source_id": "the_hacker_news",
+   "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+   "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+   "published_raw": "Tue, 08 Dec 2026 13:14:42 +0530",
+   "fetched_at": "2026-12-08T11:12:13.361093Z",
+   "excerpt": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam.\n\nScam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in"
+  },
+  "the_hacker_news:3da0b34c8060": {
+   "source_id": "the_hacker_news",
+   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+   "published_raw": "Tue, 08 Dec 2026 11:40:57 +0530",
+   "fetched_at": "2026-12-08T11:12:13.361093Z",
+   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server.\n\n\"Microsoft Exchange Server"
+  },
+  "the_hacker_news:d045c31613bf": {
+   "source_id": "the_hacker_news",
+   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "published_raw": "Mon, 07 Dec 2026 23:20:04 +0530",
+   "fetched_at": "2026-12-08T11:12:13.361093Z",
+   "excerpt": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\"\n\nAccording to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo"
+  },
+  "the_hacker_news:2859342fb0ce": {
+   "source_id": "the_hacker_news",
+   "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "published_raw": "Mon, 07 Dec 2026 21:42:42 +0530",
+   "fetched_at": "2026-12-08T11:12:13.361093Z",
+   "excerpt": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news.\n\nWhat's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get"
+  },
+  "the_hacker_news:138887a2efe2": {
+   "source_id": "the_hacker_news",
+   "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+   "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "published_raw": "Mon, 07 Dec 2026 19:14:30 +0530",
+   "fetched_at": "2026-12-08T11:12:13.361093Z",
+   "excerpt": "Attackers using AI only have to change one thing to beat a single-stage detection.\n\nAn AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across"
+  },
+  "the_hacker_news:96c0b2e9bea5": {
+   "source_id": "the_hacker_news",
+   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "published_raw": "Mon, 07 Dec 2026 18:26:26 +0530",
+   "fetched_at": "2026-12-08T11:12:13.361093Z",
+   "excerpt": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.\n\nThe vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity.\n\n\"Successful exploitation could allow an attacker to execute code on affected devices over a network."
+  },
+  "the_hacker_news:ec95402e44e0": {
+   "source_id": "the_hacker_news",
+   "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+   "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+   "published_raw": "Mon, 07 Dec 2026 17:09:40 +0530",
+   "fetched_at": "2026-12-08T11:12:13.361093Z",
+   "excerpt": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family.\n\n\"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice ("
+  },
+  "securityweek:7000d5914257": {
+   "source_id": "securityweek",
+   "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+   "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+   "published_raw": "Tue, 08 Dec 2026 10:50:20 +0000",
+   "fetched_at": "2026-12-08T11:12:13.591279Z",
+   "excerpt": "<p>LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”.</p>\n<p>The post <a href=\"https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/\">South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:128c75797bb7": {
+   "source_id": "securityweek",
+   "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+   "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
+   "published_raw": "Tue, 08 Dec 2026 10:40:24 +0000",
+   "fetched_at": "2026-12-08T11:12:13.591279Z",
+   "excerpt": "<p>A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services.</p>\n<p>The post <a href=\"https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/\">Researcher Earns $75,000 for Google.com Vulnerability</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:f47bad498526": {
+   "source_id": "securityweek",
+   "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+   "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+   "published_raw": "Tue, 08 Dec 2026 10:30:19 +0000",
+   "fetched_at": "2026-12-08T11:12:13.591279Z",
+   "excerpt": "<p>Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company.</p>\n<p>The post <a href=\"https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/\">Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:124b55580dd8": {
+   "source_id": "securityweek",
+   "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+   "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+   "published_raw": "Tue, 08 Dec 2026 08:57:35 +0000",
+   "fetched_at": "2026-12-08T11:12:13.591279Z",
+   "excerpt": "<p>A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash.</p>\n<p>The post <a href=\"https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/\">274 Million Emails Potentially Impacted by DoorDash Data Breach</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:76cf541c9cf1": {
+   "source_id": "securityweek",
+   "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+   "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+   "published_raw": "Mon, 07 Dec 2026 14:26:42 +0000",
+   "fetched_at": "2026-12-08T11:12:13.591279Z",
+   "excerpt": "<p>The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US.</p>\n<p>The post <a href=\"https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/\">Method Security Hits $1.4 Billion Valuation With $140 Million Series B</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:f2633f54bc2c": {
+   "source_id": "securityweek",
+   "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+   "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+   "published_raw": "Mon, 07 Dec 2026 13:25:47 +0000",
+   "fetched_at": "2026-12-08T11:12:13.591279Z",
+   "excerpt": "<p>Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs.</p>\n<p>The post <a href=\"https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/\">DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:b6a28e14feeb": {
+   "source_id": "securityweek",
+   "title": "US Power Giant NRG Reveals Customer Data Theft",
+   "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+   "published_raw": "Mon, 07 Dec 2026 12:49:10 +0000",
+   "fetched_at": "2026-12-08T11:12:13.591279Z",
+   "excerpt": "<p>The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier.</p>\n<p>The post <a href=\"https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/\">US Power Giant NRG Reveals Customer Data Theft</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:4aba7db93adf": {
+   "source_id": "securityweek",
+   "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+   "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+   "published_raw": "Mon, 07 Dec 2026 12:00:38 +0000",
+   "fetched_at": "2026-12-08T11:12:13.591279Z",
+   "excerpt": "<p>Hackers exploited a vulnerability in third-party, open source software to access its systems.</p>\n<p>The post <a href=\"https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/\">Mixpanel Resets Credentials in Response to Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:5081bf6352eb": {
+   "source_id": "securityweek",
+   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+   "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+   "published_raw": "Mon, 07 Dec 2026 11:03:36 +0000",
+   "fetched_at": "2026-12-08T11:12:13.591279Z",
+   "excerpt": "<p>Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges.</p>\n<p>The post <a href=\"https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/\">CISA Adds Exploited Azure API Management Vulnerability to KEV</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:2b7cf87e2273": {
+   "source_id": "securityweek",
+   "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+   "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+   "published_raw": "Mon, 07 Dec 2026 10:49:47 +0000",
+   "fetched_at": "2026-12-08T11:12:13.591279Z",
+   "excerpt": "<p>The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server.</p>\n<p>The post <a href=\"https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/\">Critical PingIDM Vulnerabilities Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
   }
  },
- "updated_at": "2026-12-07T08:51:31.263669Z"
+ "updated_at": "2026-12-08T11:12:05.564272Z"
 }

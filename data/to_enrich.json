@@ -1,22 +1,7 @@
 {
- "generated_at": "2026-12-07T08:51:31.263669Z",
+ "generated_at": "2026-12-08T11:12:05.564272Z",
  "instructions": "Zie taken/UITLEGGEN.md. Schrijf per artikel data/enrichment/<id>.json.",
  "items": [
-  {
-   "id": "ce27cf3482e1",
-   "title": "DIVD publiceert onderzoek naar hack: 'Aanvaller voerde ARP spoofing-aanval uit'",
-   "url": "https://www.security.nl/posting/963124/DIVD+publiceert+onderzoek+naar+hack%3A+%27Aanvaller+voerde+ARP+spoofing-aanval+uit%27?channel=rss",
-   "source_id": "security_nl",
-   "source_name": "Security.NL",
-   "published_at": "2026-11-25T14:40:10Z",
-   "excerpt": "Het Dutch Institute for Vulnerability Disclosure (DIVD) heeft het rapport gepubliceerd van het forensisch onderzoek dat naar ...",
-   "preliminary_score": 85,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "incidents_breaches",
-    "incident_response"
-   ]
-  },
   {
    "id": "bb504824b5c6",
    "title": "Ransomwaregroep claimt hack van systemen marktonderzoeker Ipsos",
@@ -32,6 +17,50 @@
    ]
   },
   {
+   "id": "ce27cf3482e1",
+   "title": "DIVD publiceert onderzoek naar hack: 'Aanvaller voerde ARP spoofing-aanval uit'",
+   "url": "https://www.security.nl/posting/963124/DIVD+publiceert+onderzoek+naar+hack%3A+%27Aanvaller+voerde+ARP+spoofing-aanval+uit%27?channel=rss",
+   "source_id": "security_nl",
+   "source_name": "Security.NL",
+   "published_at": "2026-11-25T14:40:10Z",
+   "excerpt": "Het Dutch Institute for Vulnerability Disclosure (DIVD) heeft het rapport gepubliceerd van het forensisch onderzoek dat naar ...",
+   "preliminary_score": 84,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "incidents_breaches",
+    "incident_response"
+   ]
+  },
+  {
+   "id": "00a61c71635b",
+   "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+   "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-08T07:44:42Z",
+   "excerpt": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in",
+   "preliminary_score": 84,
+   "preliminary_topics": [
+    "ransomware",
+    "siem_detection"
+   ]
+  },
+  {
+   "id": "3da0b34c8060",
+   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-08T06:10:57Z",
+   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server. \"Microsoft Exchange Server",
+   "preliminary_score": 84,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "exploited_vulnerabilities",
+    "vulnerability_management"
+   ]
+  },
+  {
    "id": "89e46487d62a",
    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
    "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
@@ -39,10 +68,36 @@
    "source_name": "BleepingComputer",
    "published_at": "2026-12-07T08:30:41Z",
    "excerpt": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
-   "preliminary_score": 84,
+   "preliminary_score": 83,
    "preliminary_topics": [
     "exploited_vulnerabilities",
     "attack_techniques"
+   ]
+  },
+  {
+   "id": "a33930df7425",
+   "title": "Liberty Mutual investigates data breach after hackers email customers",
+   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "source_id": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "published_at": "2026-12-06T21:01:30Z",
+   "excerpt": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+   "preliminary_score": 83,
+   "preliminary_topics": [
+    "incidents_breaches"
+   ]
+  },
+  {
+   "id": "2885dc19223c",
+   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "source_id": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "published_at": "2026-12-06T18:36:49Z",
+   "excerpt": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+   "preliminary_score": 83,
+   "preliminary_topics": [
+    "incidents_breaches"
    ]
   },
   {
@@ -53,7 +108,7 @@
    "source_name": "The Hacker News",
    "published_at": "2026-12-07T08:28:10Z",
    "excerpt": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
-   "preliminary_score": 84,
+   "preliminary_score": 83,
    "preliminary_topics": [
     "threat_intelligence",
     "phishing_identity",
@@ -68,7 +123,7 @@
    "source_name": "The Hacker News",
    "published_at": "2026-12-07T06:16:21Z",
    "excerpt": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
-   "preliminary_score": 84,
+   "preliminary_score": 83,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "exploited_vulnerabilities",
@@ -84,67 +139,11 @@
    "source_name": "The Hacker News",
    "published_at": "2026-12-07T05:42:14Z",
    "excerpt": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
-   "preliminary_score": 84,
+   "preliminary_score": 83,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "vulnerability_management",
     "web_software_security"
-   ]
-  },
-  {
-   "id": "8687b8b0c089",
-   "title": "NCSC-2026-0524 [1.00] [H/H] Kwetsbaarheid verholpen in Drupal core",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0524",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-11-26T13:56:03Z",
-   "excerpt": "Drupal heeft een nieuwe kwetsbaarheid verholpen in Drupal core, specifiek in het install.php bestand en in versies tot 10.6.23 en van 11.0.0 tot 11.4.14. Het install.php bestand bevatte kwetsbaarheden die konden leiden tot overname van de site indien het bestand toegankelijk bleef na de SA-CORE-2026-017 advisory, warvoor het NCSC de eerdere advisory NCSC-2026-0507 heeft gepubliceerd. Daarnaast is er een Improper Check for Unusual or Exceptional Conditions kwetsbaarheid aanwezig in de genoemde versies, die Forceful Browsing aanvallen mogelijk maakt. Deze kwetsbaarheden betreffen authenticatieomzeiling en ongeautoriseerde toegang binnen Drupal core. Drupal maakt melding van misbruik van deze nieuwe kwetsbaarheid, ook in systemen die weliswaar gepatched zijn naar het niveau van SA-CORE-2026-017, maar door het niet volledig uitvoeren van de geadviseerde systeem-hardening kwetsbaar bleven.",
-   "preliminary_score": 83,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "web_software_security",
-    "security_market"
-   ]
-  },
-  {
-   "id": "18035ec21cb3",
-   "title": "PHP komt vanmiddag met geplande kritieke beveiligingsupdate",
-   "url": "https://www.security.nl/posting/962266/PHP+komt+vanmiddag+met+geplande+kritieke+beveiligingsupdate?channel=rss",
-   "source_id": "security_nl",
-   "source_name": "Security.NL",
-   "published_at": "2026-11-19T08:26:21Z",
-   "excerpt": "De PHP Foundation komt vanmiddag met een geplande beveiligingsupdate die meerdere kritieke kwetsbaarheden in de programmeertaal ...",
-   "preliminary_score": 83,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "web_software_security"
-   ]
-  },
-  {
-   "id": "c620185f8eba",
-   "title": "Mixpanel discloses new security breach impacting customers",
-   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "source_id": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "published_at": "2026-12-05T20:33:30Z",
-   "excerpt": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-   "preliminary_score": 83,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "incidents_breaches"
-   ]
-  },
-  {
-   "id": "a33930df7425",
-   "title": "Liberty Mutual investigates data breach after hackers email customers",
-   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-   "source_id": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "published_at": "2026-12-06T21:01:30Z",
-   "excerpt": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
-   "preliminary_score": 83,
-   "preliminary_topics": [
-    "incidents_breaches"
    ]
   }
  ]

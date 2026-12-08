@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T08:51:31.263669Z",
+ "generated_at": "2026-12-08T11:12:05.564272Z",
  "mode": "partial",
  "mode_note": "17 van 18 feeds opgehaald; zie bronstatus.",
  "last_article_added_at": "2026-11-16T05:10:00Z",
- "last_successful_update": "2026-12-07T08:51:31.263669Z",
+ "last_successful_update": "2026-12-08T11:12:05.564272Z",
  "groups": [
   {
    "id": "incidenten",
@@ -143,7 +143,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.security.nl/rss/headlines.xml",
-   "checked_at": "2026-12-07T08:51:31.304072Z"
+   "checked_at": "2026-12-08T11:12:05.623201Z"
   },
   {
    "id": "ncsc_nl_advisories",
@@ -157,7 +157,7 @@
    "status": "ok",
    "items": 25,
    "message": "25 items via https://advisories.ncsc.nl/rss/advisories",
-   "checked_at": "2026-12-07T08:51:32.042723Z"
+   "checked_at": "2026-12-08T11:12:06.540989Z"
   },
   {
    "id": "fox_it",
@@ -171,7 +171,7 @@
    "status": "failed",
    "items": 0,
    "message": "HTTP 404 bij https://blog.fox-it.com/feed/",
-   "checked_at": "2026-12-07T08:51:33.031074Z"
+   "checked_at": "2026-12-08T11:12:07.641464Z"
   },
   {
    "id": "divd",
@@ -185,7 +185,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.divd.nl/index.xml",
-   "checked_at": "2026-12-07T08:51:33.874301Z"
+   "checked_at": "2026-12-08T11:12:08.434434Z"
   },
   {
    "id": "watchtowr_labs",
@@ -199,7 +199,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://labs.watchtowr.com/rss/",
-   "checked_at": "2026-12-07T08:51:37.256312Z"
+   "checked_at": "2026-12-08T11:12:10.117447Z"
   },
   {
    "id": "dfir_report",
@@ -213,7 +213,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://thedfirreport.com/feed/",
-   "checked_at": "2026-12-07T08:51:37.507154Z"
+   "checked_at": "2026-12-08T11:12:10.169607Z"
   },
   {
    "id": "cisco_talos",
@@ -227,7 +227,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://blog.talosintelligence.com/rss/",
-   "checked_at": "2026-12-07T08:51:37.614674Z"
+   "checked_at": "2026-12-08T11:12:10.205364Z"
   },
   {
    "id": "project_zero",
@@ -241,7 +241,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://googleprojectzero.blogspot.com/feeds/posts/default",
-   "checked_at": "2026-12-07T08:51:37.752994Z"
+   "checked_at": "2026-12-08T11:12:10.319810Z"
   },
   {
    "id": "google_threat_intel",
@@ -255,7 +255,7 @@
    "status": "ok",
    "items": 20,
    "message": "20 items via https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
-   "checked_at": "2026-12-07T08:51:38.073975Z"
+   "checked_at": "2026-12-08T11:12:10.709752Z"
   },
   {
    "id": "microsoft_threat_intel",
@@ -269,7 +269,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
-   "checked_at": "2026-12-07T08:51:39.663556Z"
+   "checked_at": "2026-12-08T11:12:12.560134Z"
   },
   {
    "id": "unit42",
@@ -283,7 +283,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://unit42.paloaltonetworks.com/feed/",
-   "checked_at": "2026-12-07T08:51:39.854072Z"
+   "checked_at": "2026-12-08T11:12:12.595019Z"
   },
   {
    "id": "datadog_security_labs",
@@ -297,7 +297,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://securitylabs.datadoghq.com/rss/feed.xml",
-   "checked_at": "2026-12-07T08:51:39.939741Z"
+   "checked_at": "2026-12-08T11:12:12.683034Z"
   },
   {
    "id": "huntress_blog",
@@ -311,7 +311,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.huntress.com/blog/rss.xml",
-   "checked_at": "2026-12-07T08:51:40.022092Z"
+   "checked_at": "2026-12-08T11:12:12.744736Z"
   },
   {
    "id": "crowdstrike_blog",
@@ -325,7 +325,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.crowdstrike.com/en-us/blog/feed",
-   "checked_at": "2026-12-07T08:51:40.367427Z"
+   "checked_at": "2026-12-08T11:12:12.966574Z"
   },
   {
    "id": "bleepingcomputer",
@@ -339,7 +339,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://www.bleepingcomputer.com/feed/",
-   "checked_at": "2026-12-07T08:51:40.578386Z"
+   "checked_at": "2026-12-08T11:12:13.047657Z"
   },
   {
    "id": "the_record",
@@ -353,7 +353,7 @@
    "status": "ok",
    "items": 5,
    "message": "5 items via https://therecord.media/feed/",
-   "checked_at": "2026-12-07T08:51:40.748537Z"
+   "checked_at": "2026-12-08T11:12:13.147994Z"
   },
   {
    "id": "the_hacker_news",
@@ -367,7 +367,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://feeds.feedburner.com/TheHackersNews",
-   "checked_at": "2026-12-07T08:51:40.999862Z"
+   "checked_at": "2026-12-08T11:12:13.361093Z"
   },
   {
    "id": "securityweek",
@@ -381,7 +381,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.securityweek.com/feed/",
-   "checked_at": "2026-12-07T08:51:41.235295Z"
+   "checked_at": "2026-12-08T11:12:13.591279Z"
   }
  ],
  "daily_top": [
@@ -446,10 +446,10 @@
     "detectie",
     "web"
    ],
-   "relevance_score": 85,
+   "relevance_score": 84,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.15,
+    "recency": 0.14,
     "source": 0.8,
     "quality": 0.82,
     "fit": 0.15
@@ -756,7 +756,7 @@
    "relevance_score": 84,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.18,
+    "recency": 0.17,
     "source": 0.85,
     "quality": 0.8,
     "fit": 0.1
@@ -1000,7 +1000,7 @@
    "relevance_score": 83,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.18,
+    "recency": 0.17,
     "source": 0.8,
     "quality": 0.82,
     "fit": 0.05
@@ -1093,7 +1093,7 @@
    "relevance_score": 83,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.29,
+    "recency": 0.28,
     "source": 0.68,
     "quality": 0.8,
     "fit": 0.05
@@ -1156,191 +1156,6 @@
    "region": "world"
   },
   {
-   "id": "daa356fef18a",
-   "title": "SCKit Malware Turns ScreenConnect Support Sessions Into Potential MSP Attack Paths",
-   "url": "https://thehackernews.com/2026/11/sckit-malware-targets-screenconnect.html",
-   "source_id": "the_hacker_news",
-   "published_at": "2026-11-12T13:08:28Z",
-   "fetched_at": "2026-11-13T01:23:10.741225Z",
-   "summary": "Aanvallers misbruiken een al gedicht lek in ScreenConnect en zetten de toolkit SCKit neer. Die probeert de technicus te besmetten die komt kijken, en met diens sessie andere klanten te bereiken.",
-   "personal_relevance": "MSP's en hun klanten gebruiken vaak ScreenConnect. Een goede vraag bij een incident: wie heeft na de melding verbinding gemaakt met de verdachte computer, en is die werkplek ook onderzocht?",
-   "limitations": [
-    "Het aantal slachtoffers is niet bekend.",
-    "Wie achter de campagne zit, staat niet in de bron.",
-    "ConnectWise had nog niet op vragen van The Hacker News gereageerd.",
-    "Blackpoint Cyber is een securityleverancier die MSP's als klant heeft."
-   ],
-   "topics": [
-    "exploited_vulnerabilities",
-    "supply_chain",
-    "incident_response",
-    "malware"
-   ],
-   "groups": [
-    "kwetsbaarheden",
-    "web",
-    "detectie",
-    "aanvallen"
-   ],
-   "relevance_score": 83,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.29,
-    "source": 0.68,
-    "quality": 0.77,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-13T01:35:00Z",
-   "reading_minutes": 3,
-   "format_version": 2,
-   "headline": "SCKit: via gehackte ScreenConnect-pc's op weg naar de IT-dienstverlener",
-   "story": [
-    "Onderzoekers van Blackpoint Cyber analyseerden SCKit, een toolkit uit een lopende campagne tegen ConnectWise ScreenConnect. Het gaat niet om een nieuw lek, maar om CVE-2026-84869 (CVSS 9,9). Dat lek is al gepatcht en staat sinds 11 september in de KEV-lijst van CISA. Volgens Blackpoint blokkeert een volledig bijgewerkte ScreenConnect-client de aanval.",
-    "Eerst de normale werking. ScreenConnect is software voor ondersteuning op afstand: een technicus, vaak van een IT-dienstverlener (MSP), maakt via een sessie verbinding met de computer van een klant. Het lek maakt het mogelijk om via een actieve sessie bestanden over te zetten en uit te voeren, zonder toestemming of bevestiging op de computer. De aanvallers gebruiken daarvoor de ingebouwde functie Run Command. Die installeert een MSI-pakket, dat via een batchscript en PowerShell de toolkit binnenhaalt. Twee eigen ScreenConnect-clients zorgen dat de aanvaller blijvend toegang heeft.",
-    "Wat SCKit bijzonder maakt: het onderdeel RelayTrap mengt zich in de sessies waarmee een technicus komt kijken. Het probeert dan de werkplek van die technicus te besmetten. Daar zoekt SCKit in de browser en het geheugen naar sessiecookies van ScreenConnect (.ASPXAUTH). Met zo'n cookie is de aanvaller ingelogd als de technicus en kan hij opdrachten sturen naar computers van andere klanten, die daar als SYSTEM draaien. Volgens Blackpoint is nog niet gezien dat dit echt is gelukt.",
-    "Hoe zie en voorkom je het? Patch de ScreenConnect-clients. Bescherm sessies van technici beter, met strengere controle en extra authenticatie voor acties op veel computers tegelijk. Onderzoek bij een verdachte computer niet alleen die computer, maar de hele beheerrelatie: onbekende ScreenConnect-installaties, de geschiedenis van beheeropdrachten, en de werkplekken en browsers van technici die verbinding maakten.",
-    "Voor organisaties is de les dat beheersoftware van een dienstverlener een brug is tussen klanten. De aanvaller richt zich hier op de technicus die het incident komt onderzoeken: de onderzoeker wordt het doelwit."
-   ],
-   "key_facts": [
-    "De campagne misbruikt CVE-2026-84869 (CVSS 9,9), een fout in rechtenbeheer en autorisatie in ConnectWise ScreenConnect; geen nieuw lek.",
-    "CISA zette het lek op 11 september 2026 in de KEV-lijst, met een patchdeadline voor federale instanties op 14 september 2026.",
-    "Onderzoek door de Adversary Pursuit Group van Blackpoint Cyber (Sam Decker en Nevan Beal); volgens hun tests blokkeert de bestaande patch de aanval.",
-    "Keten: Run Command installeert een MSI-pakket, dat een batchscript en PowerShell-onderdelen ophaalt; twee ongeautoriseerde ScreenConnect Access-clients geven blijvende toegang.",
-    "RelayTrap probeert de werkplek van een technicus te besmetten; SCKit zoekt daar naar .ASPXAUTH-sessiecookies om opdrachten naar andere klantcomputers te sturen, die als NT AUTHORITY\\SYSTEM draaien.",
-    "Er is geen bewijs van verspreiding naar een werkplek van een technicus of van omzeiling van de patch; ConnectWise schakelde uit voorzorg vijf extensies uit, zonder bekend verband met SCKit."
-   ],
-   "article_type": "nieuws",
-   "terms": [
-    {
-     "term": "KEV-lijst",
-     "explanation": "Known Exploited Vulnerabilities: de lijst van CISA met kwetsbaarheden waarvan bewezen is dat ze worden misbruikt. Een goede graadmeter voor wat je als eerste moet patchen."
-    },
-    {
-     "term": "MSP",
-     "explanation": "Managed service provider: een IT-dienstverlener die voor meerdere klanten computers en netwerken beheert, vaak op afstand."
-    },
-    {
-     "term": "Run Command",
-     "explanation": "Een functie in beheersoftware waarmee een beheerder op afstand een opdracht of script op een computer laat draaien, zonder daar zelf in te loggen."
-    },
-    {
-     "term": "MSI-pakket",
-     "explanation": "Een Windows-installatiebestand. Het kan ook stil installeren, zonder dat de gebruiker een venster ziet."
-    },
-    {
-     "term": "sessiecookies",
-     "explanation": "Kleine stukjes gegevens die een website na het inloggen in je browser zet, als bewijs dat je al bent ingelogd. Wie ze steelt, is ingelogd als jij."
-    }
-   ],
-   "soort": "onderzoek",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; aanvalsketen via beheersoftware, dicht bij het werk van MSP- en MDR-klanten."
-   },
-   "takeaway": "Een gestolen sessiecookie is net zo goed als inloggen, inclusief de tweede factor. Wie de technicus van een dienstverlener overneemt, krijgt via de beheersoftware toegang tot alle klanten van die technicus.",
-   "region": "world",
-   "exploitation": "actief_misbruikt",
-   "patch_status": "patch_beschikbaar"
-  },
-  {
-   "id": "6947b84f5dbe",
-   "title": "Hackers compromise 4,800 GitHub accounts to steal cloud credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-compromise-4-800-github-accounts-to-steal-cloud-credentials/",
-   "source_id": "bleepingcomputer",
-   "published_at": "2026-11-12T22:25:30Z",
-   "fetched_at": "2026-11-13T01:23:10.535365Z",
-   "summary": "Een aanvaller gebruikt duizenden overgenomen GitHub-accounts om kwaadaardige workflows in projecten te zetten. Die stelen wachtwoorden, sleutels en toegang tot AWS, Azure en Google Cloud, en wissen daarna hun sporen.",
-   "personal_relevance": "Klanten met ontwikkelteams vragen zich af of hun GitHub-projecten geraakt zijn. Goede vragen: welke geheimen en cloudrollen hebben jullie workflows, en komen GitHub-auditlogs en cloudlogs in de SIEM terecht?",
-   "limitations": [
-    "Hoe de 4.837 GitHub-accounts zijn overgenomen, is niet bekend.",
-    "Wie achter de campagne zit, is onbekend; de onderzoekers zien alleen overeenkomsten met de GhostAction-campagne uit 2025.",
-    "Niet elke afgetaste repository heeft het script echt uitgevoerd; hoeveel cloudomgevingen daadwerkelijk zijn binnengedrongen, is niet bekend.",
-    "Aikido Security is een securityleverancier; de technische details komen uit zijn eigen onderzoek."
-   ],
-   "topics": [
-    "incidents_breaches",
-    "supply_chain",
-    "cloud_attacks"
-   ],
-   "groups": [
-    "incidenten",
-    "web"
-   ],
-   "relevance_score": 83,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.3,
-    "source": 0.68,
-    "quality": 0.77,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-13T01:31:00Z",
-   "reading_minutes": 4,
-   "format_version": 2,
-   "headline": "4.837 gehackte GitHub-accounts stelen geheimen uit bouwstraten",
-   "story": [
-    "Sinds 10 november gebruikt een aanvaller 4.837 gehackte GitHub-accounts om 61.764 projecten (repositories) af te tasten. De campagne heet 'wfx-loot'. Onderzoekers van Aikido Security bevestigen dat bij minstens 1.835 doelwitten geheimen zijn gestolen. Een deel van de accounts hoort bij grote organisaties en overheden. Hoe de aanvaller die accounts zelf in handen kreeg, staat niet in het artikel.",
-    "Eerst de normale werking. GitHub Actions is de CI/CD van GitHub: bij elke wijziging in een project draait automatisch een workflow. Dat is een script dat de code bouwt, test en publiceert. Om dat te kunnen, krijgt de workflow geheimen mee, zoals API-sleutels en wachtwoorden. Vaak krijgt hij ook een OIDC-token, waarmee hij zonder vast wachtwoord tijdelijk bij AWS, Azure of Google Cloud mag inloggen. Wie een workflow kan aanpassen, krijgt dus alles wat die workflow mag.",
-    "Daar mikt de aanvaller op. Met een onschuldig ogende pull request ('docs: dependency audit notes') test hij of een account schrijfrechten heeft; 92 procent van die verzoeken staat nog open. Daarna past hij een bestaande workflow aan, zet hij een nieuwe workflow op een kortlevende branch of plant hij een installatiehook in npm. Een script van ongeveer 1.500 regels verzamelt geheimen, wisselt OIDC-tokens in voor cloudsessies en maakt waar mogelijk blijvende toegangssleutels aan of past een trust policy aan. Dat is persistentie: toegang die blijft, ook als het token verloopt. Binnen een minuut draait de aanvaller alles terug en wist hij workflow-runs en logs.",
-    "Hoe zie je het? Aikido adviseert te zoeken naar een branch met de naam 'wfx-docs', naar de test-pull request en naar gaten in de nummering van workflow-runs: gewiste runs laten een sprong in de nummers achter. Is het script gedraaid, beschouw dan alle geheimen en cloudrollen van die workflows als gestolen en vervang ze direct. In de cloudlogs (en dus in een SIEM) zijn dan nieuwe gebruikers, nieuwe toegangssleutels en gewijzigde trust policies de sporen om op te letten.",
-    "Voor organisaties is de les dat de bouwstraat van software deel is van het aanvalsoppervlak. Een workflow heeft vaak meer rechten in de cloud dan een gewone medewerker. Bovendien publiceerden een paar projecten automatisch nieuwe pakketversies met de malware erin; zo kan zo'n aanval doorschuiven naar wie die pakketten gebruikt."
-   ],
-   "key_facts": [
-    "De campagne 'wfx-loot' begon rond 10 november 2026 om 12:45 UTC.",
-    "4.837 gehackte accounts tastten 61.764 repositories af; bij minstens 1.835 doelwitten zijn geheimen bevestigd gestolen (Aikido Security).",
-    "Ongeveer 92 procent van de test-pull requests met de titel 'docs: dependency audit notes' stond nog open.",
-    "Het script wisselde GitHub OIDC-tokens in voor tijdelijke sessies bij AWS, Azure en GCP en kon waar rechten het toelieten blijvende sleutels maken of trust policies aanpassen.",
-    "De aanvaller draaide wijzigingen binnen een minuut terug en wiste workflow-runs en logs.",
-    "Via automatisch publiceren kwam de malware in een Packagist-pakket (digitalelvis/neuronai-studio 3.14.3) en een Go-module (github.com/onuragtas/docker-env v1.0.278 en v1.0.280)."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Zo kan een gat in de nummering van workflow-runs eruitzien. Runs 413 en 414 ontbreken: de aanvaller wiste ze na afloop. Juist het gat is het spoor.",
-    "language": "text",
-    "code": "Workflow-runs van 'build.yml'\n#416  push   main          geslaagd   11 nov 09:02\n#415  push   main          geslaagd   10 nov 17:40\n#412  push   main          geslaagd   10 nov 11:15\n#411  pull   feature/ui    geslaagd   09 nov 16:22",
-    "note": "Nagebouwd voorbeeld; de nummers en tijden zijn verzonnen."
-   },
-   "terms": [
-    {
-     "term": "CI/CD",
-     "explanation": "De automatische straat waarin software wordt gebouwd, getest en uitgerold. Wie die beheerst, kan code in productie krijgen."
-    },
-    {
-     "term": "workflow",
-     "explanation": "Een script in GitHub Actions dat automatisch draait bij een wijziging, bijvoorbeeld om code te bouwen, te testen of te publiceren."
-    },
-    {
-     "term": "OIDC-token",
-     "explanation": "Een kortlevend digitaal bewijs dat een workflow aan een clouddienst laat zien. De cloud vertrouwt dat bewijs en geeft tijdelijk toegang, zonder vast wachtwoord."
-    },
-    {
-     "term": "trust policy",
-     "explanation": "Een regel bij een rol in AWS die zegt welke andere accounts die rol mogen aannemen. Het is de gastenlijst van de rol."
-    },
-    {
-     "term": "persistentie",
-     "explanation": "Maatregelen van een aanvaller om toegang te houden, ook na een herstart of een wachtwoordwissel (persistence)."
-    },
-    {
-     "term": "pull request",
-     "explanation": "Een voorstel om een wijziging aan een project toe te voegen. De eigenaar kan het bekijken en goedkeuren of afwijzen."
-    }
-   ],
-   "soort": "incident",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; technische aanval op bouwstraten en cloud, met concrete sporen voor detectie."
-   },
-   "takeaway": "Een workflow in een bouwstraat draait met de geheimen en cloudrechten die hij nodig heeft. Wie de workflow kan aanpassen, krijgt die rechten erbij, ook als de toegang via kortlevende tokens loopt.",
-   "region": "world"
-  },
-  {
    "id": "c0eea237828e",
    "title": "Hackers Exploit PHP2Shell Flaws in Check Point Gateways to Deploy TSGA Backdoor and Wipe ESXi Files",
    "url": "https://thehackernews.com/2026/11/hackers-exploit-php2shell-flaws-in.html",
@@ -1375,7 +1190,7 @@
    "relevance_score": 83,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.3,
+    "recency": 0.29,
     "source": 0.68,
     "quality": 0.78,
     "fit": 0.05
@@ -1668,7 +1483,7 @@
    "relevance_score": 82,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.8,
     "quality": 0.8,
     "fit": 0.1
@@ -1869,7 +1684,7 @@
    "relevance_score": 82,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.2,
+    "recency": 0.19,
     "source": 0.68,
     "quality": 0.8,
     "fit": 0.05
@@ -1962,7 +1777,7 @@
    "relevance_score": 82,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.25,
+    "recency": 0.23,
     "source": 0.8,
     "quality": 0.73,
     "fit": 0.05
@@ -2082,7 +1897,7 @@
    "relevance_score": 82,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.26,
+    "recency": 0.25,
     "source": 0.68,
     "quality": 0.7,
     "region": 0.02,
@@ -2180,7 +1995,7 @@
    "relevance_score": 82,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.27,
+    "recency": 0.25,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -2278,7 +2093,7 @@
    "relevance_score": 82,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.27,
+    "recency": 0.25,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -2368,7 +2183,7 @@
    "relevance_score": 82,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.27,
+    "recency": 0.25,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -2467,7 +2282,7 @@
    "relevance_score": 82,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.28,
+    "recency": 0.26,
     "source": 0.85,
     "quality": 0.67,
     "fit": 0.05
@@ -2530,6 +2345,96 @@
    "region": "world"
   },
   {
+   "id": "daa356fef18a",
+   "title": "SCKit Malware Turns ScreenConnect Support Sessions Into Potential MSP Attack Paths",
+   "url": "https://thehackernews.com/2026/11/sckit-malware-targets-screenconnect.html",
+   "source_id": "the_hacker_news",
+   "published_at": "2026-11-12T13:08:28Z",
+   "fetched_at": "2026-11-13T01:23:10.741225Z",
+   "summary": "Aanvallers misbruiken een al gedicht lek in ScreenConnect en zetten de toolkit SCKit neer. Die probeert de technicus te besmetten die komt kijken, en met diens sessie andere klanten te bereiken.",
+   "personal_relevance": "MSP's en hun klanten gebruiken vaak ScreenConnect. Een goede vraag bij een incident: wie heeft na de melding verbinding gemaakt met de verdachte computer, en is die werkplek ook onderzocht?",
+   "limitations": [
+    "Het aantal slachtoffers is niet bekend.",
+    "Wie achter de campagne zit, staat niet in de bron.",
+    "ConnectWise had nog niet op vragen van The Hacker News gereageerd.",
+    "Blackpoint Cyber is een securityleverancier die MSP's als klant heeft."
+   ],
+   "topics": [
+    "exploited_vulnerabilities",
+    "supply_chain",
+    "incident_response",
+    "malware"
+   ],
+   "groups": [
+    "kwetsbaarheden",
+    "web",
+    "detectie",
+    "aanvallen"
+   ],
+   "relevance_score": 82,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.28,
+    "source": 0.68,
+    "quality": 0.77,
+    "fit": 0.05
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-13T01:35:00Z",
+   "reading_minutes": 3,
+   "format_version": 2,
+   "headline": "SCKit: via gehackte ScreenConnect-pc's op weg naar de IT-dienstverlener",
+   "story": [
+    "Onderzoekers van Blackpoint Cyber analyseerden SCKit, een toolkit uit een lopende campagne tegen ConnectWise ScreenConnect. Het gaat niet om een nieuw lek, maar om CVE-2026-84869 (CVSS 9,9). Dat lek is al gepatcht en staat sinds 11 september in de KEV-lijst van CISA. Volgens Blackpoint blokkeert een volledig bijgewerkte ScreenConnect-client de aanval.",
+    "Eerst de normale werking. ScreenConnect is software voor ondersteuning op afstand: een technicus, vaak van een IT-dienstverlener (MSP), maakt via een sessie verbinding met de computer van een klant. Het lek maakt het mogelijk om via een actieve sessie bestanden over te zetten en uit te voeren, zonder toestemming of bevestiging op de computer. De aanvallers gebruiken daarvoor de ingebouwde functie Run Command. Die installeert een MSI-pakket, dat via een batchscript en PowerShell de toolkit binnenhaalt. Twee eigen ScreenConnect-clients zorgen dat de aanvaller blijvend toegang heeft.",
+    "Wat SCKit bijzonder maakt: het onderdeel RelayTrap mengt zich in de sessies waarmee een technicus komt kijken. Het probeert dan de werkplek van die technicus te besmetten. Daar zoekt SCKit in de browser en het geheugen naar sessiecookies van ScreenConnect (.ASPXAUTH). Met zo'n cookie is de aanvaller ingelogd als de technicus en kan hij opdrachten sturen naar computers van andere klanten, die daar als SYSTEM draaien. Volgens Blackpoint is nog niet gezien dat dit echt is gelukt.",
+    "Hoe zie en voorkom je het? Patch de ScreenConnect-clients. Bescherm sessies van technici beter, met strengere controle en extra authenticatie voor acties op veel computers tegelijk. Onderzoek bij een verdachte computer niet alleen die computer, maar de hele beheerrelatie: onbekende ScreenConnect-installaties, de geschiedenis van beheeropdrachten, en de werkplekken en browsers van technici die verbinding maakten.",
+    "Voor organisaties is de les dat beheersoftware van een dienstverlener een brug is tussen klanten. De aanvaller richt zich hier op de technicus die het incident komt onderzoeken: de onderzoeker wordt het doelwit."
+   ],
+   "key_facts": [
+    "De campagne misbruikt CVE-2026-84869 (CVSS 9,9), een fout in rechtenbeheer en autorisatie in ConnectWise ScreenConnect; geen nieuw lek.",
+    "CISA zette het lek op 11 september 2026 in de KEV-lijst, met een patchdeadline voor federale instanties op 14 september 2026.",
+    "Onderzoek door de Adversary Pursuit Group van Blackpoint Cyber (Sam Decker en Nevan Beal); volgens hun tests blokkeert de bestaande patch de aanval.",
+    "Keten: Run Command installeert een MSI-pakket, dat een batchscript en PowerShell-onderdelen ophaalt; twee ongeautoriseerde ScreenConnect Access-clients geven blijvende toegang.",
+    "RelayTrap probeert de werkplek van een technicus te besmetten; SCKit zoekt daar naar .ASPXAUTH-sessiecookies om opdrachten naar andere klantcomputers te sturen, die als NT AUTHORITY\\SYSTEM draaien.",
+    "Er is geen bewijs van verspreiding naar een werkplek van een technicus of van omzeiling van de patch; ConnectWise schakelde uit voorzorg vijf extensies uit, zonder bekend verband met SCKit."
+   ],
+   "article_type": "nieuws",
+   "terms": [
+    {
+     "term": "KEV-lijst",
+     "explanation": "Known Exploited Vulnerabilities: de lijst van CISA met kwetsbaarheden waarvan bewezen is dat ze worden misbruikt. Een goede graadmeter voor wat je als eerste moet patchen."
+    },
+    {
+     "term": "MSP",
+     "explanation": "Managed service provider: een IT-dienstverlener die voor meerdere klanten computers en netwerken beheert, vaak op afstand."
+    },
+    {
+     "term": "Run Command",
+     "explanation": "Een functie in beheersoftware waarmee een beheerder op afstand een opdracht of script op een computer laat draaien, zonder daar zelf in te loggen."
+    },
+    {
+     "term": "MSI-pakket",
+     "explanation": "Een Windows-installatiebestand. Het kan ook stil installeren, zonder dat de gebruiker een venster ziet."
+    },
+    {
+     "term": "sessiecookies",
+     "explanation": "Kleine stukjes gegevens die een website na het inloggen in je browser zet, als bewijs dat je al bent ingelogd. Wie ze steelt, is ingelogd als jij."
+    }
+   ],
+   "soort": "onderzoek",
+   "fit": {
+    "score": 0.55,
+    "why": "Nog geen duimpjes; aanvalsketen via beheersoftware, dicht bij het werk van MSP- en MDR-klanten."
+   },
+   "takeaway": "Een gestolen sessiecookie is net zo goed als inloggen, inclusief de tweede factor. Wie de technicus van een dienstverlener overneemt, krijgt via de beheersoftware toegang tot alle klanten van die technicus.",
+   "region": "world",
+   "exploitation": "actief_misbruikt",
+   "patch_status": "patch_beschikbaar"
+  },
+  {
    "id": "4d2baf54099d",
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
    "url": "https://www.bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw/",
@@ -2567,7 +2472,7 @@
    "relevance_score": 82,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.3,
+    "recency": 0.28,
     "source": 0.68,
     "quality": 0.73,
     "fit": 0.05
@@ -2635,6 +2540,101 @@
    "patch_status": "patch_beschikbaar"
   },
   {
+   "id": "6947b84f5dbe",
+   "title": "Hackers compromise 4,800 GitHub accounts to steal cloud credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-compromise-4-800-github-accounts-to-steal-cloud-credentials/",
+   "source_id": "bleepingcomputer",
+   "published_at": "2026-11-12T22:25:30Z",
+   "fetched_at": "2026-11-13T01:23:10.535365Z",
+   "summary": "Een aanvaller gebruikt duizenden overgenomen GitHub-accounts om kwaadaardige workflows in projecten te zetten. Die stelen wachtwoorden, sleutels en toegang tot AWS, Azure en Google Cloud, en wissen daarna hun sporen.",
+   "personal_relevance": "Klanten met ontwikkelteams vragen zich af of hun GitHub-projecten geraakt zijn. Goede vragen: welke geheimen en cloudrollen hebben jullie workflows, en komen GitHub-auditlogs en cloudlogs in de SIEM terecht?",
+   "limitations": [
+    "Hoe de 4.837 GitHub-accounts zijn overgenomen, is niet bekend.",
+    "Wie achter de campagne zit, is onbekend; de onderzoekers zien alleen overeenkomsten met de GhostAction-campagne uit 2025.",
+    "Niet elke afgetaste repository heeft het script echt uitgevoerd; hoeveel cloudomgevingen daadwerkelijk zijn binnengedrongen, is niet bekend.",
+    "Aikido Security is een securityleverancier; de technische details komen uit zijn eigen onderzoek."
+   ],
+   "topics": [
+    "incidents_breaches",
+    "supply_chain",
+    "cloud_attacks"
+   ],
+   "groups": [
+    "incidenten",
+    "web"
+   ],
+   "relevance_score": 82,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.28,
+    "source": 0.68,
+    "quality": 0.77,
+    "fit": 0.05
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-13T01:31:00Z",
+   "reading_minutes": 4,
+   "format_version": 2,
+   "headline": "4.837 gehackte GitHub-accounts stelen geheimen uit bouwstraten",
+   "story": [
+    "Sinds 10 november gebruikt een aanvaller 4.837 gehackte GitHub-accounts om 61.764 projecten (repositories) af te tasten. De campagne heet 'wfx-loot'. Onderzoekers van Aikido Security bevestigen dat bij minstens 1.835 doelwitten geheimen zijn gestolen. Een deel van de accounts hoort bij grote organisaties en overheden. Hoe de aanvaller die accounts zelf in handen kreeg, staat niet in het artikel.",
+    "Eerst de normale werking. GitHub Actions is de CI/CD van GitHub: bij elke wijziging in een project draait automatisch een workflow. Dat is een script dat de code bouwt, test en publiceert. Om dat te kunnen, krijgt de workflow geheimen mee, zoals API-sleutels en wachtwoorden. Vaak krijgt hij ook een OIDC-token, waarmee hij zonder vast wachtwoord tijdelijk bij AWS, Azure of Google Cloud mag inloggen. Wie een workflow kan aanpassen, krijgt dus alles wat die workflow mag.",
+    "Daar mikt de aanvaller op. Met een onschuldig ogende pull request ('docs: dependency audit notes') test hij of een account schrijfrechten heeft; 92 procent van die verzoeken staat nog open. Daarna past hij een bestaande workflow aan, zet hij een nieuwe workflow op een kortlevende branch of plant hij een installatiehook in npm. Een script van ongeveer 1.500 regels verzamelt geheimen, wisselt OIDC-tokens in voor cloudsessies en maakt waar mogelijk blijvende toegangssleutels aan of past een trust policy aan. Dat is persistentie: toegang die blijft, ook als het token verloopt. Binnen een minuut draait de aanvaller alles terug en wist hij workflow-runs en logs.",
+    "Hoe zie je het? Aikido adviseert te zoeken naar een branch met de naam 'wfx-docs', naar de test-pull request en naar gaten in de nummering van workflow-runs: gewiste runs laten een sprong in de nummers achter. Is het script gedraaid, beschouw dan alle geheimen en cloudrollen van die workflows als gestolen en vervang ze direct. In de cloudlogs (en dus in een SIEM) zijn dan nieuwe gebruikers, nieuwe toegangssleutels en gewijzigde trust policies de sporen om op te letten.",
+    "Voor organisaties is de les dat de bouwstraat van software deel is van het aanvalsoppervlak. Een workflow heeft vaak meer rechten in de cloud dan een gewone medewerker. Bovendien publiceerden een paar projecten automatisch nieuwe pakketversies met de malware erin; zo kan zo'n aanval doorschuiven naar wie die pakketten gebruikt."
+   ],
+   "key_facts": [
+    "De campagne 'wfx-loot' begon rond 10 november 2026 om 12:45 UTC.",
+    "4.837 gehackte accounts tastten 61.764 repositories af; bij minstens 1.835 doelwitten zijn geheimen bevestigd gestolen (Aikido Security).",
+    "Ongeveer 92 procent van de test-pull requests met de titel 'docs: dependency audit notes' stond nog open.",
+    "Het script wisselde GitHub OIDC-tokens in voor tijdelijke sessies bij AWS, Azure en GCP en kon waar rechten het toelieten blijvende sleutels maken of trust policies aanpassen.",
+    "De aanvaller draaide wijzigingen binnen een minuut terug en wiste workflow-runs en logs.",
+    "Via automatisch publiceren kwam de malware in een Packagist-pakket (digitalelvis/neuronai-studio 3.14.3) en een Go-module (github.com/onuragtas/docker-env v1.0.278 en v1.0.280)."
+   ],
+   "article_type": "nieuws",
+   "showcase": {
+    "caption": "Zo kan een gat in de nummering van workflow-runs eruitzien. Runs 413 en 414 ontbreken: de aanvaller wiste ze na afloop. Juist het gat is het spoor.",
+    "language": "text",
+    "code": "Workflow-runs van 'build.yml'\n#416  push   main          geslaagd   11 nov 09:02\n#415  push   main          geslaagd   10 nov 17:40\n#412  push   main          geslaagd   10 nov 11:15\n#411  pull   feature/ui    geslaagd   09 nov 16:22",
+    "note": "Nagebouwd voorbeeld; de nummers en tijden zijn verzonnen."
+   },
+   "terms": [
+    {
+     "term": "CI/CD",
+     "explanation": "De automatische straat waarin software wordt gebouwd, getest en uitgerold. Wie die beheerst, kan code in productie krijgen."
+    },
+    {
+     "term": "workflow",
+     "explanation": "Een script in GitHub Actions dat automatisch draait bij een wijziging, bijvoorbeeld om code te bouwen, te testen of te publiceren."
+    },
+    {
+     "term": "OIDC-token",
+     "explanation": "Een kortlevend digitaal bewijs dat een workflow aan een clouddienst laat zien. De cloud vertrouwt dat bewijs en geeft tijdelijk toegang, zonder vast wachtwoord."
+    },
+    {
+     "term": "trust policy",
+     "explanation": "Een regel bij een rol in AWS die zegt welke andere accounts die rol mogen aannemen. Het is de gastenlijst van de rol."
+    },
+    {
+     "term": "persistentie",
+     "explanation": "Maatregelen van een aanvaller om toegang te houden, ook na een herstart of een wachtwoordwissel (persistence)."
+    },
+    {
+     "term": "pull request",
+     "explanation": "Een voorstel om een wijziging aan een project toe te voegen. De eigenaar kan het bekijken en goedkeuren of afwijzen."
+    }
+   ],
+   "soort": "incident",
+   "fit": {
+    "score": 0.55,
+    "why": "Nog geen duimpjes; technische aanval op bouwstraten en cloud, met concrete sporen voor detectie."
+   },
+   "takeaway": "Een workflow in een bouwstraat draait met de geheimen en cloudrechten die hij nodig heeft. Wie de workflow kan aanpassen, krijgt die rechten erbij, ook als de toegang via kortlevende tokens loopt.",
+   "region": "world"
+  },
+  {
    "id": "e05f7a78ce38",
    "title": "PostgreSQL Patches 52 Flaws, Including 22-Year-Old Bug Enabling Authenticated RCE",
    "url": "https://thehackernews.com/2026/11/postgresql-patches-52-flaws-including.html",
@@ -2670,7 +2670,7 @@
    "relevance_score": 82,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.31,
+    "recency": 0.29,
     "source": 0.68,
     "quality": 0.72,
     "fit": 0.05
@@ -2856,7 +2856,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.8,
     "quality": 0.75,
     "fit": 0.1
@@ -2962,7 +2962,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.14,
+    "recency": 0.13,
     "source": 0.8,
     "quality": 0.77,
     "fit": 0.05
@@ -3103,7 +3103,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.19,
+    "recency": 0.18,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -3199,7 +3199,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.21,
+    "recency": 0.2,
     "source": 0.8,
     "quality": 0.73,
     "fit": 0.0
@@ -3288,101 +3288,6 @@
    "region": "world"
   },
   {
-   "id": "ed98e46a8b24",
-   "title": "N-able Disables Cloud Services Following Disclosure of \"Able2Shell\" Exploit Chains",
-   "url": "https://www.huntress.com/blog/n-able-disables-cloud-services-following-disclosure-of-able2shell-exploit-chains",
-   "source_id": "huntress_blog",
-   "published_at": "2026-11-09T21:00:00Z",
-   "fetched_at": "2026-11-10T07:41:51.099464Z",
-   "summary": "Een onderzoeker zette aanvalsketens voor de beheersoftware N-central openbaar op GitHub, zonder N-able vooraf te waarschuwen. N-able haalde de clouddienst offline en vraagt klanten hun eigen servers ook uit te zetten.",
-   "personal_relevance": "Veel klanten werken met een IT-dienstverlener die RMM-software gebruikt. Een goede vraag: welke beheertools heeft jullie dienstverlener op jullie systemen, en zien jullie het in de logs als daarmee onverwacht scripts worden uitgerold?",
-   "limitations": [
-    "Er zijn nog geen CVE-nummers en geen hotfixversie; N-able verhoogt bij live hotfixes niet altijd het versienummer.",
-    "BleepingComputer heeft niet alle lekken zelf geverifieerd; de bronnen verschillen in het aantal lekken en ketens.",
-    "Of de eerdere meldingen van de onderzoeker inderdaad onbeantwoord bleven, is niet bevestigd; N-able reageerde daar niet op.",
-    "Huntress is een securityleverancier die zelf klanten met N-central bedient."
-   ],
-   "topics": [
-    "vulnerabilities_cve",
-    "attack_techniques",
-    "supply_chain",
-    "incident_response"
-   ],
-   "groups": [
-    "kwetsbaarheden",
-    "aanvallen",
-    "web",
-    "detectie"
-   ],
-   "relevance_score": 81,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.26,
-    "source": 0.68,
-    "quality": 0.7,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-11T01:52:00Z",
-   "reading_minutes": 3,
-   "format_version": 2,
-   "headline": "N-able haalt N-central offline na publicatie van ruim 30 lekken",
-   "story": [
-    "N-able heeft op 9 november zijn gehoste N-central-omgeving offline gehaald. N-central is RMM-software: IT-dienstverleners beheren er de computers van al hun klanten mee. Aanleiding: een onafhankelijke onderzoeker publiceerde op GitHub details en proof of concept-code voor ruim 30 kritieke lekken, samen 'Able2Shell' genoemd. Volgens Huntress zijn het 33 lekken in vier ketens. Drie leiden tot remote code execution, één tot root-rechten. N-able zag tot 9 november geen misbruik.",
-    "Hoe zo'n keten werkt: geen enkel lek is op zichzelf genoeg, maar achter elkaar wel. Volgens BleepingComputer begint de belangrijkste keten met een XXE-lek in de importfunctie, zonder inlog. XXE betekent dat de server een XML-bestand leest en daarbij ook 'externe' verwijzingen in dat bestand volgt. Zo kan een aanvaller de server laten verwijzen naar dingen die hij niet hoort te zien. Via die stap kan hij een sessie stelen, een wachtwoord resetten of een beheerdersaccount aanmaken, en daarna opdrachten uitvoeren.",
-    "Waarom is dit zo gevaarlijk? Een RMM-server heeft per definitie macht over duizenden computers bij veel klanten. Wie de RMM-server overneemt, kan via de normale beheerfuncties scripts en software uitrollen naar al die computers. Bij eerdere aanvallen op N-central deden aanvallers precies dat. En openbare aanvalscode betekent dat niet alleen ervaren aanvallers het kunnen proberen, maar iedereen.",
-    "Huntress adviseert eigen servers offline te halen tot N-able een veilige hotfix heeft. Controleer vanaf 8 november de inlogactiviteit en de auditlogs. Let op onverwachte sessies op afstand, nieuw uitgerolde scripts en nieuwe beheerdersaccounts. Bij verdachte activiteit moet je ook de netwerken onderzoeken die vanuit N-central worden beheerd.",
-    "N-central kreeg dit jaar al eerder kritieke lekken, waaronder een misbruikte zero-day in september. De onderzoeker zegt dat hij publiceerde omdat N-able eerdere meldingen maandenlang niet oploste; N-able noemt de publicatie onverantwoord. Wie gelijk heeft, is niet vast te stellen. Voor organisaties is de les dat beheersoftware van een dienstverlener deel is van hun eigen aanvalsoppervlak."
-   ],
-   "key_facts": [
-    "N-able haalde de gehoste N-central-omgeving op 9 november 2026 offline en vroeg klanten met eigen servers die tijdelijk offline te halen.",
-    "Volgens Huntress gaat het om 33 kritieke lekken in vier 'Able2Shell'-ketens: drie leiden tot remote code execution, één tot rechtenverhoging naar root. BleepingComputer spreekt van 'meer dan 30'.",
-    "Getest op N-central Appliance 2026.4.0.31; eerdere versies zijn waarschijnlijk ook kwetsbaar. Een hotfix is in de maak, zonder datum.",
-    "N-able zag tot 9 november 15:15 UTC geen actief misbruik; er staan wel proof of concept-exploits op GitHub.",
-    "Volgens BleepingComputer is de kritiekste keten een XXE-lek zonder inlog in de importfunctie, waarmee een aanvaller een sessie steelt, een wachtwoord reset of een beheerdersaccount aanmaakt en opdrachten uitvoert.",
-    "Eerder in 2026: CVE-2026-18556 en de onvolledige fix CVE-2026-18577 (augustus) en de misbruikte zero-day CVE-2026-86218 met CVSS 10,0 (september)."
-   ],
-   "article_type": "nieuws",
-   "terms": [
-    {
-     "term": "RMM",
-     "explanation": "Remote monitoring and management: software waarmee IT-beheerders computers op afstand overnemen en beheren. Aanvallers misbruiken het omdat het legitiem lijkt."
-    },
-    {
-     "term": "proof of concept",
-     "explanation": "Code die laat zien dat een kwetsbaarheid echt te misbruiken is. Zodra die openbaar is, kunnen veel meer mensen het lek aanvallen."
-    },
-    {
-     "term": "remote code execution",
-     "explanation": "Een aanvaller kan op afstand eigen opdrachten of code laten uitvoeren op een systeem (RCE)."
-    },
-    {
-     "term": "XXE",
-     "explanation": "XML External Entity: een fout waarbij een server in een XML-bestand ook verwijzingen naar andere bestanden of adressen volgt. Een aanvaller kan zo gegevens lezen of verzoeken laten doen die niet bedoeld zijn."
-    },
-    {
-     "term": "auditlogs",
-     "explanation": "Logs die vastleggen wie wat deed in een systeem, zoals wie een dienst aanzette of een instelling wijzigde."
-    },
-    {
-     "term": "aanvalsoppervlak",
-     "explanation": "Alle plekken waar een aanvaller een organisatie kan proberen binnen te komen: systemen op internet, software, accounts en ook tools van leveranciers."
-    }
-   ],
-   "learning": "Aanvalstechnieken uitgelegd",
-   "soort": "kwetsbaarheid",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; lekken in beheersoftware met directe gevolgen voor klantgesprekken."
-   },
-   "takeaway": "Een RMM-server is een sleutelbos voor alle beheerde computers. Wie hem overneemt, gebruikt gewone beheerfuncties als aanvalswapen, dus bewaak juist wat er via die tool wordt uitgerold.",
-   "region": "world",
-   "exploitation": "poc_openbaar",
-   "patch_status": "geen_patch"
-  },
-  {
    "id": "ce0b470d4dea",
    "title": "SAP Patches Four CVSS 10.0 Flaws, Including Two Enabling Remote Code Execution",
    "url": "https://thehackernews.com/2026/11/sap-patches-four-cvss-100-flaws.html",
@@ -3410,7 +3315,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.26,
+    "recency": 0.25,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.0
@@ -3510,7 +3415,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.27,
+    "recency": 0.25,
     "source": 0.68,
     "quality": 0.73,
     "fit": 0.05
@@ -3608,7 +3513,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.27,
+    "recency": 0.26,
     "source": 0.68,
     "quality": 0.67,
     "region": 0.02,
@@ -3707,7 +3612,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.29,
+    "recency": 0.28,
     "source": 0.68,
     "quality": 0.7,
     "fit": 0.05
@@ -3804,7 +3709,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.3,
+    "recency": 0.28,
     "source": 0.68,
     "quality": 0.73,
     "fit": 0.0
@@ -3870,99 +3775,6 @@
    "patch_status": "geen_patch"
   },
   {
-   "id": "9cb2b44a4924",
-   "title": "New N-able \"4EverAble2Shell\" zero-day exploited hours after PoC released",
-   "url": "https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/",
-   "source_id": "bleepingcomputer",
-   "published_at": "2026-11-12T19:51:16Z",
-   "fetched_at": "2026-11-13T01:23:10.535365Z",
-   "summary": "Twee dagen na de patch voor Able2Shell publiceerde dezelfde onderzoeker nieuwe aanvalscode voor N-central. Binnen enkele uren zagen onderzoekers pogingen; het lek zit in de Legacy API, die standaard uit staat.",
-   "personal_relevance": "Veel MDR- en MSP-klanten beheren omgevingen met RMM-software. Vraag niet alleen naar de versie, maar ook welke onderdelen aan staan en of de beheerserver vanaf internet bereikbaar is.",
-   "limitations": [
-    "Het artikel van BleepingComputer kon niet worden geopend (serverfout); de uitleg steunt op het artikel van The Hacker News over dezelfde ontwikkeling. De 21 getroffen systemen komen alleen uit de samenvatting van BleepingComputer.",
-    "The Hacker News meldde op het moment van schrijven nog geen geslaagd misbruik; de bronnen geven dus een verschillend beeld, waarschijnlijk door het tijdstip.",
-    "Er is nog geen CVE-nummer en geen patch voor 4EverAble2Shell en Agent2Shell; N-able onderzoekt de claims nog.",
-    "Hoe Agent2Shell precies werkt en of daarvoor de Legacy API nodig is, staat niet in de bron."
-   ],
-   "official_docs": [
-    {
-     "label": "The Hacker News: nieuwe N-central-exploits werken tegen gepatchte servers",
-     "url": "https://thehackernews.com/2026/11/new-n-central-exploits-work-against.html"
-    }
-   ],
-   "topics": [
-    "exploited_vulnerabilities",
-    "vulnerabilities_cve",
-    "supply_chain"
-   ],
-   "groups": [
-    "kwetsbaarheden",
-    "web"
-   ],
-   "relevance_score": 81,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.3,
-    "source": 0.68,
-    "quality": 0.67,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-13T01:31:30Z",
-   "reading_minutes": 4,
-   "format_version": 2,
-   "headline": "Nieuwe N-central-exploits werken ook na de patch, aanvallen volgen",
-   "story": [
-    "N-able dichtte op 10 november de Able2Shell-lekken in zijn RMM-software N-central, met build 2026.4.1.26. Op 12 november publiceerde dezelfde onderzoeker, Sean Bales, nieuwe proof of concept-code die volgens hem ook tegen die build werkt. '4EverAble2Shell' geeft zonder inlog root op de N-central-server. 'Agent2Shell' voert opdrachten uit als SYSTEM op beheerde Windows-computers, als de aanvaller het ID van de server kent. N-able onderzoekt de claims.",
-    "Hoe werkt het? N-able zegt dat het serverprobleem alleen speelt als de Legacy API aan staat en vanaf internet bereikbaar is. Die oude koppeling staat standaard uit en wordt afgeraden. Securitybedrijf Presidian beschrijft een keten in twee stappen. Eerst voert de aanvaller code uit via CVE-2026-90436, een lek in het onderdeel Apache Axis dat op 6 november is gedicht. Dat geeft beperkte rechten. Daarna tilt 4EverAble2Shell hem naar root en downloadt de server een script van de aanvaller.",
-    "Wat is bevestigd? Presidian zag binnen enkele uren gerichte pogingen, watchTowr zag ze bij servers met de Legacy API aan. Volgens The Hacker News was er op dat moment nog geen bewijs dat ze slaagden. BleepingComputer meldt dat onderzoekers minstens 21 getroffen systemen tellen, waarvan 19 met de nieuwste update, waarop cryptominers zijn gezet. Een cryptominer gebruikt de rekenkracht van de server om cryptomunten te maken voor de aanvaller.",
-    "Wat kun je doen? Zet de Legacy API direct uit en controleer of de N-central-server niet onnodig vanaf internet bereikbaar is. Een versienummer zegt hier weinig: de configuratie bepaalt of je kwetsbaar bent. In de logs zijn uitgaande downloads vanaf de N-central-server en onverwachte processen die veel rekenkracht vragen de signalen om op te letten. De gehoste N-central-omgeving is volgens het artikel niet getroffen.",
-    "Waarom is dit belangrijk? Een RMM-server heeft macht over alle computers van alle klanten van een IT-dienstverlener. Als aanvalscode al openbaar is, volgt misbruik binnen uren. Een patch dicht dan één route, maar de onderzoeker vindt de volgende: daarom zijn het uitzetten van onnodige onderdelen en het afschermen van beheerinterfaces net zo belangrijk als patchen."
-   ],
-   "key_facts": [
-    "N-able bracht op 10 november 2026 build 2026.4.1.26 uit tegen de Able2Shell-lekken van onderzoeker Sean Bales.",
-    "Op 12 november publiceerde Bales proof of concept-code voor 4EverAble2Shell (root zonder inlog op de server) en Agent2Shell (meer dan 10 zero-days, opdrachten als NT AUTHORITY\\SYSTEM op Windows-agents als het appliance-ID bekend is); volgens hem werkt die tegen build 2026.4.1.26.",
-    "Volgens N-able speelt het serverprobleem alleen als de Legacy API aan staat en vanaf internet bereikbaar is; die staat standaard uit.",
-    "Presidian zag binnen uren gerichte pogingen en beschrijft een keten via CVE-2026-90436 (Apache Axis, CVSS 9,8, gepatcht op 6 november) gevolgd door 4EverAble2Shell; watchTowr zag ook pogingen.",
-    "BleepingComputer meldt minstens 21 getroffen systemen, waarvan 19 met de nieuwste update, met cryptominers.",
-    "Getroffen: on-premise N-central in Amerika, APAC en Europa; de gehoste omgeving niet (The Hacker News)."
-   ],
-   "article_type": "nieuws",
-   "terms": [
-    {
-     "term": "RMM",
-     "explanation": "Remote monitoring and management: software waarmee IT-beheerders computers op afstand overnemen en beheren. Aanvallers misbruiken het omdat het legitiem lijkt."
-    },
-    {
-     "term": "proof of concept",
-     "explanation": "Code die laat zien dat een kwetsbaarheid echt te misbruiken is. Zodra die openbaar is, kunnen veel meer mensen het lek aanvallen."
-    },
-    {
-     "term": "root",
-     "explanation": "De hoogste beheerder op een Linux-systeem. Wie root is, kan alles op het apparaat lezen, wijzigen en uitvoeren."
-    },
-    {
-     "term": "Legacy API",
-     "explanation": "Een oude koppeling van N-central waarmee andere software met de server kan praten. Staat standaard uit; wie hem aanzet, vergroot het aanvalsoppervlak."
-    },
-    {
-     "term": "cryptominer",
-     "explanation": "Software die de rekenkracht van een gehackt systeem gebruikt om cryptomunten te maken voor de aanvaller. Vaak te herkennen aan een hoog en aanhoudend processorgebruik."
-    }
-   ],
-   "soort": "kwetsbaarheid",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; vervolg op het N-central-verhaal met een duidelijke aanvalsketen."
-   },
-   "takeaway": "Aanvallers koppelen lekken in een keten: het eerste lek geeft een voet tussen de deur, het tweede hoge rechten. Een onderdeel dat uit staat of niet bereikbaar is, breekt zo'n keten, ook als er nog geen patch is.",
-   "region": "world",
-   "exploitation": "actief_misbruikt",
-   "patch_status": "workaround"
-  },
-  {
    "id": "1838248a60d9",
    "title": "Policy and Disclosure: 2026 Edition",
    "url": "https://projectzero.google/2026/11/disclosure-policy.html",
@@ -3997,7 +3809,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.3,
+    "recency": 0.29,
     "source": 0.8,
     "quality": 0.68,
     "fit": 0.0
@@ -4084,7 +3896,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.31,
+    "recency": 0.29,
     "source": 0.68,
     "quality": 0.63,
     "region": 0.02,
@@ -4282,7 +4094,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.18,
+    "recency": 0.17,
     "source": 0.8,
     "quality": 0.7,
     "fit": 0.0
@@ -4392,6 +4204,194 @@
    "region": "world"
   },
   {
+   "id": "ed98e46a8b24",
+   "title": "N-able Disables Cloud Services Following Disclosure of \"Able2Shell\" Exploit Chains",
+   "url": "https://www.huntress.com/blog/n-able-disables-cloud-services-following-disclosure-of-able2shell-exploit-chains",
+   "source_id": "huntress_blog",
+   "published_at": "2026-11-09T21:00:00Z",
+   "fetched_at": "2026-11-10T07:41:51.099464Z",
+   "summary": "Een onderzoeker zette aanvalsketens voor de beheersoftware N-central openbaar op GitHub, zonder N-able vooraf te waarschuwen. N-able haalde de clouddienst offline en vraagt klanten hun eigen servers ook uit te zetten.",
+   "personal_relevance": "Veel klanten werken met een IT-dienstverlener die RMM-software gebruikt. Een goede vraag: welke beheertools heeft jullie dienstverlener op jullie systemen, en zien jullie het in de logs als daarmee onverwacht scripts worden uitgerold?",
+   "limitations": [
+    "Er zijn nog geen CVE-nummers en geen hotfixversie; N-able verhoogt bij live hotfixes niet altijd het versienummer.",
+    "BleepingComputer heeft niet alle lekken zelf geverifieerd; de bronnen verschillen in het aantal lekken en ketens.",
+    "Of de eerdere meldingen van de onderzoeker inderdaad onbeantwoord bleven, is niet bevestigd; N-able reageerde daar niet op.",
+    "Huntress is een securityleverancier die zelf klanten met N-central bedient."
+   ],
+   "topics": [
+    "vulnerabilities_cve",
+    "attack_techniques",
+    "supply_chain",
+    "incident_response"
+   ],
+   "groups": [
+    "kwetsbaarheden",
+    "aanvallen",
+    "web",
+    "detectie"
+   ],
+   "relevance_score": 80,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.24,
+    "source": 0.68,
+    "quality": 0.7,
+    "fit": 0.05
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-11T01:52:00Z",
+   "reading_minutes": 3,
+   "format_version": 2,
+   "headline": "N-able haalt N-central offline na publicatie van ruim 30 lekken",
+   "story": [
+    "N-able heeft op 9 november zijn gehoste N-central-omgeving offline gehaald. N-central is RMM-software: IT-dienstverleners beheren er de computers van al hun klanten mee. Aanleiding: een onafhankelijke onderzoeker publiceerde op GitHub details en proof of concept-code voor ruim 30 kritieke lekken, samen 'Able2Shell' genoemd. Volgens Huntress zijn het 33 lekken in vier ketens. Drie leiden tot remote code execution, één tot root-rechten. N-able zag tot 9 november geen misbruik.",
+    "Hoe zo'n keten werkt: geen enkel lek is op zichzelf genoeg, maar achter elkaar wel. Volgens BleepingComputer begint de belangrijkste keten met een XXE-lek in de importfunctie, zonder inlog. XXE betekent dat de server een XML-bestand leest en daarbij ook 'externe' verwijzingen in dat bestand volgt. Zo kan een aanvaller de server laten verwijzen naar dingen die hij niet hoort te zien. Via die stap kan hij een sessie stelen, een wachtwoord resetten of een beheerdersaccount aanmaken, en daarna opdrachten uitvoeren.",
+    "Waarom is dit zo gevaarlijk? Een RMM-server heeft per definitie macht over duizenden computers bij veel klanten. Wie de RMM-server overneemt, kan via de normale beheerfuncties scripts en software uitrollen naar al die computers. Bij eerdere aanvallen op N-central deden aanvallers precies dat. En openbare aanvalscode betekent dat niet alleen ervaren aanvallers het kunnen proberen, maar iedereen.",
+    "Huntress adviseert eigen servers offline te halen tot N-able een veilige hotfix heeft. Controleer vanaf 8 november de inlogactiviteit en de auditlogs. Let op onverwachte sessies op afstand, nieuw uitgerolde scripts en nieuwe beheerdersaccounts. Bij verdachte activiteit moet je ook de netwerken onderzoeken die vanuit N-central worden beheerd.",
+    "N-central kreeg dit jaar al eerder kritieke lekken, waaronder een misbruikte zero-day in september. De onderzoeker zegt dat hij publiceerde omdat N-able eerdere meldingen maandenlang niet oploste; N-able noemt de publicatie onverantwoord. Wie gelijk heeft, is niet vast te stellen. Voor organisaties is de les dat beheersoftware van een dienstverlener deel is van hun eigen aanvalsoppervlak."
+   ],
+   "key_facts": [
+    "N-able haalde de gehoste N-central-omgeving op 9 november 2026 offline en vroeg klanten met eigen servers die tijdelijk offline te halen.",
+    "Volgens Huntress gaat het om 33 kritieke lekken in vier 'Able2Shell'-ketens: drie leiden tot remote code execution, één tot rechtenverhoging naar root. BleepingComputer spreekt van 'meer dan 30'.",
+    "Getest op N-central Appliance 2026.4.0.31; eerdere versies zijn waarschijnlijk ook kwetsbaar. Een hotfix is in de maak, zonder datum.",
+    "N-able zag tot 9 november 15:15 UTC geen actief misbruik; er staan wel proof of concept-exploits op GitHub.",
+    "Volgens BleepingComputer is de kritiekste keten een XXE-lek zonder inlog in de importfunctie, waarmee een aanvaller een sessie steelt, een wachtwoord reset of een beheerdersaccount aanmaakt en opdrachten uitvoert.",
+    "Eerder in 2026: CVE-2026-18556 en de onvolledige fix CVE-2026-18577 (augustus) en de misbruikte zero-day CVE-2026-86218 met CVSS 10,0 (september)."
+   ],
+   "article_type": "nieuws",
+   "terms": [
+    {
+     "term": "RMM",
+     "explanation": "Remote monitoring and management: software waarmee IT-beheerders computers op afstand overnemen en beheren. Aanvallers misbruiken het omdat het legitiem lijkt."
+    },
+    {
+     "term": "proof of concept",
+     "explanation": "Code die laat zien dat een kwetsbaarheid echt te misbruiken is. Zodra die openbaar is, kunnen veel meer mensen het lek aanvallen."
+    },
+    {
+     "term": "remote code execution",
+     "explanation": "Een aanvaller kan op afstand eigen opdrachten of code laten uitvoeren op een systeem (RCE)."
+    },
+    {
+     "term": "XXE",
+     "explanation": "XML External Entity: een fout waarbij een server in een XML-bestand ook verwijzingen naar andere bestanden of adressen volgt. Een aanvaller kan zo gegevens lezen of verzoeken laten doen die niet bedoeld zijn."
+    },
+    {
+     "term": "auditlogs",
+     "explanation": "Logs die vastleggen wie wat deed in een systeem, zoals wie een dienst aanzette of een instelling wijzigde."
+    },
+    {
+     "term": "aanvalsoppervlak",
+     "explanation": "Alle plekken waar een aanvaller een organisatie kan proberen binnen te komen: systemen op internet, software, accounts en ook tools van leveranciers."
+    }
+   ],
+   "learning": "Aanvalstechnieken uitgelegd",
+   "soort": "kwetsbaarheid",
+   "fit": {
+    "score": 0.55,
+    "why": "Nog geen duimpjes; lekken in beheersoftware met directe gevolgen voor klantgesprekken."
+   },
+   "takeaway": "Een RMM-server is een sleutelbos voor alle beheerde computers. Wie hem overneemt, gebruikt gewone beheerfuncties als aanvalswapen, dus bewaak juist wat er via die tool wordt uitgerold.",
+   "region": "world",
+   "exploitation": "poc_openbaar",
+   "patch_status": "geen_patch"
+  },
+  {
+   "id": "9cb2b44a4924",
+   "title": "New N-able \"4EverAble2Shell\" zero-day exploited hours after PoC released",
+   "url": "https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/",
+   "source_id": "bleepingcomputer",
+   "published_at": "2026-11-12T19:51:16Z",
+   "fetched_at": "2026-11-13T01:23:10.535365Z",
+   "summary": "Twee dagen na de patch voor Able2Shell publiceerde dezelfde onderzoeker nieuwe aanvalscode voor N-central. Binnen enkele uren zagen onderzoekers pogingen; het lek zit in de Legacy API, die standaard uit staat.",
+   "personal_relevance": "Veel MDR- en MSP-klanten beheren omgevingen met RMM-software. Vraag niet alleen naar de versie, maar ook welke onderdelen aan staan en of de beheerserver vanaf internet bereikbaar is.",
+   "limitations": [
+    "Het artikel van BleepingComputer kon niet worden geopend (serverfout); de uitleg steunt op het artikel van The Hacker News over dezelfde ontwikkeling. De 21 getroffen systemen komen alleen uit de samenvatting van BleepingComputer.",
+    "The Hacker News meldde op het moment van schrijven nog geen geslaagd misbruik; de bronnen geven dus een verschillend beeld, waarschijnlijk door het tijdstip.",
+    "Er is nog geen CVE-nummer en geen patch voor 4EverAble2Shell en Agent2Shell; N-able onderzoekt de claims nog.",
+    "Hoe Agent2Shell precies werkt en of daarvoor de Legacy API nodig is, staat niet in de bron."
+   ],
+   "official_docs": [
+    {
+     "label": "The Hacker News: nieuwe N-central-exploits werken tegen gepatchte servers",
+     "url": "https://thehackernews.com/2026/11/new-n-central-exploits-work-against.html"
+    }
+   ],
+   "topics": [
+    "exploited_vulnerabilities",
+    "vulnerabilities_cve",
+    "supply_chain"
+   ],
+   "groups": [
+    "kwetsbaarheden",
+    "web"
+   ],
+   "relevance_score": 80,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.28,
+    "source": 0.68,
+    "quality": 0.67,
+    "fit": 0.05
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-13T01:31:30Z",
+   "reading_minutes": 4,
+   "format_version": 2,
+   "headline": "Nieuwe N-central-exploits werken ook na de patch, aanvallen volgen",
+   "story": [
+    "N-able dichtte op 10 november de Able2Shell-lekken in zijn RMM-software N-central, met build 2026.4.1.26. Op 12 november publiceerde dezelfde onderzoeker, Sean Bales, nieuwe proof of concept-code die volgens hem ook tegen die build werkt. '4EverAble2Shell' geeft zonder inlog root op de N-central-server. 'Agent2Shell' voert opdrachten uit als SYSTEM op beheerde Windows-computers, als de aanvaller het ID van de server kent. N-able onderzoekt de claims.",
+    "Hoe werkt het? N-able zegt dat het serverprobleem alleen speelt als de Legacy API aan staat en vanaf internet bereikbaar is. Die oude koppeling staat standaard uit en wordt afgeraden. Securitybedrijf Presidian beschrijft een keten in twee stappen. Eerst voert de aanvaller code uit via CVE-2026-90436, een lek in het onderdeel Apache Axis dat op 6 november is gedicht. Dat geeft beperkte rechten. Daarna tilt 4EverAble2Shell hem naar root en downloadt de server een script van de aanvaller.",
+    "Wat is bevestigd? Presidian zag binnen enkele uren gerichte pogingen, watchTowr zag ze bij servers met de Legacy API aan. Volgens The Hacker News was er op dat moment nog geen bewijs dat ze slaagden. BleepingComputer meldt dat onderzoekers minstens 21 getroffen systemen tellen, waarvan 19 met de nieuwste update, waarop cryptominers zijn gezet. Een cryptominer gebruikt de rekenkracht van de server om cryptomunten te maken voor de aanvaller.",
+    "Wat kun je doen? Zet de Legacy API direct uit en controleer of de N-central-server niet onnodig vanaf internet bereikbaar is. Een versienummer zegt hier weinig: de configuratie bepaalt of je kwetsbaar bent. In de logs zijn uitgaande downloads vanaf de N-central-server en onverwachte processen die veel rekenkracht vragen de signalen om op te letten. De gehoste N-central-omgeving is volgens het artikel niet getroffen.",
+    "Waarom is dit belangrijk? Een RMM-server heeft macht over alle computers van alle klanten van een IT-dienstverlener. Als aanvalscode al openbaar is, volgt misbruik binnen uren. Een patch dicht dan één route, maar de onderzoeker vindt de volgende: daarom zijn het uitzetten van onnodige onderdelen en het afschermen van beheerinterfaces net zo belangrijk als patchen."
+   ],
+   "key_facts": [
+    "N-able bracht op 10 november 2026 build 2026.4.1.26 uit tegen de Able2Shell-lekken van onderzoeker Sean Bales.",
+    "Op 12 november publiceerde Bales proof of concept-code voor 4EverAble2Shell (root zonder inlog op de server) en Agent2Shell (meer dan 10 zero-days, opdrachten als NT AUTHORITY\\SYSTEM op Windows-agents als het appliance-ID bekend is); volgens hem werkt die tegen build 2026.4.1.26.",
+    "Volgens N-able speelt het serverprobleem alleen als de Legacy API aan staat en vanaf internet bereikbaar is; die staat standaard uit.",
+    "Presidian zag binnen uren gerichte pogingen en beschrijft een keten via CVE-2026-90436 (Apache Axis, CVSS 9,8, gepatcht op 6 november) gevolgd door 4EverAble2Shell; watchTowr zag ook pogingen.",
+    "BleepingComputer meldt minstens 21 getroffen systemen, waarvan 19 met de nieuwste update, met cryptominers.",
+    "Getroffen: on-premise N-central in Amerika, APAC en Europa; de gehoste omgeving niet (The Hacker News)."
+   ],
+   "article_type": "nieuws",
+   "terms": [
+    {
+     "term": "RMM",
+     "explanation": "Remote monitoring and management: software waarmee IT-beheerders computers op afstand overnemen en beheren. Aanvallers misbruiken het omdat het legitiem lijkt."
+    },
+    {
+     "term": "proof of concept",
+     "explanation": "Code die laat zien dat een kwetsbaarheid echt te misbruiken is. Zodra die openbaar is, kunnen veel meer mensen het lek aanvallen."
+    },
+    {
+     "term": "root",
+     "explanation": "De hoogste beheerder op een Linux-systeem. Wie root is, kan alles op het apparaat lezen, wijzigen en uitvoeren."
+    },
+    {
+     "term": "Legacy API",
+     "explanation": "Een oude koppeling van N-central waarmee andere software met de server kan praten. Staat standaard uit; wie hem aanzet, vergroot het aanvalsoppervlak."
+    },
+    {
+     "term": "cryptominer",
+     "explanation": "Software die de rekenkracht van een gehackt systeem gebruikt om cryptomunten te maken voor de aanvaller. Vaak te herkennen aan een hoog en aanhoudend processorgebruik."
+    }
+   ],
+   "soort": "kwetsbaarheid",
+   "fit": {
+    "score": 0.55,
+    "why": "Nog geen duimpjes; vervolg op het N-central-verhaal met een duidelijke aanvalsketen."
+   },
+   "takeaway": "Aanvallers koppelen lekken in een keten: het eerste lek geeft een voet tussen de deur, het tweede hoge rechten. Een onderdeel dat uit staat of niet bereikbaar is, breekt zo'n keten, ook als er nog geen patch is.",
+   "region": "world",
+   "exploitation": "actief_misbruikt",
+   "patch_status": "workaround"
+  },
+  {
    "id": "6852a83cc063",
    "title": "Amazon-Themed ClickFix Campaign Serves Up Finger-Licking Malware",
    "url": "https://www.huntress.com/blog/amazon-clickfix-finger",
@@ -4419,7 +4419,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.68,
     "quality": 0.73,
     "fit": 0.05
@@ -4514,7 +4514,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.8,
     "quality": 0.67,
     "fit": 0.05
@@ -4609,7 +4609,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.15,
+    "recency": 0.14,
     "source": 0.8,
     "quality": 0.65,
     "fit": 0.05
@@ -4703,7 +4703,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.29,
+    "recency": 0.28,
     "source": 0.51,
     "quality": 0.7,
     "fit": 0.05
@@ -4905,7 +4905,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.19,
+    "recency": 0.18,
     "source": 0.8,
     "quality": 0.6,
     "fit": 0.0
@@ -5002,7 +5002,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.2,
+    "recency": 0.19,
     "source": 0.51,
     "quality": 0.73,
     "fit": 0.0
@@ -5098,7 +5098,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.22,
+    "recency": 0.21,
     "source": 0.68,
     "quality": 0.63,
     "fit": 0.0
@@ -5187,7 +5187,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.29,
+    "recency": 0.27,
     "source": 0.51,
     "quality": 0.7,
     "fit": 0.0
@@ -5287,7 +5287,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.34,
+    "recency": 0.33,
     "source": 0.68,
     "quality": 0.57,
     "fit": 0.0
@@ -5407,7 +5407,7 @@
    "relevance_score": 77,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.2,
+    "recency": 0.19,
     "source": 0.85,
     "quality": 0.53,
     "fit": 0.0
@@ -5492,7 +5492,7 @@
    "relevance_score": 77,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.2,
+    "recency": 0.19,
     "source": 0.68,
     "quality": 0.55,
     "region": 0.01,
@@ -5573,7 +5573,7 @@
    "relevance_score": 77,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.2,
+    "recency": 0.19,
     "source": 0.68,
     "quality": 0.57,
     "region": 0.01,
@@ -5669,7 +5669,7 @@
    "relevance_score": 77,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.2,
+    "recency": 0.19,
     "source": 0.68,
     "quality": 0.57,
     "region": 0.01,
@@ -5772,7 +5772,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.19,
+    "recency": 0.18,
     "source": 0.68,
     "quality": 0.53,
     "region": 0.01,
@@ -5870,10 +5870,10 @@
     "aanvallen",
     "web"
    ],
-   "relevance_score": 72,
+   "relevance_score": 71,
    "score_parts": {
     "topic": 0.85,
-    "recency": 0.2,
+    "recency": 0.19,
     "source": 0.68,
     "quality": 0.7,
     "fit": 0.05
@@ -9435,14 +9435,14 @@
  ],
  "quality_report": {
   "fetched_items": 310,
-  "unique_after_dedupe": 1483,
+  "unique_after_dedupe": 1546,
   "merged_duplicates": 1,
   "shown": 54,
   "decisions": {
-   "included": 548,
-   "below_threshold": 391,
-   "no_topic": 426,
-   "excluded": 102,
+   "included": 574,
+   "below_threshold": 405,
+   "no_topic": 443,
+   "excluded": 108,
    "source_cap": 16
   },
   "processing": {
@@ -9462,10 +9462,10 @@
    "google_threat_intel": 5,
    "security_nl": 3,
    "the_hacker_news": 12,
-   "bleepingcomputer": 12,
    "watchtowr_labs": 1,
    "microsoft_threat_intel": 3,
    "huntress_blog": 5,
+   "bleepingcomputer": 12,
    "datadog_security_labs": 1,
    "cisco_talos": 3,
    "project_zero": 1,
@@ -9527,7 +9527,7 @@
    "api_key_present": false,
    "processed": 0,
    "failed": [],
-   "skipped_no_key": 885
+   "skipped_no_key": 925
   },
   "queue_size": 10,
   "invalid_enrichment": [],
@@ -9540,22 +9540,34 @@
   "max_per_source": 12,
   "not_shown": [
    {
-    "title": "NCSC-2026-0531 [1.00] [M/H] Kwetsbaarheden verholpen in Zimbra Collaboration Suite",
+    "title": "NCSC-2026-0536 [1.01] [M/H] Kwetsbaarheden verholpen in Microsoft Exchange Server",
     "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0531",
-    "relevance_score": 87,
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0536",
+    "relevance_score": 89,
     "decision": "excluded",
     "excluded_by": [
      "ncsc_lower_likelihood"
     ]
    },
    {
-    "title": "DIVD publiceert onderzoek naar hack: 'Aanvaller voerde ARP spoofing-aanval uit'",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/963124/DIVD+publiceert+onderzoek+naar+hack%3A+%27Aanvaller+voerde+ARP+spoofing-aanval+uit%27?channel=rss",
-    "relevance_score": 85,
-    "decision": "included",
-    "excluded_by": []
+    "title": "NCSC-2026-0532 [1.00] [M/H] Kwetsbaarheden verholpen in Veeam Backup & Replication",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0532",
+    "relevance_score": 88,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0531 [1.00] [M/H] Kwetsbaarheden verholpen in Zimbra Collaboration Suite",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0531",
+    "relevance_score": 86,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
    },
    {
     "title": "Ransomwaregroep claimt hack van systemen marktonderzoeker Ipsos",
@@ -9566,114 +9578,28 @@
     "excluded_by": []
    },
    {
-    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+    "title": "DIVD publiceert onderzoek naar hack: 'Aanvaller voerde ARP spoofing-aanval uit'",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/963124/DIVD+publiceert+onderzoek+naar+hack%3A+%27Aanvaller+voerde+ARP+spoofing-aanval+uit%27?channel=rss",
     "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+    "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
     "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+    "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
     "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+    "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
     "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
     "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
-   },
-   {
-    "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-    "relevance_score": 84,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0524 [1.00] [H/H] Kwetsbaarheid verholpen in Drupal core",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0524",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0523 [1.00] [M/H] Kwetsbaarheden verholpen in VMware vCenter en aanverwante producten",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0523",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0522 [1.00] [M/H] Kwetsbaarheden verholpen in GitLab Enterprise Edition",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0522",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0521 [1.00] [M/H] Kwetsbaarheden verholpen in JetBrains TeamCity",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0521",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0519 [1.00] [M/H] Kwetsbaarheden verholpen in Tanium producten",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0519",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0518 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Experience Manager",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0518",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0517 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Campaign Classic",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0517",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0516 [1.00] [M/H] Kwetsbaarheden verholpen in Joomla! Core door Joomla",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0516",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
    },
    {
     "title": "NCSC-2026-0526 [1.01] [M/H] Kwetsbaarheden verholpen in GeoServer",
@@ -9696,17 +9622,9 @@
     ]
    },
    {
-    "title": "PHP komt vanmiddag met geplande kritieke beveiligingsupdate",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/962266/PHP+komt+vanmiddag+met+geplande+kritieke+beveiligingsupdate?channel=rss",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Mixpanel discloses new security breach impacting customers",
+    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
     "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
@@ -9728,10 +9646,66 @@
     "excluded_by": []
    },
    {
-    "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
-    "source_id": "unit42",
-    "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
-    "relevance_score": 82,
+    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "TeamViewer urges customers to patch max severity RCE chain",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+    "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
    },
@@ -9744,9 +9718,17 @@
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0513 [1.00] [M/H] Kwetsbaarheden verholpen in Splunk SOAR",
+    "title": "NCSC-2026-0524 [1.00] [H/H] Kwetsbaarheid verholpen in Drupal core",
     "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0513",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0524",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "NCSC-2026-0523 [1.00] [M/H] Kwetsbaarheden verholpen in VMware vCenter en aanverwante producten",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0523",
     "relevance_score": 82,
     "decision": "excluded",
     "excluded_by": [
@@ -9754,9 +9736,59 @@
     ]
    },
    {
-    "title": "NCSC-2026-0512 [1.00] [M/H] Kwetsbaarheden verholpen in Splunk Enterprise door Splunk Inc.",
+    "title": "NCSC-2026-0522 [1.00] [M/H] Kwetsbaarheden verholpen in GitLab Enterprise Edition",
     "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0512",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0522",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0521 [1.00] [M/H] Kwetsbaarheden verholpen in JetBrains TeamCity",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0521",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0519 [1.00] [M/H] Kwetsbaarheden verholpen in Tanium producten",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0519",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0518 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Experience Manager",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0518",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0517 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Campaign Classic",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0517",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0516 [1.00] [M/H] Kwetsbaarheden verholpen in Joomla! Core door Joomla",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0516",
     "relevance_score": 82,
     "decision": "excluded",
     "excluded_by": [
@@ -9772,41 +9804,17 @@
     "excluded_by": []
    },
    {
+    "title": "PHP komt vanmiddag met geplande kritieke beveiligingsupdate",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/962266/PHP+komt+vanmiddag+met+geplande+kritieke+beveiligingsupdate?channel=rss",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
     "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
     "source_id": "huntress_blog",
     "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "G.SKILL website hacked to distribute malware in software downloads",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
     "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
@@ -9820,17 +9828,9 @@
     "excluded_by": []
    },
    {
-    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+    "title": "Mixpanel discloses new security breach impacting customers",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
     "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
@@ -9852,6 +9852,42 @@
     "excluded_by": []
    },
    {
+    "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+    "source_id": "securityweek",
+    "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+    "source_id": "unit42",
+    "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "NCSC-2026-0513 [1.00] [M/H] Kwetsbaarheden verholpen in Splunk SOAR",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0513",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0512 [1.00] [M/H] Kwetsbaarheden verholpen in Splunk Enterprise door Splunk Inc.",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0512",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
     "title": "Ivanti Endpoint Manager via kritiek SQL Injection-lek over te nemen",
     "source_id": "security_nl",
     "url": "https://www.security.nl/posting/961439/Ivanti+Endpoint+Manager+via+kritiek+SQL+Injection-lek+over+te+nemen?channel=rss",
@@ -9860,41 +9896,9 @@
     "excluded_by": []
    },
    {
-    "title": "Ransomwaregroep mailt patiënten ggz-aanbieder LifeStance over datalek",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/964203/Ransomwaregroep+mailt+pati%C3%ABnten+ggz-aanbieder+LifeStance+over+datalek?channel=rss",
-    "relevance_score": 81,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Foxconn confirms security breach after hackers demand $15 million",
+    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
     "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
-    "relevance_score": 81,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-    "relevance_score": 81,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-    "relevance_score": 81,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
     "relevance_score": 81,
     "decision": "included",
     "excluded_by": []
@@ -9924,14 +9928,6 @@
     "excluded_by": []
    },
    {
-    "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-    "relevance_score": 81,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
     "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
     "source_id": "the_hacker_news",
     "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
@@ -9948,30 +9944,60 @@
     "excluded_by": []
    },
    {
-    "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+    "title": "G.SKILL website hacked to distribute malware in software downloads",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
     "relevance_score": 81,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
     "relevance_score": 81,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0495 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Java",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0495",
-    "relevance_score": 80,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
+    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "US Power Giant NRG Reveals Customer Data Theft",
+    "source_id": "securityweek",
+    "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+    "source_id": "securityweek",
+    "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
    },
    {
     "title": "NCSC-2026-0507 [1.00] [M/H] Kwetsbaarheden verholpen in Drupal core",
@@ -10030,32 +10056,6 @@
     "excluded_by": [
      "ncsc_lower_likelihood"
     ]
-   },
-   {
-    "title": "NCSC-2026-0509 [1.00] [M/H] Kwetsbaarheden verholpen in PHP",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0509",
-    "relevance_score": 80,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0510 [1.00] [H/H] Kwetsbaarheden verholpen in VMware-producten",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0510",
-    "relevance_score": 80,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "SonicWall waarschuwt voor lek waarmee aanvallers MFA van SSL-VPN omzeilen",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/960763/SonicWall+waarschuwt+voor+lek+waarmee+aanvallers+MFA+van+SSL-VPN+omzeilen?channel=rss",
-    "relevance_score": 80,
-    "decision": "included",
-    "excluded_by": []
    }
   ],
   "topics_without_source": []
