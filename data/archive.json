@@ -448,14 +448,6 @@
    "fetched_at": "2026-11-03T21:07:36.244213Z",
    "excerpt": "Authors: Yun Zheng Hu Introduction Today Fox-IT is publicly releasing its full Cobalt Strike Beacon Corpus, containing 56,843 raw beacons and their parsed configurations, from 190,182 sightings collected from 30,604 unique IP addresses running a Team Server (the Cobalt Strike command-and-control server that beacons connect back to) between 4 July 2018 and 29 September 2026, &#8230; <a href=\"https://blog.fox-it.com/2026/10/13/releasing-the-cobalt-strike-beacon-corpus/\" class=\"more-link\">Continue reading <span class=\"screen-reader-text\">Releasing the Cobalt Strike Beacon&#160;Corpus</span> <span class=\"meta-nav\">&#8594;</span></a>"
   },
-  "watchtowr_labs:1fa3674c266e": {
-   "source_id": "watchtowr_labs",
-   "title": "Death By A Thousand PaperCuts (PaperCut Pre-Auth RCE Chain and Patch Bypasses WT-2026-0141-0144/CVE-2026-82077/CVE-2026-82078/CVE-2026-81578)",
-   "url": "https://labs.watchtowr.com/death-by-a-thousand-papercuts-papercut-pre-auth-rce-chain-and-patch-bypasses-wt-2026-0141-0144-cve-2026-82077-cve-2026-82078-cve-2026-81578/",
-   "published_raw": "Fri, 09 Oct 2026 17:31:14 GMT",
-   "fetched_at": "2026-11-03T21:07:37.572416Z",
-   "excerpt": "<blockquote>Before we begin, yes - it&apos;s confusing. There are more vulnerabilities with watchTowr IDs in this blog post than there are CVE IDs (assigned by PaperCut), due to PaperCut bundling vulnerabilities and then patch bypasses for those same vulnerabilities into singular CVE IDs.</blockquote><p>Paper! It still exists.</p><p>We have</p>"
-  },
   "cisco_talos:5b0ac3b976a1": {
    "source_id": "cisco_talos",
    "title": "Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer",
@@ -12375,7 +12367,655 @@
    "published_raw": "Mon, 07 Dec 2026 10:49:47 +0000",
    "fetched_at": "2026-12-08T11:12:13.591279Z",
    "excerpt": "<p>The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server.</p>\n<p>The post <a href=\"https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/\">Critical PingIDM Vulnerabilities Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "security_nl:879cf5980eed": {
+   "source_id": "security_nl",
+   "title": "Nieuw Microsoft NemesIIS-lek nu al misbruikt bij aanvallen",
+   "url": "https://www.security.nl/posting/965031/Nieuw+Microsoft+NemesIIS-lek+nu+al+misbruikt+bij+aanvallen?channel=rss",
+   "published_raw": "Wed, 09 Dec 2026 12:21:00 +0100",
+   "fetched_at": "2026-12-09T11:55:01.585110Z",
+   "excerpt": "Een beveiligingslek met de naam NemesIIS, waarvoor Microsoft gisterenavond beveiligingsupdates uitbracht, wordt nu al bij ..."
+  },
+  "security_nl:7c060f173e27": {
+   "source_id": "security_nl",
+   "title": "Kan een bank je dwingen om hun app te gebruiken voor betalingen zonder een fatsoenlijk alternatief te bieden?",
+   "url": "https://www.security.nl/posting/965021/Kan+een+bank+je+dwingen+om+hun+app+te+gebruiken+voor+betalingen+zonder+een+fatsoenlijk+alternatief+te+bieden%3F?channel=rss",
+   "published_raw": "Wed, 09 Dec 2026 11:42:22 +0100",
+   "fetched_at": "2026-12-09T11:55:01.585110Z",
+   "excerpt": "Juridische vraag: ING-klanten kunnen sinds oktober hun Wero-betalingen alleen nog bevestigen met de ING-app. De vertrouwde ING ..."
+  },
+  "security_nl:bb5c8e74d0c7": {
+   "source_id": "security_nl",
+   "title": "Google patcht ruim tweehonderd kwetsbaarheden in Chrome",
+   "url": "https://www.security.nl/posting/965012/Google+patcht+ruim+tweehonderd+kwetsbaarheden+in+Chrome?channel=rss",
+   "published_raw": "Wed, 09 Dec 2026 11:34:41 +0100",
+   "fetched_at": "2026-12-09T11:55:01.585110Z",
+   "excerpt": "Google heeft updates voor Chrome uitgebracht waarmee ruim tweehonderd kwetsbaarheden in de browser worden verholpen. De in ..."
+  },
+  "security_nl:c30c0949ef31": {
+   "source_id": "security_nl",
+   "title": "Europa bereikt vooralsnog geen akkoord over invoering chatcontrole 2.0",
+   "url": "https://www.security.nl/posting/965004/Europa+bereikt+vooralsnog+geen+akkoord+over+invoering+chatcontrole+2_0?channel=rss",
+   "published_raw": "Wed, 09 Dec 2026 10:59:42 +0100",
+   "fetched_at": "2026-12-09T11:55:01.585110Z",
+   "excerpt": "Europa heeft vooralsnog geen akkoord bereikt over de invoering van chatcontrole 2.0. Onderhandelingen tussen het Europees ..."
+  },
+  "security_nl:e81f742dd270": {
+   "source_id": "security_nl",
+   "title": "Anthropic verbiedt gebruik van Claude voor het kraken van encryptie",
+   "url": "https://www.security.nl/posting/964997/Anthropic+verbiedt+gebruik+van+Claude+voor+het+kraken+van+encryptie?channel=rss",
+   "published_raw": "Wed, 09 Dec 2026 10:27:19 +0100",
+   "fetched_at": "2026-12-09T11:55:01.585110Z",
+   "excerpt": "AI-bedrijf Anthropic heeft het gebruik van Claude voor het kraken van encryptie verboden. Volgens de nieuwste algemene ..."
+  },
+  "security_nl:bb6422576f25": {
+   "source_id": "security_nl",
+   "title": "Microsoft dichtte dit jaar recordaantal van 6600 beveiligingslekken",
+   "url": "https://www.security.nl/posting/964990/Microsoft+dichtte+dit+jaar+recordaantal+van+6600+beveiligingslekken?channel=rss",
+   "published_raw": "Wed, 09 Dec 2026 09:59:01 +0100",
+   "fetched_at": "2026-12-09T11:55:01.585110Z",
+   "excerpt": "Microsoft heeft dit jaar een recordaantal van 6600 beveiligingslekken in Windows, Office en andere producten gedicht. Niet ..."
+  },
+  "security_nl:2cdd95aa8eb3": {
+   "source_id": "security_nl",
+   "title": "UWV: AI raakt verschillende beroepen op Nederlandse arbeidsmarkt",
+   "url": "https://www.security.nl/posting/964988/UWV%3A+AI+raakt+verschillende+beroepen+op+Nederlandse+arbeidsmarkt?channel=rss",
+   "published_raw": "Wed, 09 Dec 2026 09:30:00 +0100",
+   "fetched_at": "2026-12-09T11:55:01.585110Z",
+   "excerpt": "Verschillende beroepen op de Nederlandse arbeidsmarkt worden geraakt door AI, zo stelt het UWV. Het gaat dan vooral om ..."
+  },
+  "security_nl:12d32483100c": {
+   "source_id": "security_nl",
+   "title": "Datalek Australische Post raakt gegevens van vijf miljoen mensen",
+   "url": "https://www.security.nl/posting/964939/Datalek+Australische+Post+raakt+gegevens+van+vijf+miljoen+mensen?channel=rss",
+   "published_raw": "Tue, 08 Dec 2026 17:26:30 +0100",
+   "fetched_at": "2026-12-09T11:55:01.585110Z",
+   "excerpt": "De Australische Post is getroffen door een datalek, waarbij aanvallers toegang kregen tot de persoonlijke gegevens van vijf ..."
+  },
+  "security_nl:c04b15032c1e": {
+   "source_id": "security_nl",
+   "title": "Franse kliniek annuleert 150 operaties wegens ransomware-aanval",
+   "url": "https://www.security.nl/posting/964927/Franse+kliniek+annuleert+150+operaties+wegens+ransomware-aanval?channel=rss",
+   "published_raw": "Tue, 08 Dec 2026 16:25:24 +0100",
+   "fetched_at": "2026-12-09T11:55:01.585110Z",
+   "excerpt": "Een privékliniek in Parijs heeft zo'n honderdvijftig operaties wegens een ransomware-aanval geannuleerd, zo melden Franse ..."
+  },
+  "security_nl:a5e4d484dcd1": {
+   "source_id": "security_nl",
+   "title": "VK verplicht leeftijdsverificatie voor social media en andere platforms",
+   "url": "https://www.security.nl/posting/964915/VK+verplicht+leeftijdsverificatie+voor+social+media+en+andere+platforms?channel=rss",
+   "published_raw": "Tue, 08 Dec 2026 15:48:00 +0100",
+   "fetched_at": "2026-12-09T11:55:01.585110Z",
+   "excerpt": "De Britse regering gaat online leeftijdsverificatie voor social media en andere platforms verplichten. Vanaf 26 mei volgend ..."
+  },
+  "security_nl:271809274742": {
+   "source_id": "security_nl",
+   "title": "Brave lanceert zoekmachine zonder AI-antwoorden",
+   "url": "https://www.security.nl/posting/964905/Brave+lanceert+zoekmachine+zonder+AI-antwoorden?channel=rss",
+   "published_raw": "Tue, 08 Dec 2026 14:53:57 +0100",
+   "fetched_at": "2026-12-09T11:55:01.585110Z",
+   "excerpt": "De makers van de Brave-browser hebben een versie van de eigen zoekmachine zonder AI-antwoorden gelanceerd. De ..."
+  },
+  "security_nl:936830c73dab": {
+   "source_id": "security_nl",
+   "title": "Australische supermarktketen Woolworths sluit webshop wegens cyberaanval",
+   "url": "https://www.security.nl/posting/964895/Australische+supermarktketen+Woolworths+sluit+webshop+wegens+cyberaanval?channel=rss",
+   "published_raw": "Tue, 08 Dec 2026 14:16:09 +0100",
+   "fetched_at": "2026-12-09T11:55:01.585110Z",
+   "excerpt": "Woolworths, de grootste supermarktketen van Australië, heeft de webshop en verschillende andere websites wegens een ..."
+  },
+  "security_nl:275dc1e0f51f": {
+   "source_id": "security_nl",
+   "title": "Belgische overheid waarschuwt voor oplichters die via AI stemmen nabootsen",
+   "url": "https://www.security.nl/posting/964887/Belgische+overheid+waarschuwt+voor+oplichters+die+via+AI+stemmen+nabootsen?channel=rss",
+   "published_raw": "Tue, 08 Dec 2026 13:46:42 +0100",
+   "fetched_at": "2026-12-09T11:55:01.585110Z",
+   "excerpt": "De Belgische overheid heeft vandaag een waarschuwing afgegeven voor oplichters die van AI gebruikmaken om stemmen na te ..."
+  },
+  "security_nl:8d1ba64e8f79": {
+   "source_id": "security_nl",
+   "title": "Androidtelefoons kwetsbaar voor aanval door gepairde apparaten",
+   "url": "https://www.security.nl/posting/964884/Androidtelefoons+kwetsbaar+voor+aanval+door+gepairde+apparaten?channel=rss",
+   "published_raw": "Tue, 08 Dec 2026 13:28:30 +0100",
+   "fetched_at": "2026-12-09T11:55:01.585110Z",
+   "excerpt": "Een kritieke kwetsbaarheid maakt het mogelijk voor apparaten die met Androidtelefoons zijn gepaird om hun rechten op het ..."
+  },
+  "security_nl:ce8c500c8f76": {
+   "source_id": "security_nl",
+   "title": "Zuid-Koreaanse cloudprovider gehackt via lek in Nvidia-driver",
+   "url": "https://www.security.nl/posting/964872/Zuid-Koreaanse+cloudprovider+gehackt+via+lek+in+Nvidia-driver?channel=rss",
+   "published_raw": "Tue, 08 Dec 2026 12:30:11 +0100",
+   "fetched_at": "2026-12-09T11:55:01.585110Z",
+   "excerpt": "De grote Zuid-Koreaanse cloudprovider NHN is onlangs getroffen door een hack, waarbij gebruik werd gemaakt van een ..."
+  },
+  "ncsc_nl_advisories:7a28a10b2cf2": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0551 [1.00] [M/H] Kwetsbaarheden verholpen in WatchGuard Fireware OS",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0551",
+   "published_raw": "Wed, 09 Dec 2026 11:11:46 +0000",
+   "fetched_at": "2026-12-09T11:55:02.435366Z",
+   "excerpt": "WatchGuard heeft meerdere kwetsbaarheden verholpen in Fireware OS. De kwetsbaarheden bevinden zich in verschillende componenten van Fireware OS, waaronder de IKEv1 en IKEv2 daemon (iked), FTP en WebFTP proxy's, SIP/H.323 proxy, kernel modules (zoals FireCluster, Multi-WAN en IP Spoofing), Management Server en CLI interfaces. Aanvallers kunnen deze kwetsbaarheden misbruiken via speciaal vervaardigd netwerkverkeer of berichten, soms zonder authenticatie, om onder andere arbitrary code uit te voeren met verhoogde privileges, denial-of-service te veroorzaken, authenticatiecontroles te omzeilen, interne netwerksegmenten te benaderen, configuraties te wijzigen, en cryptografische sleutels te bemachtigen. Sommige kwetsbaarheden vereisen lokale toegang of een trusted certificaat, terwijl andere op afstand en zonder authenticatie kunnen worden geëxploiteerd. De kwetsbaarheden beïnvloeden onder meer de integriteit, beschikbaarheid en vertrouwelijkheid van het systeem en de VPN- en netwerkfunctionaliteiten van Fireware OS."
+  },
+  "ncsc_nl_advisories:3a39540004fc": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
+   "published_raw": "Wed, 09 Dec 2026 10:20:48 +0000",
+   "fetched_at": "2026-12-09T11:55:02.435366Z",
+   "excerpt": "Microsoft heeft kwetsbaarheden verholpen in .NET Framework en in de Windows HTTP.sys component. De kwetsbaarheid met kenmerk CVE-2026-142748 heeft een CVSS-score van 9.8 en betreft code-injectie binnen de dynamische compilatiefunctionaliteit van ASP.NET. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige code uit te voeren op een kwetsbare IIS-server. Hiervoor is geen gebruikersinteractie vereist.\n\nDe kwetsbaarheid met kenmerk CVE-2026-145705 heeft een CVSS-score van 7.5 en betreft een out-of-bounds read in Windows HTTP.sys. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om gevoelige informatie uit het geheugen van de server uit te lezen. Onderzoekers hebben aangetoond dat onder specifieke omstandigheden cryptografische sleutels uit het configuratiebestand web.config kunnen worden verkregen, waarmee vervolgens willekeurige code op de server kan worden uitgevoerd.\n\nMicrosoft heeft beveiligingsupdates uitgebracht om beide kwetsbaarheden te verhelpen. Voor CVE-2026-142748 adviseert Microsoft de toepasselijke beveiligingsupdates voor .NET Framework te installeren en getroffen servers opnieuw op te starten. Voor CVE-2026-145705 heeft Microsoft beveiligingsupdates voor de getroffen Windows-versies beschikbaar gesteld.\n\nMicrosoft heeft daarnaast voor CVE-2026-142748 aanvullende beveiligingsmaatregelen gepubliceerd in de vorm van specifieke regels voor Azure Web Application Firewall (WAF). Deze maatregelen bieden aanvullende bescherming, maar vervangen de beveiligingsupdates niet. Raadpleeg het MSRC-portaal voor aanvullende informatie. \n\nVoor CVE-2026-142748 zijn exploitpogingen waargenomen. Daarnaast is publieke exploitcode beschikbaar. Het NCSC verwacht op korte termijn meer pogingen tot misbruik van deze kwetsbaarheid."
+  },
+  "ncsc_nl_advisories:a3c34237bbe6": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0549 [1.00] [M/H] Kwetsbaarheden verholpen in Ivanti IT Service Management en Virtual Traffic Manager",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0549",
+   "published_raw": "Wed, 09 Dec 2026 09:22:36 +0000",
+   "fetched_at": "2026-12-09T11:55:02.435366Z",
+   "excerpt": "Ivanti heeft kwetsbaarheden verholpen in Ivanti IT Service Management en Ivanti Virtual Traffic Manager. In Ivanti IT Service Management versies eerder dan 2026.3.1.3, inclusief bepaalde on-premises implementaties, bestaat een deserialisatiekwetsbaarheid die het mogelijk maakt voor niet-geauthenticeerde aanvallers om op afstand willekeurige code uit te voeren. Daarnaast is er een SQL-injectie kwetsbaarheid aanwezig in dezelfde versies, waarbij geauthenticeerde aanvallers op afstand willekeurige SQL-queries kunnen uitvoeren tegen de backend database, wat kan leiden tot ongeautoriseerde datamanipulatie of -onthulling. Voor Ivanti Virtual Traffic Manager versies eerder dan 22.9R7 is er een kwetsbaarheid die het mogelijk maakt voor niet-geauthenticeerde aanvallers om de administrator authenticatie te omzeilen en volledige administratieve toegang te verkrijgen. Tevens is er een OS command injection kwetsbaarheid in deze versies, waarbij geauthenticeerde beheerders op afstand willekeurige besturingssysteemcommando's kunnen uitvoeren via onvoldoende inputvalidatie in de managementinterface. Verder bevat de Windows Narrator component een authenticatiebypass kwetsbaarheid die fysieke toegang vereist en het mogelijk maakt om privileges te verhogen door een alternatieve authenticatiepad te gebruiken."
+  },
+  "ncsc_nl_advisories:27fc8695a86a": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0548 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe ColdFusion",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0548",
+   "published_raw": "Wed, 09 Dec 2026 09:21:25 +0000",
+   "fetched_at": "2026-12-09T11:55:02.435366Z",
+   "excerpt": "Adobe heeft meerdere kwetsbaarheden verholpen in Adobe ColdFusion. De kwetsbaarheden in Adobe ColdFusion omvatten onder andere XML External Entity (XXE) problemen, improper input validatie, incorrecte autorisatie, path traversal, reflected Cross-Site Scripting (XSS), code injection, Cross-Site Request Forgery (CSRF), deserialisatie van onbetrouwbare data, informatie-exposure, kwetsbaarheden in sessiecookie-instellingen, Server-Side Request Forgery (SSRF) en een time-of-check to time-of-use (TOCTOU) race condition. \n\nDeze kwetsbaarheden maken het mogelijk voor aanvallers om zonder gebruikersinteractie of met minimale gebruikersinteractie arbitrary code uit te voeren, privileges te escaleren, ongeautoriseerde toegang te verkrijgen tot gevoelige bestanden en interne resources, en kwaadaardige scripts uit te voeren in de context van gebruikerssessies. Sommige kwetsbaarheden vereisen dat een gebruiker een speciaal vervaardigde URL bezoekt of een kwaadaardig bestand opent, terwijl andere kunnen worden misbruikt zonder enige gebruikersinteractie. De kwetsbaarheden beïnvloeden verschillende componenten en mechanismen binnen ColdFusion, zoals XML-verwerking, codegeneratie, inputvalidatie, autorisatiecontroles, sessiebeheer en server-side request handling. \n\nDe exploitatie van deze kwetsbaarheden kan leiden tot ongeautoriseerde toegang tot vertrouwelijke informatie, manipulatie van systeemgedrag, en het omzeilen van beveiligingsmaatregelen binnen ColdFusion-omgevingen."
+  },
+  "ncsc_nl_advisories:8a2a80d63260": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0547 [1.00] [M/H] Kwetsbaarheden verholpen in Google Android",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0547",
+   "published_raw": "Wed, 09 Dec 2026 09:19:42 +0000",
+   "fetched_at": "2026-12-09T11:55:02.435366Z",
+   "excerpt": "Google heeft meerdere kwetsbaarheden verholpen in diverse Android-componenten. De kwetsbaarheden betreffen voornamelijk fouten in permissiecontroles, logica- en synchronisatiefouten, race conditions, onjuiste inputvalidatie, use-after-free-condities en geheugenbeschadiging. Deze fouten maken het mogelijk voor een aanvaller met lokale toegang om zonder extra privileges of gebruikersinteractie privileges te escaleren, informatie te lekken, of denial-of-service te veroorzaken. Sommige kwetsbaarheden kunnen ook op afstand worden misbruikt zonder gebruikersinteractie, wat kan leiden tot privilege-escalatie, code-executie of systeemcompromis."
+  },
+  "ncsc_nl_advisories:54d3484a3e51": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0546 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Dynamics",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0546",
+   "published_raw": "Wed, 09 Dec 2026 07:11:10 +0000",
+   "fetched_at": "2026-12-09T11:55:02.435366Z",
+   "excerpt": "Microsoft heeft kwetsbaarheden verholpen in diverse Dynamics componenten. Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade zoals benoemd in onderstaande tabel:\n\n```\n|------------------|------|-------------------------------------|\n| CVE-ID           | CVSS | Impact                              |\n|------------------|------|-------------------------------------|\n| CVE-2026-134143  | 8.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-134144  | 8.80 | Uitvoeren van willekeurige code     | \n|------------------|------|-------------------------------------|\n\n```"
+  },
+  "ncsc_nl_advisories:e514e43008fe": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0545 [1.01] [M/H] Kwetsbaarheden verholpen in Microsoft System Center",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0545",
+   "published_raw": "Tue, 08 Dec 2026 20:20:20 +0000",
+   "fetched_at": "2026-12-09T11:55:02.435366Z",
+   "excerpt": "Microsoft heeft kwetsbaarheden verholpen in System Center.\n\n Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade zoals benoemd in onderstaande tabel:\n\n```\n|------------------|------|-------------------------------------|\n| CVE-ID           | CVSS | Impact                              |\n|------------------|------|-------------------------------------|\n| CVE-2026-135332  | 9.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-125568  | 8.60 | Denial-of-Service                   | \n|------------------|------|-------------------------------------|\n```"
+  },
+  "ncsc_nl_advisories:9b5ab2348da8": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0544 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Developer Tools",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0544",
+   "published_raw": "Tue, 08 Dec 2026 19:28:26 +0000",
+   "fetched_at": "2026-12-09T11:55:02.435366Z",
+   "excerpt": "Microsoft heeft kwetsbaarheden verholpen in diverse Developer Tools. Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade zoals benoemd in onderstaande tabel.\n\nDe vereiste voorwaarden voor succesvol misbruik verschillen per kwetsbaarheid. Afhankelijk van de kwetsbaarheid kan misbruik gebruikersinteractie vereisen, zoals het openen of verwerken van een malafide bronbestand, of plaatsvinden via een kwetsbare applicatie of dienst.\n\n```\n|------------------|------|-------------------------------------|\n| CVE-ID           | CVSS | Impact                              |\n|------------------|------|-------------------------------------|\n| CVE-2026-139933  | 9.10 | Voordoen als andere gebruiker       | \n| CVE-2026-135352  | 9.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-142748  | 9.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-130223  | 8.80 | Verkrijgen van verhoogde rechten    | \n| CVE-2026-122789  | 8.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-139931  | 8.80 | Uitvoeren van willekeurige code     | \n|------------------|------|-------------------------------------|\n```"
+  },
+  "ncsc_nl_advisories:6b0b4b501756": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0543 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft SQL Server",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0543",
+   "published_raw": "Tue, 08 Dec 2026 19:24:09 +0000",
+   "fetched_at": "2026-12-09T11:55:02.435366Z",
+   "excerpt": "Microsoft heeft kwetsbaarheden verholpen in diverse componenten van SQL Server.\n\n Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade zoals benoemd in onderstaande tabel.\n\n```\n|------------------|------|-------------------------------------|\n| CVE-ID           | CVSS | Impact                              |\n|------------------|------|-------------------------------------|\n| CVE-2026-124234  | 8.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-124237  | 8.80 | Verkrijgen van verhoogde rechten    | \n| CVE-2026-124240  | 8.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-124242  | 8.80 | Verkrijgen van verhoogde rechten    | \n| CVE-2026-133380  | 8.80 | Verkrijgen van verhoogde rechten    | \n| CVE-2026-133384  | 8.80 | Verkrijgen van verhoogde rechten    | \n| CVE-2026-133392  | 8.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-134071  | 8.80 | Verkrijgen van verhoogde rechten    | \n| CVE-2026-134081  | 8.80 | Verkrijgen van verhoogde rechten    | \n| CVE-2026-134096  | 8.80 | Verkrijgen van verhoogde rechten    | \n| CVE-2026-134100  | 8.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-134102  | 8.80 | Verkrijgen van verhoogde rechten    | \n| CVE-2026-134103  | 8.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-134115  | 8.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-142732  | 8.80 | Verkrijgen van verhoogde rechten    | \n| CVE-2026-142762  | 8.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-67634   | 8.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-67640   | 8.80 | Uitvoeren van willekeurige code     | \n|------------------|------|-------------------------------------|\n\n```"
+  },
+  "ncsc_nl_advisories:85ad47d51fc8": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0542 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Azure",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0542",
+   "published_raw": "Tue, 08 Dec 2026 19:22:25 +0000",
+   "fetched_at": "2026-12-09T11:55:02.435366Z",
+   "excerpt": "Microsoft heeft meerdere kwetsbaarheden verholpen in diverse Azure componenten. Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade, zoals genoemd in onderstaande tabel.\n\n```\n|------------------|------|-------------------------------------|\n| CVE-ID           | CVSS | Impact                              |\n|------------------|------|-------------------------------------|\n| CVE-2026-139934  | 9.80 | Verkrijgen van verhoogde rechten    | \n| CVE-2026-136558  | 9.90 | Verkrijgen van verhoogde rechten    | \n| CVE-2026-44816   | 9.90 | Verkrijgen van verhoogde rechten    | \n| CVE-2026-45493   | 9.90 | Uitvoeren van willekeurige code     | \n| CVE-2026-96240   | 9.90 | Verkrijgen van verhoogde rechten    | \n|------------------|------|-------------------------------------|\n\n```"
+  },
+  "ncsc_nl_advisories:417f173234c1": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0541 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Office",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0541",
+   "published_raw": "Tue, 08 Dec 2026 19:17:22 +0000",
+   "fetched_at": "2026-12-09T11:55:02.435366Z",
+   "excerpt": "Microsoft heeft kwetsbaarheden verholpen in diverse Office producten.\n\n Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade, zoals genoemd in onderstaande tabel.\n\n```\n|------------------|------|-------------------------------------|\n| CVE-ID           | CVSS | Impact                              |\n|------------------|------|-------------------------------------|\n| CVE-2026-130196  | 9.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-136562  | 9.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-141666  | 9.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-130095  | 9.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-130098  | 9.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-130134  | 9.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-131664  | 9.80 | Uitvoeren van willekeurige code     | \n|------------------|------|-------------------------------------|\n```"
+  },
+  "ncsc_nl_advisories:3d6b2f9aaf2b": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0540 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Exchange server",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0540",
+   "published_raw": "Tue, 08 Dec 2026 19:16:02 +0000",
+   "fetched_at": "2026-12-09T11:55:02.435366Z",
+   "excerpt": "Microsoft heeft 14 kwetsbaarheden verholpen in Exchange Server.\n\nEen kwaadwillende kan de kwetsbaarheden misbruiken om zich voor te doen als een andere gebruiker en willekeurige code uit te voeren met rechten van het proces.\n\nDe kwetsbaarheid met kenmerk CVE-2026-145693 wordt al actief misbruikt.  ```\n|------------------|------|-------------------------------------|\n| CVE-ID           | CVSS | Impact                              |\n|------------------|------|-------------------------------------|\n| CVE-2026-118158  | 9.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-132573  | 9.30 | Voordoen als andere gebruiker       | \n| CVE-2026-132575  | 9.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-145693  | 9.30 | Voordoen als andere gebruiker       | \n|------------------|------|-------------------------------------|\n```"
+  },
+  "ncsc_nl_advisories:980b47001eb4": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0539 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Windows",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0539",
+   "published_raw": "Tue, 08 Dec 2026 19:09:52 +0000",
+   "fetched_at": "2026-12-09T11:55:02.435366Z",
+   "excerpt": "Microsoft heeft kwetsbaarheden verholpen in Windows. Microsoft heeft 1307 kwetsbaarheden verholpen in Windows.\n\nHet voert te ver om iedere kwetsbaarheid te benoemen. De 7 ernstigste kwetsbaarheden, met een CVSS score van 9 en hoger zijn weergegeven in onderstaande lijst en geven een kwaadwillende de mogelijkheid zich verhoogde rechten toe te kennen en willekeurige code uit te voeren. Deze kwetsbaarheden bevinden zich in diverse subcomponenten van Windows.\n\n```\n|------------------|------|-------------------------------------|\n| CVE-ID           | CVSS | Impact                              |\n|------------------|------|-------------------------------------|\n| CVE-2026-122851  | 9.80 | Verkrijgen van verhoogde rechten    | \n| CVE-2026-135352  | 9.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-125570  | 9.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-144371  | 9.00 | Verkrijgen van verhoogde rechten    | \n| CVE-2026-135353  | 9.80 | Uitvoeren van willekeurige code     | \n| CVE-2026-109470  | 9.60 | Uitvoeren van willekeurige code     | \n| CVE-2026-132566  | 9.80 | Uitvoeren van willekeurige code     | \n|------------------|------|-------------------------------------|\n```"
+  },
+  "ncsc_nl_advisories:2979a743ea2d": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0538 [1.00] [M/H] Kwetsbaarheden verholpen in SAP-producten door SAP",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0538",
+   "published_raw": "Tue, 08 Dec 2026 14:44:37 +0000",
+   "fetched_at": "2026-12-09T11:55:02.435366Z",
+   "excerpt": "SAP heeft meerdere kwetsbaarheden verholpen in diverse SAP-producten, waaronder SAP NetWeaver (Application Server ABAP, Internet Graphics Service, CommonCryptoLib, Message Server), SAP Cloud Connector, SAP Business One, SAP Gateway, SAP Extended Passport Processing, SAP Manufacturing Integration and Intelligence (MII), SAP BTP Kyma Runtime, SAP Commerce Cloud, SAP Human Capital Management (HCM), SAP Web Dispatcher en SAP Cloud SDK. De kwetsbaarheden betreffen onder andere onvoldoende validatie van invoer, onvoldoende autorisatiecontroles, geheugenbeschadiging, denial-of-service, informatielekken, code-injectie, en bypass van beveiligingsmechanismen. Aanvallers kunnen hierdoor onder meer ongeauthenticeerd toegang krijgen tot gevoelige data, kwaadaardige code injecteren, processen laten crashen, autorisatiecontroles omzeilen, en in sommige gevallen arbitrair code uitvoeren. Specifiek kunnen kwetsbaarheden leiden tot Server-Side Template Injection (SSTI), denial-of-service door crashes of geheugenuitputting, informatielekken door niet-geïnitialiseerde geheugeninhoud, en privilege-escalatie door onvoldoende toegangscontrole. Sommige kwetsbaarheden zijn te misbruiken door niet-geauthenticeerde aanvallers, terwijl andere een lage gebruikersprivilege vereisen. De kwetsbaarheden zijn aanwezig in verschillende componenten zoals cryptografische bibliotheken, API gateways, monitoring modules, en protocolverwerking. De impact varieert per kwetsbaarheid, waarbij vertrouwelijkheid, integriteit en beschikbaarheid van systemen kunnen worden beïnvloed afhankelijk van het specifieke probleem."
+  },
+  "ncsc_nl_advisories:35e6a61a622e": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0537 [1.00] [M/H] Kwetsbaarheden verholpen in Siemens producten",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0537",
+   "published_raw": "Tue, 08 Dec 2026 13:46:47 +0000",
+   "fetched_at": "2026-12-09T11:55:02.435366Z",
+   "excerpt": "Siemens heeft kwetsbaarheden verholpen in diverse producten zoals SIMATIC en COMOS.\n\nDe kwetsbaarheden stellen een kwaadwillende mogelijk in staat aanvallen uit te voeren die kunnen leiden tot de volgende categorieën schade: - Denial-of-Service (DoS)\n- Manipulatie, wijziging of verwijdering van gegevens\n- Omzeilen van beveiligingsmaatregelen\n- Omzeilen van authenticatie\n- Ongeautoriseerde toegang tot systemen en gevoelige gegevens\n- (Remote) code execution met gebruikersrechten\n- (Remote) code execution met root-/administratorrechten\n- Verhogen van rechten"
+  },
+  "cisco_talos:36d0271f78e2": {
+   "source_id": "cisco_talos",
+   "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+   "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+   "published_raw": "Tue, 08 Dec 2026 21:47:53 GMT",
+   "fetched_at": "2026-12-09T11:55:06.378990Z",
+   "excerpt": "Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as \"critical.\"\nMicrosoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild."
+  },
+  "microsoft_threat_intel:9142d0f831ba": {
+   "source_id": "microsoft_threat_intel",
+   "title": "ClickFix campaign targets crypto users with AI coding agent",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+   "published_raw": "Tue, 08 Dec 2026 19:31:32 +0000",
+   "fetched_at": "2026-12-09T11:55:08.537783Z",
+   "excerpt": "<p>Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/\">ClickFix campaign targets crypto users with AI coding agent</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>"
+  },
+  "huntress_blog:c62ec29d8925": {
+   "source_id": "huntress_blog",
+   "title": "The MSP Playbook for the Huntress Tragic Quadrant",
+   "url": "https://www.huntress.com/blog/msp-tragic-quadrant-playbook",
+   "published_raw": "2026-12-08T16:00:00Z",
+   "fetched_at": "2026-12-09T11:55:09.026675Z",
+   "excerpt": "See how MSPs can use the Huntress Tragic Quadrant to connect cyber threats to business impact and recommend clear next steps to clients."
+  },
+  "huntress_blog:29b4c9801f62": {
+   "source_id": "huntress_blog",
+   "title": "QuickBooks Tech Support Scam Hides an Account in QBO",
+   "url": "https://www.huntress.com/blog/quickbooks-tech-support-scam",
+   "published_raw": "2026-12-08T14:00:00Z",
+   "fetched_at": "2026-12-09T11:55:09.026675Z",
+   "excerpt": "A fake QuickBooks support call led to custom malware and a hidden user in QuickBooks Online. See how the scam works and why reimaging won't remove it."
+  },
+  "crowdstrike_blog:04eaef56afda": {
+   "source_id": "crowdstrike_blog",
+   "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
+   "published_raw": "Dec 08, 2026 00:00:00-0600",
+   "fetched_at": "2026-12-09T11:55:09.270009Z",
+   "excerpt": ""
+  },
+  "crowdstrike_blog:f2e2c53e9000": {
+   "source_id": "crowdstrike_blog",
+   "title": "CrowdStrike Advances Open Standards for AI Agent Security",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/",
+   "published_raw": "Dec 08, 2026 00:00:00-0600",
+   "fetched_at": "2026-12-09T11:55:09.270009Z",
+   "excerpt": ""
+  },
+  "crowdstrike_blog:ef5bacb7fd9f": {
+   "source_id": "crowdstrike_blog",
+   "title": "December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities",
+   "url": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/",
+   "published_raw": "Dec 08, 2026 00:00:00-0600",
+   "fetched_at": "2026-12-09T11:55:09.270009Z",
+   "excerpt": ""
+  },
+  "bleepingcomputer:5e128787a7ab": {
+   "source_id": "bleepingcomputer",
+   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+   "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+   "published_raw": "Wed, 09 Dec 2026 06:00:00 -0500",
+   "fetched_at": "2026-12-09T11:55:09.424608Z",
+   "excerpt": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]"
+  },
+  "bleepingcomputer:33b3f78454cb": {
+   "source_id": "bleepingcomputer",
+   "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+   "published_raw": "Wed, 09 Dec 2026 05:50:25 -0500",
+   "fetched_at": "2026-12-09T11:55:09.424608Z",
+   "excerpt": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]"
+  },
+  "bleepingcomputer:49d39454c6da": {
+   "source_id": "bleepingcomputer",
+   "title": "Microsoft fixes boot issues caused by recent Windows updates",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+   "published_raw": "Wed, 09 Dec 2026 04:44:22 -0500",
+   "fetched_at": "2026-12-09T11:55:09.424608Z",
+   "excerpt": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]"
+  },
+  "bleepingcomputer:ebabdd158ee5": {
+   "source_id": "bleepingcomputer",
+   "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+   "published_raw": "Wed, 09 Dec 2026 04:00:37 -0500",
+   "fetched_at": "2026-12-09T11:55:09.424608Z",
+   "excerpt": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]"
+  },
+  "bleepingcomputer:c6b946bbbe9c": {
+   "source_id": "bleepingcomputer",
+   "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+   "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+   "published_raw": "Wed, 09 Dec 2026 03:25:38 -0500",
+   "fetched_at": "2026-12-09T11:55:09.424608Z",
+   "excerpt": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]"
+  },
+  "bleepingcomputer:94327b197eb5": {
+   "source_id": "bleepingcomputer",
+   "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+   "published_raw": "Tue, 08 Dec 2026 17:56:57 -0500",
+   "fetched_at": "2026-12-09T11:55:09.424608Z",
+   "excerpt": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]"
+  },
+  "bleepingcomputer:b8c9c88f32c8": {
+   "source_id": "bleepingcomputer",
+   "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+   "published_raw": "Tue, 08 Dec 2026 17:26:09 -0500",
+   "fetched_at": "2026-12-09T11:55:09.424608Z",
+   "excerpt": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]"
+  },
+  "bleepingcomputer:787631fd0b0f": {
+   "source_id": "bleepingcomputer",
+   "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+   "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+   "published_raw": "Tue, 08 Dec 2026 16:55:55 -0500",
+   "fetched_at": "2026-12-09T11:55:09.424608Z",
+   "excerpt": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]"
+  },
+  "bleepingcomputer:bf28d7a408d1": {
+   "source_id": "bleepingcomputer",
+   "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+   "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+   "published_raw": "Tue, 08 Dec 2026 15:55:48 -0500",
+   "fetched_at": "2026-12-09T11:55:09.424608Z",
+   "excerpt": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]"
+  },
+  "bleepingcomputer:11eca04d8452": {
+   "source_id": "bleepingcomputer",
+   "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+   "published_raw": "Tue, 08 Dec 2026 14:55:16 -0500",
+   "fetched_at": "2026-12-09T11:55:09.424608Z",
+   "excerpt": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]"
+  },
+  "bleepingcomputer:aaef3b8be576": {
+   "source_id": "bleepingcomputer",
+   "title": "Texas Workforce Commission down for days amid account hijack reports",
+   "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+   "published_raw": "Tue, 08 Dec 2026 14:34:56 -0500",
+   "fetched_at": "2026-12-09T11:55:09.424608Z",
+   "excerpt": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]"
+  },
+  "bleepingcomputer:e1b770f7816f": {
+   "source_id": "bleepingcomputer",
+   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+   "published_raw": "Tue, 08 Dec 2026 14:03:53 -0500",
+   "fetched_at": "2026-12-09T11:55:09.424608Z",
+   "excerpt": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]"
+  },
+  "bleepingcomputer:7c7d8afad9fa": {
+   "source_id": "bleepingcomputer",
+   "title": "New macOS malware hides remote access behind virtual display",
+   "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+   "published_raw": "Tue, 08 Dec 2026 13:55:03 -0500",
+   "fetched_at": "2026-12-09T11:55:09.424608Z",
+   "excerpt": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]"
+  },
+  "bleepingcomputer:b95f4d6ffe03": {
+   "source_id": "bleepingcomputer",
+   "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+   "published_raw": "Tue, 08 Dec 2026 13:41:02 -0500",
+   "fetched_at": "2026-12-09T11:55:09.424608Z",
+   "excerpt": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]"
+  },
+  "bleepingcomputer:35f0e7cc61ff": {
+   "source_id": "bleepingcomputer",
+   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+   "published_raw": "Tue, 08 Dec 2026 11:41:24 -0500",
+   "fetched_at": "2026-12-09T11:55:09.424608Z",
+   "excerpt": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]"
+  },
+  "the_record:daf1d7ce4eb8": {
+   "source_id": "the_record",
+   "title": "UK launches long-delayed National Cyber Action Plan",
+   "url": "https://therecord.media/uk-national-cyber-action-plan",
+   "published_raw": "Wed, 09 Dec 2026 00:00:00 GMT",
+   "fetched_at": "2026-12-09T11:55:09.593663Z",
+   "excerpt": "The British government is launching its long-delayed National Cyber Action Plan on Wednesday, arguing that the most important step the country can take to defend itself against criminal and state-sponsored hackers is to ensure every organization adopts basic security measures."
+  },
+  "the_record:4fa53557e642": {
+   "source_id": "the_record",
+   "title": "UK unveils rules to ban children under 16 from social media starting in May",
+   "url": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
+   "published_raw": "Tue, 08 Dec 2026 21:30:00 GMT",
+   "fetched_at": "2026-12-09T11:55:09.593663Z",
+   "excerpt": "The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June."
+  },
+  "the_record:bf2f6d03dd8d": {
+   "source_id": "the_record",
+   "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
+   "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+   "published_raw": "Tue, 08 Dec 2026 19:23:00 GMT",
+   "fetched_at": "2026-12-09T11:55:09.593663Z",
+   "excerpt": "CISA 2015, which provides legal safeguards for industry to share threat data with other organizations and the federal government, is part of the House's stopgap spending bill."
+  },
+  "the_record:f5bcae1797f8": {
+   "source_id": "the_record",
+   "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
+   "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+   "published_raw": "Tue, 08 Dec 2026 18:08:00 GMT",
+   "fetched_at": "2026-12-09T11:55:09.593663Z",
+   "excerpt": "Australia Post's current and former employees fared worse in a recent data breach than customers did — their stolen information included salary information and retirement fund names."
+  },
+  "the_record:96005a4e359c": {
+   "source_id": "the_record",
+   "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+   "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+   "published_raw": "Tue, 08 Dec 2026 15:45:00 GMT",
+   "fetched_at": "2026-12-09T11:55:09.593663Z",
+   "excerpt": "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November."
+  },
+  "the_hacker_news:e1edf236ba72": {
+   "source_id": "the_hacker_news",
+   "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+   "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+   "published_raw": "Wed, 09 Dec 2026 17:00:00 +0530",
+   "fetched_at": "2026-12-09T11:55:09.832088Z",
+   "excerpt": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual"
+  },
+  "the_hacker_news:738d16ee7a81": {
+   "source_id": "the_hacker_news",
+   "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+   "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+   "published_raw": "Wed, 09 Dec 2026 16:56:24 +0530",
+   "fetched_at": "2026-12-09T11:55:09.832088Z",
+   "excerpt": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure.\n\nThe vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core"
+  },
+  "the_hacker_news:1726a447b555": {
+   "source_id": "the_hacker_news",
+   "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+   "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+   "published_raw": "Wed, 09 Dec 2026 16:37:42 +0530",
+   "fetched_at": "2026-12-09T11:55:09.832088Z",
+   "excerpt": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts.\n\n\"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds"
+  },
+  "the_hacker_news:6348a63569da": {
+   "source_id": "the_hacker_news",
+   "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+   "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+   "published_raw": "Wed, 09 Dec 2026 12:34:21 +0530",
+   "fetched_at": "2026-12-09T11:55:09.832088Z",
+   "excerpt": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network.\n\nResearchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in.\n\nMicrosoft fixed the flaw, tracked as"
+  },
+  "the_hacker_news:134cf6f58fbc": {
+   "source_id": "the_hacker_news",
+   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+   "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+   "published_raw": "Wed, 09 Dec 2026 12:12:54 +0530",
+   "fetched_at": "2026-12-09T11:55:09.832088Z",
+   "excerpt": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled.\n\nMicrosoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical"
+  },
+  "the_hacker_news:694b664bacc6": {
+   "source_id": "the_hacker_news",
+   "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+   "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+   "published_raw": "Wed, 09 Dec 2026 11:52:36 +0530",
+   "fetched_at": "2026-12-09T11:55:09.832088Z",
+   "excerpt": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release.\n\nOf these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197"
+  },
+  "the_hacker_news:31259a415776": {
+   "source_id": "the_hacker_news",
+   "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+   "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+   "published_raw": "Wed, 09 Dec 2026 11:52:09 +0530",
+   "fetched_at": "2026-12-09T11:55:09.832088Z",
+   "excerpt": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit.\n\nThe most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud"
+  },
+  "the_hacker_news:2e324e0132d8": {
+   "source_id": "the_hacker_news",
+   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+   "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+   "published_raw": "Wed, 09 Dec 2026 10:22:38 +0530",
+   "fetched_at": "2026-12-09T11:55:09.832088Z",
+   "excerpt": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography.\n\n\"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security"
+  },
+  "the_hacker_news:2da8441cf1ff": {
+   "source_id": "the_hacker_news",
+   "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+   "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+   "published_raw": "Tue, 08 Dec 2026 22:11:03 +0530",
+   "fetched_at": "2026-12-09T11:55:09.832088Z",
+   "excerpt": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.\n\nThe campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a"
+  },
+  "the_hacker_news:7553aa309634": {
+   "source_id": "the_hacker_news",
+   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+   "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+   "published_raw": "Tue, 08 Dec 2026 19:01:48 +0530",
+   "fetched_at": "2026-12-09T11:55:09.832088Z",
+   "excerpt": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\"\n\nAlthough an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted.\n\nLast week, Fortra said it took immediate precautionary measures,"
+  },
+  "the_hacker_news:a4097a314387": {
+   "source_id": "the_hacker_news",
+   "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+   "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+   "published_raw": "Tue, 08 Dec 2026 18:20:20 +0530",
+   "fetched_at": "2026-12-09T11:55:09.832088Z",
+   "excerpt": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident.\n\nThe company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution.\n\nIts Australian parent company, Megaport, halted trading in its"
+  },
+  "the_hacker_news:6e42c3d280e3": {
+   "source_id": "the_hacker_news",
+   "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+   "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+   "published_raw": "Tue, 08 Dec 2026 17:09:46 +0530",
+   "fetched_at": "2026-12-09T11:55:09.832088Z",
+   "excerpt": "TL;DR\n\n\n  AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns.\n  Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations.\n  See what your web app exposes. Start your 30-day free trial →\n\nThe systems in these attacks were familiar:"
+  },
+  "the_hacker_news:053de5e9cbbe": {
+   "source_id": "the_hacker_news",
+   "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+   "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+   "published_raw": "Tue, 08 Dec 2026 16:50:18 +0530",
+   "fetched_at": "2026-12-09T11:55:09.832088Z",
+   "excerpt": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead.\n\nThe bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than"
+  },
+  "the_hacker_news:ef865790853a": {
+   "source_id": "the_hacker_news",
+   "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+   "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+   "published_raw": "Tue, 08 Dec 2026 16:19:13 +0530",
+   "fetched_at": "2026-12-09T11:55:09.832088Z",
+   "excerpt": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library.\n\nOne of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time"
+  },
+  "securityweek:89a66592a73c": {
+   "source_id": "securityweek",
+   "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+   "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+   "published_raw": "Wed, 09 Dec 2026 11:41:47 +0000",
+   "fetched_at": "2026-12-09T11:55:10.056458Z",
+   "excerpt": "<p>Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely.</p>\n<p>The post <a href=\"https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/\">Microsoft &#8216;NemesIIS&#8217; Vulnerability Exploited Within Hours of Disclosure</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:8669d703ac5f": {
+   "source_id": "securityweek",
+   "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+   "url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+   "published_raw": "Wed, 09 Dec 2026 11:30:21 +0000",
+   "fetched_at": "2026-12-09T11:55:10.056458Z",
+   "excerpt": "<p>The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild.</p>\n<p>The post <a href=\"https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/\">Chrome, Firefox Updates Patch 387 Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:5dcf8c004d45": {
+   "source_id": "securityweek",
+   "title": "Cyberattacks Hit Several Munich Re Group Companies",
+   "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+   "published_raw": "Wed, 09 Dec 2026 10:54:02 +0000",
+   "fetched_at": "2026-12-09T11:55:10.056458Z",
+   "excerpt": "<p>The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised.</p>\n<p>The post <a href=\"https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/\">Cyberattacks Hit Several Munich Re Group Companies</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:5cc839cd2a47": {
+   "source_id": "securityweek",
+   "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+   "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+   "published_raw": "Wed, 09 Dec 2026 09:11:10 +0000",
+   "fetched_at": "2026-12-09T11:55:10.056458Z",
+   "excerpt": "<p>Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories.</p>\n<p>The post <a href=\"https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/\">Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:e9549556b5f6": {
+   "source_id": "securityweek",
+   "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+   "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+   "published_raw": "Tue, 08 Dec 2026 18:58:50 +0000",
+   "fetched_at": "2026-12-09T11:55:10.056458Z",
+   "excerpt": "<p>Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed.</p>\n<p>The post <a href=\"https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/\">Microsoft&#8217;s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:0489adc05096": {
+   "source_id": "securityweek",
+   "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+   "url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+   "published_raw": "Tue, 08 Dec 2026 16:29:40 +0000",
+   "fetched_at": "2026-12-09T11:55:10.056458Z",
+   "excerpt": "<p>The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure.</p>\n<p>The post <a href=\"https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/\">Kora Security Emerges From Stealth Mode With $20 Million in Funding</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:50aef5ea3af6": {
+   "source_id": "securityweek",
+   "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+   "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+   "published_raw": "Tue, 08 Dec 2026 16:00:00 +0000",
+   "fetched_at": "2026-12-09T11:55:10.056458Z",
+   "excerpt": "<p>As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security.</p>\n<p>The post <a href=\"https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/\">Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &amp; Agricultural Cybersecurity</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:2e2072d7e97e": {
+   "source_id": "securityweek",
+   "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+   "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+   "published_raw": "Tue, 08 Dec 2026 15:02:56 +0000",
+   "fetched_at": "2026-12-09T11:55:10.056458Z",
+   "excerpt": "<p>The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities.</p>\n<p>The post <a href=\"https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/\">SAP Patches Critical Flaws on December 2026 Patch Day</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:6481f055e7fc": {
+   "source_id": "securityweek",
+   "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+   "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+   "published_raw": "Tue, 08 Dec 2026 13:29:32 +0000",
+   "fetched_at": "2026-12-09T11:55:10.056458Z",
+   "excerpt": "<p>Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases.</p>\n<p>The post <a href=\"https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/\">HashiCorp Restricts Software Releases Following Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:d1c952bbcf77": {
+   "source_id": "securityweek",
+   "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+   "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
+   "published_raw": "Tue, 08 Dec 2026 12:00:00 +0000",
+   "fetched_at": "2026-12-09T11:55:10.056458Z",
+   "excerpt": "<p>Transnet Port Terminals said a key operating system was taken offline after the attack.</p>\n<p>The post <a href=\"https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/\">South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
   }
  },
- "updated_at": "2026-12-08T11:12:05.564272Z"
+ "updated_at": "2026-12-09T11:55:01.534704Z"
 }
