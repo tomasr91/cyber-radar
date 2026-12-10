@@ -1,7 +1,36 @@
 {
- "generated_at": "2026-12-09T11:55:01.534704Z",
+ "generated_at": "2026-12-10T14:49:14.142256Z",
  "instructions": "Zie taken/UITLEGGEN.md. Schrijf per artikel data/enrichment/<id>.json.",
  "items": [
+  {
+   "id": "2135ea4cda9a",
+   "title": "NCSC-2026-0560 [1.00] [H/H] Kwetsbaarheden verholpen in Citrix NetScaler",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0560",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-10T14:43:31Z",
+   "excerpt": "Citrix heeft meerdere kwetsbaarheden verholpen in NetScaler ADC, NetScaler Gateway en NetScaler SVM. De kwetsbaarheden bevinden zich in verschillende versies van NetScaler 13.1 en 14.1, waaronder de FIPS- en NDcPP-versies. Van de in totaal 12 kwetsbaarheden hebben vier kwetsbaarheden een kritieke CVSS-score. De kwetsbaarheden hebben CVSS-score variërend van 7.7 tot 9.4. Een kwaadwillende kan de kwetsbaarheden misbruiken om authenticatie te omzeilen, verhoogde rechten te verkrijgen, toegang te krijgen tot gevoelige informatie, een Denial-of-Service (DoS) te veroorzaken en mogelijk willekeurige code op afstand uit te voeren. Vooralsnog zijn er geen openbare berichten over misbruik of pogingen tot misbruik van de kwetsbaarheden. De meest kritieke kwetsbaarheid met kenmerk CVE-2026-141110, met CVSS-score 9.4, stelt een kwaadwillende in staat om authenticatie te omzeilen en toegang te verkrijgen tot afgeschermde onderdelen van NetScaler SVM. Voor succesvol misbruik van deze kwetsbaarheid zijn geen authenticatie, verhoogde rechten of interactie van een gebruiker vereist. Wel moet de kwaadwillende toegang hebben tot de beheerinterface van NetScaler SVM. De kwetsbaarheden met kenmerken CVE",
+   "preliminary_score": 89,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "vulnerability_management",
+    "edge_devices"
+   ]
+  },
+  {
+   "id": "385e2b733491",
+   "title": "NCSC-2026-0553 [1.00] [H/H] Kwetsbaarheid verholpen in Cisco Secure Email Gateway",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0553",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-10T07:33:12Z",
+   "excerpt": "Cisco heeft een kwetsbaarheid verholpen in Cisco AsyncOS voor de Cisco Secure Email Gateway. De kwetsbaarheid met kenmerk CVE-2026-131530 heeft een CVSS-score van 6.5, maar is door Cisco als kritiek beoordeeld. De kwetsbaarheid betreft code-injectie in de Anti-Spam-engine en wordt veroorzaakt door onvoldoende beveiliging bij het verwerken van e-mailheaders. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken door een speciaal vervaardigd e-mailbericht met kwaadaardige code in bepaalde SMTP-headers naar een kwetsbaar systeem te versturen. Succesvol misbruik kan leiden tot het uitvoeren van willekeurige commando's met rootrechten op het onderliggende besturingssysteem. Cisco heeft de kwetsbaarheid als kritiek beoordeeld omdat meerdere beveiligingsproblemen worden gecombineerd tot een aanvalsketen. Hoewel de afzonderlijke zwakke plekken volgens Cisco maximaal als Medium worden beoordeeld, kan de combinatie leiden tot het verkrijgen van rootrechten. Voor misbruik zijn geen geldige inloggegevens of gebruikersinteractie vereist. Succesvol misbruik kan leiden tot volledige compromittering van een kwetsbare Cisco Secure Email Gateway. Cisco meld dat de kwetsb",
+   "preliminary_score": 89,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "vulnerability_management"
+   ]
+  },
   {
    "id": "3a39540004fc",
    "title": "NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
@@ -10,9 +39,39 @@
    "source_name": "NCSC-NL beveiligingsadviezen",
    "published_at": "2026-12-09T10:20:48Z",
    "excerpt": "Microsoft heeft kwetsbaarheden verholpen in .NET Framework en in de Windows HTTP.sys component. De kwetsbaarheid met kenmerk CVE-2026-142748 heeft een CVSS-score van 9.8 en betreft code-injectie binnen de dynamische compilatiefunctionaliteit van ASP.NET. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige code uit te voeren op een kwetsbare IIS-server. Hiervoor is geen gebruikersinteractie vereist. De kwetsbaarheid met kenmerk CVE-2026-145705 heeft een CVSS-score van 7.5 en betreft een out-of-bounds read in Windows HTTP.sys. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om gevoelige informatie uit het geheugen van de server uit te lezen. Onderzoekers hebben aangetoond dat onder specifieke omstandigheden cryptografische sleutels uit het configuratiebestand web.config kunnen worden verkregen, waarmee vervolgens willekeurige code op de server kan worden uitgevoerd. Microsoft heeft beveiligingsupdates uitgebracht om beide kwetsbaarheden te verhelpen. Voor CVE-2026-142748 adviseert Microsoft de toepasselijke beveiligingsupdates voor .NET Framework te installeren en getroffen servers opnieuw op te starten",
-   "preliminary_score": 89,
+   "preliminary_score": 88,
    "preliminary_topics": [
     "vulnerabilities_cve",
+    "vulnerability_management",
+    "web_software_security"
+   ]
+  },
+  {
+   "id": "6329cbb9aad8",
+   "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+   "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+   "source_id": "cisco_talos",
+   "source_name": "Cisco Talos",
+   "published_at": "2026-12-10T00:22:19Z",
+   "excerpt": "Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8 th 2026. CVE-2026-142748 , dubbed “NemesIIS” is a critical pre-authentication remote code execution (RCE) flaw in ASP.NET on .NET Framework, and CVE-2026-145705 dubbed “",
+   "preliminary_score": 85,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "attack_techniques"
+   ]
+  },
+  {
+   "id": "607d8797ba45",
+   "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+   "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+   "source_id": "unit42",
+   "source_name": "Unit 42 (Palo Alto Networks)",
+   "published_at": "2026-12-09T22:30:29Z",
+   "excerpt": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited appeared first on Unit 42 .",
+   "preliminary_score": 85,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "exploited_vulnerabilities",
     "vulnerability_management",
     "web_software_security"
    ]
@@ -25,7 +84,7 @@
    "source_name": "Cisco Talos",
    "published_at": "2026-12-08T21:47:53Z",
    "excerpt": "Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as \"critical.\" Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.",
-   "preliminary_score": 85,
+   "preliminary_score": 84,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "exploited_vulnerabilities"
@@ -39,24 +98,10 @@
    "source_name": "Microsoft Threat Intelligence",
    "published_at": "2026-12-08T19:31:32Z",
    "excerpt": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog .",
-   "preliminary_score": 85,
+   "preliminary_score": 84,
    "preliminary_topics": [
     "threat_intelligence",
     "phishing_identity"
-   ]
-  },
-  {
-   "id": "bb504824b5c6",
-   "title": "Ransomwaregroep claimt hack van systemen marktonderzoeker Ipsos",
-   "url": "https://www.security.nl/posting/962870/Ransomwaregroep+claimt+hack+van+systemen+marktonderzoeker+Ipsos?channel=rss",
-   "source_id": "security_nl",
-   "source_name": "Security.NL",
-   "published_at": "2026-11-24T10:30:00Z",
-   "excerpt": "Een ransomwaregroep genaamd Qilin beweert dat het marktonderzoeksbureau Ipsos heeft gehackt, waarbij allerlei bestanden en ...",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "incidents_breaches",
-    "ransomware"
    ]
   },
   {
@@ -75,82 +120,33 @@
    ]
   },
   {
-   "id": "ebabdd158ee5",
-   "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-   "source_id": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "published_at": "2026-12-09T09:00:37Z",
-   "excerpt": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "incidents_breaches",
-    "web_software_security"
-   ]
-  },
-  {
-   "id": "738d16ee7a81",
-   "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-   "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-09T11:26:24Z",
-   "excerpt": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
+   "id": "f0a1b4e6343c",
+   "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+   "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+   "source_id": "huntress_blog",
+   "source_name": "Huntress blog",
+   "published_at": "2026-12-10T04:00:00Z",
+   "excerpt": "Huntress is seeing exploitation of NemesIIS (CVE-2026-142748) on IIS servers. Here is what we observed, how to hunt for it, and what to patch.",
    "preliminary_score": 84,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "exploited_vulnerabilities",
+    "web_software_security"
+   ]
+  },
+  {
+   "id": "195ffae5b594",
+   "title": "Drupal Webshell Attack Builds a Microsoft 365 Phishing Page",
+   "url": "https://www.huntress.com/blog/drupal-webshell-attack",
+   "source_id": "huntress_blog",
+   "source_name": "Huntress blog",
+   "published_at": "2026-12-09T14:00:00Z",
+   "excerpt": "Drupal admin login led to a fake module, a webshell, and a Microsoft 365 AiTM phishing page on the victim's own site. See the chain and how to stop it.",
+   "preliminary_score": 84,
+   "preliminary_topics": [
     "attack_techniques",
-    "vulnerability_management",
-    "web_software_security"
-   ]
-  },
-  {
-   "id": "6348a63569da",
-   "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-   "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-09T07:04:21Z",
-   "excerpt": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. Microsoft fixed the flaw, tracked as",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "incidents_breaches",
-    "siem_detection",
-    "web_software_security"
-   ]
-  },
-  {
-   "id": "134cf6f58fbc",
-   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-   "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-09T06:42:54Z",
-   "excerpt": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "siem_detection",
-    "web_software_security"
-   ]
-  },
-  {
-   "id": "31259a415776",
-   "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-   "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-09T06:22:09Z",
-   "excerpt": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "exploited_vulnerabilities",
-    "vulnerability_management",
-    "edge_devices"
+    "phishing_identity",
+    "cloud_attacks"
    ]
   }
  ]
