@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T14:49:14.142256Z",
+ "generated_at": "2026-12-11T15:41:07.877377Z",
  "mode": "partial",
  "mode_note": "17 van 18 feeds opgehaald; zie bronstatus.",
  "last_article_added_at": "2026-11-16T05:10:00Z",
- "last_successful_update": "2026-12-10T14:49:14.142256Z",
+ "last_successful_update": "2026-12-11T15:41:07.877377Z",
  "groups": [
   {
    "id": "incidenten",
@@ -143,7 +143,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.security.nl/rss/headlines.xml",
-   "checked_at": "2026-12-10T14:49:14.205045Z"
+   "checked_at": "2026-12-11T15:41:07.918717Z"
   },
   {
    "id": "ncsc_nl_advisories",
@@ -157,7 +157,7 @@
    "status": "ok",
    "items": 25,
    "message": "25 items via https://advisories.ncsc.nl/rss/advisories",
-   "checked_at": "2026-12-10T14:49:14.995030Z"
+   "checked_at": "2026-12-11T15:41:08.839906Z"
   },
   {
    "id": "fox_it",
@@ -171,7 +171,7 @@
    "status": "failed",
    "items": 0,
    "message": "HTTP 404 bij https://blog.fox-it.com/feed/",
-   "checked_at": "2026-12-10T14:49:16.103321Z"
+   "checked_at": "2026-12-11T15:41:09.807082Z"
   },
   {
    "id": "divd",
@@ -185,7 +185,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.divd.nl/index.xml",
-   "checked_at": "2026-12-10T14:49:16.968100Z"
+   "checked_at": "2026-12-11T15:41:10.698417Z"
   },
   {
    "id": "watchtowr_labs",
@@ -199,7 +199,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://labs.watchtowr.com/rss/",
-   "checked_at": "2026-12-10T14:49:18.517102Z"
+   "checked_at": "2026-12-11T15:41:12.065462Z"
   },
   {
    "id": "dfir_report",
@@ -213,7 +213,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://thedfirreport.com/feed/",
-   "checked_at": "2026-12-10T14:49:18.659343Z"
+   "checked_at": "2026-12-11T15:41:12.344241Z"
   },
   {
    "id": "cisco_talos",
@@ -227,7 +227,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://blog.talosintelligence.com/rss/",
-   "checked_at": "2026-12-10T14:49:18.754000Z"
+   "checked_at": "2026-12-11T15:41:12.444428Z"
   },
   {
    "id": "project_zero",
@@ -241,7 +241,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://googleprojectzero.blogspot.com/feeds/posts/default",
-   "checked_at": "2026-12-10T14:49:18.887324Z"
+   "checked_at": "2026-12-11T15:41:12.572201Z"
   },
   {
    "id": "google_threat_intel",
@@ -255,7 +255,7 @@
    "status": "ok",
    "items": 20,
    "message": "20 items via https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
-   "checked_at": "2026-12-10T14:49:19.290906Z"
+   "checked_at": "2026-12-11T15:41:12.991746Z"
   },
   {
    "id": "microsoft_threat_intel",
@@ -269,7 +269,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
-   "checked_at": "2026-12-10T14:49:21.186168Z"
+   "checked_at": "2026-12-11T15:41:14.586264Z"
   },
   {
    "id": "unit42",
@@ -283,7 +283,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://unit42.paloaltonetworks.com/feed/",
-   "checked_at": "2026-12-10T14:49:21.334929Z"
+   "checked_at": "2026-12-11T15:41:14.783428Z"
   },
   {
    "id": "datadog_security_labs",
@@ -297,7 +297,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://securitylabs.datadoghq.com/rss/feed.xml",
-   "checked_at": "2026-12-10T14:49:21.502347Z"
+   "checked_at": "2026-12-11T15:41:14.908367Z"
   },
   {
    "id": "huntress_blog",
@@ -311,7 +311,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.huntress.com/blog/rss.xml",
-   "checked_at": "2026-12-10T14:49:21.689995Z"
+   "checked_at": "2026-12-11T15:41:15.104808Z"
   },
   {
    "id": "crowdstrike_blog",
@@ -325,7 +325,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.crowdstrike.com/en-us/blog/feed",
-   "checked_at": "2026-12-10T14:49:22.375880Z"
+   "checked_at": "2026-12-11T15:41:15.919621Z"
   },
   {
    "id": "bleepingcomputer",
@@ -339,7 +339,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://www.bleepingcomputer.com/feed/",
-   "checked_at": "2026-12-10T14:49:22.530895Z"
+   "checked_at": "2026-12-11T15:41:16.055960Z"
   },
   {
    "id": "the_record",
@@ -353,7 +353,7 @@
    "status": "ok",
    "items": 5,
    "message": "5 items via https://therecord.media/feed/",
-   "checked_at": "2026-12-10T14:49:22.636796Z"
+   "checked_at": "2026-12-11T15:41:16.136071Z"
   },
   {
    "id": "the_hacker_news",
@@ -367,7 +367,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://feeds.feedburner.com/TheHackersNews",
-   "checked_at": "2026-12-10T14:49:23.225604Z"
+   "checked_at": "2026-12-11T15:41:16.388347Z"
   },
   {
    "id": "securityweek",
@@ -381,7 +381,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.securityweek.com/feed/",
-   "checked_at": "2026-12-10T14:49:23.653513Z"
+   "checked_at": "2026-12-11T15:41:16.814613Z"
   }
  ],
  "daily_top": [
@@ -449,7 +449,7 @@
    "relevance_score": 84,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.13,
+    "recency": 0.12,
     "source": 0.8,
     "quality": 0.82,
     "fit": 0.15
@@ -606,7 +606,7 @@
    "relevance_score": 84,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.13,
+    "recency": 0.12,
     "source": 0.8,
     "quality": 0.83,
     "fit": 0.1
@@ -756,7 +756,7 @@
    "relevance_score": 84,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.15,
+    "recency": 0.14,
     "source": 0.85,
     "quality": 0.8,
     "fit": 0.1
@@ -1000,7 +1000,7 @@
    "relevance_score": 83,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.15,
+    "recency": 0.14,
     "source": 0.8,
     "quality": 0.82,
     "fit": 0.05
@@ -1063,96 +1063,6 @@
     "why": "Nog geen duimpjes; een nieuw aanvalspatroon in de cloud met concrete logsignalen past bij je leerdoelen."
    },
    "takeaway": "Een cloudsleutel is een betaalpas: wie hem heeft, kan diensten aanzetten en gebruiken op jouw rekening. Detecteer daarom ook het aanzetten van diensten en ongewone kosten, niet alleen inbraken.",
-   "region": "world"
-  },
-  {
-   "id": "f7cf57082e20",
-   "title": "Calendar Invites and Live Proxies: Inside a Google Session Hijacking Campaign",
-   "url": "https://thehackernews.com/2026/11/calendar-invites-and-live-proxies.html",
-   "source_id": "the_hacker_news",
-   "published_at": "2026-11-12T11:51:31Z",
-   "fetched_at": "2026-11-13T01:23:10.741225Z",
-   "summary": "Een phishingcampagne stuurt agenda-uitnodigingen van bekende afzenders en zet een live proxy voor de echte Google-inlogpagina. Zo pakt de aanvaller de sessie, ook als je een tweede factor gebruikt.",
-   "personal_relevance": "Klanten denken vaak dat MFA hen beschermt tegen phishing. Dit is een concreet voorbeeld om te vragen welke soort MFA ze gebruiken, en of hun SIEM de auditlogs van Google Workspace of Microsoft 365 binnenkrijgt.",
-   "limitations": [
-    "Hoeveel sessies daadwerkelijk zijn gestolen, staat niet in de bron.",
-    "Wie achter de campagne zit, is niet bekend; de verzendactiviteit volgt Amerikaanse kantooruren.",
-    "De bron zegt niet of phishingbestendige MFA, zoals passkeys of hardwaresleutels, de aanval tegenhield.",
-    "Material Security is een securityleverancier; de detectiecijfers gelden alleen voor organisaties die meededen en komen uit eigen onderzoek."
-   ],
-   "topics": [
-    "threat_intelligence",
-    "phishing_identity",
-    "cloud_attacks"
-   ],
-   "groups": [
-    "ti",
-    "aanvallen",
-    "incidenten"
-   ],
-   "relevance_score": 83,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.25,
-    "source": 0.68,
-    "quality": 0.8,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-13T01:35:30Z",
-   "reading_minutes": 3,
-   "format_version": 2,
-   "headline": "Nep-agenda-uitnodigingen stelen live Google-sessies, ondanks MFA",
-   "story": [
-    "Sinds half augustus steelt een phishingcampagne live Google-sessies van zakelijke gebruikers. Onderzoekers van Material Security ontdekten de campagne en lieten in één maand 897 domeinen van de aanvaller offline halen. Ze noemen hun aanpak Operation CloudFire. Het opvallende: elke controle waarop verdedigers normaal vertrouwen, gaf groen licht.",
-    "Zo verloopt het. Het slachtoffer krijgt een uitnodiging voor Google Agenda, vaak van een organisatie waarmee hij al mailt. Die afzenders zijn zelf gehackt. De aanleiding is alledaags: een voicemail, een offerteaanvraag, een dagvaarding of een gemiste betaling. De link loopt eerst via Google's eigen doorverwijzer. Daarna volgt een Cloudflare Turnstile-controle, die automatische scanners tegenhoudt. Pas dan komt het slachtoffer op een reverse proxy die de echte Google-inlogpagina doorgeeft.",
-    "Dat laatste is de kern: adversary-in-the-middle. Het slachtoffer ziet de echte Google-pagina en typt zijn wachtwoord en tweede factor in. De proxy geeft alles live door aan Google en houdt de sessie vast die Google teruggeeft. Volgens het artikel werkt dat ook bij een sms-code, een code uit een authenticator-app, number matching en herstel via de telefoon. Met de sessie leest de aanvaller mail en Drive, en kan hij namens het slachtoffer OAuth-toegang geven aan een app.",
-    "Waarom zagen de controles niets? De domeinen hadden een schone reputatie, de eerste link was een echte Google-link, en de phishingpagina werd pas in de browser opgebouwd door JavaScript. Scanners zagen dus niets kwaadaardigs. De domeinen waren wegwerpdomeinen, vaak een paar dagen eerder geregistreerd. De onderzoekers adviseren om niet op één signaal te vertrouwen, maar techniek, linkbestemming en de relatie met de afzender samen te wegen.",
-    "Wat kun je doen? Een overgenomen sessie laat sporen achter in de auditlogs van Google Workspace. Zorg dat je team sessies snel kan intrekken, OAuth-toegang kan inperken en accounts kan resetten, het liefst binnen een uur. Behandel agenda-uitnodigingen als een eigen aanvalsroute: een mailfilter ziet ze niet altijd. De aanvaller had ook al een versie voor Microsoft 365 klaarstaan."
-   ],
-   "key_facts": [
-    "De campagne loopt sinds half augustus 2026 en richt zich op zakelijke Google-gebruikers; ontdekt door het Threat Research-team van Material Security (Operation CloudFire).",
-    "Lokmiddel: Google Agenda-uitnodigingen, vaak van gehackte legitieme afzenders; links via Google's eigen doorverwijzer, share.google, Google Drive of Intuit-meldingen.",
-    "Een Cloudflare Turnstile-controle houdt scanners tegen; een live reverse proxy voor de echte Google-inlogpagina vangt de sessie, ook bij sms, authenticator-codes, number matching en herstel via de telefoon.",
-    "Het framework heet Nyasher en werd in februari 2026 openbaar beschreven; er lag een onafgemaakte versie voor Microsoft 365 klaar.",
-    "In één maand bij deelnemende organisaties: 68.676 berichten geblokkeerd, 2.112 kwaadaardige URL's geanalyseerd, 897 domeinen offline gehaald en 8.570 gehackte afzenderadressen op 6.354 domeinen.",
-    "De lokmiddelen zijn verschoven naar uitnodigingen om Google Drive-documenten te delen."
-   ],
-   "article_type": "nieuws",
-   "terms": [
-    {
-     "term": "reverse proxy",
-     "explanation": "Een server die vóór een webapplicatie staat en alle verzoeken eerst ontvangt en doorgeeft. Je kunt er verzoeken filteren of blokkeren voordat ze de applicatie bereiken."
-    },
-    {
-     "term": "adversary-in-the-middle",
-     "explanation": "Een aanval waarbij een nep-inlogpagina al het verkeer tussen jou en de echte dienst doorgeeft en onderweg je wachtwoord en toegangsbewijs onderschept."
-    },
-    {
-     "term": "sessie",
-     "explanation": "Een tijdelijk toegangsbewijs na het inloggen, zodat je niet bij elke klik opnieuw hoeft in te loggen. Wie het overneemt, is ingelogd als jou."
-    },
-    {
-     "term": "number matching",
-     "explanation": "Een vorm van MFA waarbij je in een app het getal intikt dat op het inlogscherm staat. Beschermt tegen blind goedkeuren, maar niet tegen een live proxy."
-    },
-    {
-     "term": "OAuth-toegang",
-     "explanation": "Toestemming die je een app geeft om namens jou bij je gegevens te mogen, zonder je wachtwoord. Na een overgenomen account moet je die toegang apart controleren en intrekken."
-    },
-    {
-     "term": "Cloudflare Turnstile",
-     "explanation": "Een controle die nagaat of er een mens achter de browser zit, zoals een CAPTCHA. Aanvallers gebruiken het om automatische scanners buiten te houden."
-    }
-   ],
-   "soort": "onderzoek",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; concrete uitleg van sessiediefstal ondanks MFA, handig voor klantgesprekken."
-   },
-   "takeaway": "Bij adversary-in-the-middle log je echt in, maar via de aanvaller. Een code die je overtypt of goedkeurt, beschermt dan niet: de aanvaller pakt de sessie die na het inloggen ontstaat.",
    "region": "world"
   },
   {
@@ -1380,7 +1290,7 @@
    "relevance_score": 82,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.21,
+    "recency": 0.2,
     "source": 0.8,
     "quality": 0.73,
     "fit": 0.05
@@ -1472,290 +1382,94 @@
    "region": "world"
   },
   {
-   "id": "11515cc0259f",
-   "title": "Beyond the clipboard: The evolving tradecraft of ClickFix",
-   "url": "https://www.huntress.com/blog/the-evolving-tradecraft-of-clickfix",
-   "source_id": "huntress_blog",
-   "published_at": "2026-11-10T14:00:00Z",
-   "fetched_at": "2026-11-12T01:23:41.339208Z",
-   "summary": "Huntress laat zien hoe ClickFix-aanvallen verder gaan dan één besmette pc: aanvallers bereiken domeincontrollers, verstoppen programma's in plaatjes en halen hun script uit de browsercache.",
-   "personal_relevance": "Als klanten ClickFix zien als 'iets voor de bewustwordingstraining', kun je met deze voorbeelden laten zien dat het kan eindigen bij de domeincontroller. Dat maakt het gesprek over detectie op werkplekken en het monitoren van álle endpoints concreet.",
-   "limitations": [
-    "Huntress koppelt de campagnes niet aan een bekende groep; volgens het stuk lijken het losse aanvallers die met ClickFix experimenteren.",
-    "Bij drie zaken (februari, mei en september) noemt het stuk geen jaartal.",
-    "Huntress beschrijft niet hoe het de aanvallen zelf ontdekte; de detectietips zijn algemeen.",
-    "Huntress is een beveiligingsleverancier; het onderzoek komt uit de eigen klantenkring."
-   ],
-   "topics": [
-    "attack_techniques",
-    "siem_detection",
-    "phishing_identity",
-    "malware"
-   ],
-   "groups": [
-    "aanvallen",
-    "detectie"
-   ],
-   "relevance_score": 82,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.23,
-    "source": 0.68,
-    "quality": 0.77,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-12T01:39:00Z",
-   "reading_minutes": 4,
-   "format_version": 2,
-   "headline": "ClickFix wordt volwassen: van nep-CAPTCHA tot de domeincontroller",
-   "story": [
-    "ClickFix is een misleidingstruc: een nep-controle 'ben je een mens?' vraagt de bezoeker een opdracht te kopiëren en zelf in Windows te plakken. Huntress beschrijft nu vier aanvalsketens die veel verder gaan dan die eerste stap. De slachtoffers kwamen op zulke pagina's via advertenties in Bing voor een bekende juridische dienst, via vervalste zoekresultaten en via een tijdelijk gehackte website van een tandartspraktijk. Tijdens het 'controleren' toont het venster gekleurde meldingen of zelfs groene voortgangsbalken, zodat het slachtoffer denkt dat alles in orde is.",
-    "In de eerste keten ging de aanvaller door naar de rest van het netwerk (laterale beweging). In twee zaken bereikten aanvallers domeincontrollers, de servers die alle accounts in een Windows-netwerk beheren. Ze gebruikten daarvoor gewone beheertools als PsExec, SMBExec en WinRM. In één zaak werden zo elf systemen besmet voordat het werd gestopt. In een andere zaak zette de aanvaller een versleutelde SSH-tunnel naar buiten op, maakte hij een nieuw account aan en probeerde hij dat beheerdersrechten te geven.",
-    "De andere ketens laten zien hoe aanvallers bestanden verstoppen. Bij de tweede keten zaten complete programma's verborgen in de pixels van PNG-plaatjes (steganografie). Een script haalde de plaatjes op, bouwde de programma's weer op en startte ze. Bij de derde keten installeerde een installatiebestand een eigen Node.js-omgeving met een RAT in JavaScript, die bij elke aanmelding opnieuw startte onder de naam 'DuskDesk'. De vierde keten is het slimst: de gehackte website liet de browser bij het eerste bezoek al een bestand van precies 17.635 bytes in de cache opslaan. De ClickFix-opdracht zocht dat bestand daarna in de cache van Firefox, Chrome of Brave op en voerde het uit. Er hoefde dus niets meer te worden gedownload.",
-    "Hoe zie je dit? Huntress raadt aan te letten op de volgorde van gebeurtenissen, niet op losse hashes of domeinen, want die veranderen steeds. Signalen zijn: cmd.exe, PowerShell of Windows Terminal die door de gebruiker of de browser worden gestart, versleutelde (Base64) PowerShell-opdrachten, uitvoerbare bestanden in mappen waar gebruikers mogen schrijven, nieuwe geplande taken en Run-sleutels, en onverwachte SSH-verbindingen naar buiten. Ter voorkoming noemt Huntress applicatiecontrole, het blokkeren van programma's uit mappen als Temp, minder lokale beheerdersrechten en het afschermen van het Uitvoeren-venster.",
-    "Voor organisaties is de les dat ClickFix geen klein gebruikersprobleem meer is. Eén geplakte opdracht op een pc zonder monitoring kan eindigen bij de domeincontroller. Bewustwording blijft belangrijk (geen echte CAPTCHA vraagt om iets te plakken), maar detectie op gedrag op elke werkplek is minstens zo belangrijk."
-   ],
-   "key_facts": [
-    "Huntress publiceerde het onderzoek op 10 november 2026 en beschrijft vier aanvalsketens die met ClickFix begonnen.",
-    "Ingangen: een gesponsord Bing-resultaat naar een nagemaakte inlogpagina, vervalste zoekresultaten naar een nagemaakte LinkedIn-site, en een tijdelijk gehackte website van een tandartspraktijk.",
-    "Laterale beweging: in de beschreven zaken gebruikten aanvallers PsExec, SMBExec en WinRM; in één zaak werden elf systemen besmet, in een andere werd een reverse SSH-tunnel opgezet en een nieuw account aangemaakt.",
-    "Een keten verstopte complete uitvoerbare bestanden in de pixeldata van PNG-afbeeldingen en gebruikte DLL-sideloading met een ondertekend Microsoft-programma.",
-    "Een andere keten installeerde Node.js met een JavaScript-RAT die via een Run-sleutel 'DuskDesk' bij elke aanmelding startte; node.exe maakte verbinding via poort 3861.",
-    "Op de gehackte website zocht de opdracht in de browsercache naar een bestand van precies 17.635 bytes, dat bij het laden van de pagina al was opgeslagen."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Een eenvoudige Sigma-regel voor het patroon dat Huntress beschrijft. Logsource: het starten van processen op Windows. 'parent' zoekt naar Verkenner of een browser als het programma dat PowerShell of cmd start; zo gaat het als iemand iets in het Uitvoeren-venster plakt. 'encoded' zoekt naar een versleutelde (Base64) opdracht. Pas als beide kloppen, volgt een melding.",
-    "language": "sigma",
-    "code": "title: Versleutelde PowerShell gestart door gebruiker of browser\nstatus: experimental\nlevel: high\nlogsource:\n  product: windows\n  category: process_creation\ndetection:\n  parent:\n    ParentImage|endswith:\n      - '\\explorer.exe'\n      - '\\chrome.exe'\n      - '\\firefox.exe'\n      - '\\msedge.exe'\n    Image|endswith:\n      - '\\powershell.exe'\n      - '\\cmd.exe'\n  encoded:\n    CommandLine|contains:\n      - ' -enc'\n      - 'FromBase64String'\n  condition: parent and encoded",
-    "note": "Nagebouwd voorbeeld op basis van de signalen die Huntress noemt; het stuk geeft zelf geen detectieregel. In de praktijk geeft zo'n regel ook meldingen bij legitieme beheerscripts."
-   },
-   "terms": [
-    {
-     "term": "ClickFix",
-     "explanation": "Een misleidingstruc waarbij een website de bezoeker vraagt een gekopieerde opdracht zelf in Windows te plakken en uit te voeren, zogenaamd om een probleem op te lossen of te bewijzen dat hij een mens is."
-    },
-    {
-     "term": "laterale beweging",
-     "explanation": "Vanaf het eerste gehackte systeem doorstappen naar andere systemen in hetzelfde netwerk, bijvoorbeeld met gestolen wachtwoorden."
-    },
-    {
-     "term": "domeincontrollers",
-     "explanation": "De servers die in een Windows-netwerk alle accounts, wachtwoorden en rechten beheren. Wie een domeincontroller in handen heeft, heeft in feite het hele netwerk."
-    },
-    {
-     "term": "steganografie",
-     "explanation": "Gegevens verstoppen in iets onschuldigs, zoals een plaatje, zodat niemand ziet dat er iets in zit. Voor een scanner lijkt het gewoon een afbeelding."
-    },
-    {
-     "term": "RAT",
-     "explanation": "Remote access trojan: malware waarmee een aanvaller op afstand een computer bedient, bestanden ophaalt en opdrachten geeft."
-    },
-    {
-     "term": "Run-sleutels",
-     "explanation": "Plekken in het Windows-register met programma's die automatisch starten zodra een gebruiker inlogt."
-    }
-   ],
-   "learning": "Aanvalstechnieken uitgelegd",
-   "soort": "onderzoek",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; een vervolg op een eerder ClickFix-stuk, nu met de hele aanvalsketen."
-   },
-   "takeaway": "Aanvallers wisselen bestanden, hashes en domeinen steeds, maar de volgorde van gedrag blijft herkenbaar: een gebruiker of browser start een opdrachtvenster, daarna verschijnen nieuwe bestanden, geplande taken en verbindingen naar buiten. Detectie op die keten werkt beter dan op losse kenmerken.",
-   "region": "world"
-  },
-  {
-   "id": "0eb55bf1598e",
-   "title": "Attackers Exploit AhsayCBS Flaws to Deploy Sandbox-Evading Python Backdoor",
-   "url": "https://thehackernews.com/2026/11/attackers-exploit-ahsaycbs-flaws-to.html",
+   "id": "f7cf57082e20",
+   "title": "Calendar Invites and Live Proxies: Inside a Google Session Hijacking Campaign",
+   "url": "https://thehackernews.com/2026/11/calendar-invites-and-live-proxies.html",
    "source_id": "the_hacker_news",
-   "published_at": "2026-11-10T16:00:55Z",
-   "fetched_at": "2026-11-11T01:23:37.843162Z",
-   "summary": "Aanvallers misbruikten twee lekken in back-upsoftware AhsayCBS. Huntress vond webshells, cryptominers en een Python-achterdeur die weigert te starten in een testomgeving van onderzoekers.",
-   "personal_relevance": "Back-upservers vallen vaak buiten de aandacht van detectie en patching. Een goede vraag aan klanten: worden back-upservers net zo bewaakt en gepatcht als domeincontrollers, en welke wachtwoorden staan erop opgeslagen?",
+   "published_at": "2026-11-12T11:51:31Z",
+   "fetched_at": "2026-11-13T01:23:10.741225Z",
+   "summary": "Een phishingcampagne stuurt agenda-uitnodigingen van bekende afzenders en zet een live proxy voor de echte Google-inlogpagina. Zo pakt de aanvaller de sessie, ook als je een tweede factor gebruikt.",
+   "personal_relevance": "Klanten denken vaak dat MFA hen beschermt tegen phishing. Dit is een concreet voorbeeld om te vragen welke soort MFA ze gebruiken, en of hun SIEM de auditlogs van Google Workspace of Microsoft 365 binnenkrijgt.",
    "limitations": [
-    "De oorzaak van de twee lekken en de getroffen versies staan niet in het artikel.",
-    "Wie achter de aanval zit en hoeveel organisaties zijn getroffen, is niet bekend.",
-    "Hoeveel inloggegevens via de Veeam-server zijn buitgemaakt, is onbekend.",
-    "Huntress is een securityleverancier en beschrijft één onderzocht incident."
+    "Hoeveel sessies daadwerkelijk zijn gestolen, staat niet in de bron.",
+    "Wie achter de campagne zit, is niet bekend; de verzendactiviteit volgt Amerikaanse kantooruren.",
+    "De bron zegt niet of phishingbestendige MFA, zoals passkeys of hardwaresleutels, de aanval tegenhield.",
+    "Material Security is een securityleverancier; de detectiecijfers gelden alleen voor organisaties die meededen en komen uit eigen onderzoek."
    ],
    "topics": [
-    "exploited_vulnerabilities",
-    "vulnerabilities_cve",
-    "siem_detection",
-    "malware"
+    "threat_intelligence",
+    "phishing_identity",
+    "cloud_attacks"
    ],
    "groups": [
-    "kwetsbaarheden",
-    "detectie",
-    "aanvallen"
+    "ti",
+    "aanvallen",
+    "incidenten"
    ],
    "relevance_score": 82,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.23,
+    "recency": 0.24,
     "source": 0.68,
-    "quality": 0.77,
+    "quality": 0.8,
     "fit": 0.05
    },
    "decision": "included",
    "processing_status": "enriched",
    "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-11T02:08:00Z",
+   "processed_at": "2026-11-13T01:35:30Z",
    "reading_minutes": 3,
    "format_version": 2,
-   "headline": "Back-upserver gehackt: achterdeur werkt alleen op het eigen slachtoffer",
+   "headline": "Nep-agenda-uitnodigingen stelen live Google-sessies, ondanks MFA",
    "story": [
-    "Huntress zag begin oktober een aanval op een server met AhsayCBS, software waarmee organisaties back-ups beheren. De aanvallers combineerden twee lekken, CVE-2026-105133 en CVE-2026-105134. Daarmee kwamen ze zonder inlog binnen en konden ze opdrachten uitvoeren. Ahsay bracht half oktober updates uit.",
-    "Eerst leek het een snelle roof: webshells en een cryptominer. Maar Huntress zag meer: vijf soorten webshells op verschillende plekken, een tweede miner die via een geplande taak elke minuut opnieuw start, uitzonderingen in Microsoft Defender, tunneltools en legitieme software voor beheer op afstand. Eén webshell verstopte versleutelde code in de pixels van PNG-plaatjes en voerde die alleen in het geheugen uit. Zo blijft er weinig op de schijf staan om te vinden.",
-    "Het slimste stuk is de Python-achterdeur. Hij berekent een hash van een uniek nummer van de Windows-computer (de MachineGuid) en zoekt een bestand met die naam naast zich. Alleen als dat klopt, laadt hij zijn eigenlijke code in het geheugen. Die maakt dan contact met de server van de aanvaller. In een sandbox of op de computer van een onderzoeker ontbreekt dat bestand, dus daar doet de achterdeur niets. Het is als een sleutel die alleen in één slot past.",
-    "Waarom back-upservers? Op een gekoppelde Veeam-server zag Huntress een script dat opgeslagen wachtwoorden uit de database van Veeam las en ontsleutelde. Volgens onderzoeker Semon bewaart back-upsoftware wachtwoorden voor hypervisors, opslag en domeinaccounts. Een back-upserver is dus een sleutelbos voor het hele netwerk. Hoeveel wachtwoorden de aanvaller kreeg, is onbekend.",
-    "In de logs en bij EDR vallen zulke aanvallen op door de bijwerkingen: nieuwe JSP-bestanden in webmappen, een geplande taak met SYSTEM-rechten die elke minuut draait, nieuwe uitzonderingen in de virusscanner en onbekende beheersoftware. Voor vulnerability management: back-upsoftware staat vaak niet bovenaan de patchlijst, maar verdient die plek wel."
+    "Sinds half augustus steelt een phishingcampagne live Google-sessies van zakelijke gebruikers. Onderzoekers van Material Security ontdekten de campagne en lieten in één maand 897 domeinen van de aanvaller offline halen. Ze noemen hun aanpak Operation CloudFire. Het opvallende: elke controle waarop verdedigers normaal vertrouwen, gaf groen licht.",
+    "Zo verloopt het. Het slachtoffer krijgt een uitnodiging voor Google Agenda, vaak van een organisatie waarmee hij al mailt. Die afzenders zijn zelf gehackt. De aanleiding is alledaags: een voicemail, een offerteaanvraag, een dagvaarding of een gemiste betaling. De link loopt eerst via Google's eigen doorverwijzer. Daarna volgt een Cloudflare Turnstile-controle, die automatische scanners tegenhoudt. Pas dan komt het slachtoffer op een reverse proxy die de echte Google-inlogpagina doorgeeft.",
+    "Dat laatste is de kern: adversary-in-the-middle. Het slachtoffer ziet de echte Google-pagina en typt zijn wachtwoord en tweede factor in. De proxy geeft alles live door aan Google en houdt de sessie vast die Google teruggeeft. Volgens het artikel werkt dat ook bij een sms-code, een code uit een authenticator-app, number matching en herstel via de telefoon. Met de sessie leest de aanvaller mail en Drive, en kan hij namens het slachtoffer OAuth-toegang geven aan een app.",
+    "Waarom zagen de controles niets? De domeinen hadden een schone reputatie, de eerste link was een echte Google-link, en de phishingpagina werd pas in de browser opgebouwd door JavaScript. Scanners zagen dus niets kwaadaardigs. De domeinen waren wegwerpdomeinen, vaak een paar dagen eerder geregistreerd. De onderzoekers adviseren om niet op één signaal te vertrouwen, maar techniek, linkbestemming en de relatie met de afzender samen te wegen.",
+    "Wat kun je doen? Een overgenomen sessie laat sporen achter in de auditlogs van Google Workspace. Zorg dat je team sessies snel kan intrekken, OAuth-toegang kan inperken en accounts kan resetten, het liefst binnen een uur. Behandel agenda-uitnodigingen als een eigen aanvalsroute: een mailfilter ziet ze niet altijd. De aanvaller had ook al een versie voor Microsoft 365 klaarstaan."
    ],
    "key_facts": [
-    "Huntress zag begin oktober 2026 misbruik van de keten CVE-2026-105133 en CVE-2026-105134 in AhsayCBS om de authenticatie te omzeilen en willekeurige opdrachten uit te voeren (The Hacker News, 10 november 2026).",
-    "Ahsay Backup bracht half oktober 2026 patches uit.",
-    "Huntress vond vijf families JSP-webshells, waaronder een loader die versleutelde code in de pixeldata van PNG-afbeeldingen verbergt en in het geheugen uitvoert.",
-    "Twee XMRig-miners, waarvan één via een geplande taak met SYSTEM-rechten elke minuut herstart; verder Defender-uitzonderingen, de tunneltools GOST en Chisel en AnyDesk, Atera en Splashtop.",
-    "De Python-implant controleert een SHA-256-hash van de MachineGuid tegen een markerbestand en laadt pas dan een x64-DLL in het geheugen die contact maakt met een C2-server.",
-    "Op een gekoppelde Veeam-server las een PowerShell-script, vermoedelijk via WMI gestart, opgeslagen inloggegevens uit de PostgreSQL-database van Veeam en ontsleutelde die met DPAPI."
+    "De campagne loopt sinds half augustus 2026 en richt zich op zakelijke Google-gebruikers; ontdekt door het Threat Research-team van Material Security (Operation CloudFire).",
+    "Lokmiddel: Google Agenda-uitnodigingen, vaak van gehackte legitieme afzenders; links via Google's eigen doorverwijzer, share.google, Google Drive of Intuit-meldingen.",
+    "Een Cloudflare Turnstile-controle houdt scanners tegen; een live reverse proxy voor de echte Google-inlogpagina vangt de sessie, ook bij sms, authenticator-codes, number matching en herstel via de telefoon.",
+    "Het framework heet Nyasher en werd in februari 2026 openbaar beschreven; er lag een onafgemaakte versie voor Microsoft 365 klaar.",
+    "In één maand bij deelnemende organisaties: 68.676 berichten geblokkeerd, 2.112 kwaadaardige URL's geanalyseerd, 897 domeinen offline gehaald en 8.570 gehackte afzenderadressen op 6.354 domeinen.",
+    "De lokmiddelen zijn verschoven naar uitnodigingen om Google Drive-documenten te delen."
    ],
    "article_type": "nieuws",
    "terms": [
-    {
-     "term": "webshells",
-     "explanation": "Kleine programma's die een aanvaller op een gehackte webserver zet. Ze werken als achterdeur: via de browser kan hij daarna opdrachten geven aan de server."
-    },
-    {
-     "term": "geplande taak",
-     "explanation": "Een taak die Windows automatisch op vaste momenten of bij het opstarten uitvoert. Aanvallers gebruiken die om hun software steeds opnieuw te laten draaien."
-    },
-    {
-     "term": "tunneltools",
-     "explanation": "Software die een verbinding van binnen een netwerk naar buiten opzet, zodat iemand buiten via die 'tunnel' interne systemen kan bereiken."
-    },
-    {
-     "term": "hash",
-     "explanation": "Een vaste 'vingerafdruk' van gegevens, berekend met een wiskundige functie. Dezelfde invoer geeft altijd dezelfde hash, maar je kunt de invoer er niet uit terugrekenen."
-    },
-    {
-     "term": "sandbox",
-     "explanation": "Een afgeschermde testomgeving waarin je software veilig kunt laten draaien, zonder dat de rest van het systeem geraakt wordt."
-    },
-    {
-     "term": "EDR",
-     "explanation": "Endpoint detection and response: software op computers en servers die verdacht gedrag vastlegt en meldt, zoals nieuwe taken of onbekende programma's."
-    }
-   ],
-   "soort": "onderzoek",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; misbruikt lek met een volledige aanvalsketen en duidelijke detectiepunten."
-   },
-   "takeaway": "Malware die zich aan één computer koppelt, doet niets in een sandbox. Detectie moet dan leunen op gedrag op het echte systeem: nieuwe taken, uitzonderingen in de virusscanner en onbekende verbindingen.",
-   "region": "world",
-   "exploitation": "actief_misbruikt",
-   "patch_status": "patch_beschikbaar"
-  },
-  {
-   "id": "9398616ade4d",
-   "title": "Hackers Exploit Critical Xen Orchestra Auth Bypass Flaw to Gain Admin Access",
-   "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-xen-orchestra.html",
-   "source_id": "the_hacker_news",
-   "published_at": "2026-11-10T18:12:21Z",
-   "fetched_at": "2026-11-11T01:23:37.843162Z",
-   "summary": "Een fout in de beheersoftware Xen Orchestra laat een aanvaller zonder wachtwoord inloggen als een bestaande gebruiker, ook als beheerder. Vates ziet het lek al misbruikt worden.",
-   "personal_relevance": "Klanten met XCP-ng en Xen Orchestra zien dit lek mogelijk niet in een scan die op CVE-nummers zoekt. Een goede vraag: staat de beheerinterface van jullie virtualisatie op internet, en hoe vinden jullie lekken die nog geen CVE hebben?",
-   "limitations": [
-    "Niet bekend is sinds wanneer het lek wordt misbruikt, wie de aanvaller is en hoeveel servers zijn getroffen.",
-    "Er is nog geen CVE-nummer; daardoor ontbreekt een CVSS-score en staat het lek niet in de KEV-lijst.",
-    "De technische uitleg komt uit het citaat van het advies in The Hacker News; het advies van Vates zelf is niet geopend."
-   ],
-   "topics": [
-    "exploited_vulnerabilities",
-    "vulnerabilities_cve",
-    "web_software_security"
-   ],
-   "groups": [
-    "kwetsbaarheden",
-    "web"
-   ],
-   "relevance_score": 82,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.23,
-    "source": 0.68,
-    "quality": 0.77,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-11T01:50:00Z",
-   "reading_minutes": 4,
-   "format_version": 2,
-   "headline": "Misbruikt lek in Xen Orchestra: lege cookie geeft beheerdersrechten",
-   "story": [
-    "Vates, de Franse maker van Xen Orchestra, waarschuwt voor een kritiek lek dat al wordt aangevallen. Xen Orchestra is een webinterface waarmee beheerders hun XCP-ng-servers beheren. Daarop draaien virtuele machines. Het lek heeft nog geen CVE-nummer en heet bij Vates VSA-2026-062. Volgens Vates misbruikt één aanvaller het. Wanneer dat begon, is niet bekend.",
-    "Eerst de normale werking. Na het inloggen krijgt je browser een cookie met een token. Bij elk volgend verzoek stuurt de browser dat token mee. De server zoekt het token op in zijn lijst met geldige tokens en weet zo wie je bent. Hier gaat het mis. Xen Orchestra zet een speciaal opgemaakte cookie niet om in tekst, maar in een leeg object. Dat lege object gaat zonder controle naar de zoekfunctie. Een zoekopdracht zonder voorwaarden geeft gewoon het eerste token uit de lijst terug. Vergelijk het met een portier die je vraagt om 'de sleutel die past bij…' en dan niets zegt: hij geeft je de eerste sleutel van het bord.",
-    "Is dat token nog geldig, dan is de aanvaller ingelogd als de eigenaar ervan. Volgens Vates kan hij zich zo als beheerder voordoen. Daarna kan hij code uitvoeren op de beheerde servers en uiteindelijk een XCP-ng-server overnemen met root-rechten. Dat maakt dit gevaarlijk: wie de hypervisor beheerst, beheerst alle virtuele machines erop.",
-    "Updaten helpt: Xen Orchestra 6.9.1 of 6.10.0, of xo-server 5.211.2 of 5.213.1. Vates adviseert de beheerinterface niet op internet te zetten en de lege token-cookie te blokkeren in een WAF of reverse proxy. In de logs van de webserver zie je de aanval aan verzoeken met die lege token-waarde; het precieze patroon staat in het advies. Kijk ook naar onverwachte virtuele machines, vreemde instellingen voor de seriële console en verdachte bestanden in cron-mappen. Bij twijfel: alle wachtwoorden en geheimen vervangen.",
-    "Voor vulnerability management is dit een typisch geval waarin de CVSS-score niet het hele verhaal vertelt: er is nog geen CVE, dus scanners die op CVE-nummers leunen, zien het mogelijk niet. Beheerinterfaces van virtualisatie zijn een geliefd doelwit, omdat één inbraak direct veel systemen raakt."
-   ],
-   "key_facts": [
-    "Vates VMS meldt een kritieke authenticatie-omzeiling in Xen Orchestra, bijgehouden als VSA-2026-062; er is nog geen CVE-nummer (The Hacker News, 10 november 2026).",
-    "Vates ziet actief misbruik door één aanvaller; wanneer het begon en of het een zero-day was, is onbekend.",
-    "Oorzaak volgens Vates: de REST-cookie authenticationToken wordt bij een speciale waarde omgezet in een leeg object, dat zonder typecontrole naar de tokenzoeker gaat; die geeft het eerste token terug.",
-    "Gevolg: inloggen als de eigenaar van een niet-verlopen token, ook als beheerder, met daarna code-uitvoering op beheerde pools en overname van een XCP-ng-node als root.",
-    "Opgelost in Xen Orchestra 6.9.1 en 6.10.0 en in xo-server 5.211.2 en 5.213.1; gevonden door Filip Magic en Christoffer Olsen van TDC NET Security.",
-    "Advies: niet op internet zetten, de lege token-cookie blokkeren in WAF of reverse proxy, logs controleren op die cookie, op onverwachte VM's en op bestanden in cron-mappen, en bij compromittering alle geheimen roteren."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Zo werkt de fout in leerboekvorm. Bovenaan de kwetsbare versie: de cookiewaarde gaat ongecontroleerd naar de zoekfunctie. Is die waarde een leeg object, dan zoekt de database zonder voorwaarden en geeft hij het eerste token. Onderaan de veilige versie: eerst controleren dat het tekst is en dan alleen op dat ene id zoeken.",
-    "language": "python",
-    "code": "# Kwetsbaar (vereenvoudigd)\nwaarde = cookies[\"authenticationToken\"]   # kan tekst zijn, maar ook een object\ntoken = tokens.find_one(waarde)          # leeg object = geen voorwaarden = eerste token\n\n# Veilig\nwaarde = cookies[\"authenticationToken\"]\nif not isinstance(waarde, str):\n    weiger_verzoek()\ntoken = tokens.find_one({\"id\": waarde})\nif token is None or token.verlopen():\n    weiger_verzoek()",
-    "note": "Nagebouwd voorbeeld om het principe te laten zien; dit is niet de echte code van Xen Orchestra. Het precieze cookiepatroon staat in het advies van Vates."
-   },
-   "terms": [
-    {
-     "term": "cookie",
-     "explanation": "Een klein stukje gegevens dat een server aan een gebruiker meegeeft en later terugkrijgt, bijvoorbeeld als bewijs dat je al bent ingelogd."
-    },
-    {
-     "term": "token",
-     "explanation": "Een digitaal toegangsbewijs dat je na het inloggen krijgt, zodat je niet steeds opnieuw hoeft in te loggen. Wie het steelt, is ingelogd als jij."
-    },
-    {
-     "term": "virtuele machines",
-     "explanation": "Computers die als software draaien op een fysieke server. Eén server kan zo tientallen afgeschermde 'computers' tegelijk draaien."
-    },
-    {
-     "term": "hypervisor",
-     "explanation": "De software die virtuele machines op een fysieke server laat draaien en van elkaar scheidt. Wie de hypervisor beheerst, kan bij alle virtuele machines erop."
-    },
-    {
-     "term": "WAF",
-     "explanation": "Web application firewall: een filter voor een website dat verdachte webverzoeken herkent en tegenhoudt, zoals bekende aanvalspatronen."
-    },
     {
      "term": "reverse proxy",
      "explanation": "Een server die vóór een webapplicatie staat en alle verzoeken eerst ontvangt en doorgeeft. Je kunt er verzoeken filteren of blokkeren voordat ze de applicatie bereiken."
+    },
+    {
+     "term": "adversary-in-the-middle",
+     "explanation": "Een aanval waarbij een nep-inlogpagina al het verkeer tussen jou en de echte dienst doorgeeft en onderweg je wachtwoord en toegangsbewijs onderschept."
+    },
+    {
+     "term": "sessie",
+     "explanation": "Een tijdelijk toegangsbewijs na het inloggen, zodat je niet bij elke klik opnieuw hoeft in te loggen. Wie het overneemt, is ingelogd als jou."
+    },
+    {
+     "term": "number matching",
+     "explanation": "Een vorm van MFA waarbij je in een app het getal intikt dat op het inlogscherm staat. Beschermt tegen blind goedkeuren, maar niet tegen een live proxy."
+    },
+    {
+     "term": "OAuth-toegang",
+     "explanation": "Toestemming die je een app geeft om namens jou bij je gegevens te mogen, zonder je wachtwoord. Na een overgenomen account moet je die toegang apart controleren en intrekken."
+    },
+    {
+     "term": "Cloudflare Turnstile",
+     "explanation": "Een controle die nagaat of er een mens achter de browser zit, zoals een CAPTCHA. Aanvallers gebruiken het om automatische scanners buiten te houden."
     }
    ],
-   "soort": "kwetsbaarheid",
+   "soort": "onderzoek",
    "fit": {
     "score": 0.55,
-    "why": "Nog geen duimpjes; misbruikt weblek met een duidelijke technische oorzaak, zoals eerdere inloglekken."
+    "why": "Nog geen duimpjes; concrete uitleg van sessiediefstal ondanks MFA, handig voor klantgesprekken."
    },
-   "takeaway": "Software die invoer niet op type controleert, kan een lege zoekopdracht uitvoeren die 'alles' teruggeeft. Bij inloggen betekent dat: iemand anders zijn sessie.",
-   "region": "world",
-   "exploitation": "actief_misbruikt",
-   "patch_status": "patch_beschikbaar"
+   "takeaway": "Bij adversary-in-the-middle log je echt in, maar via de aanvaller. Een code die je overtypt of goedkeurt, beschermt dan niet: de aanvaller pakt de sessie die na het inloggen ontstaat.",
+   "region": "world"
   },
   {
    "id": "daa356fef18a",
@@ -1787,7 +1501,7 @@
    "relevance_score": 82,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.25,
+    "recency": 0.24,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -1874,7 +1588,7 @@
    "relevance_score": 82,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.25,
+    "recency": 0.24,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -1977,7 +1691,7 @@
    "relevance_score": 82,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.26,
+    "recency": 0.25,
     "source": 0.68,
     "quality": 0.78,
     "fit": 0.05
@@ -2271,7 +1985,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.68,
     "quality": 0.82,
     "fit": 0.1
@@ -2376,7 +2090,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.8,
     "quality": 0.77,
     "fit": 0.05
@@ -2491,99 +2205,6 @@
    "patch_status": "patch_beschikbaar"
   },
   {
-   "id": "bc96c130a163",
-   "title": "Barracuda Flaws Could Be Chained to Bypass Authorization and Gain Root Access",
-   "url": "https://thehackernews.com/2026/11/barracuda-flaws-could-be-chained-to.html",
-   "source_id": "the_hacker_news",
-   "published_at": "2026-11-03T15:59:19Z",
-   "fetched_at": "2026-11-05T18:27:30.712169Z",
-   "summary": "Twee lekken in Barracuda-apparaten zijn te combineren tot volledige controle. Op de Email Security Gateway is daarvoor geen inlog nodig. Barracuda en CISA bevestigen misbruik; patch en scherm de beheerinterface af.",
-   "personal_relevance": "Securityapparaten zijn bij klanten vaak een blinde vlek. Vraag of de beheerinterfaces van hun mailgateway en firewall vanaf internet bereikbaar zijn, en of die apparaten in de scans van vulnerability management zitten.",
-   "limitations": [
-    "Barracuda en CISA zeggen niet wie de lekken misbruikt en met welk doel.",
-    "De gepatchte versies van de vijf andere producten staan in het advies van Barracuda, niet in de gelezen artikelen.",
-    "De technische werking komt uit de analyse van watchTowr, een securitybedrijf, zoals beschreven door The Hacker News."
-   ],
-   "topics": [
-    "exploited_vulnerabilities",
-    "vulnerabilities_cve",
-    "vulnerability_management",
-    "edge_devices"
-   ],
-   "groups": [
-    "kwetsbaarheden",
-    "vm"
-   ],
-   "relevance_score": 81,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.16,
-    "source": 0.68,
-    "quality": 0.77,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-16T05:10:00Z",
-   "reading_minutes": 4,
-   "format_version": 2,
-   "headline": "Misbruikt lek in Barracuda-mailgateway geeft root zonder inlog",
-   "story": [
-    "Barracuda meldde op 2 november twee lekken. CVE-2026-116606 (CVSS 9,3) zit alleen in de Email Security Gateway, een apparaat dat e-mail filtert voordat die bij de mailserver komt. CVE-2026-111560 (CVSS 8,6) zit in zes producten, waaronder de Web Application Firewall. Een week later meldde Barracuda misbruik bij 'een klein aantal organisaties'. CISA zette beide lekken op 10 november in de KEV-lijst.",
-    "Eerst de normale werking. Een beheerder stelt zo'n apparaat in via een beheerinterface: een webpagina waarop je inlogt. Daar kun je ook een back-up van de instellingen terugzetten. Volgens onderzoekers van watchTowr gaat het mis bij een mislukte wachtwoordwijziging. Die stopt het verzoek niet, maar geeft een rol met lage rechten. Daarmee kan iemand zonder echte inlog een back-up terugzetten.",
-    "Barracuda beschermt back-ups met een checksum, maar het geheim daarachter staat in de software zelf. Een aanvaller kan dus een vervalste back-up maken die het apparaat accepteert. Dan volgt de tweede fout, een command injection. De tijdzone uit de back-up komt later in een opdracht voor het besturingssysteem terecht, en die draait als root. Wie in dat veld eigen tekst stopt, laat het apparaat zijn opdrachten uitvoeren. Op de vijf andere producten is voor deze fout wel een beheerdersaccount nodig.",
-    "Waarom is dit urgent? Het lek wordt misbruikt, inloggen is niet nodig en de aanvaller krijgt de hoogste rechten. Wel moet hij de beheerinterface kunnen bereiken. Barracuda adviseert daarom te patchen; de Email Security Gateway is veilig vanaf 9.4.0.030. Maak de beheerinterface alleen bereikbaar vanaf vertrouwde interne netwerken en zet automatisch patchen weer aan. Een apparaat dat meerdere versies achterloopt, kan meer dan één update nodig hebben. watchTowr publiceerde geen aanvalscode, wel een tool om te controleren of een apparaat kwetsbaar is.",
-    "Voor organisaties is dit een bekend patroon: juist securityapparaten aan de rand van het netwerk zijn doelwit. Zo'n apparaat ziet al het mailverkeer, en op het apparaat zelf kijkt vaak niemand mee. De Email Security Gateway werd in 2023 ook al aangevallen, via een ander lek."
-   ],
-   "key_facts": [
-    "Barracuda publiceerde op 2 november 2026 een advies over CVE-2026-116606 (autorisatie-omzeiling vóór inlog, CVSS 9,3, alleen Email Security Gateway) en CVE-2026-111560 (command injection, CVSS 8,6).",
-    "CVE-2026-111560 raakt ook Load Balancer ADC, Message Archiver, WAF Control Center, Web Application Firewall en Web Security Gateway; daar is een beheerdersaccount nodig.",
-    "Volgens de analyse van watchTowr geeft een mislukte wachtwoordwijziging een rol met lage rechten, waarmee een back-up terug te zetten is; het geheim voor de checksum staat in de code en de tijdzonewaarde wordt als shellopdracht met root-rechten uitgevoerd.",
-    "Barracuda meldde een week na het advies misbruik bij 'a small number of organizations'; CISA zette beide CVE's op 10 november 2026 in de KEV-lijst.",
-    "De Email Security Gateway is gepatcht vanaf versie 9.4.0.030; watchTowr publiceerde geen exploit, wel een detectietool.",
-    "Volgens SecurityWeek zag het bedrijf Previdian tussen 9 en 11 november 17 pogingen tegen CVE-2026-116606, vanaf 15 IP-adressen in drie landen."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Zo ontstaat een command injection, in leerboekvorm. In de bovenste versie wordt een instelling rechtstreeks in een shellopdracht geplakt. Bevat de waarde een puntkomma, dan ziet de shell daarna een tweede opdracht. De onderste versie controleert de waarde en geeft hem los door, zonder shell.",
-    "language": "python",
-    "code": "# Kwetsbaar: de waarde uit de back-up komt rechtstreeks in een shellopdracht\ntijdzone = instellingen[\"timezone\"]\nos.system(\"set-timezone \" + tijdzone)\n\n# Veiliger: alleen bekende waarden toestaan en zonder shell doorgeven\nif tijdzone not in TOEGESTANE_TIJDZONES:\n    raise ValueError(\"ongeldige tijdzone\")\nsubprocess.run([\"set-timezone\", tijdzone])",
-    "note": "Nagebouwd leerboekvoorbeeld; dit is niet de code van Barracuda. watchTowr beschrijft alleen dat de tijdzonewaarde als shellopdracht met root-rechten wordt uitgevoerd."
-   },
-   "terms": [
-    {
-     "term": "beheerinterface",
-     "explanation": "De webpagina of console waarmee een beheerder een apparaat instelt. Wie daar binnenkomt, bepaalt hoe het apparaat werkt; daarom hoort die niet open op internet te staan."
-    },
-    {
-     "term": "checksum",
-     "explanation": "Een controlegetal dat uit de inhoud van een bestand wordt berekend. Verandert de inhoud, dan klopt het getal niet meer. Met een geheime sleutel erbij kan alleen de maker een geldig getal maken."
-    },
-    {
-     "term": "command injection",
-     "explanation": "Een fout waarbij invoer in een opdracht voor het besturingssysteem terechtkomt. Een aanvaller kan dan eigen opdrachten toevoegen die de server uitvoert."
-    },
-    {
-     "term": "root",
-     "explanation": "De hoogste beheerder op een Linux-systeem. Wie root is, kan alles op het apparaat lezen, wijzigen en uitvoeren."
-    },
-    {
-     "term": "KEV-lijst",
-     "explanation": "Known Exploited Vulnerabilities: de lijst van CISA met kwetsbaarheden waarvan bewezen is dat ze worden misbruikt. Een goede graadmeter voor wat je als eerste moet patchen."
-    }
-   ],
-   "soort": "kwetsbaarheid",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; misbruikt lek in randapparatuur met concrete uitleg van de fout en wat je moet doen."
-   },
-   "takeaway": "Een functie om back-ups terug te zetten is een krachtige ingang: wie de inhoud bepaalt, bepaalt de instellingen. Een controlegetal beschermt alleen als het geheim erachter echt geheim blijft.",
-   "region": "world",
-   "exploitation": "actief_misbruikt",
-   "patch_status": "patch_beschikbaar"
-  },
-  {
    "id": "0914d818aa9e",
    "title": "CISA flags WordPress RCE flaw as actively exploited in attacks",
    "url": "https://www.bleepingcomputer.com/news/security/cisa-flags-wordpress-rce-flaw-as-actively-exploited-in-attacks/",
@@ -2617,7 +2238,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.17,
+    "recency": 0.16,
     "source": 0.68,
     "quality": 0.8,
     "fit": 0.05
@@ -2712,7 +2333,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.22,
+    "recency": 0.21,
     "source": 0.68,
     "quality": 0.7,
     "region": 0.02,
@@ -2783,6 +2404,292 @@
    "region": "eu"
   },
   {
+   "id": "11515cc0259f",
+   "title": "Beyond the clipboard: The evolving tradecraft of ClickFix",
+   "url": "https://www.huntress.com/blog/the-evolving-tradecraft-of-clickfix",
+   "source_id": "huntress_blog",
+   "published_at": "2026-11-10T14:00:00Z",
+   "fetched_at": "2026-11-12T01:23:41.339208Z",
+   "summary": "Huntress laat zien hoe ClickFix-aanvallen verder gaan dan één besmette pc: aanvallers bereiken domeincontrollers, verstoppen programma's in plaatjes en halen hun script uit de browsercache.",
+   "personal_relevance": "Als klanten ClickFix zien als 'iets voor de bewustwordingstraining', kun je met deze voorbeelden laten zien dat het kan eindigen bij de domeincontroller. Dat maakt het gesprek over detectie op werkplekken en het monitoren van álle endpoints concreet.",
+   "limitations": [
+    "Huntress koppelt de campagnes niet aan een bekende groep; volgens het stuk lijken het losse aanvallers die met ClickFix experimenteren.",
+    "Bij drie zaken (februari, mei en september) noemt het stuk geen jaartal.",
+    "Huntress beschrijft niet hoe het de aanvallen zelf ontdekte; de detectietips zijn algemeen.",
+    "Huntress is een beveiligingsleverancier; het onderzoek komt uit de eigen klantenkring."
+   ],
+   "topics": [
+    "attack_techniques",
+    "siem_detection",
+    "phishing_identity",
+    "malware"
+   ],
+   "groups": [
+    "aanvallen",
+    "detectie"
+   ],
+   "relevance_score": 81,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.21,
+    "source": 0.68,
+    "quality": 0.77,
+    "fit": 0.05
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-12T01:39:00Z",
+   "reading_minutes": 4,
+   "format_version": 2,
+   "headline": "ClickFix wordt volwassen: van nep-CAPTCHA tot de domeincontroller",
+   "story": [
+    "ClickFix is een misleidingstruc: een nep-controle 'ben je een mens?' vraagt de bezoeker een opdracht te kopiëren en zelf in Windows te plakken. Huntress beschrijft nu vier aanvalsketens die veel verder gaan dan die eerste stap. De slachtoffers kwamen op zulke pagina's via advertenties in Bing voor een bekende juridische dienst, via vervalste zoekresultaten en via een tijdelijk gehackte website van een tandartspraktijk. Tijdens het 'controleren' toont het venster gekleurde meldingen of zelfs groene voortgangsbalken, zodat het slachtoffer denkt dat alles in orde is.",
+    "In de eerste keten ging de aanvaller door naar de rest van het netwerk (laterale beweging). In twee zaken bereikten aanvallers domeincontrollers, de servers die alle accounts in een Windows-netwerk beheren. Ze gebruikten daarvoor gewone beheertools als PsExec, SMBExec en WinRM. In één zaak werden zo elf systemen besmet voordat het werd gestopt. In een andere zaak zette de aanvaller een versleutelde SSH-tunnel naar buiten op, maakte hij een nieuw account aan en probeerde hij dat beheerdersrechten te geven.",
+    "De andere ketens laten zien hoe aanvallers bestanden verstoppen. Bij de tweede keten zaten complete programma's verborgen in de pixels van PNG-plaatjes (steganografie). Een script haalde de plaatjes op, bouwde de programma's weer op en startte ze. Bij de derde keten installeerde een installatiebestand een eigen Node.js-omgeving met een RAT in JavaScript, die bij elke aanmelding opnieuw startte onder de naam 'DuskDesk'. De vierde keten is het slimst: de gehackte website liet de browser bij het eerste bezoek al een bestand van precies 17.635 bytes in de cache opslaan. De ClickFix-opdracht zocht dat bestand daarna in de cache van Firefox, Chrome of Brave op en voerde het uit. Er hoefde dus niets meer te worden gedownload.",
+    "Hoe zie je dit? Huntress raadt aan te letten op de volgorde van gebeurtenissen, niet op losse hashes of domeinen, want die veranderen steeds. Signalen zijn: cmd.exe, PowerShell of Windows Terminal die door de gebruiker of de browser worden gestart, versleutelde (Base64) PowerShell-opdrachten, uitvoerbare bestanden in mappen waar gebruikers mogen schrijven, nieuwe geplande taken en Run-sleutels, en onverwachte SSH-verbindingen naar buiten. Ter voorkoming noemt Huntress applicatiecontrole, het blokkeren van programma's uit mappen als Temp, minder lokale beheerdersrechten en het afschermen van het Uitvoeren-venster.",
+    "Voor organisaties is de les dat ClickFix geen klein gebruikersprobleem meer is. Eén geplakte opdracht op een pc zonder monitoring kan eindigen bij de domeincontroller. Bewustwording blijft belangrijk (geen echte CAPTCHA vraagt om iets te plakken), maar detectie op gedrag op elke werkplek is minstens zo belangrijk."
+   ],
+   "key_facts": [
+    "Huntress publiceerde het onderzoek op 10 november 2026 en beschrijft vier aanvalsketens die met ClickFix begonnen.",
+    "Ingangen: een gesponsord Bing-resultaat naar een nagemaakte inlogpagina, vervalste zoekresultaten naar een nagemaakte LinkedIn-site, en een tijdelijk gehackte website van een tandartspraktijk.",
+    "Laterale beweging: in de beschreven zaken gebruikten aanvallers PsExec, SMBExec en WinRM; in één zaak werden elf systemen besmet, in een andere werd een reverse SSH-tunnel opgezet en een nieuw account aangemaakt.",
+    "Een keten verstopte complete uitvoerbare bestanden in de pixeldata van PNG-afbeeldingen en gebruikte DLL-sideloading met een ondertekend Microsoft-programma.",
+    "Een andere keten installeerde Node.js met een JavaScript-RAT die via een Run-sleutel 'DuskDesk' bij elke aanmelding startte; node.exe maakte verbinding via poort 3861.",
+    "Op de gehackte website zocht de opdracht in de browsercache naar een bestand van precies 17.635 bytes, dat bij het laden van de pagina al was opgeslagen."
+   ],
+   "article_type": "nieuws",
+   "showcase": {
+    "caption": "Een eenvoudige Sigma-regel voor het patroon dat Huntress beschrijft. Logsource: het starten van processen op Windows. 'parent' zoekt naar Verkenner of een browser als het programma dat PowerShell of cmd start; zo gaat het als iemand iets in het Uitvoeren-venster plakt. 'encoded' zoekt naar een versleutelde (Base64) opdracht. Pas als beide kloppen, volgt een melding.",
+    "language": "sigma",
+    "code": "title: Versleutelde PowerShell gestart door gebruiker of browser\nstatus: experimental\nlevel: high\nlogsource:\n  product: windows\n  category: process_creation\ndetection:\n  parent:\n    ParentImage|endswith:\n      - '\\explorer.exe'\n      - '\\chrome.exe'\n      - '\\firefox.exe'\n      - '\\msedge.exe'\n    Image|endswith:\n      - '\\powershell.exe'\n      - '\\cmd.exe'\n  encoded:\n    CommandLine|contains:\n      - ' -enc'\n      - 'FromBase64String'\n  condition: parent and encoded",
+    "note": "Nagebouwd voorbeeld op basis van de signalen die Huntress noemt; het stuk geeft zelf geen detectieregel. In de praktijk geeft zo'n regel ook meldingen bij legitieme beheerscripts."
+   },
+   "terms": [
+    {
+     "term": "ClickFix",
+     "explanation": "Een misleidingstruc waarbij een website de bezoeker vraagt een gekopieerde opdracht zelf in Windows te plakken en uit te voeren, zogenaamd om een probleem op te lossen of te bewijzen dat hij een mens is."
+    },
+    {
+     "term": "laterale beweging",
+     "explanation": "Vanaf het eerste gehackte systeem doorstappen naar andere systemen in hetzelfde netwerk, bijvoorbeeld met gestolen wachtwoorden."
+    },
+    {
+     "term": "domeincontrollers",
+     "explanation": "De servers die in een Windows-netwerk alle accounts, wachtwoorden en rechten beheren. Wie een domeincontroller in handen heeft, heeft in feite het hele netwerk."
+    },
+    {
+     "term": "steganografie",
+     "explanation": "Gegevens verstoppen in iets onschuldigs, zoals een plaatje, zodat niemand ziet dat er iets in zit. Voor een scanner lijkt het gewoon een afbeelding."
+    },
+    {
+     "term": "RAT",
+     "explanation": "Remote access trojan: malware waarmee een aanvaller op afstand een computer bedient, bestanden ophaalt en opdrachten geeft."
+    },
+    {
+     "term": "Run-sleutels",
+     "explanation": "Plekken in het Windows-register met programma's die automatisch starten zodra een gebruiker inlogt."
+    }
+   ],
+   "learning": "Aanvalstechnieken uitgelegd",
+   "soort": "onderzoek",
+   "fit": {
+    "score": 0.55,
+    "why": "Nog geen duimpjes; een vervolg op een eerder ClickFix-stuk, nu met de hele aanvalsketen."
+   },
+   "takeaway": "Aanvallers wisselen bestanden, hashes en domeinen steeds, maar de volgorde van gedrag blijft herkenbaar: een gebruiker of browser start een opdrachtvenster, daarna verschijnen nieuwe bestanden, geplande taken en verbindingen naar buiten. Detectie op die keten werkt beter dan op losse kenmerken.",
+   "region": "world"
+  },
+  {
+   "id": "0eb55bf1598e",
+   "title": "Attackers Exploit AhsayCBS Flaws to Deploy Sandbox-Evading Python Backdoor",
+   "url": "https://thehackernews.com/2026/11/attackers-exploit-ahsaycbs-flaws-to.html",
+   "source_id": "the_hacker_news",
+   "published_at": "2026-11-10T16:00:55Z",
+   "fetched_at": "2026-11-11T01:23:37.843162Z",
+   "summary": "Aanvallers misbruikten twee lekken in back-upsoftware AhsayCBS. Huntress vond webshells, cryptominers en een Python-achterdeur die weigert te starten in een testomgeving van onderzoekers.",
+   "personal_relevance": "Back-upservers vallen vaak buiten de aandacht van detectie en patching. Een goede vraag aan klanten: worden back-upservers net zo bewaakt en gepatcht als domeincontrollers, en welke wachtwoorden staan erop opgeslagen?",
+   "limitations": [
+    "De oorzaak van de twee lekken en de getroffen versies staan niet in het artikel.",
+    "Wie achter de aanval zit en hoeveel organisaties zijn getroffen, is niet bekend.",
+    "Hoeveel inloggegevens via de Veeam-server zijn buitgemaakt, is onbekend.",
+    "Huntress is een securityleverancier en beschrijft één onderzocht incident."
+   ],
+   "topics": [
+    "exploited_vulnerabilities",
+    "vulnerabilities_cve",
+    "siem_detection",
+    "malware"
+   ],
+   "groups": [
+    "kwetsbaarheden",
+    "detectie",
+    "aanvallen"
+   ],
+   "relevance_score": 81,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.22,
+    "source": 0.68,
+    "quality": 0.77,
+    "fit": 0.05
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-11T02:08:00Z",
+   "reading_minutes": 3,
+   "format_version": 2,
+   "headline": "Back-upserver gehackt: achterdeur werkt alleen op het eigen slachtoffer",
+   "story": [
+    "Huntress zag begin oktober een aanval op een server met AhsayCBS, software waarmee organisaties back-ups beheren. De aanvallers combineerden twee lekken, CVE-2026-105133 en CVE-2026-105134. Daarmee kwamen ze zonder inlog binnen en konden ze opdrachten uitvoeren. Ahsay bracht half oktober updates uit.",
+    "Eerst leek het een snelle roof: webshells en een cryptominer. Maar Huntress zag meer: vijf soorten webshells op verschillende plekken, een tweede miner die via een geplande taak elke minuut opnieuw start, uitzonderingen in Microsoft Defender, tunneltools en legitieme software voor beheer op afstand. Eén webshell verstopte versleutelde code in de pixels van PNG-plaatjes en voerde die alleen in het geheugen uit. Zo blijft er weinig op de schijf staan om te vinden.",
+    "Het slimste stuk is de Python-achterdeur. Hij berekent een hash van een uniek nummer van de Windows-computer (de MachineGuid) en zoekt een bestand met die naam naast zich. Alleen als dat klopt, laadt hij zijn eigenlijke code in het geheugen. Die maakt dan contact met de server van de aanvaller. In een sandbox of op de computer van een onderzoeker ontbreekt dat bestand, dus daar doet de achterdeur niets. Het is als een sleutel die alleen in één slot past.",
+    "Waarom back-upservers? Op een gekoppelde Veeam-server zag Huntress een script dat opgeslagen wachtwoorden uit de database van Veeam las en ontsleutelde. Volgens onderzoeker Semon bewaart back-upsoftware wachtwoorden voor hypervisors, opslag en domeinaccounts. Een back-upserver is dus een sleutelbos voor het hele netwerk. Hoeveel wachtwoorden de aanvaller kreeg, is onbekend.",
+    "In de logs en bij EDR vallen zulke aanvallen op door de bijwerkingen: nieuwe JSP-bestanden in webmappen, een geplande taak met SYSTEM-rechten die elke minuut draait, nieuwe uitzonderingen in de virusscanner en onbekende beheersoftware. Voor vulnerability management: back-upsoftware staat vaak niet bovenaan de patchlijst, maar verdient die plek wel."
+   ],
+   "key_facts": [
+    "Huntress zag begin oktober 2026 misbruik van de keten CVE-2026-105133 en CVE-2026-105134 in AhsayCBS om de authenticatie te omzeilen en willekeurige opdrachten uit te voeren (The Hacker News, 10 november 2026).",
+    "Ahsay Backup bracht half oktober 2026 patches uit.",
+    "Huntress vond vijf families JSP-webshells, waaronder een loader die versleutelde code in de pixeldata van PNG-afbeeldingen verbergt en in het geheugen uitvoert.",
+    "Twee XMRig-miners, waarvan één via een geplande taak met SYSTEM-rechten elke minuut herstart; verder Defender-uitzonderingen, de tunneltools GOST en Chisel en AnyDesk, Atera en Splashtop.",
+    "De Python-implant controleert een SHA-256-hash van de MachineGuid tegen een markerbestand en laadt pas dan een x64-DLL in het geheugen die contact maakt met een C2-server.",
+    "Op een gekoppelde Veeam-server las een PowerShell-script, vermoedelijk via WMI gestart, opgeslagen inloggegevens uit de PostgreSQL-database van Veeam en ontsleutelde die met DPAPI."
+   ],
+   "article_type": "nieuws",
+   "terms": [
+    {
+     "term": "webshells",
+     "explanation": "Kleine programma's die een aanvaller op een gehackte webserver zet. Ze werken als achterdeur: via de browser kan hij daarna opdrachten geven aan de server."
+    },
+    {
+     "term": "geplande taak",
+     "explanation": "Een taak die Windows automatisch op vaste momenten of bij het opstarten uitvoert. Aanvallers gebruiken die om hun software steeds opnieuw te laten draaien."
+    },
+    {
+     "term": "tunneltools",
+     "explanation": "Software die een verbinding van binnen een netwerk naar buiten opzet, zodat iemand buiten via die 'tunnel' interne systemen kan bereiken."
+    },
+    {
+     "term": "hash",
+     "explanation": "Een vaste 'vingerafdruk' van gegevens, berekend met een wiskundige functie. Dezelfde invoer geeft altijd dezelfde hash, maar je kunt de invoer er niet uit terugrekenen."
+    },
+    {
+     "term": "sandbox",
+     "explanation": "Een afgeschermde testomgeving waarin je software veilig kunt laten draaien, zonder dat de rest van het systeem geraakt wordt."
+    },
+    {
+     "term": "EDR",
+     "explanation": "Endpoint detection and response: software op computers en servers die verdacht gedrag vastlegt en meldt, zoals nieuwe taken of onbekende programma's."
+    }
+   ],
+   "soort": "onderzoek",
+   "fit": {
+    "score": 0.55,
+    "why": "Nog geen duimpjes; misbruikt lek met een volledige aanvalsketen en duidelijke detectiepunten."
+   },
+   "takeaway": "Malware die zich aan één computer koppelt, doet niets in een sandbox. Detectie moet dan leunen op gedrag op het echte systeem: nieuwe taken, uitzonderingen in de virusscanner en onbekende verbindingen.",
+   "region": "world",
+   "exploitation": "actief_misbruikt",
+   "patch_status": "patch_beschikbaar"
+  },
+  {
+   "id": "9398616ade4d",
+   "title": "Hackers Exploit Critical Xen Orchestra Auth Bypass Flaw to Gain Admin Access",
+   "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-xen-orchestra.html",
+   "source_id": "the_hacker_news",
+   "published_at": "2026-11-10T18:12:21Z",
+   "fetched_at": "2026-11-11T01:23:37.843162Z",
+   "summary": "Een fout in de beheersoftware Xen Orchestra laat een aanvaller zonder wachtwoord inloggen als een bestaande gebruiker, ook als beheerder. Vates ziet het lek al misbruikt worden.",
+   "personal_relevance": "Klanten met XCP-ng en Xen Orchestra zien dit lek mogelijk niet in een scan die op CVE-nummers zoekt. Een goede vraag: staat de beheerinterface van jullie virtualisatie op internet, en hoe vinden jullie lekken die nog geen CVE hebben?",
+   "limitations": [
+    "Niet bekend is sinds wanneer het lek wordt misbruikt, wie de aanvaller is en hoeveel servers zijn getroffen.",
+    "Er is nog geen CVE-nummer; daardoor ontbreekt een CVSS-score en staat het lek niet in de KEV-lijst.",
+    "De technische uitleg komt uit het citaat van het advies in The Hacker News; het advies van Vates zelf is niet geopend."
+   ],
+   "topics": [
+    "exploited_vulnerabilities",
+    "vulnerabilities_cve",
+    "web_software_security"
+   ],
+   "groups": [
+    "kwetsbaarheden",
+    "web"
+   ],
+   "relevance_score": 81,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.22,
+    "source": 0.68,
+    "quality": 0.77,
+    "fit": 0.05
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-11T01:50:00Z",
+   "reading_minutes": 4,
+   "format_version": 2,
+   "headline": "Misbruikt lek in Xen Orchestra: lege cookie geeft beheerdersrechten",
+   "story": [
+    "Vates, de Franse maker van Xen Orchestra, waarschuwt voor een kritiek lek dat al wordt aangevallen. Xen Orchestra is een webinterface waarmee beheerders hun XCP-ng-servers beheren. Daarop draaien virtuele machines. Het lek heeft nog geen CVE-nummer en heet bij Vates VSA-2026-062. Volgens Vates misbruikt één aanvaller het. Wanneer dat begon, is niet bekend.",
+    "Eerst de normale werking. Na het inloggen krijgt je browser een cookie met een token. Bij elk volgend verzoek stuurt de browser dat token mee. De server zoekt het token op in zijn lijst met geldige tokens en weet zo wie je bent. Hier gaat het mis. Xen Orchestra zet een speciaal opgemaakte cookie niet om in tekst, maar in een leeg object. Dat lege object gaat zonder controle naar de zoekfunctie. Een zoekopdracht zonder voorwaarden geeft gewoon het eerste token uit de lijst terug. Vergelijk het met een portier die je vraagt om 'de sleutel die past bij…' en dan niets zegt: hij geeft je de eerste sleutel van het bord.",
+    "Is dat token nog geldig, dan is de aanvaller ingelogd als de eigenaar ervan. Volgens Vates kan hij zich zo als beheerder voordoen. Daarna kan hij code uitvoeren op de beheerde servers en uiteindelijk een XCP-ng-server overnemen met root-rechten. Dat maakt dit gevaarlijk: wie de hypervisor beheerst, beheerst alle virtuele machines erop.",
+    "Updaten helpt: Xen Orchestra 6.9.1 of 6.10.0, of xo-server 5.211.2 of 5.213.1. Vates adviseert de beheerinterface niet op internet te zetten en de lege token-cookie te blokkeren in een WAF of reverse proxy. In de logs van de webserver zie je de aanval aan verzoeken met die lege token-waarde; het precieze patroon staat in het advies. Kijk ook naar onverwachte virtuele machines, vreemde instellingen voor de seriële console en verdachte bestanden in cron-mappen. Bij twijfel: alle wachtwoorden en geheimen vervangen.",
+    "Voor vulnerability management is dit een typisch geval waarin de CVSS-score niet het hele verhaal vertelt: er is nog geen CVE, dus scanners die op CVE-nummers leunen, zien het mogelijk niet. Beheerinterfaces van virtualisatie zijn een geliefd doelwit, omdat één inbraak direct veel systemen raakt."
+   ],
+   "key_facts": [
+    "Vates VMS meldt een kritieke authenticatie-omzeiling in Xen Orchestra, bijgehouden als VSA-2026-062; er is nog geen CVE-nummer (The Hacker News, 10 november 2026).",
+    "Vates ziet actief misbruik door één aanvaller; wanneer het begon en of het een zero-day was, is onbekend.",
+    "Oorzaak volgens Vates: de REST-cookie authenticationToken wordt bij een speciale waarde omgezet in een leeg object, dat zonder typecontrole naar de tokenzoeker gaat; die geeft het eerste token terug.",
+    "Gevolg: inloggen als de eigenaar van een niet-verlopen token, ook als beheerder, met daarna code-uitvoering op beheerde pools en overname van een XCP-ng-node als root.",
+    "Opgelost in Xen Orchestra 6.9.1 en 6.10.0 en in xo-server 5.211.2 en 5.213.1; gevonden door Filip Magic en Christoffer Olsen van TDC NET Security.",
+    "Advies: niet op internet zetten, de lege token-cookie blokkeren in WAF of reverse proxy, logs controleren op die cookie, op onverwachte VM's en op bestanden in cron-mappen, en bij compromittering alle geheimen roteren."
+   ],
+   "article_type": "nieuws",
+   "showcase": {
+    "caption": "Zo werkt de fout in leerboekvorm. Bovenaan de kwetsbare versie: de cookiewaarde gaat ongecontroleerd naar de zoekfunctie. Is die waarde een leeg object, dan zoekt de database zonder voorwaarden en geeft hij het eerste token. Onderaan de veilige versie: eerst controleren dat het tekst is en dan alleen op dat ene id zoeken.",
+    "language": "python",
+    "code": "# Kwetsbaar (vereenvoudigd)\nwaarde = cookies[\"authenticationToken\"]   # kan tekst zijn, maar ook een object\ntoken = tokens.find_one(waarde)          # leeg object = geen voorwaarden = eerste token\n\n# Veilig\nwaarde = cookies[\"authenticationToken\"]\nif not isinstance(waarde, str):\n    weiger_verzoek()\ntoken = tokens.find_one({\"id\": waarde})\nif token is None or token.verlopen():\n    weiger_verzoek()",
+    "note": "Nagebouwd voorbeeld om het principe te laten zien; dit is niet de echte code van Xen Orchestra. Het precieze cookiepatroon staat in het advies van Vates."
+   },
+   "terms": [
+    {
+     "term": "cookie",
+     "explanation": "Een klein stukje gegevens dat een server aan een gebruiker meegeeft en later terugkrijgt, bijvoorbeeld als bewijs dat je al bent ingelogd."
+    },
+    {
+     "term": "token",
+     "explanation": "Een digitaal toegangsbewijs dat je na het inloggen krijgt, zodat je niet steeds opnieuw hoeft in te loggen. Wie het steelt, is ingelogd als jij."
+    },
+    {
+     "term": "virtuele machines",
+     "explanation": "Computers die als software draaien op een fysieke server. Eén server kan zo tientallen afgeschermde 'computers' tegelijk draaien."
+    },
+    {
+     "term": "hypervisor",
+     "explanation": "De software die virtuele machines op een fysieke server laat draaien en van elkaar scheidt. Wie de hypervisor beheerst, kan bij alle virtuele machines erop."
+    },
+    {
+     "term": "WAF",
+     "explanation": "Web application firewall: een filter voor een website dat verdachte webverzoeken herkent en tegenhoudt, zoals bekende aanvalspatronen."
+    },
+    {
+     "term": "reverse proxy",
+     "explanation": "Een server die vóór een webapplicatie staat en alle verzoeken eerst ontvangt en doorgeeft. Je kunt er verzoeken filteren of blokkeren voordat ze de applicatie bereiken."
+    }
+   ],
+   "soort": "kwetsbaarheid",
+   "fit": {
+    "score": 0.55,
+    "why": "Nog geen duimpjes; misbruikt weblek met een duidelijke technische oorzaak, zoals eerdere inloglekken."
+   },
+   "takeaway": "Software die invoer niet op type controleert, kan een lege zoekopdracht uitvoeren die 'alles' teruggeeft. Bij inloggen betekent dat: iemand anders zijn sessie.",
+   "region": "world",
+   "exploitation": "actief_misbruikt",
+   "patch_status": "patch_beschikbaar"
+  },
+  {
    "id": "27d0d882d07e",
    "title": "Hackers exploit trusted AWS access to breach multiple cloud environments",
    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-trusted-aws-access-to-breach-multiple-cloud-environments/",
@@ -2811,7 +2718,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.23,
+    "recency": 0.22,
     "source": 0.68,
     "quality": 0.73,
     "fit": 0.05
@@ -2880,108 +2787,6 @@
    "region": "world"
   },
   {
-   "id": "cd6455aacef5",
-   "title": "Cisco BroadWorks and Openwave Flaws Actively Exploited Despite Available Patches",
-   "url": "https://thehackernews.com/2026/11/cisco-broadworks-and-openwave-flaws.html",
-   "source_id": "the_hacker_news",
-   "published_at": "2026-11-11T06:04:02Z",
-   "fetched_at": "2026-11-11T07:00:36.915552Z",
-   "summary": "CISA meldt misbruik van een al in augustus gedicht lek in Cisco BroadWorks en van een lek in Openwave-webmail. Volgens één onderzoeksbureau voerde een AI-agent de aanval op een Europese telecomaanbieder grotendeels zelf uit.",
-   "personal_relevance": "Klanten vragen of ze een 'oude' kwetsbaarheid nog moeten prioriteren. Dit voorbeeld laat zien waarom de KEV-status zwaarder weegt dan de CVSS-score of de leeftijd van de patch.",
-   "limitations": [
-    "Het verband tussen Operation Snowball en de KEV-toevoeging komt uit het artikel en het onderzoek van Malbear Labs; CISA zegt niet wie de lekken misbruikt.",
-    "Welke telecomaanbieder en welke bedrijven getroffen zijn, is niet bekend gemaakt.",
-    "Hoe het Openwave-lek wordt misbruikt en door wie, staat niet in de bronnen.",
-    "Het advies van Cisco en het rapport van Malbear Labs zijn in deze run niet zelf geopend."
-   ],
-   "topics": [
-    "exploited_vulnerabilities",
-    "attack_techniques",
-    "vulnerability_management",
-    "web_software_security"
-   ],
-   "groups": [
-    "kwetsbaarheden",
-    "aanvallen",
-    "vm",
-    "web"
-   ],
-   "relevance_score": 81,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.23,
-    "source": 0.68,
-    "quality": 0.67,
-    "region": 0.02,
-    "fit": 0.0
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-12T05:10:00Z",
-   "reading_minutes": 4,
-   "format_version": 2,
-   "headline": "XXE-lek in Cisco BroadWorks misbruikt, volgens onderzoekers door AI-agent",
-   "story": [
-    "CISA zette op 10 november twee lekken op de KEV-lijst, omdat ze worden misbruikt. Het belangrijkste is CVE-2026-20320 in Cisco BroadWorks, een platform waarmee telecomaanbieders telefonie- en communicatiediensten leveren. Cisco dichtte het lek al in augustus. Het tweede lek, CVE-2026-111793, zit in de Media Transcoder van Openwave-webmail en is in oktober gedicht.",
-    "Hoe werkt het BroadWorks-lek? Programma's praten met BroadWorks via een interface die berichten in XML gebruikt. XML kent 'entiteiten': verwijzingen die de lezer van het bestand vervangt door iets anders. Een externe entiteit kan verwijzen naar een bestand op de server zelf. Bij een XXE-fout volgt de server zo'n verwijzing blind. Een aanvaller zonder account kan zo gevoelige configuratiebestanden laten uitlezen.",
-    "Het onderzoeksbureau Malbear Labs koppelt het lek aan 'Operation Snowball'. Een onbekende, Chineessprekende aanvaller gebruikte volgens Malbear een AI-agent op basis van een gekraakt taalmodel. Die drong via het lek een Europese telecomaanbieder en 13 bedrijven op diens netwerk binnen. In ongeveer twee weken stal de agent tientallen inloggegevens, privésleutels en duizenden rijen klant- en factuurgegevens. Voor blijvende toegang gebruikte hij onder meer een webshell en de tunneltool Chisel. De agent paste zich volgens de onderzoekers zelf aan verdedigingsmaatregelen aan.",
-    "Waarom urgent? Het lek vraagt geen inlog en de patch bestaat al maanden: wie hem nog niet heeft, loopt achter op aanvallers. Vulnerability management laat zien welke BroadWorks-systemen nog een oude versie draaien; de KEV-lijst zegt dat het nu moet. In de logs let je op nieuwe bestanden in webmappen en op tunnels naar buiten vanaf de server.",
-    "Voor organisaties is de les dubbel. Een oud, gedicht lek wordt pas gevaarlijk als het blijft liggen. En een AI-agent kan zo'n achterstand sneller en op grotere schaal benutten dan een mens."
-   ],
-   "key_facts": [
-    "CISA zette CVE-2026-20320 (Cisco BroadWorks) en CVE-2026-111793 (Openwave Messaging Webtop Media Transcoder) op 10 november 2026 op de KEV-lijst; Amerikaanse federale instanties moeten uiterlijk 24 november 2026 patchen.",
-    "CVE-2026-20320 (CVSS 7,5) is een XXE-fout in de OCI XML-parser van BroadWorks; een aanvaller zonder inlog kan op afstand gevoelige configuratiegegevens lezen met de rechten van de BroadWorks-gebruiker. Gedicht in augustus 2026.",
-    "CVE-2026-111793 (CVSS 4,3) laat een ingelogde gebruiker documenttypen laten omzetten die niet bedoeld zijn; via een speciaal bestand kan gevoelige informatie lekken. Gedicht in oktober 2026; volgens het Japanse JVN-advies meldt de ontwikkelaar dat misbruik is gezien.",
-    "Malbear Labs koppelt CVE-2026-20320 aan 'Operation Snowball' van een onbekende, Chineessprekende aanvaller met een autonome AI-agent op basis van een gejailbreakte versie van DeepSeek Flash; doelwit was BroadWorks XSP release 23.0.1.1075 op poort 2208.",
-    "Slachtoffers waren volgens Malbear Labs een Europese telecomaanbieder en 13 bedrijven op diens infrastructuur; in ongeveer twee weken werden honderden systemen in kaart gebracht, tientallen sets inloggegevens buitgemaakt en duizenden rijen abonnee-, factuur- en apparaatgegevens weggesluisd.",
-    "Buit en middelen volgens Malbear Labs: de privésleutel voor de systeemidentiteit, drie sets SSL-gegevens en drie andere privésleutels; tools Sliver, Chisel en de webshell Behinder."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "XXE voorkomen zit vaak in één instelling van de XML-lezer. Bovenaan een lezer die externe entiteiten volgt; onderaan dezelfde lezer met die functie uit, zodat verwijzingen naar bestanden of adressen worden genegeerd.",
-    "language": "python",
-    "code": "from lxml import etree\n\n# Kwetsbaar: de lezer vervangt entiteiten, ook als ze naar een bestand verwijzen\nonveilig = etree.XMLParser(resolve_entities=True)\n\n# Veiliger: entiteiten niet invullen en geen netwerk gebruiken\nveilig = etree.XMLParser(resolve_entities=False, no_network=True)\n\ndoc = etree.fromstring(bericht_van_buiten, parser=veilig)",
-    "note": "Leerboekvoorbeeld in Python met de bibliotheek lxml; BroadWorks zelf werkt anders en de bron toont geen code."
-   },
-   "terms": [
-    {
-     "term": "KEV-lijst",
-     "explanation": "Known Exploited Vulnerabilities: de lijst van CISA met kwetsbaarheden waarvan bewezen is dat ze worden misbruikt. Een goede graadmeter voor wat je als eerste moet patchen."
-    },
-    {
-     "term": "XML",
-     "explanation": "Een tekstformaat om gegevens gestructureerd op te slaan en uit te wisselen, met labels tussen punthaken zoals in HTML. Browsers en veel andere software lezen het automatisch in."
-    },
-    {
-     "term": "XXE",
-     "explanation": "XML External Entity: een fout waarbij een server in een XML-bestand ook verwijzingen naar andere bestanden of adressen volgt. Een aanvaller kan zo gegevens lezen of verzoeken laten doen die niet bedoeld zijn."
-    },
-    {
-     "term": "AI-agent",
-     "explanation": "Een programma dat een taalmodel zelf acties laat uitvoeren, zoals opdrachten draaien en resultaten lezen, en dan zelf de volgende stap kiest."
-    },
-    {
-     "term": "privésleutels",
-     "explanation": "Het geheime deel van een sleutelpaar waarmee een systeem bewijst wie het is of versleutelde gegevens opent. Wie de privésleutel steelt, kan zich als dat systeem voordoen."
-    },
-    {
-     "term": "webshell",
-     "explanation": "Een klein programma dat een aanvaller op een gehackte webserver zet. Het werkt als een achterdeur: via de browser kan hij daarna opdrachten geven aan de server."
-    }
-   ],
-   "learning": "Aanvalstechnieken uitgelegd",
-   "soort": "kwetsbaarheid",
-   "fit": {
-    "score": 0.5,
-    "why": "Nog geen duimpjes; misbruikt weblek met een uitgewerkte aanvalsketen."
-   },
-   "takeaway": "Bij XXE volgt een XML-lezer verwijzingen naar bestanden of adressen die een aanvaller in het bericht stopt. De oplossing is de lezer zo instellen dat hij externe entiteiten negeert, en patchen.",
-   "region": "eu",
-   "exploitation": "actief_misbruikt",
-   "patch_status": "patch_beschikbaar"
-  },
-  {
    "id": "7bb9dcd14586",
    "title": "Microsoft dicht ruim duizend kwetsbaarheden tijdens Patch Tuesday",
    "url": "https://www.security.nl/posting/961158/Microsoft+dicht+ruim+duizend+kwetsbaarheden+tijdens+Patch+Tuesday?channel=rss",
@@ -3010,7 +2815,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.23,
+    "recency": 0.22,
     "source": 0.85,
     "quality": 0.67,
     "fit": 0.05
@@ -3073,102 +2878,6 @@
    "region": "world"
   },
   {
-   "id": "bee0f7d9c4fe",
-   "title": "Hackers plant GSocket on Linux servers for persistent access",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-plant-gsocket-on-linux-servers-for-persistent-access/",
-   "source_id": "bleepingcomputer",
-   "published_at": "2026-11-12T09:38:00Z",
-   "fetched_at": "2026-11-13T01:23:10.535365Z",
-   "summary": "Microsoft ziet dat aanvallers het open-source hulpmiddel GSocket op gehackte Linux-servers zetten. Zo blijven ze binnen, ook nadat het lek waarmee ze binnenkwamen is gepatcht.",
-   "personal_relevance": "Bij klanten met Linux-webservers is dit een goede vraag: bewaken jullie uitgaand verkeer van servers, of alleen inkomend? Het laat ook zien waarom een incident na het patchen nog niet klaar is.",
-   "limitations": [
-    "Welke lekken de aanvallers in het algemeen gebruikten om binnen te komen, staat niet in het artikel.",
-    "Het oorspronkelijke onderzoek van Microsoft kon in een eerdere run niet worden geopend; de uitleg steunt op BleepingComputer.",
-    "Wie de aanvallers zijn, wordt niet gezegd; het gaat om meerdere groepen.",
-    "De cijfers komen uit de telemetrie van één leverancier en zeggen niets over omgevingen die Microsoft niet ziet."
-   ],
-   "topics": [
-    "attack_techniques",
-    "siem_detection",
-    "incident_response"
-   ],
-   "groups": [
-    "aanvallen",
-    "detectie"
-   ],
-   "relevance_score": 81,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.25,
-    "source": 0.68,
-    "quality": 0.7,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-13T01:33:00Z",
-   "reading_minutes": 3,
-   "format_version": 2,
-   "headline": "Aanvallers houden toegang tot Linux-servers met legitiem GSocket",
-   "story": [
-    "Microsoft ziet dat meerdere groepen aanvallers GSocket op Linux-servers zetten. GSocket is een legitiem open-source hulpmiddel om computers achter een firewall te bereiken. Aanvallers gebruiken het om binnen te blijven, ook nadat het lek waarmee ze binnenkwamen is gedicht. Tussen maart en augustus steeg het aantal detecties met 356,2 procent. 87,1 procent van de gevallen ging om webapplicaties en hosting, vooral PHP-sites en cPanel.",
-    "Hoe werkt het? Normaal maak je voor beheer op afstand een verbinding naar de server, en een firewall bepaalt welke inkomende verbindingen mogen. GSocket draait dat om. Zowel de gehackte server als de aanvaller maken een uitgaande verbinding naar het Global Socket Relay Network. Dat koppelt de twee aan elkaar, met versleuteling. Vergelijk het met twee mensen die elkaar niet kunnen bellen, maar allebei dezelfde centrale bellen die hen doorverbindt. De server heeft geen open poort of publiek IP-adres nodig, en de aanvaller heeft geen eigen C2-server nodig.",
-    "Om ook na een herstart binnen te blijven (persistentie), vermommen de aanvallers GSocket als een kernel-thread: een proces dat eruitziet als een onderdeel van het besturingssysteem. Ze starten het via cron-jobs, systemd-services of de opstartbestanden van de shell. In sommige gevallen probeerden ze ook root te worden via de Linux-kernelfout Dirty Frag (CVE-2026-43284).",
-    "Hoe zie je het? Inkomende firewallregels zien niets, want al het verkeer gaat naar buiten. Wat wel helpt, volgens Microsoft: uitgaand verkeer beperken tot vaste bestemmingen (egress filtering) en uitgaande verbindingen bewaken. Controleer cron-jobs, systemd-services en opstartbestanden op onbekende regels. Verwijder GSocket, controleer dat verbindingen naar het relaynetwerk stoppen en patch CVE-2026-43284.",
-    "De les voor organisaties: patchen sluit de deur, maar niet de achterdeur die er al ligt. Na een misbruikt lek hoort altijd de vraag of de aanvaller al binnen was. Omdat GSocket een legitiem hulpmiddel is, slaat niet elke scanner er alarm op; gedrag en uitgaand verkeer zijn hier betere signalen."
-   ],
-   "key_facts": [
-    "Het onderzoek komt van Microsoft, op basis van telemetrie van Microsoft Defender for Endpoint.",
-    "GSocket-detecties stegen tussen maart en augustus 2026 met 356,2 procent.",
-    "87,1 procent van de incidenten betrof webapplicaties en hosting: PHP-webapps en cPanel 63,9 procent, Apache 24,3 procent; vooral onderwijs en onderzoek waren doelwit.",
-    "Server en aanvaller verbinden allebei naar buiten met het Global Socket Relay Network; de server heeft geen inkomende poort of publiek IP-adres nodig.",
-    "Persistentie via vermomming als kernel-thread, cron-jobs, systemd-services en shell-opstartbestanden.",
-    "In sommige gevallen probeerden aanvallers root te worden via Dirty Frag (CVE-2026-43284)."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Een vermomd proces vind je vaak aan de details. Echte kernel-threads hebben ouderproces 2 (kthreadd) en draaien als root. Een 'kworker' met ouderproces 1 die als webgebruiker www-data draait, hoort daar niet.",
-    "language": "bash",
-    "code": "$ ps -eo pid,ppid,user,cmd | grep kworker\n   57      2 root      [kworker/0:1-events]\n   88      2 root      [kworker/1:0-mm_percpu_wq]\n 4113      1 www-data  [kworker/1:2]",
-    "note": "Nagebouwd voorbeeld; de procesnummers zijn verzonnen. De bron noemt de vermomming als kernel-thread, niet deze specifieke uitvoer."
-   },
-   "terms": [
-    {
-     "term": "C2-server",
-     "explanation": "Command and control: de server waarmee een aanvaller zijn malware opdrachten geeft en gegevens terugkrijgt."
-    },
-    {
-     "term": "persistentie",
-     "explanation": "Maatregelen van een aanvaller om toegang te houden, ook na een herstart of een wachtwoordwissel (persistence)."
-    },
-    {
-     "term": "kernel-thread",
-     "explanation": "Een taak van het besturingssysteem zelf. In een proceslijst staat de naam tussen blokhaken, zoals [kworker]; aanvallers geven hun malware daarom zo'n naam."
-    },
-    {
-     "term": "cron-jobs",
-     "explanation": "Taken die Linux automatisch op vaste tijden of bij het opstarten uitvoert. Handig voor beheer, maar ook voor aanvallers die hun software steeds opnieuw willen starten."
-    },
-    {
-     "term": "systemd-services",
-     "explanation": "Diensten die Linux automatisch start en bewaakt. Een aanvaller die er een toevoegt, zorgt dat zijn programma na elke herstart weer draait."
-    },
-    {
-     "term": "egress filtering",
-     "explanation": "Uitgaand verkeer beperken tot bestemmingen die echt nodig zijn. Zo kan malware die naar buiten wil bellen, dat niet zomaar."
-    }
-   ],
-   "learning": "Aanvalstechnieken uitgelegd",
-   "soort": "onderzoek",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; praktische uitleg van persistentie en uitgaand verkeer voor detectie."
-   },
-   "takeaway": "Een verbinding die van binnen naar buiten wordt opgezet, omzeilt inkomende firewallregels. Daarom is het beperken en bewaken van uitgaand verkeer van servers net zo belangrijk als het afschermen van inkomend verkeer.",
-   "region": "world"
-  },
-  {
    "id": "4d2baf54099d",
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
    "url": "https://www.bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw/",
@@ -3206,7 +2915,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.25,
+    "recency": 0.24,
     "source": 0.68,
     "quality": 0.73,
     "fit": 0.05
@@ -3274,101 +2983,6 @@
    "patch_status": "patch_beschikbaar"
   },
   {
-   "id": "1838248a60d9",
-   "title": "Policy and Disclosure: 2026 Edition",
-   "url": "https://projectzero.google/2026/11/disclosure-policy.html",
-   "source_id": "project_zero",
-   "published_at": "2026-11-13T08:00:00Z",
-   "fetched_at": "2026-11-14T01:23:26.006906Z",
-   "summary": "Google Project Zero publiceert details van lekken voortaan een vast aantal dagen na de melding, ook als er al een patch is. Die termijn daalt stap voor stap van 90 naar 30 dagen. De reden: AI maakt vinden en misbruiken sneller.",
-   "personal_relevance": "Bij klanten die patchen in maandelijkse cycli is dit een goed gespreksonderwerp: hoe snel kunnen ze reageren als details van een lek kort na de patch openbaar zijn?",
-   "limitations": [
-    "Of andere onderzoeksteams of leveranciers hun termijnen ook inkorten, is onbekend.",
-    "Of makers echt sneller gaan patchen, of vaker deadlines laten verlopen, moet nog blijken; makers wezen zelf op dat risico.",
-    "Het is het beleid van één team van Google; het geldt niet voor lekken die anderen melden."
-   ],
-   "official_docs": [
-    {
-     "label": "Project Zero: Policy and Disclosure: 2026 Edition",
-     "url": "https://projectzero.google/2026/11/disclosure-policy.html"
-    },
-    {
-     "label": "Project Zero: huidige beleidspagina (90+30)",
-     "url": "https://projectzero.google/vulnerability-disclosure-policy.html"
-    }
-   ],
-   "topics": [
-    "vulnerability_management",
-    "vulnerabilities_cve"
-   ],
-   "groups": [
-    "vm",
-    "kwetsbaarheden"
-   ],
-   "relevance_score": 81,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.26,
-    "source": 0.8,
-    "quality": 0.68,
-    "fit": 0.0
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-14T01:36:09Z",
-   "reading_minutes": 3,
-   "format_version": 2,
-   "headline": "Project Zero maakt lekken sneller openbaar: van 90+30 naar 30 dagen",
-   "story": [
-    "Google Project Zero, het team dat lekken zoekt in software van anderen, verandert zijn regels voor openbaarmaking. Sinds 2021 kreeg een maker 90 dagen voor een fix. Kwam die er, dan volgden nog 30 dagen voor de uitrol, voordat de details openbaar werden. Nu wordt het 'Full X': de details komen X dagen na de melding naar buiten, punt. Full 90 geldt vanaf 13 november 2026, Full 60 vanaf 2 februari 2027 en Full 30 vanaf 3 januari 2028. Extra uitstel (een grace period) verdwijnt.",
-    "Hoe werkt dit normaal? Bij gecoördineerde openbaarmaking meldt een onderzoeker een lek eerst vertrouwelijk aan de maker. Die krijgt tijd om een patch te maken. Daarna komen de details openbaar, zodat verdedigers begrijpen wat er speelt en makers niet eindeloos kunnen wachten. De 30 extra dagen waren bedoeld om gebruikers tijd te geven de patch te installeren, voordat aanvallers de details kenden.",
-    "Waarom verandert dat? Volgens Project Zero maken taalmodellen het vinden en misbruiken van lekken sneller. Daardoor is de kans groter dat ook kwaadwillenden hetzelfde lek vinden. Ook kunnen aanvallers een patch sneller terugrekenen naar het lek dat hij dicht (reverse engineering). De tijd tussen een patch en de installatie, de patch gap, is daardoor gevaarlijker geworden. 'Patch soak time is no longer meaningful', schrijft het team. Bovendien vindt Project Zero nu meerdere lekken per week, te veel om per geval te onderhandelen.",
-    "Wat betekent het? Actief misbruikte lekken vallen onder het aparte, strengere beleid van Google. Voor makers wordt snel patchen belangrijker, net als tijdelijke maatregelen als een patch nog niet klaar is. Voor organisaties en vulnerability management is de les: technische details komen sneller na een patch openbaar, soms al voordat iedereen heeft geïnstalleerd. Het venster om te patchen wordt dus korter."
-   ],
-   "key_facts": [
-    "Project Zero hanteerde sinds 2021 '90+30': 90 dagen voor een fix plus 30 dagen voor uitrol voordat details openbaar werden.",
-    "Nieuw beleid 'Full X': openbaarmaking X dagen na de melding; Full 90 vanaf 13 november 2026, Full 60 vanaf 2 februari 2027, Full 30 vanaf 3 januari 2028.",
-    "De grace period en het variantbeleid vervallen; Project Zero blijft bijhouden of een lek is gedicht, maar dat bepaalt de datum niet meer.",
-    "Uitzonderingen: actief misbruikte lekken (Google-beleid voor applicatiebeveiliging), lekken die al openbaar zijn en verzoeken van de maker zelf.",
-    "Redenen volgens Project Zero: taalmodellen versnellen het vinden en misbruiken van lekken en het terugrekenen van patches; het team vindt nu meerdere lekken per week.",
-    "De invoering is geleidelijk, omdat makers waarschuwden dat een plotselinge wijziging ongedichte lekken zou blootleggen."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Het verschil in een rekenvoorbeeld. Oud: een patch op dag 47 betekende openbare details op dag 77. Nieuw (Full 30, vanaf 2028): details op dag 30, hoe snel de patch ook kwam. Wie pas na een maand patcht, loopt dan achter op de openbare details.",
-    "language": "text",
-    "code": "Oud beleid (90+30), patch op dag 47\n  dag  0  lek gemeld aan de maker\n  dag 47  patch verschijnt\n  dag 77  details openbaar (47 + 30)\n\nNieuw beleid (Full 30, vanaf 3 januari 2028), patch op dag 20\n  dag  0  lek gemeld aan de maker\n  dag 20  patch verschijnt\n  dag 30  details openbaar (vaste termijn)",
-    "note": "Het oude voorbeeld komt uit de beleidspagina van Project Zero; het nieuwe is een rekenvoorbeeld."
-   },
-   "terms": [
-    {
-     "term": "gecoördineerde openbaarmaking",
-     "explanation": "Afspraak waarbij een onderzoeker een lek eerst vertrouwelijk meldt aan de maker, en de details pas na een vaste termijn of een patch openbaar maakt (coordinated disclosure)."
-    },
-    {
-     "term": "taalmodellen",
-     "explanation": "AI-systemen die getraind zijn op grote hoeveelheden tekst en code, zoals de modellen achter chatbots. Ze kunnen ook code lezen en schrijven."
-    },
-    {
-     "term": "reverse engineering",
-     "explanation": "Uit een kant-en-klaar programma afleiden hoe het werkt. Bij een patch: vergelijken wat er veranderd is om te vinden welk lek is gedicht."
-    },
-    {
-     "term": "patch gap",
-     "explanation": "De tijd tussen het verschijnen van een patch en het moment dat systemen hem echt hebben. In die periode is het lek bekend maar nog niet overal gedicht."
-    }
-   ],
-   "learning": "Vulnerability management en prioriteren",
-   "soort": "achtergrond",
-   "fit": {
-    "score": 0.5,
-    "why": "Nog geen duimpjes; achtergrond over hoe lekken openbaar worden, nuttig voor vulnerability management."
-   },
-   "takeaway": "Een patch is ook een wegwijzer naar het lek. Hoe sneller aanvallers een patch kunnen terugrekenen, hoe korter de veilige tijd tussen het verschijnen en het installeren van die patch.",
-   "region": "world"
-  },
-  {
    "id": "e05f7a78ce38",
    "title": "PostgreSQL Patches 52 Flaws, Including 22-Year-Old Bug Enabling Authenticated RCE",
    "url": "https://thehackernews.com/2026/11/postgresql-patches-52-flaws-including.html",
@@ -3404,7 +3018,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.26,
+    "recency": 0.25,
     "source": 0.68,
     "quality": 0.72,
     "fit": 0.05
@@ -3568,6 +3182,99 @@
    "region": "world"
   },
   {
+   "id": "bc96c130a163",
+   "title": "Barracuda Flaws Could Be Chained to Bypass Authorization and Gain Root Access",
+   "url": "https://thehackernews.com/2026/11/barracuda-flaws-could-be-chained-to.html",
+   "source_id": "the_hacker_news",
+   "published_at": "2026-11-03T15:59:19Z",
+   "fetched_at": "2026-11-05T18:27:30.712169Z",
+   "summary": "Twee lekken in Barracuda-apparaten zijn te combineren tot volledige controle. Op de Email Security Gateway is daarvoor geen inlog nodig. Barracuda en CISA bevestigen misbruik; patch en scherm de beheerinterface af.",
+   "personal_relevance": "Securityapparaten zijn bij klanten vaak een blinde vlek. Vraag of de beheerinterfaces van hun mailgateway en firewall vanaf internet bereikbaar zijn, en of die apparaten in de scans van vulnerability management zitten.",
+   "limitations": [
+    "Barracuda en CISA zeggen niet wie de lekken misbruikt en met welk doel.",
+    "De gepatchte versies van de vijf andere producten staan in het advies van Barracuda, niet in de gelezen artikelen.",
+    "De technische werking komt uit de analyse van watchTowr, een securitybedrijf, zoals beschreven door The Hacker News."
+   ],
+   "topics": [
+    "exploited_vulnerabilities",
+    "vulnerabilities_cve",
+    "vulnerability_management",
+    "edge_devices"
+   ],
+   "groups": [
+    "kwetsbaarheden",
+    "vm"
+   ],
+   "relevance_score": 80,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.15,
+    "source": 0.68,
+    "quality": 0.77,
+    "fit": 0.05
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-16T05:10:00Z",
+   "reading_minutes": 4,
+   "format_version": 2,
+   "headline": "Misbruikt lek in Barracuda-mailgateway geeft root zonder inlog",
+   "story": [
+    "Barracuda meldde op 2 november twee lekken. CVE-2026-116606 (CVSS 9,3) zit alleen in de Email Security Gateway, een apparaat dat e-mail filtert voordat die bij de mailserver komt. CVE-2026-111560 (CVSS 8,6) zit in zes producten, waaronder de Web Application Firewall. Een week later meldde Barracuda misbruik bij 'een klein aantal organisaties'. CISA zette beide lekken op 10 november in de KEV-lijst.",
+    "Eerst de normale werking. Een beheerder stelt zo'n apparaat in via een beheerinterface: een webpagina waarop je inlogt. Daar kun je ook een back-up van de instellingen terugzetten. Volgens onderzoekers van watchTowr gaat het mis bij een mislukte wachtwoordwijziging. Die stopt het verzoek niet, maar geeft een rol met lage rechten. Daarmee kan iemand zonder echte inlog een back-up terugzetten.",
+    "Barracuda beschermt back-ups met een checksum, maar het geheim daarachter staat in de software zelf. Een aanvaller kan dus een vervalste back-up maken die het apparaat accepteert. Dan volgt de tweede fout, een command injection. De tijdzone uit de back-up komt later in een opdracht voor het besturingssysteem terecht, en die draait als root. Wie in dat veld eigen tekst stopt, laat het apparaat zijn opdrachten uitvoeren. Op de vijf andere producten is voor deze fout wel een beheerdersaccount nodig.",
+    "Waarom is dit urgent? Het lek wordt misbruikt, inloggen is niet nodig en de aanvaller krijgt de hoogste rechten. Wel moet hij de beheerinterface kunnen bereiken. Barracuda adviseert daarom te patchen; de Email Security Gateway is veilig vanaf 9.4.0.030. Maak de beheerinterface alleen bereikbaar vanaf vertrouwde interne netwerken en zet automatisch patchen weer aan. Een apparaat dat meerdere versies achterloopt, kan meer dan één update nodig hebben. watchTowr publiceerde geen aanvalscode, wel een tool om te controleren of een apparaat kwetsbaar is.",
+    "Voor organisaties is dit een bekend patroon: juist securityapparaten aan de rand van het netwerk zijn doelwit. Zo'n apparaat ziet al het mailverkeer, en op het apparaat zelf kijkt vaak niemand mee. De Email Security Gateway werd in 2023 ook al aangevallen, via een ander lek."
+   ],
+   "key_facts": [
+    "Barracuda publiceerde op 2 november 2026 een advies over CVE-2026-116606 (autorisatie-omzeiling vóór inlog, CVSS 9,3, alleen Email Security Gateway) en CVE-2026-111560 (command injection, CVSS 8,6).",
+    "CVE-2026-111560 raakt ook Load Balancer ADC, Message Archiver, WAF Control Center, Web Application Firewall en Web Security Gateway; daar is een beheerdersaccount nodig.",
+    "Volgens de analyse van watchTowr geeft een mislukte wachtwoordwijziging een rol met lage rechten, waarmee een back-up terug te zetten is; het geheim voor de checksum staat in de code en de tijdzonewaarde wordt als shellopdracht met root-rechten uitgevoerd.",
+    "Barracuda meldde een week na het advies misbruik bij 'a small number of organizations'; CISA zette beide CVE's op 10 november 2026 in de KEV-lijst.",
+    "De Email Security Gateway is gepatcht vanaf versie 9.4.0.030; watchTowr publiceerde geen exploit, wel een detectietool.",
+    "Volgens SecurityWeek zag het bedrijf Previdian tussen 9 en 11 november 17 pogingen tegen CVE-2026-116606, vanaf 15 IP-adressen in drie landen."
+   ],
+   "article_type": "nieuws",
+   "showcase": {
+    "caption": "Zo ontstaat een command injection, in leerboekvorm. In de bovenste versie wordt een instelling rechtstreeks in een shellopdracht geplakt. Bevat de waarde een puntkomma, dan ziet de shell daarna een tweede opdracht. De onderste versie controleert de waarde en geeft hem los door, zonder shell.",
+    "language": "python",
+    "code": "# Kwetsbaar: de waarde uit de back-up komt rechtstreeks in een shellopdracht\ntijdzone = instellingen[\"timezone\"]\nos.system(\"set-timezone \" + tijdzone)\n\n# Veiliger: alleen bekende waarden toestaan en zonder shell doorgeven\nif tijdzone not in TOEGESTANE_TIJDZONES:\n    raise ValueError(\"ongeldige tijdzone\")\nsubprocess.run([\"set-timezone\", tijdzone])",
+    "note": "Nagebouwd leerboekvoorbeeld; dit is niet de code van Barracuda. watchTowr beschrijft alleen dat de tijdzonewaarde als shellopdracht met root-rechten wordt uitgevoerd."
+   },
+   "terms": [
+    {
+     "term": "beheerinterface",
+     "explanation": "De webpagina of console waarmee een beheerder een apparaat instelt. Wie daar binnenkomt, bepaalt hoe het apparaat werkt; daarom hoort die niet open op internet te staan."
+    },
+    {
+     "term": "checksum",
+     "explanation": "Een controlegetal dat uit de inhoud van een bestand wordt berekend. Verandert de inhoud, dan klopt het getal niet meer. Met een geheime sleutel erbij kan alleen de maker een geldig getal maken."
+    },
+    {
+     "term": "command injection",
+     "explanation": "Een fout waarbij invoer in een opdracht voor het besturingssysteem terechtkomt. Een aanvaller kan dan eigen opdrachten toevoegen die de server uitvoert."
+    },
+    {
+     "term": "root",
+     "explanation": "De hoogste beheerder op een Linux-systeem. Wie root is, kan alles op het apparaat lezen, wijzigen en uitvoeren."
+    },
+    {
+     "term": "KEV-lijst",
+     "explanation": "Known Exploited Vulnerabilities: de lijst van CISA met kwetsbaarheden waarvan bewezen is dat ze worden misbruikt. Een goede graadmeter voor wat je als eerste moet patchen."
+    }
+   ],
+   "soort": "kwetsbaarheid",
+   "fit": {
+    "score": 0.55,
+    "why": "Nog geen duimpjes; misbruikt lek in randapparatuur met concrete uitleg van de fout en wat je moet doen."
+   },
+   "takeaway": "Een functie om back-ups terug te zetten is een krachtige ingang: wie de inhoud bepaalt, bepaalt de instellingen. Een controlegetal beschermt alleen als het geheim erachter echt geheim blijft.",
+   "region": "world",
+   "exploitation": "actief_misbruikt",
+   "patch_status": "patch_beschikbaar"
+  },
+  {
    "id": "a665869d02d2",
    "title": "Zyxel GS1900 Patch Fails to Block Zero-Day Exploit Allowing Root Command Execution",
    "url": "https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html",
@@ -3718,7 +3425,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.18,
+    "recency": 0.17,
     "source": 0.8,
     "quality": 0.73,
     "fit": 0.0
@@ -3834,7 +3541,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.19,
+    "recency": 0.18,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.0
@@ -3928,7 +3635,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.22,
+    "recency": 0.21,
     "source": 0.68,
     "quality": 0.7,
     "fit": 0.05
@@ -4021,7 +3728,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.22,
+    "recency": 0.21,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.0
@@ -4093,6 +3800,204 @@
    "patch_status": "patch_beschikbaar"
   },
   {
+   "id": "cd6455aacef5",
+   "title": "Cisco BroadWorks and Openwave Flaws Actively Exploited Despite Available Patches",
+   "url": "https://thehackernews.com/2026/11/cisco-broadworks-and-openwave-flaws.html",
+   "source_id": "the_hacker_news",
+   "published_at": "2026-11-11T06:04:02Z",
+   "fetched_at": "2026-11-11T07:00:36.915552Z",
+   "summary": "CISA meldt misbruik van een al in augustus gedicht lek in Cisco BroadWorks en van een lek in Openwave-webmail. Volgens één onderzoeksbureau voerde een AI-agent de aanval op een Europese telecomaanbieder grotendeels zelf uit.",
+   "personal_relevance": "Klanten vragen of ze een 'oude' kwetsbaarheid nog moeten prioriteren. Dit voorbeeld laat zien waarom de KEV-status zwaarder weegt dan de CVSS-score of de leeftijd van de patch.",
+   "limitations": [
+    "Het verband tussen Operation Snowball en de KEV-toevoeging komt uit het artikel en het onderzoek van Malbear Labs; CISA zegt niet wie de lekken misbruikt.",
+    "Welke telecomaanbieder en welke bedrijven getroffen zijn, is niet bekend gemaakt.",
+    "Hoe het Openwave-lek wordt misbruikt en door wie, staat niet in de bronnen.",
+    "Het advies van Cisco en het rapport van Malbear Labs zijn in deze run niet zelf geopend."
+   ],
+   "topics": [
+    "exploited_vulnerabilities",
+    "attack_techniques",
+    "vulnerability_management",
+    "web_software_security"
+   ],
+   "groups": [
+    "kwetsbaarheden",
+    "aanvallen",
+    "vm",
+    "web"
+   ],
+   "relevance_score": 80,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.22,
+    "source": 0.68,
+    "quality": 0.67,
+    "region": 0.02,
+    "fit": 0.0
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-12T05:10:00Z",
+   "reading_minutes": 4,
+   "format_version": 2,
+   "headline": "XXE-lek in Cisco BroadWorks misbruikt, volgens onderzoekers door AI-agent",
+   "story": [
+    "CISA zette op 10 november twee lekken op de KEV-lijst, omdat ze worden misbruikt. Het belangrijkste is CVE-2026-20320 in Cisco BroadWorks, een platform waarmee telecomaanbieders telefonie- en communicatiediensten leveren. Cisco dichtte het lek al in augustus. Het tweede lek, CVE-2026-111793, zit in de Media Transcoder van Openwave-webmail en is in oktober gedicht.",
+    "Hoe werkt het BroadWorks-lek? Programma's praten met BroadWorks via een interface die berichten in XML gebruikt. XML kent 'entiteiten': verwijzingen die de lezer van het bestand vervangt door iets anders. Een externe entiteit kan verwijzen naar een bestand op de server zelf. Bij een XXE-fout volgt de server zo'n verwijzing blind. Een aanvaller zonder account kan zo gevoelige configuratiebestanden laten uitlezen.",
+    "Het onderzoeksbureau Malbear Labs koppelt het lek aan 'Operation Snowball'. Een onbekende, Chineessprekende aanvaller gebruikte volgens Malbear een AI-agent op basis van een gekraakt taalmodel. Die drong via het lek een Europese telecomaanbieder en 13 bedrijven op diens netwerk binnen. In ongeveer twee weken stal de agent tientallen inloggegevens, privésleutels en duizenden rijen klant- en factuurgegevens. Voor blijvende toegang gebruikte hij onder meer een webshell en de tunneltool Chisel. De agent paste zich volgens de onderzoekers zelf aan verdedigingsmaatregelen aan.",
+    "Waarom urgent? Het lek vraagt geen inlog en de patch bestaat al maanden: wie hem nog niet heeft, loopt achter op aanvallers. Vulnerability management laat zien welke BroadWorks-systemen nog een oude versie draaien; de KEV-lijst zegt dat het nu moet. In de logs let je op nieuwe bestanden in webmappen en op tunnels naar buiten vanaf de server.",
+    "Voor organisaties is de les dubbel. Een oud, gedicht lek wordt pas gevaarlijk als het blijft liggen. En een AI-agent kan zo'n achterstand sneller en op grotere schaal benutten dan een mens."
+   ],
+   "key_facts": [
+    "CISA zette CVE-2026-20320 (Cisco BroadWorks) en CVE-2026-111793 (Openwave Messaging Webtop Media Transcoder) op 10 november 2026 op de KEV-lijst; Amerikaanse federale instanties moeten uiterlijk 24 november 2026 patchen.",
+    "CVE-2026-20320 (CVSS 7,5) is een XXE-fout in de OCI XML-parser van BroadWorks; een aanvaller zonder inlog kan op afstand gevoelige configuratiegegevens lezen met de rechten van de BroadWorks-gebruiker. Gedicht in augustus 2026.",
+    "CVE-2026-111793 (CVSS 4,3) laat een ingelogde gebruiker documenttypen laten omzetten die niet bedoeld zijn; via een speciaal bestand kan gevoelige informatie lekken. Gedicht in oktober 2026; volgens het Japanse JVN-advies meldt de ontwikkelaar dat misbruik is gezien.",
+    "Malbear Labs koppelt CVE-2026-20320 aan 'Operation Snowball' van een onbekende, Chineessprekende aanvaller met een autonome AI-agent op basis van een gejailbreakte versie van DeepSeek Flash; doelwit was BroadWorks XSP release 23.0.1.1075 op poort 2208.",
+    "Slachtoffers waren volgens Malbear Labs een Europese telecomaanbieder en 13 bedrijven op diens infrastructuur; in ongeveer twee weken werden honderden systemen in kaart gebracht, tientallen sets inloggegevens buitgemaakt en duizenden rijen abonnee-, factuur- en apparaatgegevens weggesluisd.",
+    "Buit en middelen volgens Malbear Labs: de privésleutel voor de systeemidentiteit, drie sets SSL-gegevens en drie andere privésleutels; tools Sliver, Chisel en de webshell Behinder."
+   ],
+   "article_type": "nieuws",
+   "showcase": {
+    "caption": "XXE voorkomen zit vaak in één instelling van de XML-lezer. Bovenaan een lezer die externe entiteiten volgt; onderaan dezelfde lezer met die functie uit, zodat verwijzingen naar bestanden of adressen worden genegeerd.",
+    "language": "python",
+    "code": "from lxml import etree\n\n# Kwetsbaar: de lezer vervangt entiteiten, ook als ze naar een bestand verwijzen\nonveilig = etree.XMLParser(resolve_entities=True)\n\n# Veiliger: entiteiten niet invullen en geen netwerk gebruiken\nveilig = etree.XMLParser(resolve_entities=False, no_network=True)\n\ndoc = etree.fromstring(bericht_van_buiten, parser=veilig)",
+    "note": "Leerboekvoorbeeld in Python met de bibliotheek lxml; BroadWorks zelf werkt anders en de bron toont geen code."
+   },
+   "terms": [
+    {
+     "term": "KEV-lijst",
+     "explanation": "Known Exploited Vulnerabilities: de lijst van CISA met kwetsbaarheden waarvan bewezen is dat ze worden misbruikt. Een goede graadmeter voor wat je als eerste moet patchen."
+    },
+    {
+     "term": "XML",
+     "explanation": "Een tekstformaat om gegevens gestructureerd op te slaan en uit te wisselen, met labels tussen punthaken zoals in HTML. Browsers en veel andere software lezen het automatisch in."
+    },
+    {
+     "term": "XXE",
+     "explanation": "XML External Entity: een fout waarbij een server in een XML-bestand ook verwijzingen naar andere bestanden of adressen volgt. Een aanvaller kan zo gegevens lezen of verzoeken laten doen die niet bedoeld zijn."
+    },
+    {
+     "term": "AI-agent",
+     "explanation": "Een programma dat een taalmodel zelf acties laat uitvoeren, zoals opdrachten draaien en resultaten lezen, en dan zelf de volgende stap kiest."
+    },
+    {
+     "term": "privésleutels",
+     "explanation": "Het geheime deel van een sleutelpaar waarmee een systeem bewijst wie het is of versleutelde gegevens opent. Wie de privésleutel steelt, kan zich als dat systeem voordoen."
+    },
+    {
+     "term": "webshell",
+     "explanation": "Een klein programma dat een aanvaller op een gehackte webserver zet. Het werkt als een achterdeur: via de browser kan hij daarna opdrachten geven aan de server."
+    }
+   ],
+   "learning": "Aanvalstechnieken uitgelegd",
+   "soort": "kwetsbaarheid",
+   "fit": {
+    "score": 0.5,
+    "why": "Nog geen duimpjes; misbruikt weblek met een uitgewerkte aanvalsketen."
+   },
+   "takeaway": "Bij XXE volgt een XML-lezer verwijzingen naar bestanden of adressen die een aanvaller in het bericht stopt. De oplossing is de lezer zo instellen dat hij externe entiteiten negeert, en patchen.",
+   "region": "eu",
+   "exploitation": "actief_misbruikt",
+   "patch_status": "patch_beschikbaar"
+  },
+  {
+   "id": "bee0f7d9c4fe",
+   "title": "Hackers plant GSocket on Linux servers for persistent access",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-plant-gsocket-on-linux-servers-for-persistent-access/",
+   "source_id": "bleepingcomputer",
+   "published_at": "2026-11-12T09:38:00Z",
+   "fetched_at": "2026-11-13T01:23:10.535365Z",
+   "summary": "Microsoft ziet dat aanvallers het open-source hulpmiddel GSocket op gehackte Linux-servers zetten. Zo blijven ze binnen, ook nadat het lek waarmee ze binnenkwamen is gepatcht.",
+   "personal_relevance": "Bij klanten met Linux-webservers is dit een goede vraag: bewaken jullie uitgaand verkeer van servers, of alleen inkomend? Het laat ook zien waarom een incident na het patchen nog niet klaar is.",
+   "limitations": [
+    "Welke lekken de aanvallers in het algemeen gebruikten om binnen te komen, staat niet in het artikel.",
+    "Het oorspronkelijke onderzoek van Microsoft kon in een eerdere run niet worden geopend; de uitleg steunt op BleepingComputer.",
+    "Wie de aanvallers zijn, wordt niet gezegd; het gaat om meerdere groepen.",
+    "De cijfers komen uit de telemetrie van één leverancier en zeggen niets over omgevingen die Microsoft niet ziet."
+   ],
+   "topics": [
+    "attack_techniques",
+    "siem_detection",
+    "incident_response"
+   ],
+   "groups": [
+    "aanvallen",
+    "detectie"
+   ],
+   "relevance_score": 80,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.23,
+    "source": 0.68,
+    "quality": 0.7,
+    "fit": 0.05
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-13T01:33:00Z",
+   "reading_minutes": 3,
+   "format_version": 2,
+   "headline": "Aanvallers houden toegang tot Linux-servers met legitiem GSocket",
+   "story": [
+    "Microsoft ziet dat meerdere groepen aanvallers GSocket op Linux-servers zetten. GSocket is een legitiem open-source hulpmiddel om computers achter een firewall te bereiken. Aanvallers gebruiken het om binnen te blijven, ook nadat het lek waarmee ze binnenkwamen is gedicht. Tussen maart en augustus steeg het aantal detecties met 356,2 procent. 87,1 procent van de gevallen ging om webapplicaties en hosting, vooral PHP-sites en cPanel.",
+    "Hoe werkt het? Normaal maak je voor beheer op afstand een verbinding naar de server, en een firewall bepaalt welke inkomende verbindingen mogen. GSocket draait dat om. Zowel de gehackte server als de aanvaller maken een uitgaande verbinding naar het Global Socket Relay Network. Dat koppelt de twee aan elkaar, met versleuteling. Vergelijk het met twee mensen die elkaar niet kunnen bellen, maar allebei dezelfde centrale bellen die hen doorverbindt. De server heeft geen open poort of publiek IP-adres nodig, en de aanvaller heeft geen eigen C2-server nodig.",
+    "Om ook na een herstart binnen te blijven (persistentie), vermommen de aanvallers GSocket als een kernel-thread: een proces dat eruitziet als een onderdeel van het besturingssysteem. Ze starten het via cron-jobs, systemd-services of de opstartbestanden van de shell. In sommige gevallen probeerden ze ook root te worden via de Linux-kernelfout Dirty Frag (CVE-2026-43284).",
+    "Hoe zie je het? Inkomende firewallregels zien niets, want al het verkeer gaat naar buiten. Wat wel helpt, volgens Microsoft: uitgaand verkeer beperken tot vaste bestemmingen (egress filtering) en uitgaande verbindingen bewaken. Controleer cron-jobs, systemd-services en opstartbestanden op onbekende regels. Verwijder GSocket, controleer dat verbindingen naar het relaynetwerk stoppen en patch CVE-2026-43284.",
+    "De les voor organisaties: patchen sluit de deur, maar niet de achterdeur die er al ligt. Na een misbruikt lek hoort altijd de vraag of de aanvaller al binnen was. Omdat GSocket een legitiem hulpmiddel is, slaat niet elke scanner er alarm op; gedrag en uitgaand verkeer zijn hier betere signalen."
+   ],
+   "key_facts": [
+    "Het onderzoek komt van Microsoft, op basis van telemetrie van Microsoft Defender for Endpoint.",
+    "GSocket-detecties stegen tussen maart en augustus 2026 met 356,2 procent.",
+    "87,1 procent van de incidenten betrof webapplicaties en hosting: PHP-webapps en cPanel 63,9 procent, Apache 24,3 procent; vooral onderwijs en onderzoek waren doelwit.",
+    "Server en aanvaller verbinden allebei naar buiten met het Global Socket Relay Network; de server heeft geen inkomende poort of publiek IP-adres nodig.",
+    "Persistentie via vermomming als kernel-thread, cron-jobs, systemd-services en shell-opstartbestanden.",
+    "In sommige gevallen probeerden aanvallers root te worden via Dirty Frag (CVE-2026-43284)."
+   ],
+   "article_type": "nieuws",
+   "showcase": {
+    "caption": "Een vermomd proces vind je vaak aan de details. Echte kernel-threads hebben ouderproces 2 (kthreadd) en draaien als root. Een 'kworker' met ouderproces 1 die als webgebruiker www-data draait, hoort daar niet.",
+    "language": "bash",
+    "code": "$ ps -eo pid,ppid,user,cmd | grep kworker\n   57      2 root      [kworker/0:1-events]\n   88      2 root      [kworker/1:0-mm_percpu_wq]\n 4113      1 www-data  [kworker/1:2]",
+    "note": "Nagebouwd voorbeeld; de procesnummers zijn verzonnen. De bron noemt de vermomming als kernel-thread, niet deze specifieke uitvoer."
+   },
+   "terms": [
+    {
+     "term": "C2-server",
+     "explanation": "Command and control: de server waarmee een aanvaller zijn malware opdrachten geeft en gegevens terugkrijgt."
+    },
+    {
+     "term": "persistentie",
+     "explanation": "Maatregelen van een aanvaller om toegang te houden, ook na een herstart of een wachtwoordwissel (persistence)."
+    },
+    {
+     "term": "kernel-thread",
+     "explanation": "Een taak van het besturingssysteem zelf. In een proceslijst staat de naam tussen blokhaken, zoals [kworker]; aanvallers geven hun malware daarom zo'n naam."
+    },
+    {
+     "term": "cron-jobs",
+     "explanation": "Taken die Linux automatisch op vaste tijden of bij het opstarten uitvoert. Handig voor beheer, maar ook voor aanvallers die hun software steeds opnieuw willen starten."
+    },
+    {
+     "term": "systemd-services",
+     "explanation": "Diensten die Linux automatisch start en bewaakt. Een aanvaller die er een toevoegt, zorgt dat zijn programma na elke herstart weer draait."
+    },
+    {
+     "term": "egress filtering",
+     "explanation": "Uitgaand verkeer beperken tot bestemmingen die echt nodig zijn. Zo kan malware die naar buiten wil bellen, dat niet zomaar."
+    }
+   ],
+   "learning": "Aanvalstechnieken uitgelegd",
+   "soort": "onderzoek",
+   "fit": {
+    "score": 0.55,
+    "why": "Nog geen duimpjes; praktische uitleg van persistentie en uitgaand verkeer voor detectie."
+   },
+   "takeaway": "Een verbinding die van binnen naar buiten wordt opgezet, omzeilt inkomende firewallregels. Daarom is het beperken en bewaken van uitgaand verkeer van servers net zo belangrijk als het afschermen van inkomend verkeer.",
+   "region": "world"
+  },
+  {
    "id": "9cb2b44a4924",
    "title": "New N-able \"4EverAble2Shell\" zero-day exploited hours after PoC released",
    "url": "https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/",
@@ -4125,7 +4030,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.25,
+    "recency": 0.24,
     "source": 0.68,
     "quality": 0.67,
     "fit": 0.05
@@ -4184,6 +4089,101 @@
    "region": "world",
    "exploitation": "actief_misbruikt",
    "patch_status": "workaround"
+  },
+  {
+   "id": "1838248a60d9",
+   "title": "Policy and Disclosure: 2026 Edition",
+   "url": "https://projectzero.google/2026/11/disclosure-policy.html",
+   "source_id": "project_zero",
+   "published_at": "2026-11-13T08:00:00Z",
+   "fetched_at": "2026-11-14T01:23:26.006906Z",
+   "summary": "Google Project Zero publiceert details van lekken voortaan een vast aantal dagen na de melding, ook als er al een patch is. Die termijn daalt stap voor stap van 90 naar 30 dagen. De reden: AI maakt vinden en misbruiken sneller.",
+   "personal_relevance": "Bij klanten die patchen in maandelijkse cycli is dit een goed gespreksonderwerp: hoe snel kunnen ze reageren als details van een lek kort na de patch openbaar zijn?",
+   "limitations": [
+    "Of andere onderzoeksteams of leveranciers hun termijnen ook inkorten, is onbekend.",
+    "Of makers echt sneller gaan patchen, of vaker deadlines laten verlopen, moet nog blijken; makers wezen zelf op dat risico.",
+    "Het is het beleid van één team van Google; het geldt niet voor lekken die anderen melden."
+   ],
+   "official_docs": [
+    {
+     "label": "Project Zero: Policy and Disclosure: 2026 Edition",
+     "url": "https://projectzero.google/2026/11/disclosure-policy.html"
+    },
+    {
+     "label": "Project Zero: huidige beleidspagina (90+30)",
+     "url": "https://projectzero.google/vulnerability-disclosure-policy.html"
+    }
+   ],
+   "topics": [
+    "vulnerability_management",
+    "vulnerabilities_cve"
+   ],
+   "groups": [
+    "vm",
+    "kwetsbaarheden"
+   ],
+   "relevance_score": 80,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.25,
+    "source": 0.8,
+    "quality": 0.68,
+    "fit": 0.0
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-14T01:36:09Z",
+   "reading_minutes": 3,
+   "format_version": 2,
+   "headline": "Project Zero maakt lekken sneller openbaar: van 90+30 naar 30 dagen",
+   "story": [
+    "Google Project Zero, het team dat lekken zoekt in software van anderen, verandert zijn regels voor openbaarmaking. Sinds 2021 kreeg een maker 90 dagen voor een fix. Kwam die er, dan volgden nog 30 dagen voor de uitrol, voordat de details openbaar werden. Nu wordt het 'Full X': de details komen X dagen na de melding naar buiten, punt. Full 90 geldt vanaf 13 november 2026, Full 60 vanaf 2 februari 2027 en Full 30 vanaf 3 januari 2028. Extra uitstel (een grace period) verdwijnt.",
+    "Hoe werkt dit normaal? Bij gecoördineerde openbaarmaking meldt een onderzoeker een lek eerst vertrouwelijk aan de maker. Die krijgt tijd om een patch te maken. Daarna komen de details openbaar, zodat verdedigers begrijpen wat er speelt en makers niet eindeloos kunnen wachten. De 30 extra dagen waren bedoeld om gebruikers tijd te geven de patch te installeren, voordat aanvallers de details kenden.",
+    "Waarom verandert dat? Volgens Project Zero maken taalmodellen het vinden en misbruiken van lekken sneller. Daardoor is de kans groter dat ook kwaadwillenden hetzelfde lek vinden. Ook kunnen aanvallers een patch sneller terugrekenen naar het lek dat hij dicht (reverse engineering). De tijd tussen een patch en de installatie, de patch gap, is daardoor gevaarlijker geworden. 'Patch soak time is no longer meaningful', schrijft het team. Bovendien vindt Project Zero nu meerdere lekken per week, te veel om per geval te onderhandelen.",
+    "Wat betekent het? Actief misbruikte lekken vallen onder het aparte, strengere beleid van Google. Voor makers wordt snel patchen belangrijker, net als tijdelijke maatregelen als een patch nog niet klaar is. Voor organisaties en vulnerability management is de les: technische details komen sneller na een patch openbaar, soms al voordat iedereen heeft geïnstalleerd. Het venster om te patchen wordt dus korter."
+   ],
+   "key_facts": [
+    "Project Zero hanteerde sinds 2021 '90+30': 90 dagen voor een fix plus 30 dagen voor uitrol voordat details openbaar werden.",
+    "Nieuw beleid 'Full X': openbaarmaking X dagen na de melding; Full 90 vanaf 13 november 2026, Full 60 vanaf 2 februari 2027, Full 30 vanaf 3 januari 2028.",
+    "De grace period en het variantbeleid vervallen; Project Zero blijft bijhouden of een lek is gedicht, maar dat bepaalt de datum niet meer.",
+    "Uitzonderingen: actief misbruikte lekken (Google-beleid voor applicatiebeveiliging), lekken die al openbaar zijn en verzoeken van de maker zelf.",
+    "Redenen volgens Project Zero: taalmodellen versnellen het vinden en misbruiken van lekken en het terugrekenen van patches; het team vindt nu meerdere lekken per week.",
+    "De invoering is geleidelijk, omdat makers waarschuwden dat een plotselinge wijziging ongedichte lekken zou blootleggen."
+   ],
+   "article_type": "nieuws",
+   "showcase": {
+    "caption": "Het verschil in een rekenvoorbeeld. Oud: een patch op dag 47 betekende openbare details op dag 77. Nieuw (Full 30, vanaf 2028): details op dag 30, hoe snel de patch ook kwam. Wie pas na een maand patcht, loopt dan achter op de openbare details.",
+    "language": "text",
+    "code": "Oud beleid (90+30), patch op dag 47\n  dag  0  lek gemeld aan de maker\n  dag 47  patch verschijnt\n  dag 77  details openbaar (47 + 30)\n\nNieuw beleid (Full 30, vanaf 3 januari 2028), patch op dag 20\n  dag  0  lek gemeld aan de maker\n  dag 20  patch verschijnt\n  dag 30  details openbaar (vaste termijn)",
+    "note": "Het oude voorbeeld komt uit de beleidspagina van Project Zero; het nieuwe is een rekenvoorbeeld."
+   },
+   "terms": [
+    {
+     "term": "gecoördineerde openbaarmaking",
+     "explanation": "Afspraak waarbij een onderzoeker een lek eerst vertrouwelijk meldt aan de maker, en de details pas na een vaste termijn of een patch openbaar maakt (coordinated disclosure)."
+    },
+    {
+     "term": "taalmodellen",
+     "explanation": "AI-systemen die getraind zijn op grote hoeveelheden tekst en code, zoals de modellen achter chatbots. Ze kunnen ook code lezen en schrijven."
+    },
+    {
+     "term": "reverse engineering",
+     "explanation": "Uit een kant-en-klaar programma afleiden hoe het werkt. Bij een patch: vergelijken wat er veranderd is om te vinden welk lek is gedicht."
+    },
+    {
+     "term": "patch gap",
+     "explanation": "De tijd tussen het verschijnen van een patch en het moment dat systemen hem echt hebben. In die periode is het lek bekend maar nog niet overal gedicht."
+    }
+   ],
+   "learning": "Vulnerability management en prioriteren",
+   "soort": "achtergrond",
+   "fit": {
+    "score": 0.5,
+    "why": "Nog geen duimpjes; achtergrond over hoe lekken openbaar worden, nuttig voor vulnerability management."
+   },
+   "takeaway": "Een patch is ook een wegwijzer naar het lek. Hoe sneller aanvallers een patch kunnen terugrekenen, hoe korter de veilige tijd tussen het verschijnen en het installeren van die patch.",
+   "region": "world"
   },
   {
    "id": "6852a83cc063",
@@ -4501,7 +4501,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.15,
+    "recency": 0.14,
     "source": 0.8,
     "quality": 0.7,
     "fit": 0.0
@@ -4640,7 +4640,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.25,
+    "recency": 0.24,
     "source": 0.51,
     "quality": 0.7,
     "fit": 0.05
@@ -4738,7 +4738,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.25,
+    "recency": 0.23,
     "source": 0.51,
     "quality": 0.7,
     "fit": 0.0
@@ -4807,123 +4807,6 @@
    "region": "world",
    "exploitation": "geen_misbruik_bekend",
    "patch_status": "workaround"
-  },
-  {
-   "id": "29c8bcf132e2",
-   "title": "FBI warns ARTEX AI hacking tool is powering global cyberattacks",
-   "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
-   "source_id": "bleepingcomputer",
-   "published_at": "2026-11-15T18:29:53Z",
-   "fetched_at": "2026-11-16T02:24:12.915315Z",
-   "summary": "De FBI bevestigt in een officieel advies dat meerdere aanvallers het AI-framework ARTEX gebruiken, soms van eerste poging tot beheerdersrechten in minder dan drie uur. Het advies zegt vooral waar je moet kijken.",
-   "personal_relevance": "Klanten zullen naar dit FBI-advies vragen. Een goede wedervraag: kennen jullie al je systemen die vanaf internet bereikbaar zijn, en hoe snel wordt een melding 's nachts opgepakt?",
-   "limitations": [
-    "Het FBI-advies zelf was niet te openen; deze uitleg volgt het verslag van BleepingComputer.",
-    "Welke aanvallers het precies zijn en hoeveel organisaties zijn getroffen, staat niet in het bericht.",
-    "Het werkelijke aantal ARTEX-consoles is volgens de onderzoekers waarschijnlijk hoger dan 1.600.",
-    "De IOC's in het advies kunnen verouderd zijn."
-   ],
-   "topics": [
-    "threat_intelligence",
-    "attack_techniques",
-    "siem_detection",
-    "cloud_attacks"
-   ],
-   "groups": [
-    "ti",
-    "aanvallen",
-    "detectie",
-    "incidenten"
-   ],
-   "relevance_score": 78,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.29,
-    "source": 0.68,
-    "quality": 0.57,
-    "fit": 0.0
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-16T05:10:00Z",
-   "reading_minutes": 4,
-   "format_version": 2,
-   "headline": "FBI waarschuwt: AI-tool ARTEX zoekt vergeten systemen op",
-   "story": [
-    "De FBI bracht op vrijdag 13 november een FLASH-advies uit over ARTEX. Dat is een open-source raamwerk voor penetratietesten, geschreven in Go. Het laat AI-agenten verkennen, lekken zoeken, inbreken en gegevens wegsluizen, met weinig menselijke sturing. Volgens de FBI gebruiken meerdere aanvallers het sinds minstens augustus 2026. Doelwitten zitten onder meer in de financiële sector, overheid, technologie, defensie en zorg. Eerder beschreven onder meer Microsoft, Google en Datadog al aanvallen met ARTEX; nieuw is dat de FBI het nu officieel bevestigt en adviezen geeft.",
-    "Hoe werkt het? ARTEX heeft geen eigen AI-model, maar stuurt bestaande taalmodellen aan. De aanvaller geeft een doel op. ARTEX vertaalt dat in opdrachten voor gespecialiseerde agenten, die elk een stap uitvoeren. Zo kan één aanvaller meerdere organisaties tegelijk aanvallen. Volgens de FBI gingen sommige inbraken in minder dan drie uur van eerste doelwit naar beheerdersrechten.",
-    "De FBI ziet dat ARTEX vooral succes heeft bij systemen waar weinig aandacht naar gaat: partnerportalen, apps voor medewerkers, oude diensten en koppelingen met derden. Dat past bij hoe zo'n agent werkt: hij probeert alles wat bereikbaar is, zonder moe te worden. Een vergeten systeem dat niemand patcht of bekijkt, is dan snel gevonden. Onderzoekers telden begin november meer dan 1.600 bereikbare ARTEX-consoles. De maker haalde de code in oktober offline, maar kopieën en een commerciële versie blijven in omloop.",
-    "Wat adviseert de FBI? Beveilig apps die op internet staan en beperk de toegang tot cloudbeheer. Controleer welke rechten applicaties hebben en bekijk inloglogs. Zet een rate limit op gevoelige API's. Let in de SIEM op pieken in automatische verzoeken, verdachte cloudactiviteit, onverwachte wijzigingen in inloggegevens of rechten en grote gegevensoverdrachten. Het advies bevat ook IOC's, maar de FBI waarschuwt dat IP-adressen al veranderd kunnen zijn.",
-    "Voor organisaties verandert vooral de snelheid. Wie pas de volgende werkdag naar een melding kijkt, kan te laat zijn als een inbraak in drie uur rond is. Vulnerability management moet daarnaast het hele aanvalsoppervlak kennen, ook de systemen die niemand meer op de lijst heeft."
-   ],
-   "key_facts": [
-    "De FBI publiceerde op vrijdag 13 november 2026 een FLASH-advies van 13 pagina's over ARTEX (BleepingComputer, 15 november 2026).",
-    "ARTEX is een open-source, autonoom framework voor penetratietesten in Go; het heeft geen eigen model en stuurt externe taalmodellen aan, zoals Claude, GPT, DeepSeek, GLM, Grok en Kimi.",
-    "Volgens de FBI gebruiken meerdere aanvallers ARTEX sinds minstens augustus 2026; sommige inbraken gingen in minder dan drie uur van eerste doelwit naar beheerdersrechten.",
-    "Volgens de FBI is ARTEX vooral effectief tegen partnerportalen, medewerkersapps, oude diensten en koppelingen met derden.",
-    "Begin november waren volgens onderzoekers meer dan 1.600 ARTEX-consoles publiek bereikbaar; de oorspronkelijke repository verdween op 8 oktober 2026, maar forks en ARTEX PRO zijn nog beschikbaar.",
-    "De FBI adviseert onder meer cloudbeheer af te schermen, app-rechten en authenticatielogs te controleren, rate limits op gevoelige API's te zetten en te letten op pieken in geautomatiseerde verzoeken."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Zo kun je in een SIEM zoeken naar pieken in automatische verzoeken, een signaal dat de FBI noemt. De zoekopdracht telt per adres en per vijf minuten hoeveel verzoeken er waren en hoeveel verschillende pagina's werden opgevraagd. Veel verzoeken naar veel verschillende pagina's wijst op een programma dat systematisch zoekt.",
-    "language": "kql",
-    "code": "// Pieken in automatische verzoeken naar een webapplicatie\nWebLogs\n| where TimeGenerated > ago(1h)\n| summarize Verzoeken = count(), Paginas = dcount(Url) by ClientIP, bin(TimeGenerated, 5m)\n| where Verzoeken > 500 and Paginas > 100\n| order by Verzoeken desc",
-    "result": {
-     "columns": [
-      "ClientIP",
-      "TimeGenerated",
-      "Verzoeken",
-      "Paginas"
-     ],
-     "rows": [
-      [
-       "203.0.113.10",
-       "16-11-2026 02:15",
-       "2184",
-       "911"
-      ],
-      [
-       "198.51.100.7",
-       "16-11-2026 02:20",
-       "640",
-       "233"
-      ]
-     ]
-    },
-    "note": "Nagebouwd voorbeeld: de tabelnaam, drempels en resultaten zijn verzonnen en de adressen zijn voorbeeldadressen. Stem drempels af op het normale verkeer van je eigen applicatie."
-   },
-   "terms": [
-    {
-     "term": "penetratietesten",
-     "explanation": "Met toestemming proberen in te breken in systemen, zoals een aanvaller dat zou doen, om zwakke plekken te vinden voordat echte aanvallers dat doen."
-    },
-    {
-     "term": "AI-agenten",
-     "explanation": "Programma's die een taalmodel zelf acties laten uitvoeren, zoals opdrachten draaien en resultaten lezen, en dan zelf de volgende stap kiezen."
-    },
-    {
-     "term": "rate limit",
-     "explanation": "Een grens aan het aantal verzoeken dat iemand in een bepaalde tijd mag doen. Zo vertraag je programma's die heel snel heel veel proberen."
-    },
-    {
-     "term": "IOC's",
-     "explanation": "Indicators of compromise: sporen van een aanval, zoals IP-adressen, domeinnamen of bestandskenmerken, waarmee je in je eigen logs kunt zoeken."
-    },
-    {
-     "term": "aanvalsoppervlak",
-     "explanation": "Alle plekken waar een aanvaller een organisatie kan proberen binnen te komen, zoals websites, servers en accounts die vanaf internet bereikbaar zijn."
-    }
-   ],
-   "learning": "Aanvalstechnieken uitgelegd",
-   "soort": "advies",
-   "fit": {
-    "score": 0.5,
-    "why": "Nog geen duimpjes; officieel advies met concrete detectiepunten voor SIEM en vulnerability management."
-   },
-   "takeaway": "Een AI-agent probeert systematisch alles wat bereikbaar is. Daardoor worden vergeten systemen sneller gevonden en kan een inbraak binnen uren rond zijn; snelle detectie en een volledig beeld van je aanvalsoppervlak worden belangrijker.",
-   "region": "world"
   },
   {
    "id": "1c4ce65b251a",
@@ -5056,7 +4939,7 @@
    "relevance_score": 77,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.16,
+    "recency": 0.15,
     "source": 0.8,
     "quality": 0.6,
     "fit": 0.0
@@ -5153,7 +5036,7 @@
    "relevance_score": 77,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.17,
+    "recency": 0.16,
     "source": 0.51,
     "quality": 0.73,
     "fit": 0.0
@@ -5255,7 +5138,7 @@
    "relevance_score": 77,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.17,
+    "recency": 0.16,
     "source": 0.85,
     "quality": 0.53,
     "fit": 0.0
@@ -5342,7 +5225,7 @@
    "relevance_score": 77,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.17,
+    "recency": 0.16,
     "source": 0.68,
     "quality": 0.57,
     "region": 0.01,
@@ -5438,7 +5321,7 @@
    "relevance_score": 77,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.17,
+    "recency": 0.16,
     "source": 0.68,
     "quality": 0.57,
     "region": 0.01,
@@ -5534,7 +5417,7 @@
    "relevance_score": 77,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.19,
+    "recency": 0.18,
     "source": 0.68,
     "quality": 0.63,
     "fit": 0.0
@@ -5597,6 +5480,123 @@
    "region": "world"
   },
   {
+   "id": "29c8bcf132e2",
+   "title": "FBI warns ARTEX AI hacking tool is powering global cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
+   "source_id": "bleepingcomputer",
+   "published_at": "2026-11-15T18:29:53Z",
+   "fetched_at": "2026-11-16T02:24:12.915315Z",
+   "summary": "De FBI bevestigt in een officieel advies dat meerdere aanvallers het AI-framework ARTEX gebruiken, soms van eerste poging tot beheerdersrechten in minder dan drie uur. Het advies zegt vooral waar je moet kijken.",
+   "personal_relevance": "Klanten zullen naar dit FBI-advies vragen. Een goede wedervraag: kennen jullie al je systemen die vanaf internet bereikbaar zijn, en hoe snel wordt een melding 's nachts opgepakt?",
+   "limitations": [
+    "Het FBI-advies zelf was niet te openen; deze uitleg volgt het verslag van BleepingComputer.",
+    "Welke aanvallers het precies zijn en hoeveel organisaties zijn getroffen, staat niet in het bericht.",
+    "Het werkelijke aantal ARTEX-consoles is volgens de onderzoekers waarschijnlijk hoger dan 1.600.",
+    "De IOC's in het advies kunnen verouderd zijn."
+   ],
+   "topics": [
+    "threat_intelligence",
+    "attack_techniques",
+    "siem_detection",
+    "cloud_attacks"
+   ],
+   "groups": [
+    "ti",
+    "aanvallen",
+    "detectie",
+    "incidenten"
+   ],
+   "relevance_score": 77,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.28,
+    "source": 0.68,
+    "quality": 0.57,
+    "fit": 0.0
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-16T05:10:00Z",
+   "reading_minutes": 4,
+   "format_version": 2,
+   "headline": "FBI waarschuwt: AI-tool ARTEX zoekt vergeten systemen op",
+   "story": [
+    "De FBI bracht op vrijdag 13 november een FLASH-advies uit over ARTEX. Dat is een open-source raamwerk voor penetratietesten, geschreven in Go. Het laat AI-agenten verkennen, lekken zoeken, inbreken en gegevens wegsluizen, met weinig menselijke sturing. Volgens de FBI gebruiken meerdere aanvallers het sinds minstens augustus 2026. Doelwitten zitten onder meer in de financiële sector, overheid, technologie, defensie en zorg. Eerder beschreven onder meer Microsoft, Google en Datadog al aanvallen met ARTEX; nieuw is dat de FBI het nu officieel bevestigt en adviezen geeft.",
+    "Hoe werkt het? ARTEX heeft geen eigen AI-model, maar stuurt bestaande taalmodellen aan. De aanvaller geeft een doel op. ARTEX vertaalt dat in opdrachten voor gespecialiseerde agenten, die elk een stap uitvoeren. Zo kan één aanvaller meerdere organisaties tegelijk aanvallen. Volgens de FBI gingen sommige inbraken in minder dan drie uur van eerste doelwit naar beheerdersrechten.",
+    "De FBI ziet dat ARTEX vooral succes heeft bij systemen waar weinig aandacht naar gaat: partnerportalen, apps voor medewerkers, oude diensten en koppelingen met derden. Dat past bij hoe zo'n agent werkt: hij probeert alles wat bereikbaar is, zonder moe te worden. Een vergeten systeem dat niemand patcht of bekijkt, is dan snel gevonden. Onderzoekers telden begin november meer dan 1.600 bereikbare ARTEX-consoles. De maker haalde de code in oktober offline, maar kopieën en een commerciële versie blijven in omloop.",
+    "Wat adviseert de FBI? Beveilig apps die op internet staan en beperk de toegang tot cloudbeheer. Controleer welke rechten applicaties hebben en bekijk inloglogs. Zet een rate limit op gevoelige API's. Let in de SIEM op pieken in automatische verzoeken, verdachte cloudactiviteit, onverwachte wijzigingen in inloggegevens of rechten en grote gegevensoverdrachten. Het advies bevat ook IOC's, maar de FBI waarschuwt dat IP-adressen al veranderd kunnen zijn.",
+    "Voor organisaties verandert vooral de snelheid. Wie pas de volgende werkdag naar een melding kijkt, kan te laat zijn als een inbraak in drie uur rond is. Vulnerability management moet daarnaast het hele aanvalsoppervlak kennen, ook de systemen die niemand meer op de lijst heeft."
+   ],
+   "key_facts": [
+    "De FBI publiceerde op vrijdag 13 november 2026 een FLASH-advies van 13 pagina's over ARTEX (BleepingComputer, 15 november 2026).",
+    "ARTEX is een open-source, autonoom framework voor penetratietesten in Go; het heeft geen eigen model en stuurt externe taalmodellen aan, zoals Claude, GPT, DeepSeek, GLM, Grok en Kimi.",
+    "Volgens de FBI gebruiken meerdere aanvallers ARTEX sinds minstens augustus 2026; sommige inbraken gingen in minder dan drie uur van eerste doelwit naar beheerdersrechten.",
+    "Volgens de FBI is ARTEX vooral effectief tegen partnerportalen, medewerkersapps, oude diensten en koppelingen met derden.",
+    "Begin november waren volgens onderzoekers meer dan 1.600 ARTEX-consoles publiek bereikbaar; de oorspronkelijke repository verdween op 8 oktober 2026, maar forks en ARTEX PRO zijn nog beschikbaar.",
+    "De FBI adviseert onder meer cloudbeheer af te schermen, app-rechten en authenticatielogs te controleren, rate limits op gevoelige API's te zetten en te letten op pieken in geautomatiseerde verzoeken."
+   ],
+   "article_type": "nieuws",
+   "showcase": {
+    "caption": "Zo kun je in een SIEM zoeken naar pieken in automatische verzoeken, een signaal dat de FBI noemt. De zoekopdracht telt per adres en per vijf minuten hoeveel verzoeken er waren en hoeveel verschillende pagina's werden opgevraagd. Veel verzoeken naar veel verschillende pagina's wijst op een programma dat systematisch zoekt.",
+    "language": "kql",
+    "code": "// Pieken in automatische verzoeken naar een webapplicatie\nWebLogs\n| where TimeGenerated > ago(1h)\n| summarize Verzoeken = count(), Paginas = dcount(Url) by ClientIP, bin(TimeGenerated, 5m)\n| where Verzoeken > 500 and Paginas > 100\n| order by Verzoeken desc",
+    "result": {
+     "columns": [
+      "ClientIP",
+      "TimeGenerated",
+      "Verzoeken",
+      "Paginas"
+     ],
+     "rows": [
+      [
+       "203.0.113.10",
+       "16-11-2026 02:15",
+       "2184",
+       "911"
+      ],
+      [
+       "198.51.100.7",
+       "16-11-2026 02:20",
+       "640",
+       "233"
+      ]
+     ]
+    },
+    "note": "Nagebouwd voorbeeld: de tabelnaam, drempels en resultaten zijn verzonnen en de adressen zijn voorbeeldadressen. Stem drempels af op het normale verkeer van je eigen applicatie."
+   },
+   "terms": [
+    {
+     "term": "penetratietesten",
+     "explanation": "Met toestemming proberen in te breken in systemen, zoals een aanvaller dat zou doen, om zwakke plekken te vinden voordat echte aanvallers dat doen."
+    },
+    {
+     "term": "AI-agenten",
+     "explanation": "Programma's die een taalmodel zelf acties laten uitvoeren, zoals opdrachten draaien en resultaten lezen, en dan zelf de volgende stap kiezen."
+    },
+    {
+     "term": "rate limit",
+     "explanation": "Een grens aan het aantal verzoeken dat iemand in een bepaalde tijd mag doen. Zo vertraag je programma's die heel snel heel veel proberen."
+    },
+    {
+     "term": "IOC's",
+     "explanation": "Indicators of compromise: sporen van een aanval, zoals IP-adressen, domeinnamen of bestandskenmerken, waarmee je in je eigen logs kunt zoeken."
+    },
+    {
+     "term": "aanvalsoppervlak",
+     "explanation": "Alle plekken waar een aanvaller een organisatie kan proberen binnen te komen, zoals websites, servers en accounts die vanaf internet bereikbaar zijn."
+    }
+   ],
+   "learning": "Aanvalstechnieken uitgelegd",
+   "soort": "advies",
+   "fit": {
+    "score": 0.5,
+    "why": "Nog geen duimpjes; officieel advies met concrete detectiepunten voor SIEM en vulnerability management."
+   },
+   "takeaway": "Een AI-agent probeert systematisch alles wat bereikbaar is. Daardoor worden vergeten systemen sneller gevonden en kan een inbraak binnen uren rond zijn; snelle detectie en een volledig beeld van je aanvalsoppervlak worden belangrijker.",
+   "region": "world"
+  },
+  {
    "id": "62c945c0e6fb",
    "title": "WorkOS says attacker used ARTEX AI to breach internal sales app",
    "url": "https://www.bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app/",
@@ -5630,7 +5630,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.16,
+    "recency": 0.15,
     "source": 0.68,
     "quality": 0.53,
     "region": 0.01,
@@ -5724,7 +5724,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.17,
+    "recency": 0.16,
     "source": 0.68,
     "quality": 0.55,
     "region": 0.01,
@@ -5810,7 +5810,7 @@
    "relevance_score": 71,
    "score_parts": {
     "topic": 0.85,
-    "recency": 0.17,
+    "recency": 0.16,
     "source": 0.68,
     "quality": 0.7,
     "fit": 0.05
@@ -9315,14 +9315,14 @@
  ],
  "quality_report": {
   "fetched_items": 310,
-  "unique_after_dedupe": 1707,
+  "unique_after_dedupe": 1773,
   "merged_duplicates": 1,
   "shown": 53,
   "decisions": {
-   "included": 627,
-   "below_threshold": 446,
-   "no_topic": 489,
-   "excluded": 129,
+   "included": 654,
+   "below_threshold": 467,
+   "no_topic": 503,
+   "excluded": 133,
    "source_cap": 16
   },
   "processing": {
@@ -9341,12 +9341,12 @@
    "unit42": 4,
    "google_threat_intel": 5,
    "security_nl": 3,
-   "the_hacker_news": 12,
    "microsoft_threat_intel": 3,
    "datadog_security_labs": 1,
-   "huntress_blog": 5,
+   "the_hacker_news": 12,
    "bleepingcomputer": 12,
    "cisco_talos": 3,
+   "huntress_blog": 5,
    "project_zero": 1,
    "securityweek": 3,
    "the_record": 1
@@ -9413,7 +9413,7 @@
    "api_key_present": false,
    "processed": 0,
    "failed": [],
-   "skipped_no_key": 1020
+   "skipped_no_key": 1068
   },
   "queue_size": 10,
   "invalid_enrichment": [],
@@ -9426,10 +9426,46 @@
   "max_per_source": 12,
   "not_shown": [
    {
+    "title": "Palo Alto Networks waarschuwt voor misbruik van firewall-lek",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/965307/Palo+Alto+Networks+waarschuwt+voor+misbruik+van+firewall-lek?channel=rss",
+    "relevance_score": 91,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Citrix meldt kritieke kwetsbaarheden in NetScaler ADC en Gateway",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/965296/Citrix+meldt+kritieke+kwetsbaarheden+in+NetScaler+ADC+en+Gateway?channel=rss",
+    "relevance_score": 91,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "NCSC-2026-0563 [1.00] [M/H] Kwetsbaarheden verholpen in SolarWinds Web Help Desk",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0563",
+    "relevance_score": 89,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0562 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Windows componenten",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0562",
+    "relevance_score": 89,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
     "title": "NCSC-2026-0560 [1.00] [H/H] Kwetsbaarheden verholpen in Citrix NetScaler",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0560",
-    "relevance_score": 89,
+    "relevance_score": 88,
     "decision": "included",
     "excluded_by": []
    },
@@ -9437,7 +9473,7 @@
     "title": "NCSC-2026-0559 [1.00] [M/H] Kwetsbaarheden verholpen in Palo Alto Networks PAN-OS",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0559",
-    "relevance_score": 89,
+    "relevance_score": 88,
     "decision": "excluded",
     "excluded_by": [
      "ncsc_lower_likelihood"
@@ -9447,7 +9483,7 @@
     "title": "NCSC-2026-0558 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Dreamweaver Desktop",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0558",
-    "relevance_score": 89,
+    "relevance_score": 88,
     "decision": "excluded",
     "excluded_by": [
      "ncsc_lower_likelihood"
@@ -9457,7 +9493,7 @@
     "title": "NCSC-2026-0556 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Experience Manager",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0556",
-    "relevance_score": 89,
+    "relevance_score": 88,
     "decision": "excluded",
     "excluded_by": [
      "ncsc_lower_likelihood"
@@ -9467,7 +9503,7 @@
     "title": "NCSC-2026-0554 [1.00] [M/H] Kwetsbaarheden verholpen in Drupal Webform module en andere modules",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0554",
-    "relevance_score": 89,
+    "relevance_score": 88,
     "decision": "excluded",
     "excluded_by": [
      "ncsc_lower_likelihood"
@@ -9477,117 +9513,17 @@
     "title": "NCSC-2026-0553 [1.00] [H/H] Kwetsbaarheid verholpen in Cisco Secure Email Gateway",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0553",
-    "relevance_score": 89,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
     "relevance_score": 88,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0549 [1.00] [M/H] Kwetsbaarheden verholpen in Ivanti IT Service Management en Virtual Traffic Manager",
+    "title": "NCSC-2026-0561 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft Internet Information Services (IIS)",
     "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0549",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0561",
     "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0548 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe ColdFusion",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0548",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0546 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Dynamics",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0546",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0545 [1.01] [M/H] Kwetsbaarheden verholpen in Microsoft System Center",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0545",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0544 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Developer Tools",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0544",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0543 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft SQL Server",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0543",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0542 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Azure",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0542",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0541 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Office",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0541",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0540 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Exchange server",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0540",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0539 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Windows",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0539",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
+    "decision": "included",
+    "excluded_by": []
    },
    {
     "title": "NCSC-2026-0536 [1.01] [M/H] Kwetsbaarheden verholpen in Microsoft Exchange Server",
@@ -9600,9 +9536,17 @@
     ]
    },
    {
-    "title": "NCSC-2026-0532 [1.00] [M/H] Kwetsbaarheden verholpen in Veeam Backup & Replication",
+    "title": "NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
     "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0532",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
+    "relevance_score": 87,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "NCSC-2026-0549 [1.00] [M/H] Kwetsbaarheden verholpen in Ivanti IT Service Management en Virtual Traffic Manager",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0549",
     "relevance_score": 87,
     "decision": "excluded",
     "excluded_by": [
@@ -9610,20 +9554,104 @@
     ]
    },
    {
-    "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
-    "source_id": "cisco_talos",
-    "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
-    "relevance_score": 85,
-    "decision": "included",
-    "excluded_by": []
+    "title": "NCSC-2026-0548 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe ColdFusion",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0548",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
    },
    {
-    "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
-    "source_id": "unit42",
-    "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-    "relevance_score": 85,
-    "decision": "included",
-    "excluded_by": []
+    "title": "NCSC-2026-0546 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Dynamics",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0546",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0545 [1.01] [M/H] Kwetsbaarheden verholpen in Microsoft System Center",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0545",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0544 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Developer Tools",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0544",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0543 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft SQL Server",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0543",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0542 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Azure",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0542",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0541 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Office",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0541",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0540 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Exchange server",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0540",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0539 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Windows",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0539",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0532 [1.00] [M/H] Kwetsbaarheden verholpen in Veeam Backup & Replication",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0532",
+    "relevance_score": 86,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
    },
    {
     "title": "NCSC-2026-0531 [1.00] [M/H] Kwetsbaarheden verholpen in Zimbra Collaboration Suite",
@@ -9636,25 +9664,25 @@
     ]
    },
    {
-    "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+    "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
     "source_id": "cisco_talos",
-    "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+    "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
     "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "ClickFix campaign targets crypto users with AI coding agent",
-    "source_id": "microsoft_threat_intel",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+    "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+    "source_id": "unit42",
+    "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
     "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "DIVD publiceert onderzoek naar hack: 'Aanvaller voerde ARP spoofing-aanval uit'",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/963124/DIVD+publiceert+onderzoek+naar+hack%3A+%27Aanvaller+voerde+ARP+spoofing-aanval+uit%27?channel=rss",
+    "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+    "source_id": "google_threat_intel",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/",
     "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
@@ -9668,58 +9696,50 @@
     "excluded_by": []
    },
    {
-    "title": "Drupal Webshell Attack Builds a Microsoft 365 Phishing Page",
-    "source_id": "huntress_blog",
-    "url": "https://www.huntress.com/blog/drupal-webshell-attack",
-    "relevance_score": 84,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
     "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+    "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
     "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
     "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+    "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
     "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
     "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+    "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
     "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+    "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
     "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+    "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
     "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-    "relevance_score": 84,
+    "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+    "source_id": "cisco_talos",
+    "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+    "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-    "relevance_score": 84,
+    "title": "ClickFix campaign targets crypto users with AI coding agent",
+    "source_id": "microsoft_threat_intel",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+    "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
    },
@@ -9732,57 +9752,25 @@
     "excluded_by": []
    },
    {
-    "title": "Fortinet waarschuwt voor actief misbruikt beveiligingslek in FortiManager",
+    "title": "DIVD publiceert onderzoek naar hack: 'Aanvaller voerde ARP spoofing-aanval uit'",
     "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/965222/Fortinet+waarschuwt+voor+actief+misbruikt+beveiligingslek+in+FortiManager?channel=rss",
+    "url": "https://www.security.nl/posting/963124/DIVD+publiceert+onderzoek+naar+hack%3A+%27Aanvaller+voerde+ARP+spoofing-aanval+uit%27?channel=rss",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "Kritiek BIG-IP APM-lek dat aanvallers code laat uitvoeren actief misbruikt",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/965190/Kritiek+BIG-IP+APM-lek+dat+aanvallers+code+laat+uitvoeren+actief+misbruikt?channel=rss",
+    "title": "Drupal Webshell Attack Builds a Microsoft 365 Phishing Page",
+    "source_id": "huntress_blog",
+    "url": "https://www.huntress.com/blog/drupal-webshell-attack",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+    "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
     "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
@@ -9796,45 +9784,137 @@
     "excluded_by": []
    },
    {
-    "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+    "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
     "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0526 [1.01] [M/H] Kwetsbaarheden verholpen in GeoServer",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0526",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
+    "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0525 [1.00] [M/H] Kwetsbaarheden verholpen in Linux kernel",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0525",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
+    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
    },
    {
-    "title": "PHP komt vanmiddag met geplande kritieke beveiligingsupdate",
+    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Fortinet waarschuwt voor actief misbruikt beveiligingslek in FortiManager",
     "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/962266/PHP+komt+vanmiddag+met+geplande+kritieke+beveiligingsupdate?channel=rss",
+    "url": "https://www.security.nl/posting/965222/Fortinet+waarschuwt+voor+actief+misbruikt+beveiligingslek+in+FortiManager?channel=rss",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Kritiek BIG-IP APM-lek dat aanvallers code laat uitvoeren actief misbruikt",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/965190/Kritiek+BIG-IP+APM-lek+dat+aanvallers+code+laat+uitvoeren+actief+misbruikt?channel=rss",
     "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
@@ -9848,54 +9928,6 @@
     "excluded_by": []
    },
    {
-    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "TeamViewer urges customers to patch max severity RCE chain",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
     "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
     "source_id": "the_hacker_news",
     "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
@@ -9904,41 +9936,9 @@
     "excluded_by": []
    },
    {
-    "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
-    "source_id": "the_record",
-    "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+    "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
     "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
