@@ -440,14 +440,6 @@
    "fetched_at": "2026-11-03T21:07:35.533723Z",
    "excerpt": "Oracle heeft kwetsbaarheden verholpen in diverse producten, waaronder Oracle MySQL Server, MySQL Cluster, MySQL Enterprise Backup, MySQL Connectors (waaronder Connector/ODBC) en MySQL Router. De kwetsbaarheden in Oracle MySQL betreffen diverse componenten, waaronder MySQL Server, MySQL Cluster, MySQL Enterprise Backup, MySQL Connectors en MySQL Router. De potentiële impact omvat ongeautoriseerde toegang tot of wijziging van gegevens en verstoring van de beschikbaarheid van systemen (denial-of-service). De Oracle Critical Patch Update van oktober 2026 bevat 98 nieuwe beveiligingspatches, waarvan 29 kwetsbaarheden op afstand kunnen worden misbruikt zonder authenticatie. De hoogste CVSS-score bedraagt 9,8. De ernst en impact verschillen per kwetsbaarheid en zijn afhankelijk van de getroffen component en configuratie."
   },
-  "fox_it:0306f29d8cd7": {
-   "source_id": "fox_it",
-   "title": "Releasing the Cobalt Strike Beacon Corpus",
-   "url": "https://blog.fox-it.com/2026/10/13/releasing-the-cobalt-strike-beacon-corpus/",
-   "published_raw": "Tue, 13 Oct 2026 14:26:43 +0000",
-   "fetched_at": "2026-11-03T21:07:36.244213Z",
-   "excerpt": "Authors: Yun Zheng Hu Introduction Today Fox-IT is publicly releasing its full Cobalt Strike Beacon Corpus, containing 56,843 raw beacons and their parsed configurations, from 190,182 sightings collected from 30,604 unique IP addresses running a Team Server (the Cobalt Strike command-and-control server that beacons connect back to) between 4 July 2018 and 29 September 2026, &#8230; <a href=\"https://blog.fox-it.com/2026/10/13/releasing-the-cobalt-strike-beacon-corpus/\" class=\"more-link\">Continue reading <span class=\"screen-reader-text\">Releasing the Cobalt Strike Beacon&#160;Corpus</span> <span class=\"meta-nav\">&#8594;</span></a>"
-  },
   "cisco_talos:5b0ac3b976a1": {
    "source_id": "cisco_talos",
    "title": "Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer",
@@ -1031,14 +1023,6 @@
    "published_raw": "2026-10-13T21:00:00Z",
    "fetched_at": "2026-11-03T21:07:40.290040Z",
    "excerpt": "A fake WatchGuard VPN download site steals SSL VPN credentials, then serves the real signed client. Learn how it works and how to spot it."
-  },
-  "huntress_blog:6075e84dade3": {
-   "source_id": "huntress_blog",
-   "title": "ClickFix to BEC in 24 Hours: Tragic Quadrant | Huntress",
-   "url": "https://www.huntress.com/blog/clickfix-bec-tragic-quadrant-doris",
-   "published_raw": "2026-10-13T07:00:00Z",
-   "fetched_at": "2026-11-03T21:07:40.290040Z",
-   "excerpt": "Doris searched for ChatGPT and ended up in a BEC scam. See how ClickFix, a stolen session cookie, and a hidden inbox rule chain into an OH $#!T moment."
   },
   "crowdstrike_blog:be233234ce13": {
    "source_id": "crowdstrike_blog",
@@ -14191,7 +14175,223 @@
    "published_raw": "Fri, 11 Dec 2026 08:15:39 +0000",
    "fetched_at": "2026-12-11T15:41:16.814613Z",
    "excerpt": "<p>The information of White House personnel, federal judges and congressional staff was compromised.</p>\n<p>The post <a href=\"https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/\">Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "security_nl:ad45c3e20eda": {
+   "source_id": "security_nl",
+   "title": "Saxo waarschuwt voor datalek met identiteitsbewijzen van klanten",
+   "url": "https://www.security.nl/posting/965570/Saxo+waarschuwt+voor+datalek+met+identiteitsbewijzen+van+klanten?channel=rss",
+   "published_raw": "Sat, 12 Dec 2026 15:49:16 +0100",
+   "fetched_at": "2026-12-12T15:02:00.946918Z",
+   "excerpt": "Saxo waarschuwt klanten voor een datalek, waarbij aanvallers kopieën van identiteitsbewijzen hebben buitgemaakt, alsmede ..."
+  },
+  "security_nl:1ce3bcbda6d5": {
+   "source_id": "security_nl",
+   "title": "Geen proef met stemmen via internet voor kiezers buiten Nederland",
+   "url": "https://www.security.nl/posting/965529/Geen+proef+met+stemmen+via+internet+voor+kiezers+buiten+Nederland?channel=rss",
+   "published_raw": "Sat, 12 Dec 2026 08:57:53 +0100",
+   "fetched_at": "2026-12-12T15:02:00.946918Z",
+   "excerpt": "Er komt geen proef met digitaal stemmen via internet voor kiezers buiten Nederland. De nadelen van digitaal stemmen wegen ..."
+  },
+  "security_nl:0778fc769646": {
+   "source_id": "security_nl",
+   "title": "Rechtspraak kritisch over uitbreiding bevoegdheden AIVD en MIVD",
+   "url": "https://www.security.nl/posting/965526/Rechtspraak+kritisch+over+uitbreiding+bevoegdheden+AIVD+en+MIVD?channel=rss",
+   "published_raw": "Sat, 12 Dec 2026 08:36:18 +0100",
+   "fetched_at": "2026-12-12T15:02:00.946918Z",
+   "excerpt": "De Raad voor de rechtspraak is kritisch over een wetsvoorstel van het kabinet om de bevoegdheden van inlichtingendiensten AIVD ..."
+  },
+  "security_nl:4b03dc6e03cf": {
+   "source_id": "security_nl",
+   "title": "Datalek Ryanair raakt persoonlijke gegevens van half miljoen reizigers",
+   "url": "https://www.security.nl/posting/965525/Datalek+Ryanair+raakt+persoonlijke+gegevens+van+half+miljoen+reizigers?channel=rss",
+   "published_raw": "Sat, 12 Dec 2026 08:12:52 +0100",
+   "fetched_at": "2026-12-12T15:02:00.946918Z",
+   "excerpt": "Luchtvaartmaatschappij Ryanair is getroffen door een datalek, waarbij de persoonlijke gegevens van een half miljoen reizigers ..."
+  },
+  "microsoft_threat_intel:fded04303c7e": {
+   "source_id": "microsoft_threat_intel",
+   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+   "published_raw": "Sat, 12 Dec 2026 03:20:24 +0000",
+   "fetched_at": "2026-12-12T15:02:07.447609Z",
+   "excerpt": "<p>Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/\">Beyond patching: Protecting your business against AI-enabled attacks like ARTEX</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>"
+  },
+  "microsoft_threat_intel:0598fb77bdec": {
+   "source_id": "microsoft_threat_intel",
+   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+   "published_raw": "Fri, 11 Dec 2026 21:40:18 +0000",
+   "fetched_at": "2026-12-12T15:02:07.447609Z",
+   "excerpt": "<p>Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/\">Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>"
+  },
+  "microsoft_threat_intel:6add6a8aa686": {
+   "source_id": "microsoft_threat_intel",
+   "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+   "published_raw": "Fri, 11 Dec 2026 17:00:00 +0000",
+   "fetched_at": "2026-12-12T15:02:07.447609Z",
+   "excerpt": "<p>To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence and increase the complexity of analysis and detection.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/\">ShadowWraith &amp; FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>"
+  },
+  "datadog_security_labs:4bb2335572bc": {
+   "source_id": "datadog_security_labs",
+   "title": "NemesIIS (CVE-2026-142748): Remote code execution in IIS",
+   "url": "https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/",
+   "published_raw": "2026-12-11T00:00:00Z",
+   "fetched_at": "2026-12-12T15:02:07.947512Z",
+   "excerpt": "We investigated CVE-2026-142748, a RCE vulnerability affecting systems running IIS and ASP.NET, and explain how to detect and remediate it."
+  },
+  "huntress_blog:444fdff512c6": {
+   "source_id": "huntress_blog",
+   "title": "Shadow AI: How MSPs Lead the AI Security Conversation",
+   "url": "https://www.huntress.com/blog/shadow-ai-msp-security-conversation",
+   "published_raw": "2026-12-11T14:00:00Z",
+   "fetched_at": "2026-12-12T15:02:08.149094Z",
+   "excerpt": "Shadow AI is putting your clients' data at risk. Learn how MSPs can start the AI governance conversation and become the guardrail clients need."
+  },
+  "bleepingcomputer:73fe15fa818f": {
+   "source_id": "bleepingcomputer",
+   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+   "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+   "published_raw": "Sat, 12 Dec 2026 09:10:19 -0500",
+   "fetched_at": "2026-12-12T15:02:08.597239Z",
+   "excerpt": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]"
+  },
+  "bleepingcomputer:2d3fbccaa62e": {
+   "source_id": "bleepingcomputer",
+   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "published_raw": "Fri, 11 Dec 2026 15:16:48 -0500",
+   "fetched_at": "2026-12-12T15:02:08.597239Z",
+   "excerpt": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]"
+  },
+  "bleepingcomputer:e34df9e4a65d": {
+   "source_id": "bleepingcomputer",
+   "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+   "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+   "published_raw": "Fri, 11 Dec 2026 14:28:28 -0500",
+   "fetched_at": "2026-12-12T15:02:08.597239Z",
+   "excerpt": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]"
+  },
+  "bleepingcomputer:00e116a9e471": {
+   "source_id": "bleepingcomputer",
+   "title": "Czech government shuts down IT systems to contain cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+   "published_raw": "Fri, 11 Dec 2026 13:20:25 -0500",
+   "fetched_at": "2026-12-12T15:02:08.597239Z",
+   "excerpt": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]"
+  },
+  "bleepingcomputer:188a79615be8": {
+   "source_id": "bleepingcomputer",
+   "title": "Unpatched critical orjson Python library flaws allow code execution",
+   "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+   "published_raw": "Fri, 11 Dec 2026 12:48:35 -0500",
+   "fetched_at": "2026-12-12T15:02:08.597239Z",
+   "excerpt": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]"
+  },
+  "bleepingcomputer:e4a00a27748d": {
+   "source_id": "bleepingcomputer",
+   "title": "FL Studio tells users 'please update' to fix code execution flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+   "published_raw": "Fri, 11 Dec 2026 12:30:58 -0500",
+   "fetched_at": "2026-12-12T15:02:08.597239Z",
+   "excerpt": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]"
+  },
+  "bleepingcomputer:cdc51f9b9c6a": {
+   "source_id": "bleepingcomputer",
+   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+   "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+   "published_raw": "Fri, 11 Dec 2026 12:09:20 -0500",
+   "fetched_at": "2026-12-12T15:02:08.597239Z",
+   "excerpt": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]"
+  },
+  "the_record:170d055c0731": {
+   "source_id": "the_record",
+   "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+   "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+   "published_raw": "Fri, 11 Dec 2026 21:22:00 GMT",
+   "fetched_at": "2026-12-12T15:02:08.691627Z",
+   "excerpt": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and computer networks."
+  },
+  "the_record:8df47c6e1f14": {
+   "source_id": "the_record",
+   "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+   "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+   "published_raw": "Fri, 11 Dec 2026 21:02:00 GMT",
+   "fetched_at": "2026-12-12T15:02:08.691627Z",
+   "excerpt": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them."
+  },
+  "the_record:9def35a31bca": {
+   "source_id": "the_record",
+   "title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
+   "url": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
+   "published_raw": "Fri, 11 Dec 2026 19:44:00 GMT",
+   "fetched_at": "2026-12-12T15:02:08.691627Z",
+   "excerpt": "The National Academies of Sciences, Engineering, and Medicine (NASEM) said it \"recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service.\""
+  },
+  "the_record:2c53f46bb35d": {
+   "source_id": "the_record",
+   "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+   "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+   "published_raw": "Fri, 11 Dec 2026 18:55:00 GMT",
+   "fetched_at": "2026-12-12T15:02:08.691627Z",
+   "excerpt": "The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday."
+  },
+  "the_record:d2ceeede0576": {
+   "source_id": "the_record",
+   "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+   "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+   "published_raw": "Fri, 11 Dec 2026 16:28:00 GMT",
+   "fetched_at": "2026-12-12T15:02:08.691627Z",
+   "excerpt": "Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports."
+  },
+  "the_hacker_news:eb9f99f2e292": {
+   "source_id": "the_hacker_news",
+   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "published_raw": "Sat, 12 Dec 2026 17:18:35 +0530",
+   "fetched_at": "2026-12-12T15:02:08.911955Z",
+   "excerpt": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\n\nIt affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their"
+  },
+  "the_hacker_news:9fa454409913": {
+   "source_id": "the_hacker_news",
+   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "published_raw": "Sat, 12 Dec 2026 16:23:27 +0530",
+   "fetched_at": "2026-12-12T15:02:08.911955Z",
+   "excerpt": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.\n\nHCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for"
+  },
+  "the_hacker_news:a998381d83f7": {
+   "source_id": "the_hacker_news",
+   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "published_raw": "Sat, 12 Dec 2026 15:40:06 +0530",
+   "fetched_at": "2026-12-12T15:02:08.911955Z",
+   "excerpt": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.\n\nOn one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the"
+  },
+  "the_hacker_news:d304b035c868": {
+   "source_id": "the_hacker_news",
+   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+   "published_raw": "Sat, 12 Dec 2026 15:14:28 +0530",
+   "fetched_at": "2026-12-12T15:02:08.911955Z",
+   "excerpt": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\n\nBecause the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.\n\nThe company's threat"
+  },
+  "the_hacker_news:ebb69547bdd2": {
+   "source_id": "the_hacker_news",
+   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "published_raw": "Fri, 11 Dec 2026 22:11:37 +0530",
+   "fetched_at": "2026-12-12T15:02:08.911955Z",
+   "excerpt": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.\n\nThe vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve"
+  },
+  "securityweek:7e096636e473": {
+   "source_id": "securityweek",
+   "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+   "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+   "published_raw": "Sat, 12 Dec 2026 10:06:50 +0000",
+   "fetched_at": "2026-12-12T15:02:09.150234Z",
+   "excerpt": "<p>The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year.</p>\n<p>The post <a href=\"https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/\">AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
   }
  },
- "updated_at": "2026-12-11T15:41:07.877377Z"
+ "updated_at": "2026-12-12T15:02:00.917463Z"
 }
