@@ -544,14 +544,6 @@
    "fetched_at": "2026-11-03T21:07:37.824805Z",
    "excerpt": "Talos and Recorded Future identified UAT-6275 activity targeting government organizations across the Commonwealth of Independent States. Recovered artifacts show additional interest in water resources and energy."
   },
-  "cisco_talos:a080842e187a": {
-   "source_id": "cisco_talos",
-   "title": "Microsoft Patch Tuesday for October 2026 — Snort rules and prominent vulnerabilities",
-   "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-october-2026/",
-   "published_raw": "Tue, 13 Oct 2026 20:37:58 GMT",
-   "fetched_at": "2026-11-03T21:07:37.824805Z",
-   "excerpt": "Microsoft has released its monthly security update for October 2026, which includes 1415 vulnerabilities affecting a range of products, including 85 that Microsoft marked as \"critical.\""
-  },
   "project_zero:843f0669e299": {
    "source_id": "project_zero",
    "title": "Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines",
@@ -648,14 +640,6 @@
    "fetched_at": "2026-11-03T21:07:39.907698Z",
    "excerpt": "<p>Storm-0940 used ARTEX agentic AI to accelerate a ConnectWise supply chain compromise, enabling application credential abuse across Microsoft 365 environments.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/\">AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>"
   },
-  "microsoft_threat_intel:017092daae47": {
-   "source_id": "microsoft_threat_intel",
-   "title": "The hidden network: Inside the phishing infrastructure ecosystem powering global cybercrime",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/10/14/the-hidden-network-inside-the-phishing-infrastructure-ecosystem-powering-global-cybercrime/",
-   "published_raw": "Wed, 14 Oct 2026 13:00:00 +0000",
-   "fetched_at": "2026-11-03T21:07:39.907698Z",
-   "excerpt": "<p>Microsoft uncovered a Chinese-language cybercriminal ecosystem, an interconnected network of phishing kit operators (tracked as Storm-2990), and an illicit marketplace (tracked as Storm-3119) selling tools and infrastructure for large-scale phishing. In collaboration with law enforcement agencies and other partners worldwide, Microsoft’s Digital Crimes Unit (DCU) facilitated a disruption of the ecosystem.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/10/14/the-hidden-network-inside-the-phishing-infrastructure-ecosystem-powering-global-cybercrime/\">The hidden network: Inside the phishing infrastructure ecosystem powering global cybercrime</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>"
-  },
   "unit42:dffecfa43dde": {
    "source_id": "unit42",
    "title": "Unit 42 Threat Intelligence Highlights - Nov. 2, 2026",
@@ -735,14 +719,6 @@
    "published_raw": "Wed, 14 Oct 2026 22:00:44 +0000",
    "fetched_at": "2026-11-03T21:07:40.082335Z",
    "excerpt": "<p>We investigated an intrusion where attackers exploited CVE-2024-47575 to target 500+ firewalls and deploy PEERSTITCH, a memory-resident ARM64 malware.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/fortimanager-cve-2024-47575-peerstitch-malware/\">Unit 42 Uncovers PEERSTITCH, a Stealthy FortiGate Implant</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>"
-  },
-  "unit42:e7534f621909": {
-   "source_id": "unit42",
-   "title": "The Noise Inside the Network: How an Unsophisticated Attack Exposed a Third-Party Risk",
-   "url": "https://unit42.paloaltonetworks.com/noise-inside-network-third-party-risk/",
-   "published_raw": "Tue, 13 Oct 2026 22:00:04 +0000",
-   "fetched_at": "2026-11-03T21:07:40.082335Z",
-   "excerpt": "<p>Unit 42 dissects a cyberattack targeting a European bank's IT infrastructure, delivering concrete defense strategies to help organizations detect and counter comparable threats.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/noise-inside-network-third-party-risk/\">The Noise Inside the Network: How an Unsophisticated Attack Exposed a Third-Party Risk</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>"
   },
   "datadog_security_labs:cd7b22559e95": {
    "source_id": "datadog_security_labs",
@@ -1015,14 +991,6 @@
    "published_raw": "2026-10-14T16:00:00Z",
    "fetched_at": "2026-11-03T21:07:40.290040Z",
    "excerpt": "Texas HB 3834 and HB 3512 require annual cybersecurity and AI awareness training. Learn who’s in scope, what’s required, and how to comply fast."
-  },
-  "huntress_blog:d9c51480c423": {
-   "source_id": "huntress_blog",
-   "title": "Fake WatchGuard VPN Site Steals Credentials",
-   "url": "https://www.huntress.com/blog/fake-watchguard-vpn-credential-phishing",
-   "published_raw": "2026-10-13T21:00:00Z",
-   "fetched_at": "2026-11-03T21:07:40.290040Z",
-   "excerpt": "A fake WatchGuard VPN download site steals SSL VPN credentials, then serves the real signed client. Learn how it works and how to spot it."
   },
   "crowdstrike_blog:be233234ce13": {
    "source_id": "crowdstrike_blog",
@@ -14391,7 +14359,31 @@
    "published_raw": "Sat, 12 Dec 2026 10:06:50 +0000",
    "fetched_at": "2026-12-12T15:02:09.150234Z",
    "excerpt": "<p>The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year.</p>\n<p>The post <a href=\"https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/\">AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "bleepingcomputer:97b4554099d9": {
+   "source_id": "bleepingcomputer",
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "published_raw": "Sat, 12 Dec 2026 12:50:56 -0500",
+   "fetched_at": "2026-12-13T13:48:26.979640Z",
+   "excerpt": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]"
+  },
+  "bleepingcomputer:9b3dc7516fcc": {
+   "source_id": "bleepingcomputer",
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "published_raw": "Sat, 12 Dec 2026 10:16:54 -0500",
+   "fetched_at": "2026-12-13T13:48:26.979640Z",
+   "excerpt": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]"
+  },
+  "the_hacker_news:56a924eb7a65": {
+   "source_id": "the_hacker_news",
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "published_raw": "Sun, 13 Dec 2026 11:44:43 +0530",
+   "fetched_at": "2026-12-13T13:48:27.589551Z",
+   "excerpt": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant.\n\nThe targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,"
   }
  },
- "updated_at": "2026-12-12T15:02:00.917463Z"
+ "updated_at": "2026-12-13T13:48:19.688804Z"
 }
