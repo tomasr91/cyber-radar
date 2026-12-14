@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T13:48:19.688804Z",
+ "generated_at": "2026-12-14T14:49:44.143736Z",
  "instructions": "Zie taken/UITLEGGEN.md. Schrijf per artikel data/enrichment/<id>.json.",
  "items": [
   {
@@ -32,49 +32,6 @@
    ]
   },
   {
-   "id": "2135ea4cda9a",
-   "title": "NCSC-2026-0560 [1.00] [H/H] Kwetsbaarheden verholpen in Citrix NetScaler",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0560",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-12-10T14:43:31Z",
-   "excerpt": "Citrix heeft meerdere kwetsbaarheden verholpen in NetScaler ADC, NetScaler Gateway en NetScaler SVM. De kwetsbaarheden bevinden zich in verschillende versies van NetScaler 13.1 en 14.1, waaronder de FIPS- en NDcPP-versies. Van de in totaal 12 kwetsbaarheden hebben vier kwetsbaarheden een kritieke CVSS-score. De kwetsbaarheden hebben CVSS-score variërend van 7.7 tot 9.4. Een kwaadwillende kan de kwetsbaarheden misbruiken om authenticatie te omzeilen, verhoogde rechten te verkrijgen, toegang te krijgen tot gevoelige informatie, een Denial-of-Service (DoS) te veroorzaken en mogelijk willekeurige code op afstand uit te voeren. Vooralsnog zijn er geen openbare berichten over misbruik of pogingen tot misbruik van de kwetsbaarheden. De meest kritieke kwetsbaarheid met kenmerk CVE-2026-141110, met CVSS-score 9.4, stelt een kwaadwillende in staat om authenticatie te omzeilen en toegang te verkrijgen tot afgeschermde onderdelen van NetScaler SVM. Voor succesvol misbruik van deze kwetsbaarheid zijn geen authenticatie, verhoogde rechten of interactie van een gebruiker vereist. Wel moet de kwaadwillende toegang hebben tot de beheerinterface van NetScaler SVM. De kwetsbaarheden met kenmerken CVE",
-   "preliminary_score": 87,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "vulnerability_management",
-    "edge_devices"
-   ]
-  },
-  {
-   "id": "385e2b733491",
-   "title": "NCSC-2026-0553 [1.00] [H/H] Kwetsbaarheid verholpen in Cisco Secure Email Gateway",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0553",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-12-10T07:33:12Z",
-   "excerpt": "Cisco heeft een kwetsbaarheid verholpen in Cisco AsyncOS voor de Cisco Secure Email Gateway. De kwetsbaarheid met kenmerk CVE-2026-131530 heeft een CVSS-score van 6.5, maar is door Cisco als kritiek beoordeeld. De kwetsbaarheid betreft code-injectie in de Anti-Spam-engine en wordt veroorzaakt door onvoldoende beveiliging bij het verwerken van e-mailheaders. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken door een speciaal vervaardigd e-mailbericht met kwaadaardige code in bepaalde SMTP-headers naar een kwetsbaar systeem te versturen. Succesvol misbruik kan leiden tot het uitvoeren van willekeurige commando's met rootrechten op het onderliggende besturingssysteem. Cisco heeft de kwetsbaarheid als kritiek beoordeeld omdat meerdere beveiligingsproblemen worden gecombineerd tot een aanvalsketen. Hoewel de afzonderlijke zwakke plekken volgens Cisco maximaal als Medium worden beoordeeld, kan de combinatie leiden tot het verkrijgen van rootrechten. Voor misbruik zijn geen geldige inloggegevens of gebruikersinteractie vereist. Succesvol misbruik kan leiden tot volledige compromittering van een kwetsbare Cisco Secure Email Gateway. Cisco meld dat de kwetsb",
-   "preliminary_score": 87,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "vulnerability_management"
-   ]
-  },
-  {
-   "id": "9e3990d6b6d8",
-   "title": "NCSC-2026-0561 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft Internet Information Services (IIS)",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0561",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-12-10T22:25:46Z",
-   "excerpt": "Microsoft heeft meerdere kwetsbaarheden verholpen in Internet Information Services (IIS) die verband houdt met ASP.NET. Een niet-geauthenticeerde kwaadwillende kan op afstand toegangsbeperkingen omzeilen bij webapplicaties die ASP.NET Forms Authentication gebruiken en specifieke paden via configuratieregels afschermen. Afhankelijk van de applicatie kan dit leiden tot toegang tot gevoelige gegevens of afgeschermde functies, verstoring van de dienstverlening of uitvoering van willekeurige code. Microsoft adviseert de Windows-beveiligingsupdate van 10 december met voorrang te installeren op getroffen IIS-servers die vanaf het internet bereikbaar zijn. Microsoft meldt dat er al actief misbruik is waargenomen.",
-   "preliminary_score": 87,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "web_software_security"
-   ]
-  },
-  {
    "id": "3a39540004fc",
    "title": "NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
@@ -90,6 +47,94 @@
    ]
   },
   {
+   "id": "2135ea4cda9a",
+   "title": "NCSC-2026-0560 [1.00] [H/H] Kwetsbaarheden verholpen in Citrix NetScaler",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0560",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-10T14:43:31Z",
+   "excerpt": "Citrix heeft meerdere kwetsbaarheden verholpen in NetScaler ADC, NetScaler Gateway en NetScaler SVM. De kwetsbaarheden bevinden zich in verschillende versies van NetScaler 13.1 en 14.1, waaronder de FIPS- en NDcPP-versies. Van de in totaal 12 kwetsbaarheden hebben vier kwetsbaarheden een kritieke CVSS-score. De kwetsbaarheden hebben CVSS-score variërend van 7.7 tot 9.4. Een kwaadwillende kan de kwetsbaarheden misbruiken om authenticatie te omzeilen, verhoogde rechten te verkrijgen, toegang te krijgen tot gevoelige informatie, een Denial-of-Service (DoS) te veroorzaken en mogelijk willekeurige code op afstand uit te voeren. Vooralsnog zijn er geen openbare berichten over misbruik of pogingen tot misbruik van de kwetsbaarheden. De meest kritieke kwetsbaarheid met kenmerk CVE-2026-141110, met CVSS-score 9.4, stelt een kwaadwillende in staat om authenticatie te omzeilen en toegang te verkrijgen tot afgeschermde onderdelen van NetScaler SVM. Voor succesvol misbruik van deze kwetsbaarheid zijn geen authenticatie, verhoogde rechten of interactie van een gebruiker vereist. Wel moet de kwaadwillende toegang hebben tot de beheerinterface van NetScaler SVM. De kwetsbaarheden met kenmerken CVE",
+   "preliminary_score": 86,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "vulnerability_management",
+    "edge_devices"
+   ]
+  },
+  {
+   "id": "385e2b733491",
+   "title": "NCSC-2026-0553 [1.00] [H/H] Kwetsbaarheid verholpen in Cisco Secure Email Gateway",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0553",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-10T07:33:12Z",
+   "excerpt": "Cisco heeft een kwetsbaarheid verholpen in Cisco AsyncOS voor de Cisco Secure Email Gateway. De kwetsbaarheid met kenmerk CVE-2026-131530 heeft een CVSS-score van 6.5, maar is door Cisco als kritiek beoordeeld. De kwetsbaarheid betreft code-injectie in de Anti-Spam-engine en wordt veroorzaakt door onvoldoende beveiliging bij het verwerken van e-mailheaders. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken door een speciaal vervaardigd e-mailbericht met kwaadaardige code in bepaalde SMTP-headers naar een kwetsbaar systeem te versturen. Succesvol misbruik kan leiden tot het uitvoeren van willekeurige commando's met rootrechten op het onderliggende besturingssysteem. Cisco heeft de kwetsbaarheid als kritiek beoordeeld omdat meerdere beveiligingsproblemen worden gecombineerd tot een aanvalsketen. Hoewel de afzonderlijke zwakke plekken volgens Cisco maximaal als Medium worden beoordeeld, kan de combinatie leiden tot het verkrijgen van rootrechten. Voor misbruik zijn geen geldige inloggegevens of gebruikersinteractie vereist. Succesvol misbruik kan leiden tot volledige compromittering van een kwetsbare Cisco Secure Email Gateway. Cisco meld dat de kwetsb",
+   "preliminary_score": 86,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "vulnerability_management"
+   ]
+  },
+  {
+   "id": "9e3990d6b6d8",
+   "title": "NCSC-2026-0561 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft Internet Information Services (IIS)",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0561",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-10T22:25:46Z",
+   "excerpt": "Microsoft heeft meerdere kwetsbaarheden verholpen in Internet Information Services (IIS) die verband houdt met ASP.NET. Een niet-geauthenticeerde kwaadwillende kan op afstand toegangsbeperkingen omzeilen bij webapplicaties die ASP.NET Forms Authentication gebruiken en specifieke paden via configuratieregels afschermen. Afhankelijk van de applicatie kan dit leiden tot toegang tot gevoelige gegevens of afgeschermde functies, verstoring van de dienstverlening of uitvoering van willekeurige code. Microsoft adviseert de Windows-beveiligingsupdate van 10 december met voorrang te installeren op getroffen IIS-servers die vanaf het internet bereikbaar zijn. Microsoft meldt dat er al actief misbruik is waargenomen.",
+   "preliminary_score": 86,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "web_software_security"
+   ]
+  },
+  {
+   "id": "44d4ce5377d1",
+   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-14T13:16:08Z",
+   "excerpt": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
+   "preliminary_score": 84,
+   "preliminary_topics": [
+    "incidents_breaches",
+    "malware"
+   ]
+  },
+  {
+   "id": "e783a32bf305",
+   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-14T10:03:00Z",
+   "excerpt": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
+   "preliminary_score": 84,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "incidents_breaches",
+    "web_software_security"
+   ]
+  },
+  {
+   "id": "3e56e12bb5cf",
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-14T07:57:25Z",
+   "excerpt": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability",
+   "preliminary_score": 84,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "exploited_vulnerabilities",
+    "vulnerability_management",
+    "malware"
+   ]
+  },
+  {
    "id": "0598fb77bdec",
    "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
@@ -97,50 +142,6 @@
    "source_name": "Microsoft Threat Intelligence",
    "published_at": "2026-12-11T21:40:18Z",
    "excerpt": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance appeared first on Microsoft Security Blog .",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "exploited_vulnerabilities",
-    "vulnerability_management",
-    "web_software_security"
-   ]
-  },
-  {
-   "id": "56a924eb7a65",
-   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-13T06:14:43Z",
-   "excerpt": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "threat_intelligence",
-    "phishing_identity"
-   ]
-  },
-  {
-   "id": "6329cbb9aad8",
-   "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
-   "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
-   "source_id": "cisco_talos",
-   "source_name": "Cisco Talos",
-   "published_at": "2026-12-10T00:22:19Z",
-   "excerpt": "Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8 th 2026. CVE-2026-142748 , dubbed “NemesIIS” is a critical pre-authentication remote code execution (RCE) flaw in ASP.NET on .NET Framework, and CVE-2026-145705 dubbed “",
-   "preliminary_score": 83,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "attack_techniques"
-   ]
-  },
-  {
-   "id": "607d8797ba45",
-   "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
-   "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-   "source_id": "unit42",
-   "source_name": "Unit 42 (Palo Alto Networks)",
-   "published_at": "2026-12-09T22:30:29Z",
-   "excerpt": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited appeared first on Unit 42 .",
    "preliminary_score": 83,
    "preliminary_topics": [
     "vulnerabilities_cve",
