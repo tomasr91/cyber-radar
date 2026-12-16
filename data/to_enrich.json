@@ -1,7 +1,22 @@
 {
- "generated_at": "2026-12-15T19:48:35.587934Z",
+ "generated_at": "2026-12-16T11:54:25.875104Z",
  "instructions": "Zie taken/UITLEGGEN.md. Schrijf per artikel data/enrichment/<id>.json.",
  "items": [
+  {
+   "id": "dce1004068ab",
+   "title": "Antivirusbedrijf Trend Micro getroffen door datalek na hack van IIS-server",
+   "url": "https://www.security.nl/posting/966066/Antivirusbedrijf+Trend+Micro+getroffen+door+datalek+na+hack+van+IIS-server?channel=rss",
+   "source_id": "security_nl",
+   "source_name": "Security.NL",
+   "published_at": "2026-12-16T10:36:00Z",
+   "excerpt": "Antivirusbedrijf Trend Micro waarschuwt klanten voor een datalek, nadat aanvallers via de NemesIIS-kwetsbaarheid toegang tot ...",
+   "preliminary_score": 91,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "incidents_breaches",
+    "web_software_security"
+   ]
+  },
   {
    "id": "f25a580bf3ed",
    "title": "Palo Alto Networks waarschuwt voor misbruik van firewall-lek",
@@ -32,35 +47,6 @@
    ]
   },
   {
-   "id": "2135ea4cda9a",
-   "title": "NCSC-2026-0560 [1.00] [H/H] Kwetsbaarheden verholpen in Citrix NetScaler",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0560",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-12-10T14:43:31Z",
-   "excerpt": "Citrix heeft meerdere kwetsbaarheden verholpen in NetScaler ADC, NetScaler Gateway en NetScaler SVM. De kwetsbaarheden bevinden zich in verschillende versies van NetScaler 13.1 en 14.1, waaronder de FIPS- en NDcPP-versies. Van de in totaal 12 kwetsbaarheden hebben vier kwetsbaarheden een kritieke CVSS-score. De kwetsbaarheden hebben CVSS-score variërend van 7.7 tot 9.4. Een kwaadwillende kan de kwetsbaarheden misbruiken om authenticatie te omzeilen, verhoogde rechten te verkrijgen, toegang te krijgen tot gevoelige informatie, een Denial-of-Service (DoS) te veroorzaken en mogelijk willekeurige code op afstand uit te voeren. Vooralsnog zijn er geen openbare berichten over misbruik of pogingen tot misbruik van de kwetsbaarheden. De meest kritieke kwetsbaarheid met kenmerk CVE-2026-141110, met CVSS-score 9.4, stelt een kwaadwillende in staat om authenticatie te omzeilen en toegang te verkrijgen tot afgeschermde onderdelen van NetScaler SVM. Voor succesvol misbruik van deze kwetsbaarheid zijn geen authenticatie, verhoogde rechten of interactie van een gebruiker vereist. Wel moet de kwaadwillende toegang hebben tot de beheerinterface van NetScaler SVM. De kwetsbaarheden met kenmerken CVE",
-   "preliminary_score": 86,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "vulnerability_management",
-    "edge_devices"
-   ]
-  },
-  {
-   "id": "9e3990d6b6d8",
-   "title": "NCSC-2026-0561 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft Internet Information Services (IIS)",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0561",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-12-10T22:25:46Z",
-   "excerpt": "Microsoft heeft meerdere kwetsbaarheden verholpen in Internet Information Services (IIS) die verband houdt met ASP.NET. Een niet-geauthenticeerde kwaadwillende kan op afstand toegangsbeperkingen omzeilen bij webapplicaties die ASP.NET Forms Authentication gebruiken en specifieke paden via configuratieregels afschermen. Afhankelijk van de applicatie kan dit leiden tot toegang tot gevoelige gegevens of afgeschermde functies, verstoring van de dienstverlening of uitvoering van willekeurige code. Microsoft adviseert de Windows-beveiligingsupdate van 10 december met voorrang te installeren op getroffen IIS-servers die vanaf het internet bereikbaar zijn. Microsoft meldt dat er al actief misbruik is waargenomen.",
-   "preliminary_score": 86,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "web_software_security"
-   ]
-  },
-  {
    "id": "3a39540004fc",
    "title": "NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
@@ -76,6 +62,21 @@
    ]
   },
   {
+   "id": "2135ea4cda9a",
+   "title": "NCSC-2026-0560 [1.00] [H/H] Kwetsbaarheden verholpen in Citrix NetScaler",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0560",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-10T14:43:31Z",
+   "excerpt": "Citrix heeft meerdere kwetsbaarheden verholpen in NetScaler ADC, NetScaler Gateway en NetScaler SVM. De kwetsbaarheden bevinden zich in verschillende versies van NetScaler 13.1 en 14.1, waaronder de FIPS- en NDcPP-versies. Van de in totaal 12 kwetsbaarheden hebben vier kwetsbaarheden een kritieke CVSS-score. De kwetsbaarheden hebben CVSS-score variërend van 7.7 tot 9.4. Een kwaadwillende kan de kwetsbaarheden misbruiken om authenticatie te omzeilen, verhoogde rechten te verkrijgen, toegang te krijgen tot gevoelige informatie, een Denial-of-Service (DoS) te veroorzaken en mogelijk willekeurige code op afstand uit te voeren. Vooralsnog zijn er geen openbare berichten over misbruik of pogingen tot misbruik van de kwetsbaarheden. De meest kritieke kwetsbaarheid met kenmerk CVE-2026-141110, met CVSS-score 9.4, stelt een kwaadwillende in staat om authenticatie te omzeilen en toegang te verkrijgen tot afgeschermde onderdelen van NetScaler SVM. Voor succesvol misbruik van deze kwetsbaarheid zijn geen authenticatie, verhoogde rechten of interactie van een gebruiker vereist. Wel moet de kwaadwillende toegang hebben tot de beheerinterface van NetScaler SVM. De kwetsbaarheden met kenmerken CVE",
+   "preliminary_score": 85,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "vulnerability_management",
+    "edge_devices"
+   ]
+  },
+  {
    "id": "385e2b733491",
    "title": "NCSC-2026-0553 [1.00] [H/H] Kwetsbaarheid verholpen in Cisco Secure Email Gateway",
    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0553",
@@ -87,6 +88,20 @@
    "preliminary_topics": [
     "vulnerabilities_cve",
     "vulnerability_management"
+   ]
+  },
+  {
+   "id": "9e3990d6b6d8",
+   "title": "NCSC-2026-0561 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft Internet Information Services (IIS)",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0561",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-10T22:25:46Z",
+   "excerpt": "Microsoft heeft meerdere kwetsbaarheden verholpen in Internet Information Services (IIS) die verband houdt met ASP.NET. Een niet-geauthenticeerde kwaadwillende kan op afstand toegangsbeperkingen omzeilen bij webapplicaties die ASP.NET Forms Authentication gebruiken en specifieke paden via configuratieregels afschermen. Afhankelijk van de applicatie kan dit leiden tot toegang tot gevoelige gegevens of afgeschermde functies, verstoring van de dienstverlening of uitvoering van willekeurige code. Microsoft adviseert de Windows-beveiligingsupdate van 10 december met voorrang te installeren op getroffen IIS-servers die vanaf het internet bereikbaar zijn. Microsoft meldt dat er al actief misbruik is waargenomen.",
+   "preliminary_score": 85,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "web_software_security"
    ]
   },
   {
@@ -105,48 +120,33 @@
    ]
   },
   {
-   "id": "285c9e5ec0ca",
-   "title": "Aurora Ransomware: From VPN Access to Encryption",
-   "url": "https://www.huntress.com/blog/aurora-ransomware",
-   "source_id": "huntress_blog",
-   "source_name": "Huntress blog",
-   "published_at": "2026-12-14T15:00:00Z",
-   "excerpt": "Huntress traces an Aurora ransomware attack from VPN access to encrypted network shares and explains what defenders can do to reduce their risk.",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "ransomware",
-    "edge_devices"
-   ]
-  },
-  {
-   "id": "d27de7531061",
-   "title": "Trend Micro discloses data breach after NemesIIS attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-   "source_id": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "published_at": "2026-12-15T16:00:30Z",
-   "excerpt": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "incidents_breaches",
-    "web_software_security"
-   ]
-  },
-  {
-   "id": "9381a719dcc6",
-   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-   "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "id": "33b1db43646d",
+   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
    "source_id": "the_hacker_news",
    "source_name": "The Hacker News",
-   "published_at": "2026-12-15T16:22:43Z",
-   "excerpt": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub",
+   "published_at": "2026-12-16T10:24:02Z",
+   "excerpt": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. \"SAP NetWeaver AS ABAP and ABAP",
    "preliminary_score": 84,
    "preliminary_topics": [
     "vulnerabilities_cve",
-    "incidents_breaches",
-    "siem_detection",
-    "supply_chain"
+    "exploited_vulnerabilities",
+    "vulnerability_management"
+   ]
+  },
+  {
+   "id": "7241a00f6fb4",
+   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-16T05:46:48Z",
+   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
+   "preliminary_score": 84,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "exploited_vulnerabilities",
+    "vulnerability_management"
    ]
   }
  ]

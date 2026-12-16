@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T19:48:35.587934Z",
+ "generated_at": "2026-12-16T11:54:25.875104Z",
  "mode": "partial",
  "mode_note": "17 van 18 feeds opgehaald; zie bronstatus.",
  "last_article_added_at": "2026-11-16T05:10:00Z",
- "last_successful_update": "2026-12-15T19:48:35.587934Z",
+ "last_successful_update": "2026-12-16T11:54:25.875104Z",
  "groups": [
   {
    "id": "incidenten",
@@ -143,7 +143,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.security.nl/rss/headlines.xml",
-   "checked_at": "2026-12-15T19:48:35.630159Z"
+   "checked_at": "2026-12-16T11:54:25.906866Z"
   },
   {
    "id": "ncsc_nl_advisories",
@@ -157,7 +157,7 @@
    "status": "ok",
    "items": 25,
    "message": "25 items via https://advisories.ncsc.nl/rss/advisories",
-   "checked_at": "2026-12-15T19:48:36.444663Z"
+   "checked_at": "2026-12-16T11:54:26.585778Z"
   },
   {
    "id": "fox_it",
@@ -171,7 +171,7 @@
    "status": "failed",
    "items": 0,
    "message": "HTTP 404 bij https://blog.fox-it.com/feed/",
-   "checked_at": "2026-12-15T19:48:37.516775Z"
+   "checked_at": "2026-12-16T11:54:27.284287Z"
   },
   {
    "id": "divd",
@@ -185,7 +185,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.divd.nl/index.xml",
-   "checked_at": "2026-12-15T19:48:38.381047Z"
+   "checked_at": "2026-12-16T11:54:27.852470Z"
   },
   {
    "id": "watchtowr_labs",
@@ -199,7 +199,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://labs.watchtowr.com/rss/",
-   "checked_at": "2026-12-15T19:48:39.813235Z"
+   "checked_at": "2026-12-16T11:54:28.843520Z"
   },
   {
    "id": "dfir_report",
@@ -213,7 +213,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://thedfirreport.com/feed/",
-   "checked_at": "2026-12-15T19:48:39.920654Z"
+   "checked_at": "2026-12-16T11:54:28.905950Z"
   },
   {
    "id": "cisco_talos",
@@ -227,7 +227,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://blog.talosintelligence.com/rss/",
-   "checked_at": "2026-12-15T19:48:40.023843Z"
+   "checked_at": "2026-12-16T11:54:28.991469Z"
   },
   {
    "id": "project_zero",
@@ -241,7 +241,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://googleprojectzero.blogspot.com/feeds/posts/default",
-   "checked_at": "2026-12-15T19:48:40.128548Z"
+   "checked_at": "2026-12-16T11:54:29.087427Z"
   },
   {
    "id": "google_threat_intel",
@@ -255,7 +255,7 @@
    "status": "ok",
    "items": 20,
    "message": "20 items via https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
-   "checked_at": "2026-12-15T19:48:40.493659Z"
+   "checked_at": "2026-12-16T11:54:29.335355Z"
   },
   {
    "id": "microsoft_threat_intel",
@@ -269,7 +269,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
-   "checked_at": "2026-12-15T19:48:47.421028Z"
+   "checked_at": "2026-12-16T11:54:30.699542Z"
   },
   {
    "id": "unit42",
@@ -283,7 +283,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://unit42.paloaltonetworks.com/feed/",
-   "checked_at": "2026-12-15T19:48:47.705782Z"
+   "checked_at": "2026-12-16T11:54:30.965852Z"
   },
   {
    "id": "datadog_security_labs",
@@ -297,7 +297,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://securitylabs.datadoghq.com/rss/feed.xml",
-   "checked_at": "2026-12-15T19:48:47.816465Z"
+   "checked_at": "2026-12-16T11:54:31.687801Z"
   },
   {
    "id": "huntress_blog",
@@ -311,7 +311,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.huntress.com/blog/rss.xml",
-   "checked_at": "2026-12-15T19:48:48.090059Z"
+   "checked_at": "2026-12-16T11:54:31.773453Z"
   },
   {
    "id": "crowdstrike_blog",
@@ -325,7 +325,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.crowdstrike.com/en-us/blog/feed",
-   "checked_at": "2026-12-15T19:48:48.669680Z"
+   "checked_at": "2026-12-16T11:54:31.939230Z"
   },
   {
    "id": "bleepingcomputer",
@@ -339,7 +339,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://www.bleepingcomputer.com/feed/",
-   "checked_at": "2026-12-15T19:48:49.008431Z"
+   "checked_at": "2026-12-16T11:54:32.138271Z"
   },
   {
    "id": "the_record",
@@ -353,7 +353,7 @@
    "status": "ok",
    "items": 5,
    "message": "5 items via https://therecord.media/feed/",
-   "checked_at": "2026-12-15T19:48:49.094529Z"
+   "checked_at": "2026-12-16T11:54:32.244107Z"
   },
   {
    "id": "the_hacker_news",
@@ -367,7 +367,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://feeds.feedburner.com/TheHackersNews",
-   "checked_at": "2026-12-15T19:48:49.403918Z"
+   "checked_at": "2026-12-16T11:54:32.636073Z"
   },
   {
    "id": "securityweek",
@@ -381,7 +381,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.securityweek.com/feed/",
-   "checked_at": "2026-12-15T19:48:49.836046Z"
+   "checked_at": "2026-12-16T11:54:32.842790Z"
   }
  ],
  "daily_top": [
@@ -449,7 +449,7 @@
    "relevance_score": 84,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.8,
     "quality": 0.82,
     "fit": 0.15
@@ -756,7 +756,7 @@
    "relevance_score": 83,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.85,
     "quality": 0.8,
     "fit": 0.1
@@ -906,7 +906,7 @@
    "relevance_score": 82,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.07,
+    "recency": 0.06,
     "source": 0.8,
     "quality": 0.8,
     "fit": 0.1
@@ -1002,7 +1002,7 @@
    "relevance_score": 82,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.8,
     "quality": 0.82,
     "fit": 0.05
@@ -1943,7 +1943,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.18,
+    "recency": 0.17,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -2033,7 +2033,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.18,
+    "recency": 0.17,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -2102,97 +2102,6 @@
    "region": "world",
    "exploitation": "actief_misbruikt",
    "patch_status": "patch_beschikbaar"
-  },
-  {
-   "id": "7bb9dcd14586",
-   "title": "Microsoft dicht ruim duizend kwetsbaarheden tijdens Patch Tuesday",
-   "url": "https://www.security.nl/posting/961158/Microsoft+dicht+ruim+duizend+kwetsbaarheden+tijdens+Patch+Tuesday?channel=rss",
-   "source_id": "security_nl",
-   "published_at": "2026-11-11T08:36:00Z",
-   "fetched_at": "2026-11-12T01:23:35.896506Z",
-   "summary": "Microsoft dichtte in november ruim duizend lekken. Eén lek in Outlook wordt al misbruikt: een bestand openen is genoeg om je NTLM-inloggegevens naar een server van de aanvaller te sturen.",
-   "personal_relevance": "Klanten vragen na zo'n enorme Patch Tuesday vaak waar ze moeten beginnen. Je kunt ze helpen prioriteren: eerst wat misbruikt wordt, dan wat zonder klik of inlog werkt, dan wat vanaf internet bereikbaar is.",
-   "limitations": [
-    "Microsoft geeft geen details over wie het Outlook-lek misbruikt, hoe vaak en tegen wie.",
-    "Andere bronnen noemen andere totalen voor deze Patch Tuesday (Cisco Talos spreekt van 1.328 kwetsbaarheden); het verschil hangt waarschijnlijk af van wat er wordt meegeteld.",
-    "Het artikel noemt geen CVSS-scores en geen technische details over hoe de Schannel- en Windows Search-lekken precies werken.",
-    "De tip over uitgaand SMB- of WebDAV-verkeer is algemene uitleg over het lekken van NTLM-hashes, niet iets wat Microsoft of Security.NL voor dit lek beschrijft."
-   ],
-   "topics": [
-    "exploited_vulnerabilities",
-    "vulnerabilities_cve",
-    "vulnerability_management",
-    "phishing_identity"
-   ],
-   "groups": [
-    "kwetsbaarheden",
-    "vm",
-    "aanvallen"
-   ],
-   "relevance_score": 81,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.18,
-    "source": 0.85,
-    "quality": 0.67,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-12T01:37:05Z",
-   "reading_minutes": 4,
-   "format_version": 2,
-   "headline": "Patch Tuesday: misbruikt Outlook-lek lekt inloggegevens naar aanvaller",
-   "story": [
-    "Microsoft heeft tijdens de Patch Tuesday van november 1.094 kwetsbaarheden verholpen, meldt Security.NL. Daarvan zitten er 726 in Windows. Het is de derde maand op rij met zo'n grote hoeveelheid updates. Eén lek, CVE-2026-124194 in Outlook, wordt volgens Microsoft al door aanvallers misbruikt. Details over die aanvallen geeft Microsoft niet.",
-    "Om dat lek te begrijpen, eerst de normale werking. Windows-computers kunnen zich bij een andere server aanmelden met NTLM, een oud inlogprotocol. Daarbij stuurt de computer niet het wachtwoord zelf mee, maar een afgeleide waarde: de NTLMv2-hash. Bij het Outlook-lek stuurt een aanvaller zonder inlog een speciaal gemaakt bestand. Opent het slachtoffer dat in een kwetsbare Outlook, dan maakt Outlook verbinding met een server van de aanvaller en geeft daar zijn NTLMv2-hash af. Met die hash kan de aanvaller zich vervolgens als die gebruiker aanmelden.",
-    "Twee andere lekken zijn vooral gevaarlijk omdat er geen klik voor nodig is. Bij CVE-2026-116928 in Windows Search hoeft een aanvaller alleen een bijlage naar een Exchange-mailserver te mailen: het lek gaat af als de server die bijlage automatisch indexeert. Bij CVE-2026-119952 in Schannel, het onderdeel dat versleutelde verbindingen regelt, is één speciaal pakket genoeg om code uit te voeren. Microsoft verwacht dat aanvallers dat lek gaan misbruiken. Bij tien Office-lekken is het voorbeeldvenster al genoeg; de gebruiker hoeft het bestand dus niet eens te openen. Dustin Childs van ZDI telt dertig lekken die 'wormable' zijn: een worm kan zich er zonder menselijke hulp mee verspreiden.",
-    "Hoe ga je hiermee om? Met ruim duizend lekken kun je niet alles tegelijk doen. Vulnerability management helpt dan door eerst te kijken naar wat al misbruikt wordt (de Outlook-fout), wat zonder klik of inlog werkt (Schannel, Windows Search op Exchange) en wat vanaf internet bereikbaar is. In de logs kun je letten op werkstations die via SMB of WebDAV contact zoeken met onbekende servers buiten het netwerk; zo lekken NTLM-hashes meestal weg. Uitgaand SMB-verkeer naar internet blokkeren is een bekende maatregel tegen dit soort lekken.",
-    "Voor organisaties betekent dit vooral: snel patchen, te beginnen bij mailservers en de werkplekken met Outlook. Updates installeren zich op de meeste systemen automatisch, maar in bedrijven duurt de uitrol vaak langer. Juist die tussenperiode is wat aanvallers proberen te benutten."
-   ],
-   "key_facts": [
-    "Microsoft verhielp in de Patch Tuesday van november 2026 1.094 kwetsbaarheden, waarvan 726 in Windows (Security.NL).",
-    "CVE-2026-124194 (spoofing, Outlook) wordt volgens Microsoft actief misbruikt: een speciaal gemaakt bestand laat Outlook verbinding maken met een server van de aanvaller en de NTLMv2-hash van de gebruiker versturen.",
-    "CVE-2026-116928 (RCE, Windows Search): een bijlage naar een Exchange Server is genoeg; het lek gaat af bij het automatisch indexeren, zonder handeling van een gebruiker.",
-    "CVE-2026-119952 (RCE, Windows Schannel): één speciaal gemaakt pakket is genoeg, zonder inlog of handeling van een gebruiker; Microsoft verwacht misbruik.",
-    "Tien Office-lekken zijn ook via het voorbeeldvenster te misbruiken.",
-    "Volgens Dustin Childs (ZDI) zijn dertig van de lekken 'wormable'."
-   ],
-   "article_type": "nieuws",
-   "terms": [
-    {
-     "term": "Patch Tuesday",
-     "explanation": "De vaste maandelijkse dag (tweede dinsdag van de maand) waarop Microsoft beveiligingsupdates uitbrengt."
-    },
-    {
-     "term": "NTLM",
-     "explanation": "Een oud inlogprotocol van Windows. Het is kwetsbaarder dan het nieuwere Kerberos en wordt daarom steeds vaker uitgezet."
-    },
-    {
-     "term": "NTLMv2-hash",
-     "explanation": "De waarde die Windows bij inloggen via NTLM meestuurt in plaats van het wachtwoord. Wie hem onderschept, kan zich er soms mee aanmelden of proberen het wachtwoord eruit te kraken."
-    },
-    {
-     "term": "Schannel",
-     "explanation": "Het onderdeel van Windows dat versleutelde verbindingen (TLS) regelt, bijvoorbeeld voor websites en mailservers. Een fout daarin is vaak vanaf het netwerk bereikbaar."
-    },
-    {
-     "term": "wormable",
-     "explanation": "Een lek waarmee malware zich zelfstandig van computer naar computer kan verspreiden, zonder dat een gebruiker iets hoeft te doen."
-    },
-    {
-     "term": "SMB",
-     "explanation": "Het protocol waarmee Windows bestanden en printers deelt via het netwerk. Bij een verbinding probeert Windows vaak automatisch in te loggen."
-    }
-   ],
-   "soort": "kwetsbaarheid",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; een misbruikt lek met concrete hulp bij prioriteren."
-   },
-   "takeaway": "Een lek hoeft geen code uit te voeren om gevaarlijk te zijn: als software automatisch inlogt bij een server van de aanvaller, geeft ze de inloggegevens van de gebruiker weg. Lekken die zonder klik werken, zoals bij automatisch indexeren of het voorbeeldvenster, verdienen extra voorrang.",
-   "region": "world"
   },
   {
    "id": "daa356fef18a",
@@ -2311,7 +2220,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.2,
+    "recency": 0.19,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -2414,7 +2323,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.2,
+    "recency": 0.19,
     "source": 0.68,
     "quality": 0.78,
     "fit": 0.05
@@ -2608,7 +2517,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.14,
+    "recency": 0.13,
     "source": 0.8,
     "quality": 0.73,
     "fit": 0.0
@@ -2923,7 +2832,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.18,
+    "recency": 0.17,
     "source": 0.68,
     "quality": 0.73,
     "fit": 0.05
@@ -3021,7 +2930,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.18,
+    "recency": 0.17,
     "source": 0.68,
     "quality": 0.67,
     "region": 0.02,
@@ -3094,6 +3003,97 @@
    "patch_status": "patch_beschikbaar"
   },
   {
+   "id": "7bb9dcd14586",
+   "title": "Microsoft dicht ruim duizend kwetsbaarheden tijdens Patch Tuesday",
+   "url": "https://www.security.nl/posting/961158/Microsoft+dicht+ruim+duizend+kwetsbaarheden+tijdens+Patch+Tuesday?channel=rss",
+   "source_id": "security_nl",
+   "published_at": "2026-11-11T08:36:00Z",
+   "fetched_at": "2026-11-12T01:23:35.896506Z",
+   "summary": "Microsoft dichtte in november ruim duizend lekken. Eén lek in Outlook wordt al misbruikt: een bestand openen is genoeg om je NTLM-inloggegevens naar een server van de aanvaller te sturen.",
+   "personal_relevance": "Klanten vragen na zo'n enorme Patch Tuesday vaak waar ze moeten beginnen. Je kunt ze helpen prioriteren: eerst wat misbruikt wordt, dan wat zonder klik of inlog werkt, dan wat vanaf internet bereikbaar is.",
+   "limitations": [
+    "Microsoft geeft geen details over wie het Outlook-lek misbruikt, hoe vaak en tegen wie.",
+    "Andere bronnen noemen andere totalen voor deze Patch Tuesday (Cisco Talos spreekt van 1.328 kwetsbaarheden); het verschil hangt waarschijnlijk af van wat er wordt meegeteld.",
+    "Het artikel noemt geen CVSS-scores en geen technische details over hoe de Schannel- en Windows Search-lekken precies werken.",
+    "De tip over uitgaand SMB- of WebDAV-verkeer is algemene uitleg over het lekken van NTLM-hashes, niet iets wat Microsoft of Security.NL voor dit lek beschrijft."
+   ],
+   "topics": [
+    "exploited_vulnerabilities",
+    "vulnerabilities_cve",
+    "vulnerability_management",
+    "phishing_identity"
+   ],
+   "groups": [
+    "kwetsbaarheden",
+    "vm",
+    "aanvallen"
+   ],
+   "relevance_score": 80,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.18,
+    "source": 0.85,
+    "quality": 0.67,
+    "fit": 0.05
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-12T01:37:05Z",
+   "reading_minutes": 4,
+   "format_version": 2,
+   "headline": "Patch Tuesday: misbruikt Outlook-lek lekt inloggegevens naar aanvaller",
+   "story": [
+    "Microsoft heeft tijdens de Patch Tuesday van november 1.094 kwetsbaarheden verholpen, meldt Security.NL. Daarvan zitten er 726 in Windows. Het is de derde maand op rij met zo'n grote hoeveelheid updates. Eén lek, CVE-2026-124194 in Outlook, wordt volgens Microsoft al door aanvallers misbruikt. Details over die aanvallen geeft Microsoft niet.",
+    "Om dat lek te begrijpen, eerst de normale werking. Windows-computers kunnen zich bij een andere server aanmelden met NTLM, een oud inlogprotocol. Daarbij stuurt de computer niet het wachtwoord zelf mee, maar een afgeleide waarde: de NTLMv2-hash. Bij het Outlook-lek stuurt een aanvaller zonder inlog een speciaal gemaakt bestand. Opent het slachtoffer dat in een kwetsbare Outlook, dan maakt Outlook verbinding met een server van de aanvaller en geeft daar zijn NTLMv2-hash af. Met die hash kan de aanvaller zich vervolgens als die gebruiker aanmelden.",
+    "Twee andere lekken zijn vooral gevaarlijk omdat er geen klik voor nodig is. Bij CVE-2026-116928 in Windows Search hoeft een aanvaller alleen een bijlage naar een Exchange-mailserver te mailen: het lek gaat af als de server die bijlage automatisch indexeert. Bij CVE-2026-119952 in Schannel, het onderdeel dat versleutelde verbindingen regelt, is één speciaal pakket genoeg om code uit te voeren. Microsoft verwacht dat aanvallers dat lek gaan misbruiken. Bij tien Office-lekken is het voorbeeldvenster al genoeg; de gebruiker hoeft het bestand dus niet eens te openen. Dustin Childs van ZDI telt dertig lekken die 'wormable' zijn: een worm kan zich er zonder menselijke hulp mee verspreiden.",
+    "Hoe ga je hiermee om? Met ruim duizend lekken kun je niet alles tegelijk doen. Vulnerability management helpt dan door eerst te kijken naar wat al misbruikt wordt (de Outlook-fout), wat zonder klik of inlog werkt (Schannel, Windows Search op Exchange) en wat vanaf internet bereikbaar is. In de logs kun je letten op werkstations die via SMB of WebDAV contact zoeken met onbekende servers buiten het netwerk; zo lekken NTLM-hashes meestal weg. Uitgaand SMB-verkeer naar internet blokkeren is een bekende maatregel tegen dit soort lekken.",
+    "Voor organisaties betekent dit vooral: snel patchen, te beginnen bij mailservers en de werkplekken met Outlook. Updates installeren zich op de meeste systemen automatisch, maar in bedrijven duurt de uitrol vaak langer. Juist die tussenperiode is wat aanvallers proberen te benutten."
+   ],
+   "key_facts": [
+    "Microsoft verhielp in de Patch Tuesday van november 2026 1.094 kwetsbaarheden, waarvan 726 in Windows (Security.NL).",
+    "CVE-2026-124194 (spoofing, Outlook) wordt volgens Microsoft actief misbruikt: een speciaal gemaakt bestand laat Outlook verbinding maken met een server van de aanvaller en de NTLMv2-hash van de gebruiker versturen.",
+    "CVE-2026-116928 (RCE, Windows Search): een bijlage naar een Exchange Server is genoeg; het lek gaat af bij het automatisch indexeren, zonder handeling van een gebruiker.",
+    "CVE-2026-119952 (RCE, Windows Schannel): één speciaal gemaakt pakket is genoeg, zonder inlog of handeling van een gebruiker; Microsoft verwacht misbruik.",
+    "Tien Office-lekken zijn ook via het voorbeeldvenster te misbruiken.",
+    "Volgens Dustin Childs (ZDI) zijn dertig van de lekken 'wormable'."
+   ],
+   "article_type": "nieuws",
+   "terms": [
+    {
+     "term": "Patch Tuesday",
+     "explanation": "De vaste maandelijkse dag (tweede dinsdag van de maand) waarop Microsoft beveiligingsupdates uitbrengt."
+    },
+    {
+     "term": "NTLM",
+     "explanation": "Een oud inlogprotocol van Windows. Het is kwetsbaarder dan het nieuwere Kerberos en wordt daarom steeds vaker uitgezet."
+    },
+    {
+     "term": "NTLMv2-hash",
+     "explanation": "De waarde die Windows bij inloggen via NTLM meestuurt in plaats van het wachtwoord. Wie hem onderschept, kan zich er soms mee aanmelden of proberen het wachtwoord eruit te kraken."
+    },
+    {
+     "term": "Schannel",
+     "explanation": "Het onderdeel van Windows dat versleutelde verbindingen (TLS) regelt, bijvoorbeeld voor websites en mailservers. Een fout daarin is vaak vanaf het netwerk bereikbaar."
+    },
+    {
+     "term": "wormable",
+     "explanation": "Een lek waarmee malware zich zelfstandig van computer naar computer kan verspreiden, zonder dat een gebruiker iets hoeft te doen."
+    },
+    {
+     "term": "SMB",
+     "explanation": "Het protocol waarmee Windows bestanden en printers deelt via het netwerk. Bij een verbinding probeert Windows vaak automatisch in te loggen."
+    }
+   ],
+   "soort": "kwetsbaarheid",
+   "fit": {
+    "score": 0.55,
+    "why": "Nog geen duimpjes; een misbruikt lek met concrete hulp bij prioriteren."
+   },
+   "takeaway": "Een lek hoeft geen code uit te voeren om gevaarlijk te zijn: als software automatisch inlogt bij een server van de aanvaller, geeft ze de inloggegevens van de gebruiker weg. Lekken die zonder klik werken, zoals bij automatisch indexeren of het voorbeeldvenster, verdienen extra voorrang.",
+   "region": "world"
+  },
+  {
    "id": "bee0f7d9c4fe",
    "title": "Hackers plant GSocket on Linux servers for persistent access",
    "url": "https://www.bleepingcomputer.com/news/security/hackers-plant-gsocket-on-linux-servers-for-persistent-access/",
@@ -3120,7 +3120,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.19,
+    "recency": 0.18,
     "source": 0.68,
     "quality": 0.7,
     "fit": 0.05
@@ -3329,7 +3329,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.2,
+    "recency": 0.19,
     "source": 0.8,
     "quality": 0.68,
     "fit": 0.0
@@ -3521,7 +3521,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.8,
     "quality": 0.7,
     "fit": 0.0
@@ -3873,7 +3873,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.17,
+    "recency": 0.16,
     "source": 0.68,
     "quality": 0.7,
     "fit": 0.05
@@ -3971,7 +3971,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.2,
+    "recency": 0.19,
     "source": 0.68,
     "quality": 0.67,
     "fit": 0.05
@@ -4249,7 +4249,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.8,
     "quality": 0.65,
     "fit": 0.05
@@ -4448,7 +4448,7 @@
    "relevance_score": 77,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.68,
     "quality": 0.65,
     "fit": 0.05
@@ -4642,7 +4642,7 @@
    "relevance_score": 77,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.13,
+    "recency": 0.12,
     "source": 0.51,
     "quality": 0.73,
     "fit": 0.0
@@ -4738,7 +4738,7 @@
    "relevance_score": 77,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.15,
+    "recency": 0.14,
     "source": 0.68,
     "quality": 0.63,
     "fit": 0.0
@@ -4827,7 +4827,7 @@
    "relevance_score": 77,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.19,
+    "recency": 0.18,
     "source": 0.51,
     "quality": 0.7,
     "fit": 0.0
@@ -4896,123 +4896,6 @@
    "region": "world",
    "exploitation": "geen_misbruik_bekend",
    "patch_status": "workaround"
-  },
-  {
-   "id": "29c8bcf132e2",
-   "title": "FBI warns ARTEX AI hacking tool is powering global cyberattacks",
-   "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
-   "source_id": "bleepingcomputer",
-   "published_at": "2026-11-15T18:29:53Z",
-   "fetched_at": "2026-11-16T02:24:12.915315Z",
-   "summary": "De FBI bevestigt in een officieel advies dat meerdere aanvallers het AI-framework ARTEX gebruiken, soms van eerste poging tot beheerdersrechten in minder dan drie uur. Het advies zegt vooral waar je moet kijken.",
-   "personal_relevance": "Klanten zullen naar dit FBI-advies vragen. Een goede wedervraag: kennen jullie al je systemen die vanaf internet bereikbaar zijn, en hoe snel wordt een melding 's nachts opgepakt?",
-   "limitations": [
-    "Het FBI-advies zelf was niet te openen; deze uitleg volgt het verslag van BleepingComputer.",
-    "Welke aanvallers het precies zijn en hoeveel organisaties zijn getroffen, staat niet in het bericht.",
-    "Het werkelijke aantal ARTEX-consoles is volgens de onderzoekers waarschijnlijk hoger dan 1.600.",
-    "De IOC's in het advies kunnen verouderd zijn."
-   ],
-   "topics": [
-    "threat_intelligence",
-    "attack_techniques",
-    "siem_detection",
-    "cloud_attacks"
-   ],
-   "groups": [
-    "ti",
-    "aanvallen",
-    "detectie",
-    "incidenten"
-   ],
-   "relevance_score": 77,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.23,
-    "source": 0.68,
-    "quality": 0.57,
-    "fit": 0.0
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-16T05:10:00Z",
-   "reading_minutes": 4,
-   "format_version": 2,
-   "headline": "FBI waarschuwt: AI-tool ARTEX zoekt vergeten systemen op",
-   "story": [
-    "De FBI bracht op vrijdag 13 november een FLASH-advies uit over ARTEX. Dat is een open-source raamwerk voor penetratietesten, geschreven in Go. Het laat AI-agenten verkennen, lekken zoeken, inbreken en gegevens wegsluizen, met weinig menselijke sturing. Volgens de FBI gebruiken meerdere aanvallers het sinds minstens augustus 2026. Doelwitten zitten onder meer in de financiële sector, overheid, technologie, defensie en zorg. Eerder beschreven onder meer Microsoft, Google en Datadog al aanvallen met ARTEX; nieuw is dat de FBI het nu officieel bevestigt en adviezen geeft.",
-    "Hoe werkt het? ARTEX heeft geen eigen AI-model, maar stuurt bestaande taalmodellen aan. De aanvaller geeft een doel op. ARTEX vertaalt dat in opdrachten voor gespecialiseerde agenten, die elk een stap uitvoeren. Zo kan één aanvaller meerdere organisaties tegelijk aanvallen. Volgens de FBI gingen sommige inbraken in minder dan drie uur van eerste doelwit naar beheerdersrechten.",
-    "De FBI ziet dat ARTEX vooral succes heeft bij systemen waar weinig aandacht naar gaat: partnerportalen, apps voor medewerkers, oude diensten en koppelingen met derden. Dat past bij hoe zo'n agent werkt: hij probeert alles wat bereikbaar is, zonder moe te worden. Een vergeten systeem dat niemand patcht of bekijkt, is dan snel gevonden. Onderzoekers telden begin november meer dan 1.600 bereikbare ARTEX-consoles. De maker haalde de code in oktober offline, maar kopieën en een commerciële versie blijven in omloop.",
-    "Wat adviseert de FBI? Beveilig apps die op internet staan en beperk de toegang tot cloudbeheer. Controleer welke rechten applicaties hebben en bekijk inloglogs. Zet een rate limit op gevoelige API's. Let in de SIEM op pieken in automatische verzoeken, verdachte cloudactiviteit, onverwachte wijzigingen in inloggegevens of rechten en grote gegevensoverdrachten. Het advies bevat ook IOC's, maar de FBI waarschuwt dat IP-adressen al veranderd kunnen zijn.",
-    "Voor organisaties verandert vooral de snelheid. Wie pas de volgende werkdag naar een melding kijkt, kan te laat zijn als een inbraak in drie uur rond is. Vulnerability management moet daarnaast het hele aanvalsoppervlak kennen, ook de systemen die niemand meer op de lijst heeft."
-   ],
-   "key_facts": [
-    "De FBI publiceerde op vrijdag 13 november 2026 een FLASH-advies van 13 pagina's over ARTEX (BleepingComputer, 15 november 2026).",
-    "ARTEX is een open-source, autonoom framework voor penetratietesten in Go; het heeft geen eigen model en stuurt externe taalmodellen aan, zoals Claude, GPT, DeepSeek, GLM, Grok en Kimi.",
-    "Volgens de FBI gebruiken meerdere aanvallers ARTEX sinds minstens augustus 2026; sommige inbraken gingen in minder dan drie uur van eerste doelwit naar beheerdersrechten.",
-    "Volgens de FBI is ARTEX vooral effectief tegen partnerportalen, medewerkersapps, oude diensten en koppelingen met derden.",
-    "Begin november waren volgens onderzoekers meer dan 1.600 ARTEX-consoles publiek bereikbaar; de oorspronkelijke repository verdween op 8 oktober 2026, maar forks en ARTEX PRO zijn nog beschikbaar.",
-    "De FBI adviseert onder meer cloudbeheer af te schermen, app-rechten en authenticatielogs te controleren, rate limits op gevoelige API's te zetten en te letten op pieken in geautomatiseerde verzoeken."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Zo kun je in een SIEM zoeken naar pieken in automatische verzoeken, een signaal dat de FBI noemt. De zoekopdracht telt per adres en per vijf minuten hoeveel verzoeken er waren en hoeveel verschillende pagina's werden opgevraagd. Veel verzoeken naar veel verschillende pagina's wijst op een programma dat systematisch zoekt.",
-    "language": "kql",
-    "code": "// Pieken in automatische verzoeken naar een webapplicatie\nWebLogs\n| where TimeGenerated > ago(1h)\n| summarize Verzoeken = count(), Paginas = dcount(Url) by ClientIP, bin(TimeGenerated, 5m)\n| where Verzoeken > 500 and Paginas > 100\n| order by Verzoeken desc",
-    "result": {
-     "columns": [
-      "ClientIP",
-      "TimeGenerated",
-      "Verzoeken",
-      "Paginas"
-     ],
-     "rows": [
-      [
-       "203.0.113.10",
-       "16-11-2026 02:15",
-       "2184",
-       "911"
-      ],
-      [
-       "198.51.100.7",
-       "16-11-2026 02:20",
-       "640",
-       "233"
-      ]
-     ]
-    },
-    "note": "Nagebouwd voorbeeld: de tabelnaam, drempels en resultaten zijn verzonnen en de adressen zijn voorbeeldadressen. Stem drempels af op het normale verkeer van je eigen applicatie."
-   },
-   "terms": [
-    {
-     "term": "penetratietesten",
-     "explanation": "Met toestemming proberen in te breken in systemen, zoals een aanvaller dat zou doen, om zwakke plekken te vinden voordat echte aanvallers dat doen."
-    },
-    {
-     "term": "AI-agenten",
-     "explanation": "Programma's die een taalmodel zelf acties laten uitvoeren, zoals opdrachten draaien en resultaten lezen, en dan zelf de volgende stap kiezen."
-    },
-    {
-     "term": "rate limit",
-     "explanation": "Een grens aan het aantal verzoeken dat iemand in een bepaalde tijd mag doen. Zo vertraag je programma's die heel snel heel veel proberen."
-    },
-    {
-     "term": "IOC's",
-     "explanation": "Indicators of compromise: sporen van een aanval, zoals IP-adressen, domeinnamen of bestandskenmerken, waarmee je in je eigen logs kunt zoeken."
-    },
-    {
-     "term": "aanvalsoppervlak",
-     "explanation": "Alle plekken waar een aanvaller een organisatie kan proberen binnen te komen, zoals websites, servers en accounts die vanaf internet bereikbaar zijn."
-    }
-   ],
-   "learning": "Aanvalstechnieken uitgelegd",
-   "soort": "advies",
-   "fit": {
-    "score": 0.5,
-    "why": "Nog geen duimpjes; officieel advies met concrete detectiepunten voor SIEM en vulnerability management."
-   },
-   "takeaway": "Een AI-agent probeert systematisch alles wat bereikbaar is. Daardoor worden vergeten systemen sneller gevonden en kan een inbraak binnen uren rond zijn; snelle detectie en een volledig beeld van je aanvalsoppervlak worden belangrijker.",
-   "region": "world"
   },
   {
    "id": "ce55129e00e3",
@@ -5379,6 +5262,123 @@
    "region": "na"
   },
   {
+   "id": "29c8bcf132e2",
+   "title": "FBI warns ARTEX AI hacking tool is powering global cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
+   "source_id": "bleepingcomputer",
+   "published_at": "2026-11-15T18:29:53Z",
+   "fetched_at": "2026-11-16T02:24:12.915315Z",
+   "summary": "De FBI bevestigt in een officieel advies dat meerdere aanvallers het AI-framework ARTEX gebruiken, soms van eerste poging tot beheerdersrechten in minder dan drie uur. Het advies zegt vooral waar je moet kijken.",
+   "personal_relevance": "Klanten zullen naar dit FBI-advies vragen. Een goede wedervraag: kennen jullie al je systemen die vanaf internet bereikbaar zijn, en hoe snel wordt een melding 's nachts opgepakt?",
+   "limitations": [
+    "Het FBI-advies zelf was niet te openen; deze uitleg volgt het verslag van BleepingComputer.",
+    "Welke aanvallers het precies zijn en hoeveel organisaties zijn getroffen, staat niet in het bericht.",
+    "Het werkelijke aantal ARTEX-consoles is volgens de onderzoekers waarschijnlijk hoger dan 1.600.",
+    "De IOC's in het advies kunnen verouderd zijn."
+   ],
+   "topics": [
+    "threat_intelligence",
+    "attack_techniques",
+    "siem_detection",
+    "cloud_attacks"
+   ],
+   "groups": [
+    "ti",
+    "aanvallen",
+    "detectie",
+    "incidenten"
+   ],
+   "relevance_score": 76,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.22,
+    "source": 0.68,
+    "quality": 0.57,
+    "fit": 0.0
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-16T05:10:00Z",
+   "reading_minutes": 4,
+   "format_version": 2,
+   "headline": "FBI waarschuwt: AI-tool ARTEX zoekt vergeten systemen op",
+   "story": [
+    "De FBI bracht op vrijdag 13 november een FLASH-advies uit over ARTEX. Dat is een open-source raamwerk voor penetratietesten, geschreven in Go. Het laat AI-agenten verkennen, lekken zoeken, inbreken en gegevens wegsluizen, met weinig menselijke sturing. Volgens de FBI gebruiken meerdere aanvallers het sinds minstens augustus 2026. Doelwitten zitten onder meer in de financiële sector, overheid, technologie, defensie en zorg. Eerder beschreven onder meer Microsoft, Google en Datadog al aanvallen met ARTEX; nieuw is dat de FBI het nu officieel bevestigt en adviezen geeft.",
+    "Hoe werkt het? ARTEX heeft geen eigen AI-model, maar stuurt bestaande taalmodellen aan. De aanvaller geeft een doel op. ARTEX vertaalt dat in opdrachten voor gespecialiseerde agenten, die elk een stap uitvoeren. Zo kan één aanvaller meerdere organisaties tegelijk aanvallen. Volgens de FBI gingen sommige inbraken in minder dan drie uur van eerste doelwit naar beheerdersrechten.",
+    "De FBI ziet dat ARTEX vooral succes heeft bij systemen waar weinig aandacht naar gaat: partnerportalen, apps voor medewerkers, oude diensten en koppelingen met derden. Dat past bij hoe zo'n agent werkt: hij probeert alles wat bereikbaar is, zonder moe te worden. Een vergeten systeem dat niemand patcht of bekijkt, is dan snel gevonden. Onderzoekers telden begin november meer dan 1.600 bereikbare ARTEX-consoles. De maker haalde de code in oktober offline, maar kopieën en een commerciële versie blijven in omloop.",
+    "Wat adviseert de FBI? Beveilig apps die op internet staan en beperk de toegang tot cloudbeheer. Controleer welke rechten applicaties hebben en bekijk inloglogs. Zet een rate limit op gevoelige API's. Let in de SIEM op pieken in automatische verzoeken, verdachte cloudactiviteit, onverwachte wijzigingen in inloggegevens of rechten en grote gegevensoverdrachten. Het advies bevat ook IOC's, maar de FBI waarschuwt dat IP-adressen al veranderd kunnen zijn.",
+    "Voor organisaties verandert vooral de snelheid. Wie pas de volgende werkdag naar een melding kijkt, kan te laat zijn als een inbraak in drie uur rond is. Vulnerability management moet daarnaast het hele aanvalsoppervlak kennen, ook de systemen die niemand meer op de lijst heeft."
+   ],
+   "key_facts": [
+    "De FBI publiceerde op vrijdag 13 november 2026 een FLASH-advies van 13 pagina's over ARTEX (BleepingComputer, 15 november 2026).",
+    "ARTEX is een open-source, autonoom framework voor penetratietesten in Go; het heeft geen eigen model en stuurt externe taalmodellen aan, zoals Claude, GPT, DeepSeek, GLM, Grok en Kimi.",
+    "Volgens de FBI gebruiken meerdere aanvallers ARTEX sinds minstens augustus 2026; sommige inbraken gingen in minder dan drie uur van eerste doelwit naar beheerdersrechten.",
+    "Volgens de FBI is ARTEX vooral effectief tegen partnerportalen, medewerkersapps, oude diensten en koppelingen met derden.",
+    "Begin november waren volgens onderzoekers meer dan 1.600 ARTEX-consoles publiek bereikbaar; de oorspronkelijke repository verdween op 8 oktober 2026, maar forks en ARTEX PRO zijn nog beschikbaar.",
+    "De FBI adviseert onder meer cloudbeheer af te schermen, app-rechten en authenticatielogs te controleren, rate limits op gevoelige API's te zetten en te letten op pieken in geautomatiseerde verzoeken."
+   ],
+   "article_type": "nieuws",
+   "showcase": {
+    "caption": "Zo kun je in een SIEM zoeken naar pieken in automatische verzoeken, een signaal dat de FBI noemt. De zoekopdracht telt per adres en per vijf minuten hoeveel verzoeken er waren en hoeveel verschillende pagina's werden opgevraagd. Veel verzoeken naar veel verschillende pagina's wijst op een programma dat systematisch zoekt.",
+    "language": "kql",
+    "code": "// Pieken in automatische verzoeken naar een webapplicatie\nWebLogs\n| where TimeGenerated > ago(1h)\n| summarize Verzoeken = count(), Paginas = dcount(Url) by ClientIP, bin(TimeGenerated, 5m)\n| where Verzoeken > 500 and Paginas > 100\n| order by Verzoeken desc",
+    "result": {
+     "columns": [
+      "ClientIP",
+      "TimeGenerated",
+      "Verzoeken",
+      "Paginas"
+     ],
+     "rows": [
+      [
+       "203.0.113.10",
+       "16-11-2026 02:15",
+       "2184",
+       "911"
+      ],
+      [
+       "198.51.100.7",
+       "16-11-2026 02:20",
+       "640",
+       "233"
+      ]
+     ]
+    },
+    "note": "Nagebouwd voorbeeld: de tabelnaam, drempels en resultaten zijn verzonnen en de adressen zijn voorbeeldadressen. Stem drempels af op het normale verkeer van je eigen applicatie."
+   },
+   "terms": [
+    {
+     "term": "penetratietesten",
+     "explanation": "Met toestemming proberen in te breken in systemen, zoals een aanvaller dat zou doen, om zwakke plekken te vinden voordat echte aanvallers dat doen."
+    },
+    {
+     "term": "AI-agenten",
+     "explanation": "Programma's die een taalmodel zelf acties laten uitvoeren, zoals opdrachten draaien en resultaten lezen, en dan zelf de volgende stap kiezen."
+    },
+    {
+     "term": "rate limit",
+     "explanation": "Een grens aan het aantal verzoeken dat iemand in een bepaalde tijd mag doen. Zo vertraag je programma's die heel snel heel veel proberen."
+    },
+    {
+     "term": "IOC's",
+     "explanation": "Indicators of compromise: sporen van een aanval, zoals IP-adressen, domeinnamen of bestandskenmerken, waarmee je in je eigen logs kunt zoeken."
+    },
+    {
+     "term": "aanvalsoppervlak",
+     "explanation": "Alle plekken waar een aanvaller een organisatie kan proberen binnen te komen, zoals websites, servers en accounts die vanaf internet bereikbaar zijn."
+    }
+   ],
+   "learning": "Aanvalstechnieken uitgelegd",
+   "soort": "advies",
+   "fit": {
+    "score": 0.5,
+    "why": "Nog geen duimpjes; officieel advies met concrete detectiepunten voor SIEM en vulnerability management."
+   },
+   "takeaway": "Een AI-agent probeert systematisch alles wat bereikbaar is. Daardoor worden vergeten systemen sneller gevonden en kan een inbraak binnen uren rond zijn; snelle detectie en een volledig beeld van je aanvalsoppervlak worden belangrijker.",
+   "region": "world"
+  },
+  {
    "id": "62c945c0e6fb",
    "title": "WorkOS says attacker used ARTEX AI to breach internal sales app",
    "url": "https://www.bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app/",
@@ -5412,7 +5412,7 @@
    "relevance_score": 75,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.13,
+    "recency": 0.12,
     "source": 0.68,
     "quality": 0.53,
     "region": 0.01,
@@ -5510,7 +5510,7 @@
     "aanvallen",
     "web"
    ],
-   "relevance_score": 71,
+   "relevance_score": 70,
    "score_parts": {
     "topic": 0.85,
     "recency": 0.13,
@@ -8909,13 +8909,13 @@
  ],
  "quality_report": {
   "fetched_items": 310,
-  "unique_after_dedupe": 1885,
+  "unique_after_dedupe": 1914,
   "merged_duplicates": 1,
   "shown": 50,
   "decisions": {
-   "included": 673,
-   "below_threshold": 516,
-   "no_topic": 541,
+   "included": 688,
+   "below_threshold": 521,
+   "no_topic": 550,
    "excluded": 139,
    "source_cap": 16
   },
@@ -9000,7 +9000,7 @@
    "api_key_present": false,
    "processed": 0,
    "failed": [],
-   "skipped_no_key": 1139
+   "skipped_no_key": 1159
   },
   "queue_size": 10,
   "invalid_enrichment": [],
@@ -9013,19 +9013,17 @@
   "max_per_source": 12,
   "not_shown": [
    {
+    "title": "Antivirusbedrijf Trend Micro getroffen door datalek na hack van IIS-server",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/966066/Antivirusbedrijf+Trend+Micro+getroffen+door+datalek+na+hack+van+IIS-server?channel=rss",
+    "relevance_score": 91,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
     "title": "NCSC-2026-0568 [1.00] [M/H] Kwetsbaarheden verholpen in Trellix HX Console",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0568",
-    "relevance_score": 89,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0566 [1.00] [M/H] Kwetsbaarheden verholpen in Citrix NetScaler Console en NetScaler Console Agent",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0566",
     "relevance_score": 88,
     "decision": "excluded",
     "excluded_by": [
@@ -9049,28 +9047,10 @@
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0560 [1.00] [H/H] Kwetsbaarheden verholpen in Citrix NetScaler",
+    "title": "NCSC-2026-0566 [1.00] [M/H] Kwetsbaarheden verholpen in Citrix NetScaler Console en NetScaler Console Agent",
     "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0560",
-    "relevance_score": 86,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0559 [1.00] [M/H] Kwetsbaarheden verholpen in Palo Alto Networks PAN-OS",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0559",
-    "relevance_score": 86,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0558 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Dreamweaver Desktop",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0558",
-    "relevance_score": 86,
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0566",
+    "relevance_score": 87,
     "decision": "excluded",
     "excluded_by": [
      "ncsc_lower_likelihood"
@@ -9095,14 +9075,6 @@
     "excluded_by": [
      "ncsc_lower_likelihood"
     ]
-   },
-   {
-    "title": "NCSC-2026-0561 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft Internet Information Services (IIS)",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0561",
-    "relevance_score": 86,
-    "decision": "included",
-    "excluded_by": []
    },
    {
     "title": "NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
@@ -9143,9 +9115,17 @@
     ]
    },
    {
-    "title": "NCSC-2026-0545 [1.01] [M/H] Kwetsbaarheden verholpen in Microsoft System Center",
+    "title": "NCSC-2026-0560 [1.00] [H/H] Kwetsbaarheden verholpen in Citrix NetScaler",
     "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0545",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0560",
+    "relevance_score": 85,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "NCSC-2026-0559 [1.00] [M/H] Kwetsbaarheden verholpen in Palo Alto Networks PAN-OS",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0559",
     "relevance_score": 85,
     "decision": "excluded",
     "excluded_by": [
@@ -9153,59 +9133,9 @@
     ]
    },
    {
-    "title": "NCSC-2026-0544 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Developer Tools",
+    "title": "NCSC-2026-0558 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Dreamweaver Desktop",
     "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0544",
-    "relevance_score": 85,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0543 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft SQL Server",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0543",
-    "relevance_score": 85,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0542 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Azure",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0542",
-    "relevance_score": 85,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0541 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Office",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0541",
-    "relevance_score": 85,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0540 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Exchange server",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0540",
-    "relevance_score": 85,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0539 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Windows",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0539",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0558",
     "relevance_score": 85,
     "decision": "excluded",
     "excluded_by": [
@@ -9241,6 +9171,14 @@
     "excluded_by": []
    },
    {
+    "title": "NCSC-2026-0561 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft Internet Information Services (IIS)",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0561",
+    "relevance_score": 85,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
     "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
     "source_id": "microsoft_threat_intel",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
@@ -9269,10 +9207,96 @@
     ]
    },
    {
+    "title": "NCSC-2026-0545 [1.01] [M/H] Kwetsbaarheden verholpen in Microsoft System Center",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0545",
+    "relevance_score": 84,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0544 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Developer Tools",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0544",
+    "relevance_score": 84,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0543 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft SQL Server",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0543",
+    "relevance_score": 84,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0542 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Azure",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0542",
+    "relevance_score": 84,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0541 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Office",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0541",
+    "relevance_score": 84,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0540 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Exchange server",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0540",
+    "relevance_score": 84,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0539 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Windows",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0539",
+    "relevance_score": 84,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+    "relevance_score": 84,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+    "relevance_score": 84,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
     "title": "Aurora Ransomware: From VPN Access to Encryption",
     "source_id": "huntress_blog",
     "url": "https://www.huntress.com/blog/aurora-ransomware",
-    "relevance_score": 84,
+    "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
    },
@@ -9280,64 +9304,6 @@
     "title": "Trend Micro discloses data breach after NemesIIS attacks",
     "source_id": "bleepingcomputer",
     "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-    "relevance_score": 84,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-    "relevance_score": 84,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-    "relevance_score": 84,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-    "relevance_score": 84,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0531 [1.00] [M/H] Kwetsbaarheden verholpen in Zimbra Collaboration Suite",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0531",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
@@ -9375,9 +9341,25 @@
     "excluded_by": []
    },
    {
-    "title": "Backup is now a security control: Building the 2027 MSP stack",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
@@ -9391,6 +9373,14 @@
     "excluded_by": []
    },
    {
+    "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
     "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
     "source_id": "microsoft_threat_intel",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
@@ -9399,12 +9389,14 @@
     "excluded_by": []
    },
    {
-    "title": "NemesIIS (CVE-2026-142748): Remote code execution in IIS",
-    "source_id": "datadog_security_labs",
-    "url": "https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/",
+    "title": "NCSC-2026-0531 [1.00] [M/H] Kwetsbaarheden verholpen in Zimbra Collaboration Suite",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0531",
     "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
    },
    {
     "title": "Ransomwaregroep claimt hack van systemen marktonderzoeker Ipsos",
@@ -9423,14 +9415,6 @@
     "excluded_by": []
    },
    {
-    "title": "EVE Online data breach exposes players' real-world identities",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
     "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
     "source_id": "the_hacker_news",
     "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
@@ -9439,26 +9423,42 @@
     "excluded_by": []
    },
    {
-    "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-    "source_id": "securityweek",
-    "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+    "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
     "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-    "source_id": "cisco_talos",
-    "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-    "relevance_score": 81,
+    "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+    "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "ClickFix campaign targets crypto users with AI coding agent",
-    "source_id": "microsoft_threat_intel",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
-    "relevance_score": 81,
+    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Backup is now a security control: Building the 2027 MSP stack",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+    "source_id": "securityweek",
+    "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+    "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
    },
@@ -9487,9 +9487,9 @@
     "excluded_by": []
    },
    {
-    "title": "PHP komt vanmiddag met geplande kritieke beveiligingsupdate",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/962266/PHP+komt+vanmiddag+met+geplande+kritieke+beveiligingsupdate?channel=rss",
+    "title": "NemesIIS (CVE-2026-142748): Remote code execution in IIS",
+    "source_id": "datadog_security_labs",
+    "url": "https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/",
     "relevance_score": 81,
     "decision": "included",
     "excluded_by": []
@@ -9503,33 +9503,33 @@
     "excluded_by": []
    },
    {
-    "title": "Drupal Webshell Attack Builds a Microsoft 365 Phishing Page",
-    "source_id": "huntress_blog",
-    "url": "https://www.huntress.com/blog/drupal-webshell-attack",
+    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
     "relevance_score": 81,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
     "relevance_score": 81,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+    "title": "EVE Online data breach exposes players' real-world identities",
     "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+    "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
     "relevance_score": 81,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+    "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+    "source_id": "securityweek",
+    "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
     "relevance_score": 81,
     "decision": "included",
     "excluded_by": []
