@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T11:54:25.875104Z",
+ "generated_at": "2026-12-17T06:29:54.448816Z",
  "instructions": "Zie taken/UITLEGGEN.md. Schrijf per artikel data/enrichment/<id>.json.",
  "items": [
   {
@@ -18,6 +18,20 @@
    ]
   },
   {
+   "id": "49c6acefb6f0",
+   "title": "NCSC-2026-0570 [1.00] [H/H] Kwetsbaarheden verholpen in Oracle Database Server",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0570",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-16T13:42:09Z",
+   "excerpt": "Oracle heeft 3 kwetsbaarheden verholpen in Oracle Database Server, waaronder in Oracle Text & XML Database. Van de 3 kwetsbaarheden hebben er 2 een CVSS-score van 9.0 of hoger, variërend van 9.8 tot 9.9. Één van deze 2 kwetsbaarheden kan zonder authenticatie op afstand via het netwerk worden misbruikt. Op dit moment is er publieke proof-of-concept voor CVE-2026-127507. NCSC kan de werking hiervan niet verifiëren. De kwetsbaarheid met kenmerk CVE-2026-127506 heeft een CVSS-score van 9.9 en bevindt zich in Oracle Text van Oracle Database Server. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via Oracle Net misbruiken om Oracle Database Server over te nemen. De kwetsbaarheid met kenmerk CVE-2026-127507 heeft een CVSS-score van 9.8 en bevindt zich in XML Database van Oracle Database Server. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTPS misbruiken om Oracle Database Server over te nemen.",
+   "preliminary_score": 88,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "vulnerability_management"
+   ]
+  },
+  {
    "id": "f25a580bf3ed",
    "title": "Palo Alto Networks waarschuwt voor misbruik van firewall-lek",
    "url": "https://www.security.nl/posting/965307/Palo+Alto+Networks+waarschuwt+voor+misbruik+van+firewall-lek?channel=rss",
@@ -25,7 +39,7 @@
    "source_name": "Security.NL",
    "published_at": "2026-12-10T16:21:55Z",
    "excerpt": "Aanvallers maken actief misbruik van een kwetsbaarheid in firewalls van Palo Alto Networks waardoor de apparaten zijn plat te ...",
-   "preliminary_score": 88,
+   "preliminary_score": 87,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "edge_devices",
@@ -40,25 +54,10 @@
    "source_name": "Security.NL",
    "published_at": "2026-12-10T15:45:40Z",
    "excerpt": "Citrix heeft vandaag belangrijke beveiligingsupdates uitgebracht voor meerdere kritieke kwetsbaarheden in de Citrix NetScaler ...",
-   "preliminary_score": 88,
+   "preliminary_score": 87,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "edge_devices"
-   ]
-  },
-  {
-   "id": "3a39540004fc",
-   "title": "NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-12-09T10:20:48Z",
-   "excerpt": "Microsoft heeft kwetsbaarheden verholpen in .NET Framework en in de Windows HTTP.sys component. De kwetsbaarheid met kenmerk CVE-2026-142748 heeft een CVSS-score van 9.8 en betreft code-injectie binnen de dynamische compilatiefunctionaliteit van ASP.NET. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige code uit te voeren op een kwetsbare IIS-server. Hiervoor is geen gebruikersinteractie vereist. De kwetsbaarheid met kenmerk CVE-2026-145705 heeft een CVSS-score van 7.5 en betreft een out-of-bounds read in Windows HTTP.sys. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om gevoelige informatie uit het geheugen van de server uit te lezen. Onderzoekers hebben aangetoond dat onder specifieke omstandigheden cryptografische sleutels uit het configuratiebestand web.config kunnen worden verkregen, waarmee vervolgens willekeurige code op de server kan worden uitgevoerd. Microsoft heeft beveiligingsupdates uitgebracht om beide kwetsbaarheden te verhelpen. Voor CVE-2026-142748 adviseert Microsoft de toepasselijke beveiligingsupdates voor .NET Framework te installeren en getroffen servers opnieuw op te starten",
-   "preliminary_score": 85,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "vulnerability_management",
-    "web_software_security"
    ]
   },
   {
@@ -105,48 +104,48 @@
    ]
   },
   {
-   "id": "5b8cf25acd10",
-   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-   "source_id": "microsoft_threat_intel",
-   "source_name": "Microsoft Threat Intelligence",
-   "published_at": "2026-12-14T18:45:07Z",
-   "excerpt": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog .",
+   "id": "3a39540004fc",
+   "title": "NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-09T10:20:48Z",
+   "excerpt": "Microsoft heeft kwetsbaarheden verholpen in .NET Framework en in de Windows HTTP.sys component. De kwetsbaarheid met kenmerk CVE-2026-142748 heeft een CVSS-score van 9.8 en betreft code-injectie binnen de dynamische compilatiefunctionaliteit van ASP.NET. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige code uit te voeren op een kwetsbare IIS-server. Hiervoor is geen gebruikersinteractie vereist. De kwetsbaarheid met kenmerk CVE-2026-145705 heeft een CVSS-score van 7.5 en betreft een out-of-bounds read in Windows HTTP.sys. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om gevoelige informatie uit het geheugen van de server uit te lezen. Onderzoekers hebben aangetoond dat onder specifieke omstandigheden cryptografische sleutels uit het configuratiebestand web.config kunnen worden verkregen, waarmee vervolgens willekeurige code op de server kan worden uitgevoerd. Microsoft heeft beveiligingsupdates uitgebracht om beide kwetsbaarheden te verhelpen. Voor CVE-2026-142748 adviseert Microsoft de toepasselijke beveiligingsupdates voor .NET Framework te installeren en getroffen servers opnieuw op te starten",
    "preliminary_score": 84,
    "preliminary_topics": [
+    "vulnerabilities_cve",
+    "vulnerability_management",
+    "web_software_security"
+   ]
+  },
+  {
+   "id": "87409bdc1aa1",
+   "title": "Inside the Lorem Ipsum Loader",
+   "url": "https://www.huntress.com/blog/inside-lorem-ipsum-loader",
+   "source_id": "huntress_blog",
+   "source_name": "Huntress blog",
+   "published_at": "2026-12-16T14:00:00Z",
+   "excerpt": "A signed binary, a 3-byte patch, a payload written in War and Peace, and a C2 hidden in bitmaps. How an unreported branch of the Lorem Ipsum loader evades detection.",
+   "preliminary_score": 84,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
     "attack_techniques",
-    "malware",
-    "supply_chain"
+    "siem_detection",
+    "malware"
    ]
   },
   {
-   "id": "33b1db43646d",
-   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-16T10:24:02Z",
-   "excerpt": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. \"SAP NetWeaver AS ABAP and ABAP",
+   "id": "7f2defb0adf2",
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "source_id": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "published_at": "2026-12-17T01:34:34Z",
+   "excerpt": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
    "preliminary_score": 84,
    "preliminary_topics": [
     "vulnerabilities_cve",
-    "exploited_vulnerabilities",
-    "vulnerability_management"
-   ]
-  },
-  {
-   "id": "7241a00f6fb4",
-   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-   "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-16T05:46:48Z",
-   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "exploited_vulnerabilities",
-    "vulnerability_management"
+    "incidents_breaches"
    ]
   }
  ]

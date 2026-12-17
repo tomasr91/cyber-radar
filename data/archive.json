@@ -15319,7 +15319,447 @@
    "published_raw": "Wed, 16 Dec 2026 08:18:44 +0000",
    "fetched_at": "2026-12-16T11:54:32.842790Z",
    "excerpt": "<p>A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure.</p>\n<p>The post <a href=\"https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/\">Critical VMware vCenter Flaw Exploited in AI-Assisted Attack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "security_nl:fc4dc7708aed": {
+   "source_id": "security_nl",
+   "title": "Gemeente Almelo waarschuwt voor datalek met gegevens inwoners",
+   "url": "https://www.security.nl/posting/966172/Gemeente+Almelo+waarschuwt+voor+datalek+met+gegevens+inwoners?channel=rss",
+   "published_raw": "Wed, 16 Dec 2026 17:15:57 +0100",
+   "fetched_at": "2026-12-17T06:29:54.512546Z",
+   "excerpt": "De gemeente Almelo waarschuwt voor een datalek, waarbij de gegevens van inwoners twee maanden lang voor iedereen op internet ..."
+  },
+  "security_nl:ecfdc77a5272": {
+   "source_id": "security_nl",
+   "title": "EU-cyberdienst: AI-aanvallen misbruiken bekende, simpele fouten",
+   "url": "https://www.security.nl/posting/966163/EU-cyberdienst%3A+AI-aanvallen+misbruiken+bekende%2C+simpele+fouten?channel=rss",
+   "published_raw": "Wed, 16 Dec 2026 16:51:51 +0100",
+   "fetched_at": "2026-12-17T06:29:54.512546Z",
+   "excerpt": "De laatste weken wordt er veel geschreven over AI-aanvallen, maar hierbij worden geen nieuwe technieken toegepast. In bijna ..."
+  },
+  "security_nl:b9aa3a40afd4": {
+   "source_id": "security_nl",
+   "title": "'Fraudeurs verspreiden app via nagemaakte NCSC-website'",
+   "url": "https://www.security.nl/posting/966156/%27Fraudeurs+verspreiden+app+via+nagemaakte+NCSC-website%27?channel=rss",
+   "published_raw": "Wed, 16 Dec 2026 15:58:28 +0100",
+   "fetched_at": "2026-12-17T06:29:54.512546Z",
+   "excerpt": "Fraudeurs gebruiken een nagemaakte website van het Nationaal Cyber Security Centrum (NCSC) voor het verspreiden van een app. ..."
+  },
+  "security_nl:ceb0ac7e12d5": {
+   "source_id": "security_nl",
+   "title": "Bunq-klant die door fraude 81.000 euro verloor vangt bot bij klachteninstituut",
+   "url": "https://www.security.nl/posting/966151/Bunq-klant+die+door+fraude+81_000+euro+verloor+vangt+bot+bij+klachteninstituut?channel=rss",
+   "published_raw": "Wed, 16 Dec 2026 15:46:26 +0100",
+   "fetched_at": "2026-12-17T06:29:54.512546Z",
+   "excerpt": "Een klant van bunq die als gevolg van bankhelpdeskfraude 81.000 euro verloor heeft tevergeefs bij het financiële ..."
+  },
+  "security_nl:464719d77248": {
+   "source_id": "security_nl",
+   "title": "VodafoneZiggo meldt datalek met persoonlijke gegevens 148.000 klanten",
+   "url": "https://www.security.nl/posting/966137/VodafoneZiggo+meldt+datalek+met+persoonlijke+gegevens+148_000+klanten?channel=rss",
+   "published_raw": "Wed, 16 Dec 2026 14:57:00 +0100",
+   "fetched_at": "2026-12-17T06:29:54.512546Z",
+   "excerpt": "VodafoneZiggo heeft te maken gekregen met een datalek, waarbij de persoonlijke gegevens van 148.000 klanten en medewerkers in ..."
+  },
+  "security_nl:030ea7ed3a45": {
+   "source_id": "security_nl",
+   "title": "Oracle publiceert ruim 600 patches voor allerlei kritieke kwetsbaarheden",
+   "url": "https://www.security.nl/posting/966132/Oracle+publiceert+ruim+600+patches+voor+allerlei+kritieke+kwetsbaarheden?channel=rss",
+   "published_raw": "Wed, 16 Dec 2026 14:35:52 +0100",
+   "fetched_at": "2026-12-17T06:29:54.512546Z",
+   "excerpt": "Tijdens de laatste geplande patchronde van 2026 heeft Oracle ruim zeshonderd patches voor kritieke kwetsbaarheden in allerlei ..."
+  },
+  "security_nl:db92007245d4": {
+   "source_id": "security_nl",
+   "title": "Zweedse privacytoezichthouder meldt explosieve stijging van datalekken",
+   "url": "https://www.security.nl/posting/966090/Zweedse+privacytoezichthouder+meldt+explosieve+stijging+van+datalekken?channel=rss",
+   "published_raw": "Wed, 16 Dec 2026 14:07:36 +0100",
+   "fetched_at": "2026-12-17T06:29:54.512546Z",
+   "excerpt": "Het aantal datalekken is deze maand explosief gestegen ten opzichte van de rest van het jaar, zo meldt de Zweedse ..."
+  },
+  "ncsc_nl_advisories:ac2df13326ee": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0585 [1.00] [M/H] Kwetsbaarheid verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0585",
+   "published_raw": "Wed, 16 Dec 2026 17:35:08 +0000",
+   "fetched_at": "2026-12-17T06:29:55.003518Z",
+   "excerpt": "Cisco heeft een kwetsbaarheid verholpen in de Secure Firewall ASA en FTD VPN webservercomponenten. CVE-2026-131524 is een kritieke kwetsbaarheid in de VPN-webserver van Cisco Secure Firewall Adaptive Security Appliance (ASA) en Secure Firewall Threat Defense (FTD). De kwetsbaarheid treft systemen die een kwetsbare softwareversie draaien en waarop SSL VPN of IKEv2 Remote Access VPN met client services is ingeschakeld. Cisco kent een CVSS 3.1-basisscore van 10.0 toe en bevestigt in zijn advies van 16 december 2026 dat het in november op de hoogte kwam van actief misbruik.\n\nEen aanvaller kan zonder authenticatie of gebruikersinteractie speciaal vervaardigde HTTP-verzoeken naar de VPN-webserver sturen. Door een bufferoverloop kan de firewall vastlopen of kan de aanvaller willekeurige code met rootrechten uitvoeren en de firewall volledig overnemen.\n\n**De beveiligingsupdates van september 2026 verhelpen deze kwetsbaarheid al. **Cisco adviseert een versie te installeren die ook de afzonderlijke SSL-VPN-kwetsbaarheden uit het decemberadvies verhelpt."
+  },
+  "ncsc_nl_advisories:c05af5d9a1c2": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0569 [1.01] [M/H] Kwetsbaarheden verholpen in Apple MacOS",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0569",
+   "published_raw": "Wed, 16 Dec 2026 15:39:18 +0000",
+   "fetched_at": "2026-12-17T06:29:55.003518Z",
+   "excerpt": "Apple heeft meerdere kwetsbaarheden verholpen in macOS Golden Gate 27.3, macOS Sequoia 15.8.4 en macOS Tahoe 26.7.4. Daarnaast zijn beveiligingsproblemen aangepakt in Safari 27.3.\n\n De beveiligingsupdates verhelpen uiteenlopende kwetsbaarheden in verschillende systeemonderdelen en applicaties, waaronder onvoldoende validatie van symbolische koppelingen, onjuiste autorisatie- en permissiecontroles, out-of-bounds lees- en schrijfbewerkingen, buffer overflows, integer overflows, use-after-free-fouten, double-free-fouten, race conditions, type confusion en fouten in de validatie en verwerking van bestandspaden en systeemstatussen.\n\nAfhankelijk van de specifieke kwetsbaarheid kunnen deze beveiligingsproblemen leiden tot geheugenbeschadiging, het uitlekken van gevoelige gebruikers- of kernelgegevens, het overschrijven of verwijderen van bestanden waarvoor een applicatie normaal gesproken geen rechten heeft, het verkrijgen van verhoogde rechten, het doorbreken van sandboxbeperkingen, het omzeilen van Gatekeeper-controles en het uitvoeren van willekeurige code. Daarnaast kunnen sommige kwetsbaarheden leiden tot het onverwacht vastlopen van applicaties of het beëindigen van systeemprocessen.\n\nMisbruik van de kwetsbaarheden kan onder andere plaatsvinden door het verwerken van speciaal vervaardigde webcontent, afbeeldingen, bestanden, ZIP-archieven of schijfkopieën, of door het uitvoeren van een malafide applicatie. Ook kunnen bepaalde kwetsbaarheden worden misbruikt door interactie met kwetsbare systeemonderdelen, bijvoorbeeld via netwerkverbindingen of door het bezoeken van een speciaal geprepareerde website."
+  },
+  "ncsc_nl_advisories:303338511deb": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0584 [1.00] [M/H]  Kwetsbaarheden verholpen in Apple iOS en iPadOS",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0584",
+   "published_raw": "Wed, 16 Dec 2026 15:31:07 +0000",
+   "fetched_at": "2026-12-17T06:29:55.003518Z",
+   "excerpt": "Apple heeft meerdere kwetsbaarheden verholpen in iOS 27.3 en iPadOS 27.3. Daarnaast zijn beveiligingsproblemen aangepakt in iOS 26.7.4 en iPadOS 26.7.4. De beveiligingsupdates verhelpen uiteenlopende kwetsbaarheden in verschillende systeemonderdelen, waaronder autorisatie- en permissieproblemen, out-of-bounds lees- en schrijfbewerkingen, buffer- en stack overflows, integer overflows en underflows, use-after-free-fouten, double-free-fouten, race conditions en type confusion.\n\nAfhankelijk van de kwetsbaarheid kunnen deze problemen leiden tot geheugenbeschadiging, het uitlekken van gevoelige gebruikers-, proces- of kernelgegevens, ongeautoriseerde toegang tot persoonlijke informatie, privilege-escalatie, het doorbreken van sandboxbeperkingen, het uitvoeren van willekeurige code en denial-of-service.\n\nMisbruik kan onder andere plaatsvinden via speciaal vervaardigde webcontent, afbeeldingen, audiobestanden en andere bestanden, maar ook via netwerkverbindingen of applicaties. In bepaalde gevallen kan een aanvaller op afstand of een aanvaller op hetzelfde lokale netwerk misbruik maken van de kwetsbaarheden."
+  },
+  "ncsc_nl_advisories:493a749f10e1": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0583 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hospitality Applications",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0583",
+   "published_raw": "Wed, 16 Dec 2026 14:57:04 +0000",
+   "fetched_at": "2026-12-17T06:29:55.003518Z",
+   "excerpt": "Oracle heeft 7 kwetsbaarheden verholpen in Oracle Hospitality Applications. Twee daarvan kunnen zonder inloggegevens op afstand worden misbruikt, deze zitten in OPERA 5 Property Services en in Cruise Shipboard Property Management (SPMS). Kwetsbaar zijn OPERA 5 versie 5.6.27.0 tot en met 5.6.28.3 en SPMS versie 23.3.4 tot en met 23.3.6 Van de 7 kwetsbaarheden heeft er 1 een CVSS-score van 9.0 of hoger, namelijk 9.0, en 2 een CVSS-score van 8.0 tot 9.0. 2 van deze kwetsbaarheden kunnen zonder authenticatie op afstand via het netwerk worden misbruikt. De Oracle-publicatie bevat geen specifieke informatie over waargenomen actief misbruik van deze kwetsbaarheden.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127581 heeft een CVSS-score van 9.0 en bevindt zich in Opera Servlet van Oracle Hospitality OPERA 5 Property Services. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via HTTP, waarbij interactie van een gebruiker vereist is, misbruiken om Oracle Hospitality OPERA 5 Property Services over te nemen. \n\nDe kwetsbaarheid met kenmerk CVE-2026-114938 heeft een CVSS-score van 8.1 en bevindt zich in Next-Gen SPMS van Oracle Hospitality Cruise Shipboard Property Management (SPMS). Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTP misbruiken om Oracle Hospitality Cruise Shipboard Property Management (SPMS) over te nemen. Succesvol misbruik vereist specifieke omstandigheden.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127580 heeft een CVSS-score van 8.1 en bevindt zich in Opera van Oracle Hospitality OPERA 5 Property Services. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTP, waarbij interactie van een gebruiker vereist is, misbruiken om ongeautoriseerd gevoelige gegevens te lezen, te wijzigen of te verwijderen."
+  },
+  "ncsc_nl_advisories:8efd5fddd5cc": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582",
+   "published_raw": "Wed, 16 Dec 2026 14:55:31 +0000",
+   "fetched_at": "2026-12-17T06:29:55.003518Z",
+   "excerpt": "Oracle heeft 6 kwetsbaarheden verholpen in Oracle Autonomous Database Serverless, Oracle Application Testing Suite en Oracle Utilities Applications. Daarvan kunnen 4 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. \n\nHet gaat om de volgende producten en versies:\n\n- Oracle Autonomous Database Serverless 26.9.4.1-26ai en 26.9.4.2\n- Oracle Application Testing Suite 13.3.0.1\n- Utilities Framework 4.4.0.2.0 tot en met 4.5.0.2.0, 25.4, 26.4 en 26.10 Van de 6 kwetsbaarheden hebben er drie een CVSS-score van 9.0 of hoger, variërend van 9.1 tot 9.8, en twee een CVSS-score van 8.0 tot 9.0. Drie van deze kwetsbaarheden kunnen zonder authenticatie op afstand via het netwerk worden misbruikt. De Oracle-publicatie bevat geen specifieke informatie over waargenomen actief misbruik van deze kwetsbaarheden.\n\nDe kwetsbaarheid met kenmerk CVE-2026-110879 heeft een CVSS-score van 9.8 en bevindt zich in Third Party (jackson-databind) van Utilities Framework. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTPS misbruiken om Utilities Framework over te nemen.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127505 heeft een CVSS-score van 9.1 en bevindt zich in ADBS Docker Image van Oracle Autonomous Database Serverless. Een kwaadwillende met hoge gebruikersrechten kan de kwetsbaarheid op afstand via Oracle Net misbruiken om Oracle Autonomous Database Serverless over te nemen. \n\nDe kwetsbaarheid met kenmerk CVE-2026-58062 heeft een CVSS-score van 9.1 en bevindt zich in Third Party (Bouncy Castle Java Library) van Utilities Framework. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTPS misbruiken om ongeautoriseerd gevoelige gegevens te lezen, te wijzigen of te verwijderen.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127513 heeft een CVSS-score van 8.8 en bevindt zich in Load Testing for Web Apps van Oracle Application Testing Suite. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via meerdere protocollen misbruiken om Oracle Application Testing Suite over te nemen.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127514 heeft een CVSS-score van 8.1 en bevindt zich in OpenScript van Oracle Application Testing Suite. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via TCP misbruiken om Oracle Application Testing Suite over te nemen. Succesvol misbruik vereist specifieke omstandigheden."
+  },
+  "ncsc_nl_advisories:173c1339521e": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0581 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Virtualization",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0581",
+   "published_raw": "Wed, 16 Dec 2026 14:16:28 +0000",
+   "fetched_at": "2026-12-17T06:29:55.003518Z",
+   "excerpt": "Oracle heeft 15 kwetsbaarheden verholpen in Oracle Virtualization. Daarvan kunnen 4 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. Alle kwetsbaarheden bevinden zich in de component Core van Oracle VM VirtualBox. Het gaat om Oracle VM VirtualBox 7.2.22. De 4 kwetsbaarheden die zonder authenticatie op afstand misbruikt kunnen worden, zijn CVE-2026-127413, CVE-2026-127427 en CVE-2026-127572 via RDP en CVE-2026-127426 via TFTP. Zij hebben een CVSS-score van 7.4 tot en met 7.5.\n\nVan de 15 kwetsbaarheden hebben er 3 een CVSS-score van 8.0 tot 9.0. Geen van deze kwetsbaarheden kan zonder authenticatie op afstand via het netwerk worden misbruikt. De Oracle-publicatie bevat geen specifieke informatie over waargenomen actief misbruik van deze kwetsbaarheden.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127421 heeft een CVSS-score van 8.6 en bevindt zich in Core van Oracle VM VirtualBox. Een kwaadwillende met lokale toegang tot de onderliggende infrastructuur kan de kwetsbaarheid, waarbij interactie van een gebruiker vereist is, misbruiken om Oracle VM VirtualBox over te nemen.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127573 heeft een CVSS-score van 8.2 en bevindt zich in Core van Oracle VM VirtualBox. Een kwaadwillende met lokale toegang tot de onderliggende infrastructuur kan de kwetsbaarheid misbruiken om Oracle VM VirtualBox over te nemen.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127425 heeft een CVSS-score van 8.1 en bevindt zich in Core van Oracle VM VirtualBox. Een kwaadwillende met lokale toegang tot de onderliggende infrastructuur kan de kwetsbaarheid misbruiken om ongeautoriseerd gegevens te wijzigen of te verwijderen en een denial-of-service te veroorzaken. Volgens Oracle kunnen de gevolgen zich ook uitstrekken tot andere producten."
+  },
+  "ncsc_nl_advisories:aa88e0e9e25d": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0580 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Siebel CRM",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0580",
+   "published_raw": "Wed, 16 Dec 2026 14:13:46 +0000",
+   "fetched_at": "2026-12-17T06:29:55.003518Z",
+   "excerpt": "Oracle heeft 19 kwetsbaarheden verholpen in Oracle Siebel CRM. Daarvan kunnen 12 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. De zwaarste kwetsbaarheden bevinden zich onder meer in Siebel CRM Deployment en Siebel CRM Development. Het gaat om Siebel CRM Deployment en Siebel CRM Development 17.0 tot en met 26.10. Van de 19 kwetsbaarheden hebben er 2 een CVSS-score van 9.0 of hoger, namelijk 9.8, en 3 een CVSS-score van 8.0 tot 9.0. Vier van deze kwetsbaarheden kunnen zonder authenticatie op afstand via het netwerk worden misbruikt. De Oracle-publicatie bevat geen specifieke informatie over waargenomen actief misbruik van deze kwetsbaarheden.\n\nDe kwetsbaarheden met kenmerk CVE-2026-65905 en CVE-2026-47890 hebben beide een CVSS-score van 9.8 en bevinden zich in de Application Interface (Apache Tomcat) van Siebel CRM Deployment en Siebel Approval Manager (Spring Framework). Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheden op afstand via HTTP misbruiken om de applicatie over te nemen.\n\nDe kwetsbaarheid met kenmerk CVE-2026-6637 heeft een CVSS-score van 8.8 en bevindt zich in Open Integration (PostgreSQL) van Siebel CRM Integration. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via SQL misbruiken om Siebel CRM Integration over te nemen.\n\nDe kwetsbaarheid met kenmerk CVE-2026-114938 heeft een CVSS-score van 8.1 en bevindt zich in Installation van Siebel CRM Deployment. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTP misbruiken om Siebel CRM Deployment over te nemen. Succesvol misbruik vereist specifieke omstandigheden.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127556 heeft een CVSS-score van 8.1 en bevindt zich in Siebel Management Console van Siebel CRM Deployment. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid vanuit een aangrenzend netwerk via TLS misbruiken om ongeautoriseerd gevoelige gegevens te lezen, te wijzigen of te verwijderen."
+  },
+  "ncsc_nl_advisories:9691ebea7c5c": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0579 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle PeopleSoft Enterprise",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0579",
+   "published_raw": "Wed, 16 Dec 2026 14:08:07 +0000",
+   "fetched_at": "2026-12-17T06:29:55.003518Z",
+   "excerpt": "Oracle heeft 13 kwetsbaarheden verholpen in Oracle PeopleSoft. Daarvan kunnen 4 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. Het gaat om PeopleSoft Enterprise PeopleTools 8.61 tot en met 8.63. De kwetsbaarheden hebben een CVSS-score van 2.3 tot en met 8.1. De hoogste score is toegekend aan CVE-2026-133949 en CVE-2026-114938. De Oracle-publicatie bevat geen specifieke informatie over waargenomen actief misbruik van deze kwetsbaarheden.\n\nDe kwetsbaarheden met kenmerk CVE-2026-133949 en CVE-2026-114938 hebben beide een CVSS-score van 8.1 en bevinden zich in respectievelijk Porting (Python) en Weblogic (Java) van PeopleSoft Enterprise PeopleTools. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheden op afstand via HTTP misbruiken om PeopleSoft Enterprise PeopleTools over te nemen. Succesvol misbruik vereist specifieke omstandigheden."
+  },
+  "ncsc_nl_advisories:c2212bc86016": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0578 [1.00] [M/H] Kwetsbaarheid verholpen in Oracle Financial Services",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0578",
+   "published_raw": "Wed, 16 Dec 2026 14:04:03 +0000",
+   "fetched_at": "2026-12-17T06:29:55.003518Z",
+   "excerpt": "Oracle heeft een kwetsbaarheid verholpen in Oracle Financial Services Enterprise Case Management. De kwetsbaarheid treft versie 8.1.2.10 en kan zonder authenticatie op afstand via het netwerk worden misbruikt. De kwetsbaarheid met kenmerk CVE-2026-127510 heeft een CVSS-score van 7.5 en bevindt zich in de Web UI-component. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTP misbruiken om ongeautoriseerde toegang te verkrijgen tot gevoelige gegevens. Succesvol misbruik kan leiden tot volledige toegang tot de gegevens die via de kwetsbare applicatie toegankelijk zijn."
+  },
+  "ncsc_nl_advisories:f7392666eae7": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0577 [1.00] [M/H] Kwetsbaarheid verholpen in JD Edwards EnterpriseOne",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0577",
+   "published_raw": "Wed, 16 Dec 2026 14:02:59 +0000",
+   "fetched_at": "2026-12-17T06:29:55.003518Z",
+   "excerpt": "Oracle heeft 1 kwetsbaarheid verholpen in Oracle JD Edwards. De kwetsbaarheid bevindt zich in de component One-Click Provisioning (Node.js) van JD Edwards EnterpriseOne Tools. Het gaat om JD Edwards EnterpriseOne Tools 9.2.0.0 tot en met 9.2.26.6. \nDe kwetsbaarheid met kenmerk CVE-2026-111497 heeft een CVSS-score van 9.8 en kan zonder authenticatie op afstand via het netwerk worden misbruikt.  De Oracle-publicatie bevat geen specifieke informatie over waargenomen actief misbruik van deze kwetsbaarheden. Deze bevindt zich in One-Click Provisioning (Node.js) van JD Edwards EnterpriseOne Tools. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTP misbruiken om JD Edwards EnterpriseOne Tools over te nemen."
+  },
+  "ncsc_nl_advisories:466c1dbcdc6e": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0576 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Enterprise Manager",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0576",
+   "published_raw": "Wed, 16 Dec 2026 14:02:37 +0000",
+   "fetched_at": "2026-12-17T06:29:55.003518Z",
+   "excerpt": "Oracle heeft vijf kwetsbaarheden verholpen in Oracle Enterprise Manager. De kwetsbaarheden treffen versies 13.5 en 24.1 van Oracle Enterprise Manager en versie 24.1.1.0.0 van Oracle Enterprise Manager for Miscellaneous Plug-ins. Van de vijf kwetsbaarheden hebben er vier een CVSS-score van 8.8. De vijfde kwetsbaarheid heeft een CVSS-score van 7.8.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127484 heeft een CVSS-score van 8.8 en bevindt zich in de WebLogic Discovery-component van Oracle Enterprise Manager for Fusion Middleware. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via HTTPS misbruiken om de betreffende applicatie over te nemen.\n\nDe kwetsbaarheden met kenmerk CVE-2026-127471, CVE-2026-114936 en CVE-2026-114922 hebben alle drie een CVSS-score van 8.8. Deze kwetsbaarheden bevinden zich in de Apache Tomcat-, JBoss EAP- en WebSphere AS-plug-ins van Oracle Enterprise Manager for Miscellaneous Plug-ins. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheden op afstand via HTTP misbruiken om de betreffende applicatie over te nemen.\n\nDe overige kwetsbaarheid, CVE-2026-115045, heeft een CVSS-score van 7.8 en vereist lokale toegang en beperkte gebruikersrechten."
+  },
+  "ncsc_nl_advisories:c8656fc1565e": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0575 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle E-Business Suite",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0575",
+   "published_raw": "Wed, 16 Dec 2026 13:59:59 +0000",
+   "fetched_at": "2026-12-17T06:29:55.003518Z",
+   "excerpt": "Oracle heeft 27 kwetsbaarheden verholpen in Oracle E-Business Suite, waarvan er vijf zonder authenticatie op afstand via het netwerk kunnen worden misbruikt. De kwetsbaarheden treffen versies 12.2.3 tot en met 12.2.15. De Oracle-publicatie bevat geen specifieke informatie over waargenomen actief misbruik van deze kwetsbaarheden. Van de 27 kwetsbaarheden hebben tien een CVSS-score van 8.1 of hoger, variërend van 8.1 tot 8.8.\n\nDe kwetsbaarheden met kenmerk CVE-2026-127534, CVE-2026-127525, CVE-2026-127543 en CVE-2026-127540 hebben alle vier een CVSS-score van 8.8. Deze kwetsbaarheden bevinden zich in Oracle Application Object Library, Oracle Field Service, Oracle Report Manager en Oracle Web Applications Desktop Integrator. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheden op afstand via HTTP misbruiken om de betreffende applicatiecomponenten over te nemen.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127520 heeft een CVSS-score van 8.7 en bevindt zich in Document Management and Collaboration. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand misbruiken om gevoelige gegevens te lezen, te wijzigen of te verwijderen. Voor succesvol misbruik is gebruikersinteractie vereist.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127521 heeft een CVSS-score van 8.6 en bevindt zich in Oracle Customer Support. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTP misbruiken om ongeautoriseerde toegang te verkrijgen tot gevoelige gegevens.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127536 heeft een CVSS-score van 8.5 en bevindt zich in Oracle CRM Technical Foundation. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand misbruiken om gevoelige gegevens uit te lezen en bepaalde gegevens te wijzigen of te verwijderen.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127529 heeft een CVSS-score van 8.2 en bevindt zich in Oracle Customer Care. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om gevoelige gegevens uit te lezen en bepaalde gegevens te wijzigen. Hiervoor is gebruikersinteractie vereist.\n\nDe kwetsbaarheden met kenmerk CVE-2026-127523 en CVE-2026-127533 hebben beide een CVSS-score van 8.1 en bevinden zich in Oracle Teleservice en Oracle Universal Work Queue. Een kwaadwillende met beperkte gebruikersrechten kan deze kwetsbaarheden op afstand misbruiken om gevoelige gegevens te lezen, te wijzigen of te verwijderen"
+  },
+  "ncsc_nl_advisories:e71e2b67a9d7": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0574 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Communications",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0574",
+   "published_raw": "Wed, 16 Dec 2026 13:57:22 +0000",
+   "fetched_at": "2026-12-17T06:29:55.003518Z",
+   "excerpt": "Oracle heeft 110 beveiligingspatches uitgebracht voor kwetsbaarheden in Oracle Communications, waarvan volgens Oracle 90 kwetsbaarheden zonder authenticatie op afstand via het netwerk kunnen worden misbruikt. De kwetsbaarheden bevinden zich onder meer in Oracle Communications Unified Assurance, EAGLE Application Processor, Operations Monitor, Performance Intelligence Center, Session Border Controller en ASAP. Van de 110 kwetsbaarheden hebben 18 een CVSS-score van 9.0 of hoger. Het betreft 15 verschillende CVE's, omdat één kwetsbaarheid meerdere producten treft. Alle 15 kunnen zonder authenticatie en gebruikersinteractie op afstand via het netwerk worden misbruikt. De Oracle-publicatie bevat geen specifieke informatie over waargenomen actief misbruik van deze kwetsbaarheden.\n\nDe kwetsbaarheid met kenmerk CVE-2026-78662 heeft een CVSS-score van 10.0 en bevindt zich in de Golang Crypto-component van Oracle Communications Unified Assurance. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid via SSH misbruiken om ongeautoriseerd gevoelige gegevens te lezen, te wijzigen of te verwijderen en een gedeeltelijke Denial-of-Service (DoS) te veroorzaken. Volgens Oracle kunnen de gevolgen zich ook uitstrekken tot andere producten.\n\nDe kwetsbaarheden met kenmerk CVE-2026-98432, CVE-2026-111497, CVE-2026-53914, CVE-2026-119618, CVE-2026-63073 en CVE-2026-28808 hebben alle zes een CVSS-score van 9.8. Deze kwetsbaarheden bevinden zich in verschillende componenten, waaronder de Linux-kernel, Brotli, JetBrains Kotlin, Apache HTTP Server, OpenSSL en Erlang/OTP. Volgens Oracle kan succesvol misbruik leiden tot volledige overname van de betreffende Oracle Communications-componenten.\n\nDe kwetsbaarheid met kenmerk CVE-2026-44973 heeft een CVSS-score van 9.4 en bevindt zich in de go-billy-component van Oracle Communications Unified Assurance. Succesvol misbruik kan leiden tot ongeautoriseerde toegang tot gevoelige gegevens, het wijzigen of verwijderen van gegevens en een gedeeltelijke Denial-of-Service.\n\nDe kwetsbaarheden met kenmerk CVE-2026-114820, CVE-2026-91403, CVE-2026-129483, CVE-2026-101590, CVE-2026-33186 en CVE-2026-75595 hebben alle zes een CVSS-score van 9.1. Succesvol misbruik kan leiden tot het ongeautoriseerd uitlezen, wijzigen of verwijderen van gevoelige gegevens.\n\nOok de kwetsbaarheid met kenmerk CVE-2026-101356 heeft een CVSS-score van 9.1. Deze bevindt zich in de Apache Tomcat-component van Management Cloud Engine en kan leiden tot ongeautoriseerde toegang tot gevoelige gegevens en een volledige Denial-of-Service."
+  },
+  "ncsc_nl_advisories:9a2e630d4f6a": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0573 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hyperion",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0573",
+   "published_raw": "Wed, 16 Dec 2026 13:57:01 +0000",
+   "fetched_at": "2026-12-17T06:29:55.003518Z",
+   "excerpt": "Oracle heeft 2 kwetsbaarheden verholpen in Oracle Hyperion. De kwetsbaarheden bevinden zich in Oracle Hyperion Calculation Manager en Oracle Hyperion Financial Data Quality Management, Enterprise Edition. Het gaat om Oracle Hyperion Calculation Manager 11.2.26 en Oracle Hyperion Financial Data Quality Management, Enterprise Edition 11.2.27. Van de 2 kwetsbaarheden hebben er 2 een CVSS-score van 8.0 of hoger, variërend van 8.8 tot 9.9. Geen van beide kan zonder authenticatie op afstand via het netwerk worden misbruikt.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127583 heeft een CVSS-score van 9.9 en bevindt zich in Rules van Oracle Hyperion Calculation Manager. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via HTTP misbruiken om Oracle Hyperion Calculation Manager over te nemen. \n\nDe kwetsbaarheid met kenmerk CVE-2026-127582 heeft een CVSS-score van 8.8 en bevindt zich in Security van Oracle Hyperion Financial Data Quality Management, Enterprise Edition. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via HTTP misbruiken om Oracle Hyperion Financial Data Quality Management, Enterprise Edition over te nemen."
+  },
+  "ncsc_nl_advisories:7df883c5bc52": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0572 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Commerce",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0572",
+   "published_raw": "Wed, 16 Dec 2026 13:55:45 +0000",
+   "fetched_at": "2026-12-17T06:29:55.003518Z",
+   "excerpt": "Oracle heeft drie kwetsbaarheden verholpen in Oracle Commerce Guided Search en Oracle Commerce Experience Manager, waarvan er twee zonder authenticatie op afstand via het netwerk kunnen worden misbruikt. De kwetsbaarheden treffen versie 11.4.0. Twee kwetsbaarheden hebben een hoge ernstscore, met CVSS-scores van 8.1 en 7.5. De derde kwetsbaarheid heeft een CVSS-score van 6.5.\n\nDe kwetsbaarheid met kenmerk CVE-2026-114938 heeft een CVSS-score van 8.1 en bevindt zich in het Content Acquisition System. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid onder specifieke omstandigheden op afstand via HTTP misbruiken om de getroffen Oracle Commerce-componenten over te nemen. Volgens Oracle kan succesvol misbruik de vertrouwelijkheid, integriteit en beschikbaarheid van deze componenten ernstig aantasten.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127517 heeft een CVSS-score van 7.5 en bevindt zich in Experience Manager. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTP misbruiken om ongeautoriseerde toegang te verkrijgen tot gevoelige gegevens.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127518 heeft een CVSS-score van 6.5 en bevindt zich eveneens in Experience Manager. Voor succesvol misbruik zijn beperkte gebruikersrechten vereist. Een kwaadwillende kan de kwetsbaarheid op afstand via HTTP misbruiken om ongeautoriseerde toegang te verkrijgen tot gevoelige gegevens.\n\nDe beveiligingsupdate voor CVE-2026-114938 verhelpt daarnaast ook CVE-2026-91403 met de CVSS-score 9.1, in Oracle Communications Network Analytics Data Director."
+  },
+  "ncsc_nl_advisories:6fe46eafe8c4": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0571 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Analytics",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0571",
+   "published_raw": "Wed, 16 Dec 2026 13:53:58 +0000",
+   "fetched_at": "2026-12-17T06:29:55.003518Z",
+   "excerpt": "Oracle heeft 15 kwetsbaarheden verholpen in Oracle Analytics. Daarvan kunnen 6 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. Alle kwetsbaarheden bevinden zich in Oracle Business Intelligence Enterprise Edition versies 8.2.0.0.0, 12.2.1.4.0 en 26.01.0.0.0, de zwaarste in de component BI Platform Security. Van de 15 kwetsbaarheden heeft er 1 een CVSS-score van 9.0 of hoger, namelijk 9.1. Deze kwetsbaarheid kan zonder authenticatie op afstand via het netwerk worden misbruikt.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127566 heeft een CVSS-score van 9.1 en bevindt zich in BI Platform Security van Oracle Business Intelligence Enterprise Edition. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via TLS misbruiken om ongeautoriseerd gevoelige gegevens te lezen, te wijzigen of te verwijderen."
+  },
+  "ncsc_nl_advisories:49c6acefb6f0": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0570 [1.00] [H/H] Kwetsbaarheden verholpen in Oracle Database Server",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0570",
+   "published_raw": "Wed, 16 Dec 2026 13:42:09 +0000",
+   "fetched_at": "2026-12-17T06:29:55.003518Z",
+   "excerpt": "Oracle heeft 3 kwetsbaarheden verholpen in Oracle Database Server,  waaronder in Oracle Text & XML Database. Van de 3 kwetsbaarheden hebben er 2 een CVSS-score van 9.0 of hoger, variërend van 9.8 tot 9.9. Één van deze 2 kwetsbaarheden kan zonder authenticatie op afstand via het netwerk worden misbruikt. Op dit moment is er publieke proof-of-concept voor CVE-2026-127507. NCSC kan de werking hiervan niet verifiëren.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127506 heeft een CVSS-score van 9.9 en bevindt zich in Oracle Text van Oracle Database Server. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via Oracle Net misbruiken om Oracle Database Server over te nemen. \n\nDe kwetsbaarheid met kenmerk CVE-2026-127507 heeft een CVSS-score van 9.8 en bevindt zich in XML Database van Oracle Database Server. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTPS misbruiken om Oracle Database Server over te nemen."
+  },
+  "unit42:b6fa6f5d6f26": {
+   "source_id": "unit42",
+   "title": "The Future of OAuth Threats",
+   "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+   "published_raw": "Wed, 16 Dec 2026 23:00:45 +0000",
+   "fetched_at": "2026-12-17T06:30:02.975528Z",
+   "excerpt": "<p>Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/future-of-oauth-threats/\">The Future of OAuth Threats</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>"
+  },
+  "huntress_blog:87409bdc1aa1": {
+   "source_id": "huntress_blog",
+   "title": "Inside the Lorem Ipsum Loader",
+   "url": "https://www.huntress.com/blog/inside-lorem-ipsum-loader",
+   "published_raw": "2026-12-16T14:00:00Z",
+   "fetched_at": "2026-12-17T06:30:03.235490Z",
+   "excerpt": "A signed binary, a 3-byte patch, a payload written in War and Peace, and a C2 hidden in bitmaps. How an unreported branch of the Lorem Ipsum loader evades detection."
+  },
+  "bleepingcomputer:7f2defb0adf2": {
+   "source_id": "bleepingcomputer",
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "published_raw": "Wed, 16 Dec 2026 20:34:34 -0500",
+   "fetched_at": "2026-12-17T06:30:03.473784Z",
+   "excerpt": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]"
+  },
+  "bleepingcomputer:e75b2bb73faf": {
+   "source_id": "bleepingcomputer",
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "published_raw": "Wed, 16 Dec 2026 17:32:21 -0500",
+   "fetched_at": "2026-12-17T06:30:03.473784Z",
+   "excerpt": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]"
+  },
+  "bleepingcomputer:355b36037db9": {
+   "source_id": "bleepingcomputer",
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "published_raw": "Wed, 16 Dec 2026 16:37:40 -0500",
+   "fetched_at": "2026-12-17T06:30:03.473784Z",
+   "excerpt": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]"
+  },
+  "bleepingcomputer:f26315eff8d9": {
+   "source_id": "bleepingcomputer",
+   "title": "Resy dining reservation service taken offline after security incident",
+   "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+   "published_raw": "Wed, 16 Dec 2026 15:46:03 -0500",
+   "fetched_at": "2026-12-17T06:30:03.473784Z",
+   "excerpt": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]"
+  },
+  "bleepingcomputer:f2ca3f45283c": {
+   "source_id": "bleepingcomputer",
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "published_raw": "Wed, 16 Dec 2026 15:42:34 -0500",
+   "fetched_at": "2026-12-17T06:30:03.473784Z",
+   "excerpt": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]"
+  },
+  "bleepingcomputer:400b58046a9f": {
+   "source_id": "bleepingcomputer",
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "published_raw": "Wed, 16 Dec 2026 14:04:36 -0500",
+   "fetched_at": "2026-12-17T06:30:03.473784Z",
+   "excerpt": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]"
+  },
+  "bleepingcomputer:05adc58b2554": {
+   "source_id": "bleepingcomputer",
+   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+   "published_raw": "Wed, 16 Dec 2026 13:15:05 -0500",
+   "fetched_at": "2026-12-17T06:30:03.473784Z",
+   "excerpt": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]"
+  },
+  "bleepingcomputer:808edc57c0ce": {
+   "source_id": "bleepingcomputer",
+   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+   "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+   "published_raw": "Wed, 16 Dec 2026 11:46:07 -0500",
+   "fetched_at": "2026-12-17T06:30:03.473784Z",
+   "excerpt": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]"
+  },
+  "bleepingcomputer:ff6e83d94e22": {
+   "source_id": "bleepingcomputer",
+   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+   "published_raw": "Wed, 16 Dec 2026 10:28:51 -0500",
+   "fetched_at": "2026-12-17T06:30:03.473784Z",
+   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]"
+  },
+  "bleepingcomputer:6d842a6d6e39": {
+   "source_id": "bleepingcomputer",
+   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+   "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+   "published_raw": "Wed, 16 Dec 2026 10:00:10 -0500",
+   "fetched_at": "2026-12-17T06:30:03.473784Z",
+   "excerpt": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]"
+  },
+  "bleepingcomputer:8b1ec7aa7d6b": {
+   "source_id": "bleepingcomputer",
+   "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+   "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+   "published_raw": "Wed, 16 Dec 2026 08:01:09 -0500",
+   "fetched_at": "2026-12-17T06:30:03.473784Z",
+   "excerpt": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]"
+  },
+  "the_record:404e8f36cebf": {
+   "source_id": "the_record",
+   "title": "Warner plans AI focus as Senate Intel Committee chair",
+   "url": "https://therecord.media/warner-senate-intelligence-ai",
+   "published_raw": "Wed, 16 Dec 2026 21:00:00 GMT",
+   "fetched_at": "2026-12-17T06:30:03.522008Z",
+   "excerpt": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries like Iran and Russia."
+  },
+  "the_record:ab60c85c03ff": {
+   "source_id": "the_record",
+   "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+   "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+   "published_raw": "Wed, 16 Dec 2026 20:52:00 GMT",
+   "fetched_at": "2026-12-17T06:30:03.522008Z",
+   "excerpt": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug."
+  },
+  "the_record:341b9d0a6d95": {
+   "source_id": "the_record",
+   "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+   "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+   "published_raw": "Wed, 16 Dec 2026 20:43:00 GMT",
+   "fetched_at": "2026-12-17T06:30:03.522008Z",
+   "excerpt": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said."
+  },
+  "the_record:d6014188e611": {
+   "source_id": "the_record",
+   "title": "States sue AI giants to halt development of new models",
+   "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+   "published_raw": "Wed, 16 Dec 2026 18:54:00 GMT",
+   "fetched_at": "2026-12-17T06:30:03.522008Z",
+   "excerpt": "The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of their own executives about the dangers of artificial intelligence."
+  },
+  "the_record:d98356197d2b": {
+   "source_id": "the_record",
+   "title": "City of Omaha and surrounding county government offices closed after cyberattack",
+   "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+   "published_raw": "Wed, 16 Dec 2026 17:24:00 GMT",
+   "fetched_at": "2026-12-17T06:30:03.522008Z",
+   "excerpt": "On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack."
+  },
+  "the_hacker_news:bd106659f970": {
+   "source_id": "the_hacker_news",
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "published_raw": "Thu, 17 Dec 2026 10:46:22 +0530",
+   "fetched_at": "2026-12-17T06:30:03.604705Z",
+   "excerpt": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator.\n\nPatches for the vulnerability"
+  },
+  "the_hacker_news:69f115acb15e": {
+   "source_id": "the_hacker_news",
+   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "published_raw": "Thu, 17 Dec 2026 00:56:51 +0530",
+   "fetched_at": "2026-12-17T06:30:03.604705Z",
+   "excerpt": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.\n\nThe flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to"
+  },
+  "the_hacker_news:85e7263061ac": {
+   "source_id": "the_hacker_news",
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "published_raw": "Thu, 17 Dec 2026 00:19:03 +0530",
+   "fetched_at": "2026-12-17T06:30:03.604705Z",
+   "excerpt": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.\n\nTracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on.\n\nThe company said it learned of the attacks in"
+  },
+  "the_hacker_news:9aeecdebea99": {
+   "source_id": "the_hacker_news",
+   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+   "published_raw": "Wed, 16 Dec 2026 22:30:55 +0530",
+   "fetched_at": "2026-12-17T06:30:03.604705Z",
+   "excerpt": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.\n\nThe agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the"
+  },
+  "the_hacker_news:6d181fbae688": {
+   "source_id": "the_hacker_news",
+   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "published_raw": "Wed, 16 Dec 2026 22:26:17 +0530",
+   "fetched_at": "2026-12-17T06:30:03.604705Z",
+   "excerpt": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week.\n\nThe access issue has been mitigated, and the maintainers do not believe users need to take any action.\n\nThe project's own checks have turned up no tampered artifacts"
+  },
+  "the_hacker_news:e6870311d610": {
+   "source_id": "the_hacker_news",
+   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+   "published_raw": "Wed, 16 Dec 2026 20:46:11 +0530",
+   "fetched_at": "2026-12-17T06:30:03.604705Z",
+   "excerpt": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved.\n\nThe backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026.\n\n\"The stager fingerprints the host and waits as the server holds it in 'pending,' and"
+  },
+  "the_hacker_news:d0b6930b6246": {
+   "source_id": "the_hacker_news",
+   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+   "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+   "published_raw": "Wed, 16 Dec 2026 18:24:08 +0530",
+   "fetched_at": "2026-12-17T06:30:03.604705Z",
+   "excerpt": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16.\n\nTwo of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.\n\nThe attacker did obtain secrets. In a statement"
+  },
+  "the_hacker_news:0c4016648d80": {
+   "source_id": "the_hacker_news",
+   "title": "Rebuild the planet",
+   "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
+   "published_raw": "Wed, 16 Dec 2026 17:16:04 +0530",
+   "fetched_at": "2026-12-17T06:30:03.604705Z",
+   "excerpt": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it.\n\nI hope I’m not making that mistake again right now.\n\nEvery single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in"
+  },
+  "securityweek:72c87a4f7259": {
+   "source_id": "securityweek",
+   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+   "published_raw": "Thu, 17 Dec 2026 05:31:30 +0000",
+   "fetched_at": "2026-12-17T06:30:03.715369Z",
+   "excerpt": "<p>The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure.</p>\n<p>The post <a href=\"https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/\">Irregular Bags $200 Million at $1.5 Billion Valuation</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:53295cb4ceff": {
+   "source_id": "securityweek",
+   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+   "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+   "published_raw": "Wed, 16 Dec 2026 14:22:28 +0000",
+   "fetched_at": "2026-12-17T06:30:03.715369Z",
+   "excerpt": "<p>Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally.</p>\n<p>The post <a href=\"https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/\">Recently Patched FortiWeb Vulnerability Comes Under Attack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:897df31bdfc1": {
+   "source_id": "securityweek",
+   "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+   "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+   "published_raw": "Wed, 16 Dec 2026 13:05:45 +0000",
+   "fetched_at": "2026-12-17T06:30:03.715369Z",
+   "excerpt": "<p>Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years.</p>\n<p>The post <a href=\"https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/\">Oracle Patches 797 Vulnerabilities With December 2026 CSPU</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:38580246d645": {
+   "source_id": "securityweek",
+   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+   "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+   "published_raw": "Wed, 16 Dec 2026 13:00:23 +0000",
+   "fetched_at": "2026-12-17T06:30:03.715369Z",
+   "excerpt": "<p>The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security.</p>\n<p>The post <a href=\"https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/\">$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:759f7a31445c": {
+   "source_id": "securityweek",
+   "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+   "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+   "published_raw": "Wed, 16 Dec 2026 12:30:20 +0000",
+   "fetched_at": "2026-12-17T06:30:03.715369Z",
+   "excerpt": "<p>Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details.</p>\n<p>The post <a href=\"https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/\">Trend Micro Hacked via NemesIIS Vulnerability</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
   }
  },
- "updated_at": "2026-12-16T11:54:25.875104Z"
+ "updated_at": "2026-12-17T06:29:54.448816Z"
 }
