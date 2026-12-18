@@ -704,14 +704,6 @@
    "fetched_at": "2026-11-03T21:07:40.181305Z",
    "excerpt": "Introducing pathrunner, a modular, cloud-native offensive security framework that automates the exploitation of AWS IAM privilege escalation paths."
   },
-  "datadog_security_labs:b789a3445cce": {
-   "source_id": "datadog_security_labs",
-   "title": "Putting models to the secure coding test: Security rules",
-   "url": "https://securitylabs.datadoghq.com/articles/putting-models-to-the-secure-coding-test-security-rules/",
-   "published_raw": "2026-10-19T00:00:00Z",
-   "fetched_at": "2026-11-03T21:07:40.181305Z",
-   "excerpt": "We tested Sonnet 5, Composer 2.5, and GPT 5.5 using set security rules to see whether using them produces measurably more secure code."
-  },
   "huntress_blog:e808ee03c7b1": {
    "source_id": "huntress_blog",
    "title": "Huntress + Hudu Integration: Security Context in Your IT Docs",
@@ -15759,7 +15751,495 @@
    "published_raw": "Wed, 16 Dec 2026 12:30:20 +0000",
    "fetched_at": "2026-12-17T06:30:03.715369Z",
    "excerpt": "<p>Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details.</p>\n<p>The post <a href=\"https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/\">Trend Micro Hacked via NemesIIS Vulnerability</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "security_nl:9edbfe9695f6": {
+   "source_id": "security_nl",
+   "title": "'Recordbedrag van 9 miljard dollar aan crypto gestolen dit jaar'",
+   "url": "https://www.security.nl/posting/966382/%27Recordbedrag+van+9+miljard+dollar+aan+crypto+gestolen+dit+jaar%27?channel=rss",
+   "published_raw": "Thu, 17 Dec 2026 17:06:59 +0100",
+   "fetched_at": "2026-12-18T05:50:26.637535Z",
+   "excerpt": "Aanvallers wisten dit jaar een recordbedrag van 9 miljard dollar aan cryptovaluta te stelen, zo beweert ..."
+  },
+  "security_nl:5eee71dcc7a7": {
+   "source_id": "security_nl",
+   "title": "WeChat zeroclick-lek gaf spywarebedrijf toegang tot Androidtelefoons",
+   "url": "https://www.security.nl/posting/966364/WeChat+zeroclick-lek+gaf+spywarebedrijf+toegang+tot+Androidtelefoons?channel=rss",
+   "published_raw": "Thu, 17 Dec 2026 16:30:57 +0100",
+   "fetched_at": "2026-12-18T05:50:26.637535Z",
+   "excerpt": "Een kwetsbaarheid in de populaire chatapp WeChat maakte het mogelijk om zonder enige interactie van gebruikers toegang tot hun ..."
+  },
+  "security_nl:db82c1c16b45": {
+   "source_id": "security_nl",
+   "title": "Inspectie: politie zet digitaal wijkagent vaak in voor fysieke werkzaamheden",
+   "url": "https://www.security.nl/posting/966343/Inspectie%3A+politie+zet+digitaal+wijkagent+vaak+in+voor+fysieke+werkzaamheden?channel=rss",
+   "published_raw": "Thu, 17 Dec 2026 15:30:31 +0100",
+   "fetched_at": "2026-12-18T05:50:26.637535Z",
+   "excerpt": "De politie zet digitaal wijkagenten vaak in voor fysieke werkzaamheden, zoals noodhulp en fysiek wijkwerk. Daarnaast verrichten ..."
+  },
+  "security_nl:b1802da5f68c": {
+   "source_id": "security_nl",
+   "title": "'Nederlandse cybersecuritybedrijven kunnen toename incidenten nauwelijks aan'",
+   "url": "https://www.security.nl/posting/966327/%27Nederlandse+cybersecuritybedrijven+kunnen+toename+incidenten+nauwelijks+aan%27?channel=rss",
+   "published_raw": "Thu, 17 Dec 2026 14:29:12 +0100",
+   "fetched_at": "2026-12-18T05:50:26.637535Z",
+   "excerpt": "Nederlandse cybersecuritybedrijven kunnen de toename van het aantal beveiligingsincidenten bij bedrijven en organisaties ..."
+  },
+  "security_nl:fa48a3af9364": {
+   "source_id": "security_nl",
+   "title": "NCSC maakt Flash-reports met informatie over cyberdreigingen openbaar",
+   "url": "https://www.security.nl/posting/966315/NCSC+maakt+Flash-reports+met+informatie+over+cyberdreigingen+openbaar?channel=rss",
+   "published_raw": "Thu, 17 Dec 2026 13:55:42 +0100",
+   "fetched_at": "2026-12-18T05:50:26.637535Z",
+   "excerpt": "Het Nationaal Cyber Security Centrum (NCSC) heeft besloten om de meeste Flash-reports die het publiceerde openbaar te maken. ..."
+  },
+  "security_nl:1b50bfb78d43": {
+   "source_id": "security_nl",
+   "title": "Booking.com meldt datalek met identiteitsbewijzen van gebruikers",
+   "url": "https://www.security.nl/posting/966307/Booking_com+meldt+datalek+met+identiteitsbewijzen+van+gebruikers?channel=rss",
+   "published_raw": "Thu, 17 Dec 2026 13:37:00 +0100",
+   "fetched_at": "2026-12-18T05:50:26.637535Z",
+   "excerpt": "Booking.com heeft gebruikers gewaarschuwd voor een datalek met hun identiteitsbewijzen, die als onderdeel van de online ..."
+  },
+  "security_nl:8c289dc0ecb9": {
+   "source_id": "security_nl",
+   "title": "Gemeente Stichtse Vecht haalt Microsoft-servers wegens cyberaanval offline",
+   "url": "https://www.security.nl/posting/966296/Gemeente+Stichtse+Vecht+haalt+Microsoft-servers+wegens+cyberaanval+offline?channel=rss",
+   "published_raw": "Thu, 17 Dec 2026 13:18:07 +0100",
+   "fetched_at": "2026-12-18T05:50:26.637535Z",
+   "excerpt": "De gemeente Stichtse Vecht heeft wegens een cyberaanval twee Microsoft-servers offline gehaald. \"Afgelopen week zijn wereldwijd ..."
+  },
+  "security_nl:454830ab342c": {
+   "source_id": "security_nl",
+   "title": "Kabinet: aanpassen BSN bij datalek heeft grote impact op burger en overheid",
+   "url": "https://www.security.nl/posting/966274/Kabinet%3A+aanpassen+BSN+bij+datalek+heeft+grote+impact+op+burger+en+overheid?channel=rss",
+   "published_raw": "Thu, 17 Dec 2026 12:59:25 +0100",
+   "fetched_at": "2026-12-18T05:50:26.637535Z",
+   "excerpt": "Het aanpassen van het burgerservicenummer als dat door een datalek op straat is beland heeft een grote impact op burger en ..."
+  },
+  "security_nl:8682120aeec6": {
+   "source_id": "security_nl",
+   "title": "AP: leeftijdsverificatie is niet de oplossing voor beschermen van kinderen",
+   "url": "https://www.security.nl/posting/966268/AP%3A+leeftijdsverificatie+is+niet+de+oplossing+voor+beschermen+van+kinderen?channel=rss",
+   "published_raw": "Thu, 17 Dec 2026 12:15:18 +0100",
+   "fetched_at": "2026-12-18T05:50:26.637535Z",
+   "excerpt": "Leeftijdsverificatie is niet de oplossing voor het beschermen van kinderen op social media en andere platforms, zo stelt de ..."
+  },
+  "security_nl:5445ade226b1": {
+   "source_id": "security_nl",
+   "title": "Microsoft meldt actief misbruik van iis2bleed-lek in Windows HTTP.sys",
+   "url": "https://www.security.nl/posting/966258/Microsoft+meldt+actief+misbruik+van+iis2bleed-lek+in+Windows+HTTP_sys?channel=rss",
+   "published_raw": "Thu, 17 Dec 2026 11:44:59 +0100",
+   "fetched_at": "2026-12-18T05:50:26.637535Z",
+   "excerpt": "Aanvallers maken actief misbruik van een beveiligingslek in Windows HTTP.sys, waarvoor op 8 december updates verschenen. Bij de ..."
+  },
+  "security_nl:0db94a85f84a": {
+   "source_id": "security_nl",
+   "title": "Kabinet trekt miljoenen euro's uit voor inzet van AI in de zorg",
+   "url": "https://www.security.nl/posting/966252/Kabinet+trekt+miljoenen+euro%27s+uit+voor+inzet+van+AI+in+de+zorg?channel=rss",
+   "published_raw": "Thu, 17 Dec 2026 11:31:47 +0100",
+   "fetched_at": "2026-12-18T05:50:26.637535Z",
+   "excerpt": "Het kabinet trekt miljoenen euro's uit voor een 'passende inzet' van AI in de zorg, zo laat minister Sterk van Langdurige Zorg ..."
+  },
+  "security_nl:5f3591d2f3e4": {
+   "source_id": "security_nl",
+   "title": "NCTV: ruim helft Nederlanders maakt zich zorgen over cyberdreigingen",
+   "url": "https://www.security.nl/posting/966250/NCTV%3A+ruim+helft+Nederlanders+maakt+zich+zorgen+over+cyberdreigingen?channel=rss",
+   "published_raw": "Thu, 17 Dec 2026 11:04:17 +0100",
+   "fetched_at": "2026-12-18T05:50:26.637535Z",
+   "excerpt": "Meer dan de helft van de Nederlanders maakt zich zorgen over cyberdreigingen, zo stelt de Nationaal Coördinator ..."
+  },
+  "security_nl:289f59d146a2": {
+   "source_id": "security_nl",
+   "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
+   "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
+   "published_raw": "Thu, 17 Dec 2026 10:33:22 +0100",
+   "fetched_at": "2026-12-18T05:50:26.637535Z",
+   "excerpt": "Een kritieke kwetsbaarheid in de vpn-webserver van Cisco-firewalls wordt al zeker sinds november misbruikt bij aanvallen, zo ..."
+  },
+  "security_nl:1c32eaa923d5": {
+   "source_id": "security_nl",
+   "title": "Duitse overheid waarschuwt eigenaren van besmette Androidtelefoons",
+   "url": "https://www.security.nl/posting/966235/Duitse+overheid+waarschuwt+eigenaren+van+besmette+Androidtelefoons?channel=rss",
+   "published_raw": "Thu, 17 Dec 2026 10:00:00 +0100",
+   "fetched_at": "2026-12-18T05:50:26.637535Z",
+   "excerpt": "De Duitse overheid waarschuwt eigenaren van besmette Androidtelefoons door een pop-up op het toestel te tonen waarin staat dat ..."
+  },
+  "security_nl:55b38ea0a49e": {
+   "source_id": "security_nl",
+   "title": "Belastingtelefoon verhuist naar cloud van Amerikaanse leverancier",
+   "url": "https://www.security.nl/posting/966229/Belastingtelefoon+verhuist+naar+cloud+van+Amerikaanse+leverancier?channel=rss",
+   "published_raw": "Thu, 17 Dec 2026 09:43:08 +0100",
+   "fetched_at": "2026-12-18T05:50:26.637535Z",
+   "excerpt": "De belastingtelefoon van de Belastingdienst wordt verhuisd van een on-premises omgeving naar de cloud van een Amerikaanse ..."
+  },
+  "security_nl:ee9ab551c859": {
+   "source_id": "security_nl",
+   "title": "AP ziet sterke toename van het aantal datalekken in Nederland",
+   "url": "https://www.security.nl/posting/966225/AP+ziet+sterke+toename+van+het+aantal+datalekken+in+Nederland?channel=rss",
+   "published_raw": "Thu, 17 Dec 2026 09:26:00 +0100",
+   "fetched_at": "2026-12-18T05:50:26.637535Z",
+   "excerpt": "Het aantal gemelde datalekken in Nederland is sterk toegenomen, zo stelt de Autoriteit Persoonsgegevens (AP). Vorig jaar ..."
+  },
+  "ncsc_nl_advisories:966323de3d0b": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0588 [1.00] [M/H] Kwetsbaarheden verholpen in PHP",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0588",
+   "published_raw": "Thu, 17 Dec 2026 15:08:50 +0000",
+   "fetched_at": "2026-12-18T05:50:27.262999Z",
+   "excerpt": "De PHP-group heeft 15 kwetsbaarheden verholpen in PHP. De kwetsbaarheden treffen verschillende versies van PHP 8.2, 8.3, 8.4, 8.5 en 8.6. Van de 15 kwetsbaarheden heeft het PHP-ontwikkelteam er vijf als kritiek aangemerkt. De kwetsbaarheden hebben CVSS-basisscores variërend van 5.3 tot 9.3. Volgens de CVSS-vectoren kunnen alle 15 kwetsbaarheden via het netwerk worden misbruikt zonder vooraf vereiste toegangsrechten tot het kwetsbare systeem. De specifieke applicatie en configuratie bepalen of deze kwetsbaarheden daadwerkelijk bereikbaar zijn.\n\nEen kwaadwillende kan de kwetsbaarheden misbruiken om willekeurige code of opdrachten uit te voeren, ongeautoriseerd gegevens te lezen of te wijzigen, authenticatiecontroles te omzeilen, JavaScript in de browser van een gebruiker uit te voeren of een Denial-of-Service (DoS) te veroorzaken.\n\nDe kwetsbaarheid met kenmerk CVE-2026-151070, met CVSS-score 9.3, betreft SQL-injectie in de MySQL native driver (mysqlnd). Een kwaadwillende kan de kwetsbaarheid op afstand misbruiken om SQL-opdrachten te manipuleren en, afhankelijk van de rechten van het databaseaccount, gegevens te lezen of te wijzigen of authenticatiecontroles te omzeilen. Voor succesvol misbruik moet de applicatie de tekencodering gb18030 gebruiken voor de databaseverbinding en door de kwaadwillende beïnvloedbare gegevens verwerken via de kwetsbare functionaliteit.\n\nDe kwetsbaarheden met kenmerk CVE-2026-151113 en CVE-2026-150630 hebben beide een CVSS-score van 9.2 en bevinden zich in de PHP-module voor Apache (mod_php). Een kwaadwillende kan geheugenbeschadiging veroorzaken en mogelijk op afstand willekeurige code uitvoeren met de rechten van het Apache-proces. De eerstgenoemde kwetsbaarheid betreft een use-after-free bij interne omleidingen; de tweede betreft geheugenbeschadiging na het voortijdig beëindigen van een opgenomen PHP-script. Voor succesvol misbruik is een specifieke Apache-configuratie of applicatiefunctionaliteit vereist. PHP-FPM en PHP-CGI worden door deze twee kwetsbaarheden niet getroffen.\n\nDe kwetsbaarheid met kenmerk CVE-2026-128988, met CVSS-score 9.2, betreft command-injectie in de shell-escapingfunctionaliteit van PHP. Een kwaadwillende kan op afstand willekeurige opdrachten uitvoeren met de rechten van het PHP- of webserverproces. Voor succesvol misbruik moet de applicatie door de kwaadwillende beïnvloedbare gegevens verwerken via de kwetsbare functionaliteit en moet een getroffen multibyte-tekencodering worden gebruikt.\n\nDe kwetsbaarheid met kenmerk CVE-2026-150691, met CVSS-score 9.2, betreft geheugenbeschadiging in de JIT-compiler van OPcache. Misbruik kan leiden tot een DoS, openbaarmaking van procesgeheugen en mogelijk het uitvoeren van willekeurige code. Hiervoor moet JIT zijn ingeschakeld, moeten meerdere PHP-processen OPcache delen en moet een proces tijdens een compilatie worden beëindigd.\n\nDe kwetsbaarheid met kenmerk CVE-2024-8928, met CVSS-score 8.7, stelt een niet-geauthenticeerde kwaadwillende in staat om op afstand een DoS te veroorzaken doordat tijdelijke bestanden na voortijdig beëindigde verzoeken achterblijven. Herhaaldelijk misbruik kan de beschikbare schijfruimte uitputten en ook andere diensten verstoren.\n\nDe kwetsbaarheden met kenmerk CVE-2026-150185 (CVSS-score 8.7) en CVE-2026-150739 (CVSS-score 8.2) kunnen onder specifieke omstandigheden worden misbruikt om een DoS te veroorzaken. De kwetsbaarheden treffen respectievelijk de shell-escapingfunctionaliteit op thread-safe PHP-builds en de datum- en tijdzonefunctionaliteit."
+  },
+  "ncsc_nl_advisories:d9c2950ee9f8": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0587 [1.00] [H/H] Kwetsbaarheid verholpen in Barracuda Email Security Gateway",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0587",
+   "published_raw": "Thu, 17 Dec 2026 13:01:13 +0000",
+   "fetched_at": "2026-12-18T05:50:27.262999Z",
+   "excerpt": "Barracuda heeft een kritieke kwetsbaarheid verholpen in Barracuda Email Security Gateway (ESG). De kwetsbaarheid treft firmwareversies 9.4.x en ouder. Barracuda heeft succesvol misbruik van de kwetsbaarheid waargenomen op een beperkt aantal ESG-appliances.\n\nDe kwetsbaarheid met kenmerk CVE-2026-151754, met CVSS-score 9.2, betreft OS-command-injectie in de webinterface van ESG. Een kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige commando's uit te voeren. Barracuda heeft waargenomen dat kwaadwillenden hierbij rootrechten hebben verkregen, kwaadaardige bestanden hebben geïnstalleerd en loggegevens hebben verwijderd.\n\nVoor succesvol misbruik zijn geen authenticatie of gebruikersinteractie vereist. De kwaadwillende moet wel netwerktoegang hebben tot de kwetsbare webinterface."
+  },
+  "ncsc_nl_advisories:5db12ccdb6e3": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0586 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Fusion Middleware",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0586",
+   "published_raw": "Thu, 17 Dec 2026 07:14:48 +0000",
+   "fetched_at": "2026-12-18T05:50:27.262999Z",
+   "excerpt": "Oracle heeft 62 kwetsbaarheden verholpen in Oracle Fusion Middleware, waarvan er 36 zonder authenticatie op afstand via het netwerk kunnen worden misbruikt. De kwetsbaarheden treffen onder meer Oracle Forms, Oracle Internet Directory, Oracle Managed File Transfer, Service Delivery Platform en Oracle Business Process Management Suite. Van de 62 kwetsbaarheden hebben er elf een CVSS-score van 9.0 of hoger, variërend van 9.0 tot 9.9. Zes van deze elf kwetsbaarheden kunnen zonder authenticatie op afstand via het netwerk worden misbruikt.\n\nDe kwetsbaarheden met kenmerk CVE-2026-127470 en CVE-2026-127430 hebben beide een CVSS-score van 9.9 en bevinden zich in Oracle Forms en Service Delivery Platform. Een kwaadwillende met beperkte gebruikersrechten kan deze kwetsbaarheden op afstand via respectievelijk HTTP en T3/IIOP misbruiken om de betreffende applicaties over te nemen. Volgens Oracle kunnen de gevolgen zich ook uitstrekken tot andere producten.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127468 heeft een CVSS-score van 9.8 en bevindt zich in Oracle Forms. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTP misbruiken om de applicatie over te nemen.\n\nDe kwetsbaarheden met kenmerk CVE-2026-127448, CVE-2026-127451, CVE-2026-127454 en CVE-2026-127463 hebben alle vier een CVSS-score van 9.8 en bevinden zich in de LDAP-server van Oracle Internet Directory. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheden op afstand via LDAP misbruiken om Oracle Internet Directory over te nemen.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127438 heeft een CVSS-score van 9.8 en bevindt zich in de MFT Runtime Server van Oracle Managed File Transfer. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via SOAP misbruiken om de applicatie over te nemen.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127434 heeft een CVSS-score van 9.6 en bevindt zich in de Human Workflow-component van Oracle Business Process Management Suite. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via SOAP misbruiken om ongeautoriseerd gevoelige gegevens te lezen, te wijzigen of te verwijderen.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127457 heeft een CVSS-score van 9.1 en bevindt zich in de OID Replication Server van Oracle Internet Directory. Een kwaadwillende met hoge gebruikersrechten kan de kwetsbaarheid op afstand via LDAP misbruiken om Oracle Internet Directory over te nemen.\n\nDe kwetsbaarheid met kenmerk CVE-2026-127436 heeft een CVSS-score van 9.0 en bevindt zich in de BPM Composer-component van Oracle Business Process Management Suite. Een kwaadwillende met lokale toegang tot de onderliggende infrastructuur kan de kwetsbaarheid misbruiken om ongeautoriseerd gevoelige gegevens te lezen, te wijzigen of te verwijderen."
+  },
+  "cisco_talos:77c51f4dc042": {
+   "source_id": "cisco_talos",
+   "title": "Pour one out for our incident response friends",
+   "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+   "published_raw": "Thu, 17 Dec 2026 19:00:00 GMT",
+   "fetched_at": "2026-12-18T05:50:30.407656Z",
+   "excerpt": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane."
+  },
+  "huntress_blog:5097bce3240d": {
+   "source_id": "huntress_blog",
+   "title": "Everyday Pests in the Huntress Tragic Quadrant | Huntress",
+   "url": "https://www.huntress.com/blog/tragic-quadrant-everyday-pests",
+   "published_raw": "2026-12-17T15:00:00Z",
+   "fetched_at": "2026-12-18T05:50:33.447597Z",
+   "excerpt": "Exposed edge devices, ClickFix, and malicious attachments sit in the Tragic Quadrant's Everyday Pests corner. See the data and how to squash them early."
+  },
+  "huntress_blog:258063cfe41e": {
+   "source_id": "huntress_blog",
+   "title": "macOS 27.3 Adds Granular Privacy Controls | Huntress",
+   "url": "https://www.huntress.com/blog/macos-tcc-privacy-controls",
+   "published_raw": "2026-12-17T14:00:00Z",
+   "fetched_at": "2026-12-18T05:50:33.447597Z",
+   "excerpt": "macOS 27.3 adds granular Full Disk Access and app-control permissions. Learn what changes for users and developers, and how to prepare."
+  },
+  "bleepingcomputer:2c2075f9ba38": {
+   "source_id": "bleepingcomputer",
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "published_raw": "Thu, 17 Dec 2026 15:19:23 -0500",
+   "fetched_at": "2026-12-18T05:50:34.063184Z",
+   "excerpt": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]"
+  },
+  "bleepingcomputer:e04f402df38a": {
+   "source_id": "bleepingcomputer",
+   "title": "Redis suffers security breach exposing customer database backups",
+   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "published_raw": "Thu, 17 Dec 2026 14:24:00 -0500",
+   "fetched_at": "2026-12-18T05:50:34.063184Z",
+   "excerpt": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]"
+  },
+  "bleepingcomputer:3e6bc1ab7c41": {
+   "source_id": "bleepingcomputer",
+   "title": "Germany sends Android device alerts to Keenadu malware victims",
+   "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+   "published_raw": "Thu, 17 Dec 2026 12:32:37 -0500",
+   "fetched_at": "2026-12-18T05:50:34.063184Z",
+   "excerpt": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]"
+  },
+  "bleepingcomputer:5601b31c5a7a": {
+   "source_id": "bleepingcomputer",
+   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+   "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+   "published_raw": "Thu, 17 Dec 2026 11:38:25 -0500",
+   "fetched_at": "2026-12-18T05:50:34.063184Z",
+   "excerpt": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]"
+  },
+  "bleepingcomputer:05b67455d1ca": {
+   "source_id": "bleepingcomputer",
+   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+   "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+   "published_raw": "Thu, 17 Dec 2026 10:29:51 -0500",
+   "fetched_at": "2026-12-18T05:50:34.063184Z",
+   "excerpt": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]"
+  },
+  "bleepingcomputer:dec757042104": {
+   "source_id": "bleepingcomputer",
+   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+   "published_raw": "Thu, 17 Dec 2026 10:01:11 -0500",
+   "fetched_at": "2026-12-18T05:50:34.063184Z",
+   "excerpt": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]"
+  },
+  "bleepingcomputer:5bda35eb4d84": {
+   "source_id": "bleepingcomputer",
+   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+   "published_raw": "Thu, 17 Dec 2026 09:27:54 -0500",
+   "fetched_at": "2026-12-18T05:50:34.063184Z",
+   "excerpt": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]"
+  },
+  "bleepingcomputer:275310601aa4": {
+   "source_id": "bleepingcomputer",
+   "title": "TikTok fined $2 bilion in Europe over addictive design",
+   "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+   "published_raw": "Thu, 17 Dec 2026 08:24:48 -0500",
+   "fetched_at": "2026-12-18T05:50:34.063184Z",
+   "excerpt": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]"
+  },
+  "bleepingcomputer:9e50ad59ee3c": {
+   "source_id": "bleepingcomputer",
+   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+   "published_raw": "Thu, 17 Dec 2026 07:21:42 -0500",
+   "fetched_at": "2026-12-18T05:50:34.063184Z",
+   "excerpt": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]"
+  },
+  "bleepingcomputer:eab27b375606": {
+   "source_id": "bleepingcomputer",
+   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "published_raw": "Thu, 17 Dec 2026 06:19:46 -0500",
+   "fetched_at": "2026-12-18T05:50:34.063184Z",
+   "excerpt": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]"
+  },
+  "bleepingcomputer:8bf04eadc586": {
+   "source_id": "bleepingcomputer",
+   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "published_raw": "Thu, 17 Dec 2026 05:00:00 -0500",
+   "fetched_at": "2026-12-18T05:50:34.063184Z",
+   "excerpt": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]"
+  },
+  "the_record:06bbc34dee48": {
+   "source_id": "the_record",
+   "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+   "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+   "published_raw": "Thu, 17 Dec 2026 19:33:00 GMT",
+   "fetched_at": "2026-12-18T05:50:34.149776Z",
+   "excerpt": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance."
+  },
+  "the_record:1fb003b9e78f": {
+   "source_id": "the_record",
+   "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+   "url": "https://therecord.media/canada-alberta-cyberattack-data",
+   "published_raw": "Thu, 17 Dec 2026 17:45:00 GMT",
+   "fetched_at": "2026-12-18T05:50:34.149776Z",
+   "excerpt": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information."
+  },
+  "the_record:eb8595599a0a": {
+   "source_id": "the_record",
+   "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
+   "url": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
+   "published_raw": "Thu, 17 Dec 2026 14:59:00 GMT",
+   "fetched_at": "2026-12-18T05:50:34.149776Z",
+   "excerpt": "The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year."
+  },
+  "the_record:b386514133bf": {
+   "source_id": "the_record",
+   "title": "Google agrees to $1 billion fine for requiring AI search for children",
+   "url": "https://therecord.media/google-ai-overview-ftc",
+   "published_raw": "Thu, 17 Dec 2026 14:30:00 GMT",
+   "fetched_at": "2026-12-18T05:50:34.149776Z",
+   "excerpt": "Google will pay $1 billion and will no longer require schools to use a version of its search engine featuring artificial intelligence as part of a settlement with the Federal Trade Commission."
+  },
+  "the_record:20121af2d2fe": {
+   "source_id": "the_record",
+   "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
+   "url": "https://therecord.media/belarus-silver-fox-china-malware",
+   "published_raw": "Thu, 17 Dec 2026 14:28:00 GMT",
+   "fetched_at": "2026-12-18T05:50:34.149776Z",
+   "excerpt": "Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia."
+  },
+  "the_hacker_news:e20f692d93d6": {
+   "source_id": "the_hacker_news",
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "published_raw": "Fri, 18 Dec 2026 10:51:43 +0530",
+   "fetched_at": "2026-12-18T05:50:34.395851Z",
+   "excerpt": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.\n\nTracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code.\n\n\""
+  },
+  "the_hacker_news:7ad7d1ad5b67": {
+   "source_id": "the_hacker_news",
+   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "published_raw": "Fri, 18 Dec 2026 10:51:26 +0530",
+   "fetched_at": "2026-12-18T05:50:34.395851Z",
+   "excerpt": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.\n\nThe vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API.\n\n\"The management console REST API of SonicWall SMA 1000 Series appliances"
+  },
+  "the_hacker_news:559a1aa04ff3": {
+   "source_id": "the_hacker_news",
+   "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+   "published_raw": "Fri, 18 Dec 2026 10:48:19 +0530",
+   "fetched_at": "2026-12-18T05:50:34.395851Z",
+   "excerpt": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device"
+  },
+  "the_hacker_news:abc6c2fe5d52": {
+   "source_id": "the_hacker_news",
+   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "published_raw": "Fri, 18 Dec 2026 01:18:21 +0530",
+   "fetched_at": "2026-12-18T05:50:34.395851Z",
+   "excerpt": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.\n\nOne privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.\n\nThe project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart"
+  },
+  "the_hacker_news:dc804eb1f524": {
+   "source_id": "the_hacker_news",
+   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "published_raw": "Fri, 18 Dec 2026 00:25:47 +0530",
+   "fetched_at": "2026-12-18T05:50:34.395851Z",
+   "excerpt": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things.\n\nWhat's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off."
+  },
+  "the_hacker_news:a82e564db209": {
+   "source_id": "the_hacker_news",
+   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+   "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+   "published_raw": "Thu, 17 Dec 2026 20:25:00 +0530",
+   "fetched_at": "2026-12-18T05:50:34.395851Z",
+   "excerpt": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today.\n\nWhere a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been"
+  },
+  "the_hacker_news:d5942b39bff0": {
+   "source_id": "the_hacker_news",
+   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "published_raw": "Thu, 17 Dec 2026 20:19:19 +0530",
+   "fetched_at": "2026-12-18T05:50:34.395851Z",
+   "excerpt": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction.\n\nAt the heart of the attack lie AI agent skills,"
+  },
+  "the_hacker_news:f585c5791cb6": {
+   "source_id": "the_hacker_news",
+   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+   "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+   "published_raw": "Thu, 17 Dec 2026 19:54:20 +0530",
+   "fetched_at": "2026-12-18T05:50:34.395851Z",
+   "excerpt": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.\n\nIts author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach.\n\nEthereum's developers are"
+  },
+  "the_hacker_news:7df030751b5e": {
+   "source_id": "the_hacker_news",
+   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+   "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+   "published_raw": "Thu, 17 Dec 2026 19:21:19 +0530",
+   "fetched_at": "2026-12-18T05:50:34.395851Z",
+   "excerpt": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.\n\nResearchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October.\n\nCandiru is an Israeli company that sells"
+  },
+  "the_hacker_news:f0b359787748": {
+   "source_id": "the_hacker_news",
+   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+   "published_raw": "Thu, 17 Dec 2026 18:27:41 +0530",
+   "fetched_at": "2026-12-18T05:50:34.395851Z",
+   "excerpt": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).\n\n\"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval."
+  },
+  "the_hacker_news:09daa46bdf04": {
+   "source_id": "the_hacker_news",
+   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+   "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+   "published_raw": "Thu, 17 Dec 2026 18:10:00 +0530",
+   "fetched_at": "2026-12-18T05:50:34.395851Z",
+   "excerpt": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.&nbsp;\n\nOn December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of"
+  },
+  "the_hacker_news:ec7ab52d85d4": {
+   "source_id": "the_hacker_news",
+   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+   "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+   "published_raw": "Thu, 17 Dec 2026 17:00:39 +0530",
+   "fetched_at": "2026-12-18T05:50:34.395851Z",
+   "excerpt": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode.\n\nThe FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling"
+  },
+  "the_hacker_news:7852360d63cf": {
+   "source_id": "the_hacker_news",
+   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+   "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+   "published_raw": "Thu, 17 Dec 2026 14:17:35 +0530",
+   "fetched_at": "2026-12-18T05:50:34.395851Z",
+   "excerpt": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.\n\nUPDATE: PHP patches 15 security flaws, including 5 critical RCEs — two of which have gone unfixed for over 20 years.\n\n\"These releases are part of PHP's"
+  },
+  "the_hacker_news:7829509fb294": {
+   "source_id": "the_hacker_news",
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "published_raw": "Thu, 17 Dec 2026 14:06:28 +0530",
+   "fetched_at": "2026-12-18T05:50:34.395851Z",
+   "excerpt": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.\n\nThe appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\"\n\nThe flaw, tracked"
+  },
+  "the_hacker_news:f999c1ba40bf": {
+   "source_id": "the_hacker_news",
+   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+   "published_raw": "Thu, 17 Dec 2026 14:00:11 +0530",
+   "fetched_at": "2026-12-18T05:50:34.395851Z",
+   "excerpt": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them.\n\nThe activity, observed by Proofpoint between November 2025 and September 2026, revolves"
+  },
+  "the_hacker_news:13cb8a387c28": {
+   "source_id": "the_hacker_news",
+   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+   "published_raw": "Thu, 17 Dec 2026 13:31:26 +0530",
+   "fetched_at": "2026-12-18T05:50:34.395851Z",
+   "excerpt": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.\n\nFiles copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired.\n\n\"The incident that"
+  },
+  "the_hacker_news:d8320cc8fcca": {
+   "source_id": "the_hacker_news",
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "published_raw": "Thu, 17 Dec 2026 12:44:15 +0530",
+   "fetched_at": "2026-12-18T05:50:34.395851Z",
+   "excerpt": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.\n\nThe module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached"
+  },
+  "securityweek:021a9cdb7d01": {
+   "source_id": "securityweek",
+   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+   "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+   "published_raw": "Thu, 17 Dec 2026 18:35:51 +0000",
+   "fetched_at": "2026-12-18T05:50:34.683253Z",
+   "excerpt": "<p>The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws.</p>\n<p>The post <a href=\"https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/\">PHP Security Updates Resolve Critical Code Execution Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:4404b07c905f": {
+   "source_id": "securityweek",
+   "title": "Redis Development Systems Hacked, Customer Data Exposed",
+   "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+   "published_raw": "Thu, 17 Dec 2026 14:41:17 +0000",
+   "fetched_at": "2026-12-18T05:50:34.683253Z",
+   "excerpt": "<p>A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories.</p>\n<p>The post <a href=\"https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/\">Redis Development Systems Hacked, Customer Data Exposed</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:b09c0c094f16": {
+   "source_id": "securityweek",
+   "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+   "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+   "published_raw": "Thu, 17 Dec 2026 12:34:51 +0000",
+   "fetched_at": "2026-12-18T05:50:34.683253Z",
+   "excerpt": "<p>Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.</p>\n<p>The post <a href=\"https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/\">US Justice Department Reportedly Hacked via NemesIIS Vulnerability</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:da0def14cebf": {
+   "source_id": "securityweek",
+   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+   "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+   "published_raw": "Thu, 17 Dec 2026 11:53:15 +0000",
+   "fetched_at": "2026-12-18T05:50:34.683253Z",
+   "excerpt": "<p>Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process.</p>\n<p>The post <a href=\"https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/\">Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:d858884d74ce": {
+   "source_id": "securityweek",
+   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+   "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+   "published_raw": "Thu, 17 Dec 2026 10:54:33 +0000",
+   "fetched_at": "2026-12-18T05:50:34.683253Z",
+   "excerpt": "<p>Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences.</p>\n<p>The post <a href=\"https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/\">Abbott Data Breach Reportedly Impacts 14.5 Million People</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:0c1d4ffefa78": {
+   "source_id": "securityweek",
+   "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+   "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+   "published_raw": "Thu, 17 Dec 2026 10:37:49 +0000",
+   "fetched_at": "2026-12-18T05:50:34.683253Z",
+   "excerpt": "<p>CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances.</p>\n<p>The post <a href=\"https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/\">Code Execution Flaw in Cisco Firewalls Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
   }
  },
- "updated_at": "2026-12-17T06:29:54.448816Z"
+ "updated_at": "2026-12-18T05:50:26.589669Z"
 }

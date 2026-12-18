@@ -1,7 +1,22 @@
 {
- "generated_at": "2026-12-17T06:29:54.448816Z",
+ "generated_at": "2026-12-18T05:50:26.589669Z",
  "instructions": "Zie taken/UITLEGGEN.md. Schrijf per artikel data/enrichment/<id>.json.",
  "items": [
+  {
+   "id": "289f59d146a2",
+   "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
+   "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
+   "source_id": "security_nl",
+   "source_name": "Security.NL",
+   "published_at": "2026-12-17T09:33:22Z",
+   "excerpt": "Een kritieke kwetsbaarheid in de vpn-webserver van Cisco-firewalls wordt al zeker sinds november misbruikt bij aanvallen, zo ...",
+   "preliminary_score": 91,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "edge_devices",
+    "web_software_security"
+   ]
+  },
   {
    "id": "dce1004068ab",
    "title": "Antivirusbedrijf Trend Micro getroffen door datalek na hack van IIS-server",
@@ -10,7 +25,7 @@
    "source_name": "Security.NL",
    "published_at": "2026-12-16T10:36:00Z",
    "excerpt": "Antivirusbedrijf Trend Micro waarschuwt klanten voor een datalek, nadat aanvallers via de NemesIIS-kwetsbaarheid toegang tot ...",
-   "preliminary_score": 91,
+   "preliminary_score": 90,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "incidents_breaches",
@@ -25,6 +40,20 @@
    "source_name": "NCSC-NL beveiligingsadviezen",
    "published_at": "2026-12-16T13:42:09Z",
    "excerpt": "Oracle heeft 3 kwetsbaarheden verholpen in Oracle Database Server, waaronder in Oracle Text & XML Database. Van de 3 kwetsbaarheden hebben er 2 een CVSS-score van 9.0 of hoger, variërend van 9.8 tot 9.9. Één van deze 2 kwetsbaarheden kan zonder authenticatie op afstand via het netwerk worden misbruikt. Op dit moment is er publieke proof-of-concept voor CVE-2026-127507. NCSC kan de werking hiervan niet verifiëren. De kwetsbaarheid met kenmerk CVE-2026-127506 heeft een CVSS-score van 9.9 en bevindt zich in Oracle Text van Oracle Database Server. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via Oracle Net misbruiken om Oracle Database Server over te nemen. De kwetsbaarheid met kenmerk CVE-2026-127507 heeft een CVSS-score van 9.8 en bevindt zich in XML Database van Oracle Database Server. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTPS misbruiken om Oracle Database Server over te nemen.",
+   "preliminary_score": 88,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "vulnerability_management"
+   ]
+  },
+  {
+   "id": "d9c2950ee9f8",
+   "title": "NCSC-2026-0587 [1.00] [H/H] Kwetsbaarheid verholpen in Barracuda Email Security Gateway",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0587",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-17T13:01:13Z",
+   "excerpt": "Barracuda heeft een kritieke kwetsbaarheid verholpen in Barracuda Email Security Gateway (ESG). De kwetsbaarheid treft firmwareversies 9.4.x en ouder. Barracuda heeft succesvol misbruik van de kwetsbaarheid waargenomen op een beperkt aantal ESG-appliances. De kwetsbaarheid met kenmerk CVE-2026-151754, met CVSS-score 9.2, betreft OS-command-injectie in de webinterface van ESG. Een kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige commando's uit te voeren. Barracuda heeft waargenomen dat kwaadwillenden hierbij rootrechten hebben verkregen, kwaadaardige bestanden hebben geïnstalleerd en loggegevens hebben verwijderd. Voor succesvol misbruik zijn geen authenticatie of gebruikersinteractie vereist. De kwaadwillende moet wel netwerktoegang hebben tot de kwetsbare webinterface.",
    "preliminary_score": 88,
    "preliminary_topics": [
     "vulnerabilities_cve",
@@ -61,49 +90,6 @@
    ]
   },
   {
-   "id": "2135ea4cda9a",
-   "title": "NCSC-2026-0560 [1.00] [H/H] Kwetsbaarheden verholpen in Citrix NetScaler",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0560",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-12-10T14:43:31Z",
-   "excerpt": "Citrix heeft meerdere kwetsbaarheden verholpen in NetScaler ADC, NetScaler Gateway en NetScaler SVM. De kwetsbaarheden bevinden zich in verschillende versies van NetScaler 13.1 en 14.1, waaronder de FIPS- en NDcPP-versies. Van de in totaal 12 kwetsbaarheden hebben vier kwetsbaarheden een kritieke CVSS-score. De kwetsbaarheden hebben CVSS-score variërend van 7.7 tot 9.4. Een kwaadwillende kan de kwetsbaarheden misbruiken om authenticatie te omzeilen, verhoogde rechten te verkrijgen, toegang te krijgen tot gevoelige informatie, een Denial-of-Service (DoS) te veroorzaken en mogelijk willekeurige code op afstand uit te voeren. Vooralsnog zijn er geen openbare berichten over misbruik of pogingen tot misbruik van de kwetsbaarheden. De meest kritieke kwetsbaarheid met kenmerk CVE-2026-141110, met CVSS-score 9.4, stelt een kwaadwillende in staat om authenticatie te omzeilen en toegang te verkrijgen tot afgeschermde onderdelen van NetScaler SVM. Voor succesvol misbruik van deze kwetsbaarheid zijn geen authenticatie, verhoogde rechten of interactie van een gebruiker vereist. Wel moet de kwaadwillende toegang hebben tot de beheerinterface van NetScaler SVM. De kwetsbaarheden met kenmerken CVE",
-   "preliminary_score": 85,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "vulnerability_management",
-    "edge_devices"
-   ]
-  },
-  {
-   "id": "385e2b733491",
-   "title": "NCSC-2026-0553 [1.00] [H/H] Kwetsbaarheid verholpen in Cisco Secure Email Gateway",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0553",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-12-10T07:33:12Z",
-   "excerpt": "Cisco heeft een kwetsbaarheid verholpen in Cisco AsyncOS voor de Cisco Secure Email Gateway. De kwetsbaarheid met kenmerk CVE-2026-131530 heeft een CVSS-score van 6.5, maar is door Cisco als kritiek beoordeeld. De kwetsbaarheid betreft code-injectie in de Anti-Spam-engine en wordt veroorzaakt door onvoldoende beveiliging bij het verwerken van e-mailheaders. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken door een speciaal vervaardigd e-mailbericht met kwaadaardige code in bepaalde SMTP-headers naar een kwetsbaar systeem te versturen. Succesvol misbruik kan leiden tot het uitvoeren van willekeurige commando's met rootrechten op het onderliggende besturingssysteem. Cisco heeft de kwetsbaarheid als kritiek beoordeeld omdat meerdere beveiligingsproblemen worden gecombineerd tot een aanvalsketen. Hoewel de afzonderlijke zwakke plekken volgens Cisco maximaal als Medium worden beoordeeld, kan de combinatie leiden tot het verkrijgen van rootrechten. Voor misbruik zijn geen geldige inloggegevens of gebruikersinteractie vereist. Succesvol misbruik kan leiden tot volledige compromittering van een kwetsbare Cisco Secure Email Gateway. Cisco meld dat de kwetsb",
-   "preliminary_score": 85,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "vulnerability_management"
-   ]
-  },
-  {
-   "id": "9e3990d6b6d8",
-   "title": "NCSC-2026-0561 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft Internet Information Services (IIS)",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0561",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-12-10T22:25:46Z",
-   "excerpt": "Microsoft heeft meerdere kwetsbaarheden verholpen in Internet Information Services (IIS) die verband houdt met ASP.NET. Een niet-geauthenticeerde kwaadwillende kan op afstand toegangsbeperkingen omzeilen bij webapplicaties die ASP.NET Forms Authentication gebruiken en specifieke paden via configuratieregels afschermen. Afhankelijk van de applicatie kan dit leiden tot toegang tot gevoelige gegevens of afgeschermde functies, verstoring van de dienstverlening of uitvoering van willekeurige code. Microsoft adviseert de Windows-beveiligingsupdate van 10 december met voorrang te installeren op getroffen IIS-servers die vanaf het internet bereikbaar zijn. Microsoft meldt dat er al actief misbruik is waargenomen.",
-   "preliminary_score": 85,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "web_software_security"
-   ]
-  },
-  {
    "id": "3a39540004fc",
    "title": "NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
@@ -119,33 +105,46 @@
    ]
   },
   {
-   "id": "87409bdc1aa1",
-   "title": "Inside the Lorem Ipsum Loader",
-   "url": "https://www.huntress.com/blog/inside-lorem-ipsum-loader",
-   "source_id": "huntress_blog",
-   "source_name": "Huntress blog",
-   "published_at": "2026-12-16T14:00:00Z",
-   "excerpt": "A signed binary, a 3-byte patch, a payload written in War and Peace, and a C2 hidden in bitmaps. How an unreported branch of the Lorem Ipsum loader evades detection.",
+   "id": "2135ea4cda9a",
+   "title": "NCSC-2026-0560 [1.00] [H/H] Kwetsbaarheden verholpen in Citrix NetScaler",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0560",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-10T14:43:31Z",
+   "excerpt": "Citrix heeft meerdere kwetsbaarheden verholpen in NetScaler ADC, NetScaler Gateway en NetScaler SVM. De kwetsbaarheden bevinden zich in verschillende versies van NetScaler 13.1 en 14.1, waaronder de FIPS- en NDcPP-versies. Van de in totaal 12 kwetsbaarheden hebben vier kwetsbaarheden een kritieke CVSS-score. De kwetsbaarheden hebben CVSS-score variërend van 7.7 tot 9.4. Een kwaadwillende kan de kwetsbaarheden misbruiken om authenticatie te omzeilen, verhoogde rechten te verkrijgen, toegang te krijgen tot gevoelige informatie, een Denial-of-Service (DoS) te veroorzaken en mogelijk willekeurige code op afstand uit te voeren. Vooralsnog zijn er geen openbare berichten over misbruik of pogingen tot misbruik van de kwetsbaarheden. De meest kritieke kwetsbaarheid met kenmerk CVE-2026-141110, met CVSS-score 9.4, stelt een kwaadwillende in staat om authenticatie te omzeilen en toegang te verkrijgen tot afgeschermde onderdelen van NetScaler SVM. Voor succesvol misbruik van deze kwetsbaarheid zijn geen authenticatie, verhoogde rechten of interactie van een gebruiker vereist. Wel moet de kwaadwillende toegang hebben tot de beheerinterface van NetScaler SVM. De kwetsbaarheden met kenmerken CVE",
    "preliminary_score": 84,
    "preliminary_topics": [
     "vulnerabilities_cve",
-    "attack_techniques",
-    "siem_detection",
-    "malware"
+    "vulnerability_management",
+    "edge_devices"
    ]
   },
   {
-   "id": "7f2defb0adf2",
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "source_id": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "published_at": "2026-12-17T01:34:34Z",
-   "excerpt": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+   "id": "385e2b733491",
+   "title": "NCSC-2026-0553 [1.00] [H/H] Kwetsbaarheid verholpen in Cisco Secure Email Gateway",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0553",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-10T07:33:12Z",
+   "excerpt": "Cisco heeft een kwetsbaarheid verholpen in Cisco AsyncOS voor de Cisco Secure Email Gateway. De kwetsbaarheid met kenmerk CVE-2026-131530 heeft een CVSS-score van 6.5, maar is door Cisco als kritiek beoordeeld. De kwetsbaarheid betreft code-injectie in de Anti-Spam-engine en wordt veroorzaakt door onvoldoende beveiliging bij het verwerken van e-mailheaders. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken door een speciaal vervaardigd e-mailbericht met kwaadaardige code in bepaalde SMTP-headers naar een kwetsbaar systeem te versturen. Succesvol misbruik kan leiden tot het uitvoeren van willekeurige commando's met rootrechten op het onderliggende besturingssysteem. Cisco heeft de kwetsbaarheid als kritiek beoordeeld omdat meerdere beveiligingsproblemen worden gecombineerd tot een aanvalsketen. Hoewel de afzonderlijke zwakke plekken volgens Cisco maximaal als Medium worden beoordeeld, kan de combinatie leiden tot het verkrijgen van rootrechten. Voor misbruik zijn geen geldige inloggegevens of gebruikersinteractie vereist. Succesvol misbruik kan leiden tot volledige compromittering van een kwetsbare Cisco Secure Email Gateway. Cisco meld dat de kwetsb",
    "preliminary_score": 84,
    "preliminary_topics": [
     "vulnerabilities_cve",
-    "incidents_breaches"
+    "vulnerability_management"
+   ]
+  },
+  {
+   "id": "9e3990d6b6d8",
+   "title": "NCSC-2026-0561 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft Internet Information Services (IIS)",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0561",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-10T22:25:46Z",
+   "excerpt": "Microsoft heeft meerdere kwetsbaarheden verholpen in Internet Information Services (IIS) die verband houdt met ASP.NET. Een niet-geauthenticeerde kwaadwillende kan op afstand toegangsbeperkingen omzeilen bij webapplicaties die ASP.NET Forms Authentication gebruiken en specifieke paden via configuratieregels afschermen. Afhankelijk van de applicatie kan dit leiden tot toegang tot gevoelige gegevens of afgeschermde functies, verstoring van de dienstverlening of uitvoering van willekeurige code. Microsoft adviseert de Windows-beveiligingsupdate van 10 december met voorrang te installeren op getroffen IIS-servers die vanaf het internet bereikbaar zijn. Microsoft meldt dat er al actief misbruik is waargenomen.",
+   "preliminary_score": 84,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "web_software_security"
    ]
   }
  ]
