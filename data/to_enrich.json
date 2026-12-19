@@ -1,22 +1,7 @@
 {
- "generated_at": "2026-12-18T05:50:26.589669Z",
+ "generated_at": "2026-12-19T05:40:20.492049Z",
  "instructions": "Zie taken/UITLEGGEN.md. Schrijf per artikel data/enrichment/<id>.json.",
  "items": [
-  {
-   "id": "289f59d146a2",
-   "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
-   "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
-   "source_id": "security_nl",
-   "source_name": "Security.NL",
-   "published_at": "2026-12-17T09:33:22Z",
-   "excerpt": "Een kritieke kwetsbaarheid in de vpn-webserver van Cisco-firewalls wordt al zeker sinds november misbruikt bij aanvallen, zo ...",
-   "preliminary_score": 91,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "edge_devices",
-    "web_software_security"
-   ]
-  },
   {
    "id": "dce1004068ab",
    "title": "Antivirusbedrijf Trend Micro getroffen door datalek na hack van IIS-server",
@@ -33,17 +18,18 @@
    ]
   },
   {
-   "id": "49c6acefb6f0",
-   "title": "NCSC-2026-0570 [1.00] [H/H] Kwetsbaarheden verholpen in Oracle Database Server",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0570",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-12-16T13:42:09Z",
-   "excerpt": "Oracle heeft 3 kwetsbaarheden verholpen in Oracle Database Server, waaronder in Oracle Text & XML Database. Van de 3 kwetsbaarheden hebben er 2 een CVSS-score van 9.0 of hoger, variërend van 9.8 tot 9.9. Één van deze 2 kwetsbaarheden kan zonder authenticatie op afstand via het netwerk worden misbruikt. Op dit moment is er publieke proof-of-concept voor CVE-2026-127507. NCSC kan de werking hiervan niet verifiëren. De kwetsbaarheid met kenmerk CVE-2026-127506 heeft een CVSS-score van 9.9 en bevindt zich in Oracle Text van Oracle Database Server. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via Oracle Net misbruiken om Oracle Database Server over te nemen. De kwetsbaarheid met kenmerk CVE-2026-127507 heeft een CVSS-score van 9.8 en bevindt zich in XML Database van Oracle Database Server. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTPS misbruiken om Oracle Database Server over te nemen.",
-   "preliminary_score": 88,
+   "id": "289f59d146a2",
+   "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
+   "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
+   "source_id": "security_nl",
+   "source_name": "Security.NL",
+   "published_at": "2026-12-17T09:33:22Z",
+   "excerpt": "Een kritieke kwetsbaarheid in de vpn-webserver van Cisco-firewalls wordt al zeker sinds november misbruikt bij aanvallen, zo ...",
+   "preliminary_score": 90,
    "preliminary_topics": [
     "vulnerabilities_cve",
-    "vulnerability_management"
+    "edge_devices",
+    "web_software_security"
    ]
   },
   {
@@ -61,6 +47,36 @@
    ]
   },
   {
+   "id": "b75ed8c3d294",
+   "title": "NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0591",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-18T10:31:53Z",
+   "excerpt": "SonicWall heeft een kritieke kwetsbaarheid bekendgemaakt in SonicWall Secure Mobile Access (SMA) 1000 Series. De kwetsbaarheid treft de modellen 6210, 7210 en 8200v met firmwareversie 12.4.3-03670 en oudere 12.4.x-versies. SonicWall meldt vermoedelijke pogingen tot misbruik van de kwetsbaarheid. Voor succesvol misbruik moet de kwaadwillende netwerktoegang hebben tot de beheerinterface. Succesvol misbruik op systemen van klanten is vooralsnog niet bevestigd. De kwetsbaarheid met kenmerk CVE-2026-152654, met een CVSS-score van 9.8, betreft het omzeilen van authenticatie binnen de REST API van de beheerinterface. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om de configuratie uit te lezen en beveiligingsinstellingen te wijzigen. Indien SSH bereikbaar is, kan de kwaadwillende mogelijk het onderliggende besturingssysteem overnemen. Voor succesvol misbruik moet de kwaadwillende netwerktoegang hebben tot de beheerinterface.",
+   "preliminary_score": 88,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "vulnerability_management",
+    "edge_devices",
+    "web_software_security"
+   ]
+  },
+  {
+   "id": "49c6acefb6f0",
+   "title": "NCSC-2026-0570 [1.00] [H/H] Kwetsbaarheden verholpen in Oracle Database Server",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0570",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-16T13:42:09Z",
+   "excerpt": "Oracle heeft 3 kwetsbaarheden verholpen in Oracle Database Server, waaronder in Oracle Text & XML Database. Van de 3 kwetsbaarheden hebben er 2 een CVSS-score van 9.0 of hoger, variërend van 9.8 tot 9.9. Één van deze 2 kwetsbaarheden kan zonder authenticatie op afstand via het netwerk worden misbruikt. Op dit moment is er publieke proof-of-concept voor CVE-2026-127507. NCSC kan de werking hiervan niet verifiëren. De kwetsbaarheid met kenmerk CVE-2026-127506 heeft een CVSS-score van 9.9 en bevindt zich in Oracle Text van Oracle Database Server. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via Oracle Net misbruiken om Oracle Database Server over te nemen. De kwetsbaarheid met kenmerk CVE-2026-127507 heeft een CVSS-score van 9.8 en bevindt zich in XML Database van Oracle Database Server. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTPS misbruiken om Oracle Database Server over te nemen.",
+   "preliminary_score": 87,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "vulnerability_management"
+   ]
+  },
+  {
    "id": "f25a580bf3ed",
    "title": "Palo Alto Networks waarschuwt voor misbruik van firewall-lek",
    "url": "https://www.security.nl/posting/965307/Palo+Alto+Networks+waarschuwt+voor+misbruik+van+firewall-lek?channel=rss",
@@ -68,7 +84,7 @@
    "source_name": "Security.NL",
    "published_at": "2026-12-10T16:21:55Z",
    "excerpt": "Aanvallers maken actief misbruik van een kwetsbaarheid in firewalls van Palo Alto Networks waardoor de apparaten zijn plat te ...",
-   "preliminary_score": 87,
+   "preliminary_score": 86,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "edge_devices",
@@ -83,25 +99,39 @@
    "source_name": "Security.NL",
    "published_at": "2026-12-10T15:45:40Z",
    "excerpt": "Citrix heeft vandaag belangrijke beveiligingsupdates uitgebracht voor meerdere kritieke kwetsbaarheden in de Citrix NetScaler ...",
-   "preliminary_score": 87,
+   "preliminary_score": 86,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "edge_devices"
    ]
   },
   {
-   "id": "3a39540004fc",
-   "title": "NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-12-09T10:20:48Z",
-   "excerpt": "Microsoft heeft kwetsbaarheden verholpen in .NET Framework en in de Windows HTTP.sys component. De kwetsbaarheid met kenmerk CVE-2026-142748 heeft een CVSS-score van 9.8 en betreft code-injectie binnen de dynamische compilatiefunctionaliteit van ASP.NET. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige code uit te voeren op een kwetsbare IIS-server. Hiervoor is geen gebruikersinteractie vereist. De kwetsbaarheid met kenmerk CVE-2026-145705 heeft een CVSS-score van 7.5 en betreft een out-of-bounds read in Windows HTTP.sys. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om gevoelige informatie uit het geheugen van de server uit te lezen. Onderzoekers hebben aangetoond dat onder specifieke omstandigheden cryptografische sleutels uit het configuratiebestand web.config kunnen worden verkregen, waarmee vervolgens willekeurige code op de server kan worden uitgevoerd. Microsoft heeft beveiligingsupdates uitgebracht om beide kwetsbaarheden te verhelpen. Voor CVE-2026-142748 adviseert Microsoft de toepasselijke beveiligingsupdates voor .NET Framework te installeren en getroffen servers opnieuw op te starten",
+   "id": "088f77620a60",
+   "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+   "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+   "source_id": "project_zero",
+   "source_name": "Google Project Zero",
+   "published_at": "2026-12-18T08:00:00Z",
+   "excerpt": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes an alternate way to cause such concurrent processing through the interaction of Receive-Side Scaling and IP fragmentation. My goal here is not to explore how feasible it is to exploit this bug in practice, since that likely depends on environmental factors and the process model used by the targeted userspace TCP server. Instead, I want to show the mechanism of how this type of concurrency can occur to encourage comprehensive remediation of the issue. Thanks to Willem de Bruijn for discussing the idea and pointing me to relevant documentation.",
    "preliminary_score": 84,
    "preliminary_topics": [
     "vulnerabilities_cve",
-    "vulnerability_management",
-    "web_software_security"
+    "exploited_vulnerabilities",
+    "vulnerability_management"
+   ]
+  },
+  {
+   "id": "fe4c31161c9c",
+   "title": "Oracle24Shell: Pre-authentication RCE in Oracle Database (CVE-2026-127507)",
+   "url": "https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/",
+   "source_id": "datadog_security_labs",
+   "source_name": "Datadog Security Labs",
+   "published_at": "2026-12-18T00:00:00Z",
+   "excerpt": "CVE-2026-127507 (Oracle24Shell) is a pre-authentication RCE in Oracle Database XML DB, present since 2002 and fixed in the December 2026 CPU. Datadog Security Research reproduced command execution on the default configuration and built detection content for the crash telemetry it leaves behind.",
+   "preliminary_score": 84,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "siem_detection"
    ]
   },
   {
@@ -117,34 +147,6 @@
     "vulnerabilities_cve",
     "vulnerability_management",
     "edge_devices"
-   ]
-  },
-  {
-   "id": "385e2b733491",
-   "title": "NCSC-2026-0553 [1.00] [H/H] Kwetsbaarheid verholpen in Cisco Secure Email Gateway",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0553",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-12-10T07:33:12Z",
-   "excerpt": "Cisco heeft een kwetsbaarheid verholpen in Cisco AsyncOS voor de Cisco Secure Email Gateway. De kwetsbaarheid met kenmerk CVE-2026-131530 heeft een CVSS-score van 6.5, maar is door Cisco als kritiek beoordeeld. De kwetsbaarheid betreft code-injectie in de Anti-Spam-engine en wordt veroorzaakt door onvoldoende beveiliging bij het verwerken van e-mailheaders. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken door een speciaal vervaardigd e-mailbericht met kwaadaardige code in bepaalde SMTP-headers naar een kwetsbaar systeem te versturen. Succesvol misbruik kan leiden tot het uitvoeren van willekeurige commando's met rootrechten op het onderliggende besturingssysteem. Cisco heeft de kwetsbaarheid als kritiek beoordeeld omdat meerdere beveiligingsproblemen worden gecombineerd tot een aanvalsketen. Hoewel de afzonderlijke zwakke plekken volgens Cisco maximaal als Medium worden beoordeeld, kan de combinatie leiden tot het verkrijgen van rootrechten. Voor misbruik zijn geen geldige inloggegevens of gebruikersinteractie vereist. Succesvol misbruik kan leiden tot volledige compromittering van een kwetsbare Cisco Secure Email Gateway. Cisco meld dat de kwetsb",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "vulnerability_management"
-   ]
-  },
-  {
-   "id": "9e3990d6b6d8",
-   "title": "NCSC-2026-0561 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft Internet Information Services (IIS)",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0561",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-12-10T22:25:46Z",
-   "excerpt": "Microsoft heeft meerdere kwetsbaarheden verholpen in Internet Information Services (IIS) die verband houdt met ASP.NET. Een niet-geauthenticeerde kwaadwillende kan op afstand toegangsbeperkingen omzeilen bij webapplicaties die ASP.NET Forms Authentication gebruiken en specifieke paden via configuratieregels afschermen. Afhankelijk van de applicatie kan dit leiden tot toegang tot gevoelige gegevens of afgeschermde functies, verstoring van de dienstverlening of uitvoering van willekeurige code. Microsoft adviseert de Windows-beveiligingsupdate van 10 december met voorrang te installeren op getroffen IIS-servers die vanaf het internet bereikbaar zijn. Microsoft meldt dat er al actief misbruik is waargenomen.",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "web_software_security"
    ]
   }
  ]

@@ -696,14 +696,6 @@
    "fetched_at": "2026-11-03T21:07:40.181305Z",
    "excerpt": "Malicious releases of LiteLLM v1.107.0 were published to PyPI and container registries following multiple maintainer account compromises."
   },
-  "datadog_security_labs:064bd0353dfc": {
-   "source_id": "datadog_security_labs",
-   "title": "Introducing pathrunner: An AWS privilege escalation framework",
-   "url": "https://securitylabs.datadoghq.com/articles/introducing-pathrunner-aws-privilege-escalation-framework/",
-   "published_raw": "2026-10-20T00:00:00Z",
-   "fetched_at": "2026-11-03T21:07:40.181305Z",
-   "excerpt": "Introducing pathrunner, a modular, cloud-native offensive security framework that automates the exploitation of AWS IAM privilege escalation paths."
-  },
   "huntress_blog:e808ee03c7b1": {
    "source_id": "huntress_blog",
    "title": "Huntress + Hudu Integration: Security Context in Your IT Docs",
@@ -16239,7 +16231,455 @@
    "published_raw": "Thu, 17 Dec 2026 10:37:49 +0000",
    "fetched_at": "2026-12-18T05:50:34.683253Z",
    "excerpt": "<p>CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances.</p>\n<p>The post <a href=\"https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/\">Code Execution Flaw in Cisco Firewalls Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "security_nl:0bda3e964ea5": {
+   "source_id": "security_nl",
+   "title": "NCSC ziet toename van aantal cyberincidenten in Nederland door AI-tools",
+   "url": "https://www.security.nl/posting/966597/NCSC+ziet+toename+van+aantal+cyberincidenten+in+Nederland+door+AI-tools?channel=rss",
+   "published_raw": "Fri, 18 Dec 2026 16:42:03 +0100",
+   "fetched_at": "2026-12-19T05:40:20.552101Z",
+   "excerpt": "Het Nationaal Cyber Security Centrum (NCSC) ziet een toename van het aantal cyberincidenten in Nederland waarbij AI-tools zijn ..."
+  },
+  "security_nl:1fda5881fcb5": {
+   "source_id": "security_nl",
+   "title": "Nederland wil Europees onderzoek naar extra eisen voor camerabrillen",
+   "url": "https://www.security.nl/posting/966587/Nederland+wil+Europees+onderzoek+naar+extra+eisen+voor+camerabrillen?channel=rss",
+   "published_raw": "Fri, 18 Dec 2026 16:23:48 +0100",
+   "fetched_at": "2026-12-19T05:40:20.552101Z",
+   "excerpt": "Nederland heeft in de EU gepleit voor Europees onderzoek naar extra eisen voor camerabrillen. Eerder deze maand vond in Brussel ..."
+  },
+  "security_nl:44dcaa13095d": {
+   "source_id": "security_nl",
+   "title": "Australië adviseert bedrijven om systemen tijdens feestdagen offline te halen",
+   "url": "https://www.security.nl/posting/966574/Australi%C3%AB+adviseert+bedrijven+om+systemen+tijdens+feestdagen+offline+te+halen?channel=rss",
+   "published_raw": "Fri, 18 Dec 2026 16:02:36 +0100",
+   "fetched_at": "2026-12-19T05:40:20.552101Z",
+   "excerpt": "De Australische overheid heeft bedrijven in het land geadviseerd om systemen tijdens de feestdagen offline te halen als ze niet ..."
+  },
+  "security_nl:2a0451c5ce8a": {
+   "source_id": "security_nl",
+   "title": "Kabinet wil verplichte klantcontrole voor hostingproviders",
+   "url": "https://www.security.nl/posting/966557/Kabinet+wil+verplichte+klantcontrole+voor+hostingproviders?channel=rss",
+   "published_raw": "Fri, 18 Dec 2026 15:11:23 +0100",
+   "fetched_at": "2026-12-19T05:40:20.552101Z",
+   "excerpt": "Hostingproviders moeten wettelijk worden verplicht om al hun klanten te controleren en deze controle moet in heel Europa worden ..."
+  },
+  "security_nl:a23a0ffe018a": {
+   "source_id": "security_nl",
+   "title": "AP adviseert school over AI in de klas: 'Mag, maar niet op deze manier'",
+   "url": "https://www.security.nl/posting/966540/AP+adviseert+school+over+AI+in+de+klas%3A+%27Mag%2C+maar+niet+op+deze+manier%27?channel=rss",
+   "published_raw": "Fri, 18 Dec 2026 14:46:22 +0100",
+   "fetched_at": "2026-12-19T05:40:20.552101Z",
+   "excerpt": "De Autoriteit Persoonsgegevens (AP) heeft een school advies gegevens over het gebruik van AI in de klas en aangeraden de ..."
+  },
+  "security_nl:cc62722b5084": {
+   "source_id": "security_nl",
+   "title": "Cadeaukaarten ook tijdens laatste weekend voor kerst niet te gebruiken",
+   "url": "https://www.security.nl/posting/966539/Cadeaukaarten+ook+tijdens+laatste+weekend+voor+kerst+niet+te+gebruiken?channel=rss",
+   "published_raw": "Fri, 18 Dec 2026 14:15:27 +0100",
+   "fetched_at": "2026-12-19T05:40:20.552101Z",
+   "excerpt": "Cadeaukaarten van honderden bedrijven zijn ook in het laatste weekend voor kerst niet te gebruiken of aan te schaffen. Dat laat ..."
+  },
+  "security_nl:65ec2b0b1dd2": {
+   "source_id": "security_nl",
+   "title": "Duitsland voert bewaarplicht in voor ip-adressen internetgebruikers",
+   "url": "https://www.security.nl/posting/966529/Duitsland+voert+bewaarplicht+in+voor+ip-adressen+internetgebruikers?channel=rss",
+   "published_raw": "Fri, 18 Dec 2026 13:44:54 +0100",
+   "fetched_at": "2026-12-19T05:40:20.552101Z",
+   "excerpt": "De Duitse Bondsdag is vandaag akkoord gegaan met de invoering van een bewaarplicht voor Duitse internetproviders, die voortaan ..."
+  },
+  "security_nl:df6ea0859141": {
+   "source_id": "security_nl",
+   "title": "Kamervragen over landelijke richtlijn voor AI-functie Google in het onderwijs",
+   "url": "https://www.security.nl/posting/966509/Kamervragen+over+landelijke+richtlijn+voor+AI-functie+Google+in+het+onderwijs?channel=rss",
+   "published_raw": "Fri, 18 Dec 2026 12:28:00 +0100",
+   "fetched_at": "2026-12-19T05:40:20.552101Z",
+   "excerpt": "In de Tweede Kamer zijn vragen gesteld aan staatssecretaris Tielen van Onderwijs of er niet voor scholen een landelijke ..."
+  },
+  "security_nl:8a1faae5c406": {
+   "source_id": "security_nl",
+   "title": "Organisaties bezorgd over defensiewet: 'Privacy van burgers in gevaar'",
+   "url": "https://www.security.nl/posting/966503/Organisaties+bezorgd+over+defensiewet%3A+%27Privacy+van+burgers+in+gevaar%27?channel=rss",
+   "published_raw": "Fri, 18 Dec 2026 11:59:56 +0100",
+   "fetched_at": "2026-12-19T05:40:20.552101Z",
+   "excerpt": "Een brede coalitie van maatschappelijke organisaties maakt zich grote zorgen over een wetsvoorstel van het kabinet dat Defensie ..."
+  },
+  "security_nl:ff06b2f72890": {
+   "source_id": "security_nl",
+   "title": "Vpn-provider Windscribe verlaat Canada wegens omstreden wet",
+   "url": "https://www.security.nl/posting/966493/Vpn-provider+Windscribe+verlaat+Canada+wegens+omstreden+wet?channel=rss",
+   "published_raw": "Fri, 18 Dec 2026 11:23:29 +0100",
+   "fetched_at": "2026-12-19T05:40:20.552101Z",
+   "excerpt": "Vpn-provider Windscribe heeft besloten om Canada wegens een omstreden wet te verlaten. Volgens het bedrijf kan het de privacy ..."
+  },
+  "security_nl:55c991346890": {
+   "source_id": "security_nl",
+   "title": "Drupal waarschuwt voor actief misbruik van kritiek beveiligingslek",
+   "url": "https://www.security.nl/posting/966489/Drupal+waarschuwt+voor+actief+misbruik+van+kritiek+beveiligingslek?channel=rss",
+   "published_raw": "Fri, 18 Dec 2026 11:01:26 +0100",
+   "fetched_at": "2026-12-19T05:40:20.552101Z",
+   "excerpt": "De makers van het contentmanagementsysteem (CMS) Drupal waarschuwen dat aanvallers actief misbruik van een kritieke ..."
+  },
+  "security_nl:afd8859cae39": {
+   "source_id": "security_nl",
+   "title": "1Password noemt nepsollicitatie oorzaak van recent datalek",
+   "url": "https://www.security.nl/posting/966483/1Password+noemt+nepsollicitatie+oorzaak+van+recent+datalek?channel=rss",
+   "published_raw": "Fri, 18 Dec 2026 10:43:00 +0100",
+   "fetched_at": "2026-12-19T05:40:20.552101Z",
+   "excerpt": "Aanvallers konden door middel van een nepsollicitatie systemen van wachtwoordmanager 1Password hacken, zo stelt het bedrijf in ..."
+  },
+  "security_nl:2ce15a23fb15": {
+   "source_id": "security_nl",
+   "title": "Belastingdienst: volledige digitale autonomie niet in alle gevallen haalbaar",
+   "url": "https://www.security.nl/posting/966480/Belastingdienst%3A+volledige+digitale+autonomie+niet+in+alle+gevallen+haalbaar?channel=rss",
+   "published_raw": "Fri, 18 Dec 2026 10:16:57 +0100",
+   "fetched_at": "2026-12-19T05:40:20.552101Z",
+   "excerpt": "Volledige digitale autonomie is geen doel op zichzelf en ook niet in alle gevallen haalbaar, zo stelt de Belastingdienst. De ..."
+  },
+  "security_nl:5ae6fe25d2bd": {
+   "source_id": "security_nl",
+   "title": "Kritiek lek in SonicWall SMA1000-gateways mogelijk misbruikt bij aanvallen",
+   "url": "https://www.security.nl/posting/966475/Kritiek+lek+in+SonicWall+SMA1000-gateways+mogelijk+misbruikt+bij+aanvallen?channel=rss",
+   "published_raw": "Fri, 18 Dec 2026 09:51:12 +0100",
+   "fetched_at": "2026-12-19T05:40:20.552101Z",
+   "excerpt": "Een kritieke kwetsbaarheid in SMA1000-gateways van cybersecuritybedrijf SonicWall maakt het mogelijk voor ongeauthenticeerde ..."
+  },
+  "security_nl:6efa1c6225ee": {
+   "source_id": "security_nl",
+   "title": "Servers TU Delft gehackt: 'Combinatie van technische en menselijke factoren'",
+   "url": "https://www.security.nl/posting/966469/Servers+TU+Delft+gehackt%3A+%27Combinatie+van+technische+en+menselijke+factoren%27?channel=rss",
+   "published_raw": "Fri, 18 Dec 2026 09:28:29 +0100",
+   "fetched_at": "2026-12-19T05:40:20.552101Z",
+   "excerpt": "Aanvallers zijn erin geslaagd om servers van de TU Delft te hacken en daarbij gegevens buit te maken. De hack vond afgelopen ..."
+  },
+  "ncsc_nl_advisories:605f971e09a9": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0593",
+   "published_raw": "Fri, 18 Dec 2026 13:11:17 +0000",
+   "fetched_at": "2026-12-19T05:40:21.340605Z",
+   "excerpt": "Red Hat heeft een kwetsbaarheid verholpen in Keycloak. De kwetsbaarheid bevindt zich in de afhandeling van de identity provider broker login flow, waarbij Keycloak niet bijhoudt welke gebruiker de flow heeft afgerond. De kwetsbaarheid treft omgevingen die gebruikmaken van externe identity brokering. Het gaat om upstream Keycloak 26.8.2, Red Hat build of Keycloak 26.4 en 26.6 en Red Hat Single Sign-On 7.6. De kwetsbaarheid met kenmerk CVE-2026-127227 heeft een CVSS-score van 9.6 en er is publieke proof-of-concept beschikbaar. \n\nEen kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand misbruiken om ongeautoriseerd gevoelige gegevens te lezen, te wijzigen of te verwijderen. Misbruik vereist dat de aanvaller beschikt over een geldig account bij een externe identity provider die als broker aan de realm is gekoppeld. Een kwaadwillende kan inloggen als elke lokale gebruiker van de realm, inclusief realm-beheerders, waarbij alleen de gebruikersnaam van het slachtoffer nodig is en het wachtwoord, de multifactor-authenticatie en interactie van het slachtoffer niet vereist zijn."
+  },
+  "ncsc_nl_advisories:20ffc29346a1": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0592 [1.00] [M/H] Kwetsbaarheid verholpen in Node.js",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0592",
+   "published_raw": "Fri, 18 Dec 2026 10:36:59 +0000",
+   "fetched_at": "2026-12-19T05:40:21.340605Z",
+   "excerpt": "Node.js Foundation heeft een kwetsbaarheid verholpen in Node.js versies 26.x en 27.x. De kwetsbaarheid betreft een use-after-free in de JSON parser van de V8 JavaScript-engine. Een niet-geauthenticeerde aanvaller kan de kwetsbaarheid op afstand misbruiken door speciaal geprepareerde, ongeldig gevormde JSON-data aan een kwetsbare applicatie aan te bieden. Succesvol misbruik kan leiden tot een crash van het Node.js-proces en, onder bepaalde omstandigheden, het uitvoeren van willekeurige code met de rechten van het getroffen proces.\n\nVoor deze kwetsbaarheid is een publieke Proof-of-Concept verschenen die Denial-of-Service demonstreert. Voor succesvolle exploitatie van de RCE moet voldaan worden aan aanvullende voorwaarden."
+  },
+  "ncsc_nl_advisories:b75ed8c3d294": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0591",
+   "published_raw": "Fri, 18 Dec 2026 10:31:53 +0000",
+   "fetched_at": "2026-12-19T05:40:21.340605Z",
+   "excerpt": "SonicWall heeft een kritieke kwetsbaarheid bekendgemaakt in SonicWall Secure Mobile Access (SMA) 1000 Series. De kwetsbaarheid treft de modellen 6210, 7210 en 8200v met firmwareversie 12.4.3-03670 en oudere 12.4.x-versies. SonicWall meldt vermoedelijke pogingen tot misbruik van de kwetsbaarheid. Voor succesvol misbruik moet de kwaadwillende netwerktoegang hebben tot de beheerinterface. Succesvol misbruik op systemen van klanten is vooralsnog niet bevestigd.\n\nDe kwetsbaarheid met kenmerk CVE-2026-152654, met een CVSS-score van 9.8, betreft het omzeilen van authenticatie binnen de REST API van de beheerinterface. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om de configuratie uit te lezen en beveiligingsinstellingen te wijzigen. Indien SSH bereikbaar is, kan de kwaadwillende mogelijk het onderliggende besturingssysteem overnemen.\n\nVoor succesvol misbruik moet de kwaadwillende netwerktoegang hebben tot de beheerinterface."
+  },
+  "ncsc_nl_advisories:039f4c6032dd": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0590 [1.00] [M/H] Kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0590",
+   "published_raw": "Fri, 18 Dec 2026 09:03:47 +0000",
+   "fetched_at": "2026-12-19T05:40:21.340605Z",
+   "excerpt": "VMware heeft meerdere kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter. Van de twaalf kwetsbaarheden in de reeks CVE-2026-149556 tot en met CVE-2026-149567 geeft Broadcom er drie de hoogste CVSS 3.1-basisscore van 9.3. Bij elk van deze drie kan een aanvaller met lokale beheerdersrechten in een virtuele machine zonder verdere gebruikersinteractie code uitvoeren op het hostsysteem. De publicatie van Broadcom bevat geen specifieke informatie over waargenomen actief misbruik van deze kwetsbaarheden. \n\nCVE-2026-149556 betreft een geheugenfout in de virtuele SVGA-grafische adapter van VMware ESX, Workstation en Fusion. Misbruik is mogelijk als 3D-versnelling voor de virtuele machine is ingeschakeld. Broadcom heeft de fout voor ESX verholpen in de builds ESXi80U3m-25926933, ESXi-9.0.2.0200-25953133 en ESXi-9.1.2.0-25946735.\n\nCVE-2026-149557 en CVE-2026-149558 treffen VMware Workstation en Fusion. CVE-2026-149557 is een heapoverflow in de 9PFS-functie voor gedeelde mappen. Misbruik vereist dat deze functie is ingeschakeld. Standaard staat zij uit. CVE-2026-149558 maakt het mogelijk buiten het toegewezen geheugen te schrijven als de virtuele machine een VMXNET3-netwerkadapter gebruikt. Versie 26H2 van zowel Workstation als Fusion verhelpt alle drie de kritieke kwetsbaarheden."
+  },
+  "ncsc_nl_advisories:b5c8f2cd1e97": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0589 [1.00] [M/H] Kwetsbaarheid verholpen in Ping Identity PingAM",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0589",
+   "published_raw": "Fri, 18 Dec 2026 08:08:29 +0000",
+   "fetched_at": "2026-12-19T05:40:21.340605Z",
+   "excerpt": "Ping Identity heeft een kwetsbaarheid verholpen in PingAM. De kwetsbaarheid treft standaard, niet-geharde self-hosted omgevingen van PingAM, waaronder standalone PingAM met PingIDM en ForgeOps-omgevingen, als self-service registratie in de top-level realm beschikbaar is gesteld. Het gaat om PingAM 7.0.0 tot en met 8.1.1. De kwetsbaarheid met kenmerk CVE-2026-133146 heeft een CVSS-score van 9.5 en bevindt zich in de self-service registratie van PingAM. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om PingAM over te nemen. \n\nAanvallers kunnen deze kwetsbaarheid misbruiken door gebruikersnamen te registreren die botsen met gereserveerde identiteiten, waardoor zij tijdelijk verhoogde toegang binnen het systeem verkrijgen. De kwetsbaarheid betreft onjuiste inputvalidatie in de self-service registratie van PingAM. Dit probleem doet zich voor bij standaardconfiguraties zonder aanvullende beveiligingsmaatregelen. \n\nSuccesvol misbruik vereist specifieke omstandigheden. CISA meldt via de Known Exploited Vulnerabilities-catalogus (KEV) dat de kwetsbaarheid met kenmerk CVE-2026-133146 actief wordt misbruikt."
+  },
+  "project_zero:088f77620a60": {
+   "source_id": "project_zero",
+   "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+   "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+   "published_raw": "2026-12-18T00:00:00-08:00",
+   "fetched_at": "2026-12-19T05:40:24.919302Z",
+   "excerpt": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes an alternate way to cause such concurrent processing through the interaction of Receive-Side Scaling and IP fragmentation. My goal here is not to explore how feasible it is to exploit this bug in practice, since that likely depends on environmental factors and the process model used by the targeted userspace TCP server. Instead, I want to show the mechanism of how this type of concurrency can occur to encourage comprehensive remediation of the issue. Thanks to Willem de Bruijn for discussing the idea and pointing me to relevant documentation."
+  },
+  "unit42:76bcaf3b40bd": {
+   "source_id": "unit42",
+   "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+   "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+   "published_raw": "Fri, 18 Dec 2026 15:00:21 +0000",
+   "fetched_at": "2026-12-19T05:40:26.985475Z",
+   "excerpt": "<p>Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/\">The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>"
+  },
+  "datadog_security_labs:fe4c31161c9c": {
+   "source_id": "datadog_security_labs",
+   "title": "Oracle24Shell: Pre-authentication RCE in Oracle Database (CVE-2026-127507)",
+   "url": "https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/",
+   "published_raw": "2026-12-18T00:00:00Z",
+   "fetched_at": "2026-12-19T05:40:27.009156Z",
+   "excerpt": "CVE-2026-127507 (Oracle24Shell) is a pre-authentication RCE in Oracle Database XML DB, present since 2002 and fixed in the December 2026 CPU. Datadog Security Research reproduced command execution on the default configuration and built detection content for the crash telemetry it leaves behind."
+  },
+  "huntress_blog:cca7fc12a0eb": {
+   "source_id": "huntress_blog",
+   "title": "Rapid Response Rewind: 2026 Incident Recap | Huntress",
+   "url": "https://www.huntress.com/blog/2026-rapid-response-rewind",
+   "published_raw": "2026-12-18T14:00:00Z",
+   "fetched_at": "2026-12-19T05:40:27.056295Z",
+   "excerpt": "Tradecraft Tuesday recap: how Huntress runs a cybersecurity Rapid Response, 2026's biggest incidents, lessons learned and predictions for 2027."
+  },
+  "crowdstrike_blog:df756489349d": {
+   "source_id": "crowdstrike_blog",
+   "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
+   "url": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
+   "published_raw": "Dec 18, 2026 00:00:00-0600",
+   "fetched_at": "2026-12-19T05:40:27.382860Z",
+   "excerpt": ""
+  },
+  "bleepingcomputer:588c001b9638": {
+   "source_id": "bleepingcomputer",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "published_raw": "Fri, 18 Dec 2026 17:41:27 -0500",
+   "fetched_at": "2026-12-19T05:40:27.539797Z",
+   "excerpt": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]"
+  },
+  "bleepingcomputer:89e02b3d7736": {
+   "source_id": "bleepingcomputer",
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "published_raw": "Fri, 18 Dec 2026 16:11:31 -0500",
+   "fetched_at": "2026-12-19T05:40:27.539797Z",
+   "excerpt": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]"
+  },
+  "bleepingcomputer:7fd24f8855e8": {
+   "source_id": "bleepingcomputer",
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "published_raw": "Fri, 18 Dec 2026 15:12:09 -0500",
+   "fetched_at": "2026-12-19T05:40:27.539797Z",
+   "excerpt": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]"
+  },
+  "bleepingcomputer:483e3e2dca3a": {
+   "source_id": "bleepingcomputer",
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "published_raw": "Fri, 18 Dec 2026 14:54:51 -0500",
+   "fetched_at": "2026-12-19T05:40:27.539797Z",
+   "excerpt": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]"
+  },
+  "bleepingcomputer:14d2418f0581": {
+   "source_id": "bleepingcomputer",
+   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+   "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+   "published_raw": "Fri, 18 Dec 2026 10:00:10 -0500",
+   "fetched_at": "2026-12-19T05:40:27.539797Z",
+   "excerpt": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]"
+  },
+  "bleepingcomputer:390326f9b869": {
+   "source_id": "bleepingcomputer",
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "published_raw": "Fri, 18 Dec 2026 06:24:48 -0500",
+   "fetched_at": "2026-12-19T05:40:27.539797Z",
+   "excerpt": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]"
+  },
+  "bleepingcomputer:b122073c47e5": {
+   "source_id": "bleepingcomputer",
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "published_raw": "Fri, 18 Dec 2026 05:20:40 -0500",
+   "fetched_at": "2026-12-19T05:40:27.539797Z",
+   "excerpt": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]"
+  },
+  "bleepingcomputer:62e27db281c9": {
+   "source_id": "bleepingcomputer",
+   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+   "published_raw": "Fri, 18 Dec 2026 04:16:32 -0500",
+   "fetched_at": "2026-12-19T05:40:27.539797Z",
+   "excerpt": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]"
+  },
+  "bleepingcomputer:8d546a62a97e": {
+   "source_id": "bleepingcomputer",
+   "title": "1Password links November security breach to fake job interview",
+   "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+   "published_raw": "Fri, 18 Dec 2026 03:13:51 -0500",
+   "fetched_at": "2026-12-19T05:40:27.539797Z",
+   "excerpt": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]"
+  },
+  "the_record:842f889b3c36": {
+   "source_id": "the_record",
+   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+   "url": "https://therecord.media/italy-social-media-ban-children",
+   "published_raw": "Fri, 18 Dec 2026 18:32:00 GMT",
+   "fetched_at": "2026-12-19T05:40:27.651053Z",
+   "excerpt": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban."
+  },
+  "the_record:92642746f4c0": {
+   "source_id": "the_record",
+   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "published_raw": "Fri, 18 Dec 2026 15:22:00 GMT",
+   "fetched_at": "2026-12-19T05:40:27.651053Z",
+   "excerpt": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017."
+  },
+  "the_record:cd999295a3b5": {
+   "source_id": "the_record",
+   "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+   "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+   "published_raw": "Fri, 18 Dec 2026 15:21:00 GMT",
+   "fetched_at": "2026-12-19T05:40:27.651053Z",
+   "excerpt": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach."
+  },
+  "the_record:f0c924e34cbd": {
+   "source_id": "the_record",
+   "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+   "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+   "published_raw": "Fri, 18 Dec 2026 14:20:00 GMT",
+   "fetched_at": "2026-12-19T05:40:27.651053Z",
+   "excerpt": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on victims' computers” since July."
+  },
+  "the_record:da5dc26b98a4": {
+   "source_id": "the_record",
+   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+   "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+   "published_raw": "Fri, 18 Dec 2026 11:26:00 GMT",
+   "fetched_at": "2026-12-19T05:40:27.651053Z",
+   "excerpt": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers."
+  },
+  "the_hacker_news:3f7cfb7c7d37": {
+   "source_id": "the_hacker_news",
+   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "published_raw": "Fri, 18 Dec 2026 23:15:31 +0530",
+   "fetched_at": "2026-12-19T05:40:27.990056Z",
+   "excerpt": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.\n\n\"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia"
+  },
+  "the_hacker_news:76687b0fff96": {
+   "source_id": "the_hacker_news",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "published_raw": "Fri, 18 Dec 2026 23:14:35 +0530",
+   "fetched_at": "2026-12-19T05:40:27.990056Z",
+   "excerpt": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.\n\nThe list of exploited vulnerabilities is below -\n\n\n  CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and"
+  },
+  "the_hacker_news:3ae866dfddc0": {
+   "source_id": "the_hacker_news",
+   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "published_raw": "Fri, 18 Dec 2026 17:32:23 +0530",
+   "fetched_at": "2026-12-19T05:40:27.990056Z",
+   "excerpt": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories.\n\nLiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those"
+  },
+  "the_hacker_news:12db1dfe5357": {
+   "source_id": "the_hacker_news",
+   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+   "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+   "published_raw": "Fri, 18 Dec 2026 17:07:38 +0530",
+   "fetched_at": "2026-12-19T05:40:27.990056Z",
+   "excerpt": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\n\nIt's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026.\n\n\"The July and December infrastructure point to the"
+  },
+  "the_hacker_news:8a086d7abc34": {
+   "source_id": "the_hacker_news",
+   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+   "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+   "published_raw": "Fri, 18 Dec 2026 16:55:19 +0530",
+   "fetched_at": "2026-12-19T05:40:27.990056Z",
+   "excerpt": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\n\nThe controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And"
+  },
+  "the_hacker_news:e1dc9bae8138": {
+   "source_id": "the_hacker_news",
+   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+   "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+   "published_raw": "Fri, 18 Dec 2026 16:43:35 +0530",
+   "fetched_at": "2026-12-19T05:40:27.990056Z",
+   "excerpt": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.\n\nTwo of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations.\n\nThe fixes are in versions 9.2.17 and 10.2.2, released on"
+  },
+  "the_hacker_news:73d77e45cf9b": {
+   "source_id": "the_hacker_news",
+   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+   "published_raw": "Fri, 18 Dec 2026 14:26:08 +0530",
+   "fetched_at": "2026-12-19T05:40:27.990056Z",
+   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in"
+  },
+  "the_hacker_news:1cd8a463c6b1": {
+   "source_id": "the_hacker_news",
+   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "published_raw": "Fri, 18 Dec 2026 11:34:58 +0530",
+   "fetched_at": "2026-12-19T05:40:27.990056Z",
+   "excerpt": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.\n\nThe company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded.\n\nThe company disclosed the theft on"
+  },
+  "the_hacker_news:2621a255233d": {
+   "source_id": "the_hacker_news",
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "published_raw": "Fri, 18 Dec 2026 11:30:54 +0530",
+   "fetched_at": "2026-12-19T05:40:27.990056Z",
+   "excerpt": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is"
+  },
+  "securityweek:dff509656c25": {
+   "source_id": "securityweek",
+   "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+   "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+   "published_raw": "Fri, 18 Dec 2026 14:36:17 +0000",
+   "fetched_at": "2026-12-19T05:40:28.197802Z",
+   "excerpt": "<p>Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes &#038; Noble cybersecurity incident, critical VMware Kubernetes flaw.</p>\n<p>The post <a href=\"https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/\">In Other News: Deloitte Breach Affects 390k, Google&#8217;s Gemini Titanium, Record Crypto Theft</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:396c9dbfd6aa": {
+   "source_id": "securityweek",
+   "title": "Fake Job Interview Led to 1Password Data Breach",
+   "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+   "published_raw": "Fri, 18 Dec 2026 14:31:09 +0000",
+   "fetched_at": "2026-12-19T05:40:28.197802Z",
+   "excerpt": "<p>A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code.</p>\n<p>The post <a href=\"https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/\">Fake Job Interview Led to 1Password Data Breach</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:26b9f77c577d": {
+   "source_id": "securityweek",
+   "title": "Microsoft Security Scan Triggered Major Azure Outage",
+   "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+   "published_raw": "Fri, 18 Dec 2026 12:53:57 +0000",
+   "fetched_at": "2026-12-19T05:40:28.197802Z",
+   "excerpt": "<p>An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions.</p>\n<p>The post <a href=\"https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/\">Microsoft Security Scan Triggered Major Azure Outage</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:112725f6a791": {
+   "source_id": "securityweek",
+   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+   "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+   "published_raw": "Fri, 18 Dec 2026 12:20:42 +0000",
+   "fetched_at": "2026-12-19T05:40:28.197802Z",
+   "excerpt": "<p>Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms.</p>\n<p>The post <a href=\"https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/\">Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:1b7ba6f12a42": {
+   "source_id": "securityweek",
+   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+   "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+   "published_raw": "Fri, 18 Dec 2026 11:41:57 +0000",
+   "fetched_at": "2026-12-19T05:40:28.197802Z",
+   "excerpt": "<p>An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access.</p>\n<p>The post <a href=\"https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/\">Critical Ping Identity Vulnerability Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:e22442ab843c": {
+   "source_id": "securityweek",
+   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+   "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+   "published_raw": "Fri, 18 Dec 2026 11:04:15 +0000",
+   "fetched_at": "2026-12-19T05:40:28.197802Z",
+   "excerpt": "<p>CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited.</p>\n<p>The post <a href=\"https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/\">Second Anthropic-Found Drupal Flaw Comes Under Attack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:ea050c30a12b": {
+   "source_id": "securityweek",
+   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+   "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+   "published_raw": "Fri, 18 Dec 2026 09:12:30 +0000",
+   "fetched_at": "2026-12-19T05:40:28.197802Z",
+   "excerpt": "<p>Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files.</p>\n<p>The post <a href=\"https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/\">Barracuda Warns of Third Exploited ESG Vulnerability Since November</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:2ba1a615d8ec": {
+   "source_id": "securityweek",
+   "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+   "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+   "published_raw": "Fri, 18 Dec 2026 09:06:31 +0000",
+   "fetched_at": "2026-12-19T05:40:28.197802Z",
+   "excerpt": "<p>An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system.</p>\n<p>The post <a href=\"https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/\">SonicWall Fixes SMA 1000 Flaw After Suspected Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
   }
  },
- "updated_at": "2026-12-18T05:50:26.589669Z"
+ "updated_at": "2026-12-19T05:40:20.492049Z"
 }

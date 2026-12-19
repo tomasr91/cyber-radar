@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T05:50:26.589669Z",
+ "generated_at": "2026-12-19T05:40:20.492049Z",
  "mode": "partial",
  "mode_note": "17 van 18 feeds opgehaald; zie bronstatus.",
  "last_article_added_at": "2026-11-16T05:10:00Z",
- "last_successful_update": "2026-12-18T05:50:26.589669Z",
+ "last_successful_update": "2026-12-19T05:40:20.492049Z",
  "groups": [
   {
    "id": "incidenten",
@@ -143,7 +143,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.security.nl/rss/headlines.xml",
-   "checked_at": "2026-12-18T05:50:26.637535Z"
+   "checked_at": "2026-12-19T05:40:20.552101Z"
   },
   {
    "id": "ncsc_nl_advisories",
@@ -157,7 +157,7 @@
    "status": "ok",
    "items": 25,
    "message": "25 items via https://advisories.ncsc.nl/rss/advisories",
-   "checked_at": "2026-12-18T05:50:27.262999Z"
+   "checked_at": "2026-12-19T05:40:21.340605Z"
   },
   {
    "id": "fox_it",
@@ -171,7 +171,7 @@
    "status": "failed",
    "items": 0,
    "message": "HTTP 404 bij https://blog.fox-it.com/feed/",
-   "checked_at": "2026-12-18T05:50:28.002075Z"
+   "checked_at": "2026-12-19T05:40:22.421924Z"
   },
   {
    "id": "divd",
@@ -185,7 +185,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.divd.nl/index.xml",
-   "checked_at": "2026-12-18T05:50:28.621484Z"
+   "checked_at": "2026-12-19T05:40:23.132415Z"
   },
   {
    "id": "watchtowr_labs",
@@ -199,7 +199,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://labs.watchtowr.com/rss/",
-   "checked_at": "2026-12-18T05:50:30.064812Z"
+   "checked_at": "2026-12-19T05:40:24.572414Z"
   },
   {
    "id": "dfir_report",
@@ -213,7 +213,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://thedfirreport.com/feed/",
-   "checked_at": "2026-12-18T05:50:30.285373Z"
+   "checked_at": "2026-12-19T05:40:24.689771Z"
   },
   {
    "id": "cisco_talos",
@@ -227,7 +227,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://blog.talosintelligence.com/rss/",
-   "checked_at": "2026-12-18T05:50:30.407656Z"
+   "checked_at": "2026-12-19T05:40:24.802302Z"
   },
   {
    "id": "project_zero",
@@ -241,7 +241,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://googleprojectzero.blogspot.com/feeds/posts/default",
-   "checked_at": "2026-12-18T05:50:30.551143Z"
+   "checked_at": "2026-12-19T05:40:24.919302Z"
   },
   {
    "id": "google_threat_intel",
@@ -255,7 +255,7 @@
    "status": "ok",
    "items": 20,
    "message": "20 items via https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
-   "checked_at": "2026-12-18T05:50:30.986511Z"
+   "checked_at": "2026-12-19T05:40:25.207107Z"
   },
   {
    "id": "microsoft_threat_intel",
@@ -269,7 +269,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
-   "checked_at": "2026-12-18T05:50:32.922402Z"
+   "checked_at": "2026-12-19T05:40:26.951941Z"
   },
   {
    "id": "unit42",
@@ -283,7 +283,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://unit42.paloaltonetworks.com/feed/",
-   "checked_at": "2026-12-18T05:50:33.008081Z"
+   "checked_at": "2026-12-19T05:40:26.985475Z"
   },
   {
    "id": "datadog_security_labs",
@@ -297,7 +297,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://securitylabs.datadoghq.com/rss/feed.xml",
-   "checked_at": "2026-12-18T05:50:33.232928Z"
+   "checked_at": "2026-12-19T05:40:27.009156Z"
   },
   {
    "id": "huntress_blog",
@@ -311,7 +311,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.huntress.com/blog/rss.xml",
-   "checked_at": "2026-12-18T05:50:33.447597Z"
+   "checked_at": "2026-12-19T05:40:27.056295Z"
   },
   {
    "id": "crowdstrike_blog",
@@ -325,7 +325,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.crowdstrike.com/en-us/blog/feed",
-   "checked_at": "2026-12-18T05:50:33.651519Z"
+   "checked_at": "2026-12-19T05:40:27.382860Z"
   },
   {
    "id": "bleepingcomputer",
@@ -339,7 +339,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://www.bleepingcomputer.com/feed/",
-   "checked_at": "2026-12-18T05:50:34.063184Z"
+   "checked_at": "2026-12-19T05:40:27.539797Z"
   },
   {
    "id": "the_record",
@@ -353,7 +353,7 @@
    "status": "ok",
    "items": 5,
    "message": "5 items via https://therecord.media/feed/",
-   "checked_at": "2026-12-18T05:50:34.149776Z"
+   "checked_at": "2026-12-19T05:40:27.651053Z"
   },
   {
    "id": "the_hacker_news",
@@ -367,7 +367,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://feeds.feedburner.com/TheHackersNews",
-   "checked_at": "2026-12-18T05:50:34.395851Z"
+   "checked_at": "2026-12-19T05:40:27.990056Z"
   },
   {
    "id": "securityweek",
@@ -381,7 +381,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.securityweek.com/feed/",
-   "checked_at": "2026-12-18T05:50:34.683253Z"
+   "checked_at": "2026-12-19T05:40:28.197802Z"
   }
  ],
  "daily_top": [
@@ -449,7 +449,7 @@
    "relevance_score": 84,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.8,
     "quality": 0.82,
     "fit": 0.15
@@ -1102,7 +1102,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.06,
+    "recency": 0.05,
     "source": 0.8,
     "quality": 0.75,
     "fit": 0.1
@@ -1421,106 +1421,6 @@
    "patch_status": "patch_beschikbaar"
   },
   {
-   "id": "0914d818aa9e",
-   "title": "CISA flags WordPress RCE flaw as actively exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-flags-wordpress-rce-flaw-as-actively-exploited-in-attacks/",
-   "source_id": "bleepingcomputer",
-   "published_at": "2026-11-04T12:11:05Z",
-   "fetched_at": "2026-11-05T01:23:20.052203Z",
-   "summary": "CISA meldt misbruik van CVE-2026-119977 in de kern van WordPress. Tijdens een update staat de nieuwe versie even in een openbare map, en daar kan een aanvaller de website overnemen. Update naar 7.1.4 en blokkeer die map.",
-   "personal_relevance": "WordPress draait bij bijna elke klant wel ergens. Een nuttige vraag: weten jullie waar al jullie WordPress-sites staan, en wordt wp-content/upgrade/ afgeschermd voordat jullie updaten?",
-   "limitations": [
-    "CISA en BleepingComputer geven geen details over wie het lek misbruikt en met welk doel.",
-    "Hoeveel van de geblokkeerde aanvallen echt in het korte updatemoment vielen en slaagden, is onbekend.",
-    "De technische uitleg komt van Picus Security, een securityleverancier die het lek vond en er ook producten bij noemt."
-   ],
-   "official_docs": [
-    {
-     "label": "Picus Security: CVE-2026-119977 (onderzoek)",
-     "url": "https://www.picussecurity.com/resource/blog/cve-2026-119977-when-updating-wordpress-becomes-the-vulnerability"
-    }
-   ],
-   "topics": [
-    "exploited_vulnerabilities",
-    "vulnerabilities_cve",
-    "vulnerability_management",
-    "web_software_security"
-   ],
-   "groups": [
-    "kwetsbaarheden",
-    "vm",
-    "web"
-   ],
-   "relevance_score": 81,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.11,
-    "source": 0.68,
-    "quality": 0.8,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-15T02:12:00Z",
-   "reading_minutes": 3,
-   "format_version": 2,
-   "headline": "Misbruikt WordPress-lek: aanval tijdens de update zelf",
-   "story": [
-    "CISA zette op 3 november CVE-2026-119977 in de KEV-lijst. Het lek zit in WordPress zelf, niet in een plug-in. Wordfence blokkeerde in 24 uur ruim 13.000 aanvallen erop. WordPress 7.1.4 van 28 oktober dicht het lek. Onderzoeker Umut Bayram van Picus Security vond het.",
-    "Eerst de normale werking. Bij een update downloadt WordPress een pakket en pakt het uit in een tijdelijke map onder wp-content/upgrade/. Daarna kopieert het de bestanden over de live website en ruimt de map op. Die tijdelijke map staat meestal in het openbare deel van de webserver, waar PHP-code draait. Even staat er dus een tweede, losse WordPress-installatie online, inclusief het installatiescherm.",
-    "Daar zit de fout: een race condition van het type TOCTOU. Tussen uitpakken en kopiëren zit een kort moment. Volgens Picus was de naam van de tijdelijke map in veel versies te voorspellen. Het tijdelijke installatiescherm vindt de echte configuratie niet en denkt dat de site nieuw is. Wint een aanvaller de race, dan kan hij volgens Picus de site koppelen aan een eigen database, een beheerder aanmaken en via een plug-in code laten draaien. Inloggen is niet nodig, maar de timing maakt de aanval lastig.",
-    "Hoe zie en voorkom je het? Update naar 7.1.4; de fix geldt ook voor onderhouden versies vanaf 4.7. Let op: de eerste update naar 7.1.4 loopt nog via de oude code en is dus nog deels kwetsbaar. Blokkeer daarom vooraf webverkeer naar wp-content/upgrade/, want WordPress hoeft die map nooit via het web te tonen. In de logs van de webserver zijn verzoeken naar setup-config.php in die map een duidelijk alarmsignaal.",
-    "Voor organisaties is de les ongewoon: juist het patchen opent hier even een deur. WordPress draait op een groot deel van alle websites, dus vulnerability management moet ook marketingsites en vergeten installaties meenemen."
-   ],
-   "key_facts": [
-    "CVE-2026-119977 is een TOCTOU-race condition in het updateproces van WordPress Core; CISA zette het lek op 3 november 2026 in de KEV-lijst.",
-    "WordPress 7.1.4 (28 oktober 2026) dicht het lek; volgens Picus is de fix teruggezet naar onderhouden versies tot en met 4.7, en hebben 2.7 tot en met 4.6 geen fix.",
-    "Volgens Picus zijn versies 2.7.0 tot en met 7.1.3 kwetsbaar onder voorwaarden: een lopende volledige update, een voorspelbare naam van de tijdelijke map en een via het web bereikbare map wp-content/upgrade/ waar PHP draait.",
-    "Wordfence meldde 13.095 geblokkeerde aanvallen in 24 uur; volgens BleepingComputer is geen inlog nodig, maar is de aanval complex.",
-    "Ontdekt door Umut Bayram van Picus Security; Picus noemt een CVSS-score van 8,1.",
-    "De fix gebruikt een willekeurige mapnaam, houdt upgrade/index.php in stand en kopieert wp-config.php niet meer; de eerste update naar 7.1.4 loopt nog via de oude code."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Zo kan een verdacht verzoek eruitzien in het log van de webserver. Het vraagt het installatiescherm op in de tijdelijke updatemap. Een normale bezoeker of beheerder hoeft daar nooit te komen; na afscherming hoort het antwoord 403 (geweigerd) te zijn, zoals in regel 2.",
-    "language": "log",
-    "code": "203.0.113.10 - - [04/Nov/2026:03:14:07 +0100] \"GET /wp-content/upgrade/wordpress-voorbeeld/wordpress/wp-admin/setup-config.php HTTP/1.1\" 200 4310\n203.0.113.10 - - [04/Nov/2026:03:14:09 +0100] \"GET /wp-content/upgrade/wordpress-voorbeeld/wordpress/wp-admin/setup-config.php HTTP/1.1\" 403 199",
-    "note": "Nagebouwd voorbeeld met een voorbeeldadres en verzonnen mapnaam; Picus noemt verzoeken naar setup-config.php onder wp-content/upgrade/ als signaal."
-   },
-   "terms": [
-    {
-     "term": "KEV-lijst",
-     "explanation": "Known Exploited Vulnerabilities: de lijst van CISA met kwetsbaarheden waarvan bewezen is dat ze worden misbruikt. Een goede graadmeter voor wat je als eerste moet patchen."
-    },
-    {
-     "term": "plug-in",
-     "explanation": "Een uitbreiding voor WordPress die extra functies toevoegt. Plug-ins draaien als PHP-code op de server, dus wie er een mag installeren, kan code laten draaien."
-    },
-    {
-     "term": "race condition",
-     "explanation": "Een fout waarbij de uitkomst afhangt van welke van twee gelijktijdige taken het eerst is. Zoals twee mensen die tegelijk in hetzelfde schrift schrijven."
-    },
-    {
-     "term": "TOCTOU",
-     "explanation": "Time-of-check to time-of-use: software controleert iets en gebruikt het pas later. Verandert een aanvaller de situatie in die tussentijd, dan klopt de controle niet meer."
-    },
-    {
-     "term": "wp-content/upgrade/",
-     "explanation": "De map waarin WordPress updates tijdelijk uitpakt. Hij staat meestal in het openbare deel van de website, terwijl bezoekers er nooit iets te zoeken hebben."
-    }
-   ],
-   "soort": "kwetsbaarheid",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; uitgebreide uitleg van een misbruikt lek in webtechniek, met concrete detectie."
-   },
-   "takeaway": "Een TOCTOU-fout ontstaat als software iets controleert en pas later gebruikt: in die tussentijd kan een aanvaller de situatie veranderen. Tijdelijke bestanden in een openbare webmap zijn daarom een risico, hoe kort ze er ook staan.",
-   "region": "world",
-   "exploitation": "actief_misbruikt",
-   "patch_status": "patch_beschikbaar"
-  },
-  {
    "id": "3e830a9401ea",
    "title": "On the hunt for ARTEX: understanding agentic attacks in AWS environments",
    "url": "https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/",
@@ -1666,7 +1566,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.17,
+    "recency": 0.16,
     "source": 0.68,
     "quality": 0.8,
     "fit": 0.05
@@ -1758,7 +1658,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.17,
+    "recency": 0.16,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -1948,7 +1848,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.18,
+    "recency": 0.17,
     "source": 0.68,
     "quality": 0.78,
     "fit": 0.05
@@ -2135,7 +2035,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.11,
+    "recency": 0.1,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -2202,122 +2102,104 @@
    "patch_status": "patch_beschikbaar"
   },
   {
-   "id": "9fcf62b29cf8",
-   "title": "Threat actors use agentic AI tooling to find and abuse exposed secrets",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/",
-   "source_id": "microsoft_threat_intel",
-   "published_at": "2026-11-05T23:46:50Z",
-   "fetched_at": "2026-11-06T01:23:37.390589Z",
-   "summary": "Microsoft ziet aanvallers die het AI-framework ARTEX op GitHub laten zoeken naar gelekte geheimen. In één geval ging een agent in vijf minuten van zoeken naar het leeghalen van een Azure Key Vault.",
-   "personal_relevance": "Veel klanten hebben apps met geheimen in Entra en code op GitHub. Vragen die je kunt stellen: monitoren jullie aanmeldingen van service principals, en scannen jullie code op geheimen voordat die online komt?",
+   "id": "0914d818aa9e",
+   "title": "CISA flags WordPress RCE flaw as actively exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-flags-wordpress-rce-flaw-as-actively-exploited-in-attacks/",
+   "source_id": "bleepingcomputer",
+   "published_at": "2026-11-04T12:11:05Z",
+   "fetched_at": "2026-11-05T01:23:20.052203Z",
+   "summary": "CISA meldt misbruik van CVE-2026-119977 in de kern van WordPress. Tijdens een update staat de nieuwe versie even in een openbare map, en daar kan een aanvaller de website overnemen. Update naar 7.1.4 en blokkeer die map.",
+   "personal_relevance": "WordPress draait bij bijna elke klant wel ergens. Een nuttige vraag: weten jullie waar al jullie WordPress-sites staan, en wordt wp-content/upgrade/ afgeschermd voordat jullie updaten?",
    "limitations": [
-    "Microsoft noemt geen aanvallersgroep en geen aantal getroffen organisaties.",
-    "Microsoft vermoedt dat de aanvaller gestolen AI-resources wilde gebruiken voor verdere activiteit; dat is niet bevestigd.",
-    "Microsoft is zelf leverancier van de cloud en van beveiligingsproducten; een deel van de adviezen verwijst naar eigen producten.",
-    "Of dezelfde aanvallers achter eerdere ARTEX-campagnes zitten, zoals bij ConnectWise, staat niet in het stuk."
+    "CISA en BleepingComputer geven geen details over wie het lek misbruikt en met welk doel.",
+    "Hoeveel van de geblokkeerde aanvallen echt in het korte updatemoment vielen en slaagden, is onbekend.",
+    "De technische uitleg komt van Picus Security, een securityleverancier die het lek vond en er ook producten bij noemt."
+   ],
+   "official_docs": [
+    {
+     "label": "Picus Security: CVE-2026-119977 (onderzoek)",
+     "url": "https://www.picussecurity.com/resource/blog/cve-2026-119977-when-updating-wordpress-becomes-the-vulnerability"
+    }
    ],
    "topics": [
-    "attack_techniques",
-    "siem_detection",
-    "threat_intelligence",
-    "cloud_attacks"
+    "exploited_vulnerabilities",
+    "vulnerabilities_cve",
+    "vulnerability_management",
+    "web_software_security"
    ],
    "groups": [
-    "aanvallen",
-    "detectie",
-    "ti",
-    "incidenten"
+    "kwetsbaarheden",
+    "vm",
+    "web"
    ],
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
-    "source": 0.8,
-    "quality": 0.73,
-    "fit": 0.0
+    "recency": 0.11,
+    "source": 0.68,
+    "quality": 0.8,
+    "fit": 0.05
    },
    "decision": "included",
    "processing_status": "enriched",
    "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-07T01:30:00Z",
-   "reading_minutes": 4,
+   "processed_at": "2026-11-15T02:12:00Z",
+   "reading_minutes": 3,
    "format_version": 2,
-   "headline": "AI-agenten zoeken op GitHub naar gelekte app-sleutels en breken in",
+   "headline": "Misbruikt WordPress-lek: aanval tijdens de update zelf",
    "story": [
-    "Microsoft Threat Intelligence ziet sinds augustus 2026 aanvallers die het AI-framework ARTEX op GitHub laten zoeken naar geheimen. Het gaat om inloggegevens van applicaties, OAuth-geheimen en API-sleutels voor AI-diensten. Ontwikkelaars hadden die in openbare code gezet. Vanaf 28 oktober gebruikten AI-agenten de gevonden sleutels om binnen te komen bij de organisaties erachter. Microsoft noemt geen naam van een aanvallersgroep.",
-    "Hoe werkt dat? Een applicatie die bij Microsoft 365 of Azure wil, heeft daar een eigen identiteit: een service principal. Die logt in met een client secret, een soort wachtwoord voor software. Ontwikkelaars zetten zo'n geheim soms in een configuratiebestand of script, om snel iets werkend te krijgen. Staat die code openbaar op GitHub, dan kan iedereen het lezen. Zoeken naar zulke geheimen is niet nieuw. Nieuw is de snelheid: de agent doorzoekt veel code tegelijk, beoordeelt wat hij vindt en gaat zelf verder met de aanval.",
-    "Wat deden de agenten daarna? Ze logden in als de app en zochten naar functies die nog meer geheimen teruggeven, zoals opslagsleutels en connection strings. Ze downloadden bestanden uit SharePoint en OneDrive en lazen mail. Ze haalden geheimen uit Key Vaults en voerden met Run Command scripts uit op virtuele servers. Mislukte een verzoek, dan paste de agent het binnen 28 tot 80 seconden aan. In één geval zat er vijf minuten tussen zoeken op GitHub en het leeghalen van een Key Vault.",
-    "Je ziet dit in de aanmeldingen van service principals in Entra, niet bij die van gewone gebruikers. Microsoft wijst op twee foutcodes: AADSTS7000215 (ongeldig geheim) en AADSTS7000222 (verlopen geheim). Die betekenen dat iemand een sleutel van jouw app probeert. Een mislukte poging gevolgd door een gelukte is urgent. Verdacht is ook één adres dat bij drie of meer service principals inlogt, of één app die in korte tijd toegang vraagt tot veel verschillende diensten.",
-    "De les: een geheim dat ooit openbaar stond, moet je als gestolen beschouwen. Ook als je het verwijdert, staat het nog in de geschiedenis van de code en in kopieën. Microsoft adviseert zulke geheimen meteen te vervangen en apps te laten inloggen met managed identities, zonder geheim. Zet ook secret scanning aan met push protection. Die houdt een geheim tegen voordat het online komt."
+    "CISA zette op 3 november CVE-2026-119977 in de KEV-lijst. Het lek zit in WordPress zelf, niet in een plug-in. Wordfence blokkeerde in 24 uur ruim 13.000 aanvallen erop. WordPress 7.1.4 van 28 oktober dicht het lek. Onderzoeker Umut Bayram van Picus Security vond het.",
+    "Eerst de normale werking. Bij een update downloadt WordPress een pakket en pakt het uit in een tijdelijke map onder wp-content/upgrade/. Daarna kopieert het de bestanden over de live website en ruimt de map op. Die tijdelijke map staat meestal in het openbare deel van de webserver, waar PHP-code draait. Even staat er dus een tweede, losse WordPress-installatie online, inclusief het installatiescherm.",
+    "Daar zit de fout: een race condition van het type TOCTOU. Tussen uitpakken en kopiëren zit een kort moment. Volgens Picus was de naam van de tijdelijke map in veel versies te voorspellen. Het tijdelijke installatiescherm vindt de echte configuratie niet en denkt dat de site nieuw is. Wint een aanvaller de race, dan kan hij volgens Picus de site koppelen aan een eigen database, een beheerder aanmaken en via een plug-in code laten draaien. Inloggen is niet nodig, maar de timing maakt de aanval lastig.",
+    "Hoe zie en voorkom je het? Update naar 7.1.4; de fix geldt ook voor onderhouden versies vanaf 4.7. Let op: de eerste update naar 7.1.4 loopt nog via de oude code en is dus nog deels kwetsbaar. Blokkeer daarom vooraf webverkeer naar wp-content/upgrade/, want WordPress hoeft die map nooit via het web te tonen. In de logs van de webserver zijn verzoeken naar setup-config.php in die map een duidelijk alarmsignaal.",
+    "Voor organisaties is de les ongewoon: juist het patchen opent hier even een deur. WordPress draait op een groot deel van alle websites, dus vulnerability management moet ook marketingsites en vergeten installaties meenemen."
    ],
    "key_facts": [
-    "Microsoft Threat Intelligence publiceerde de analyse op 5 november 2026; de zoekactiviteit op GitHub zag Microsoft vanaf augustus 2026.",
-    "Het agentische aanvalsframework ARTEX zocht in openbare GitHub-repositories naar inloggegevens, OAuth client secrets van applicaties en API-sleutels voor AI-diensten.",
-    "Vanaf 28 oktober 2026 logden agenten met gelekte applicatiegegevens in bij Entra ID-omgevingen; de aanmeldingen kwamen vooral van twee IP-adressen, waarvan één een Tor-exitnode.",
-    "Vervolgacties: credentials opvragen (opslagsleutels, connection strings), bestanden uit SharePoint en OneDrive downloaden, mail lezen, Key Vault-geheimen stelen, Azure DevOps doorzoeken en scripts draaien via Azure Run Command.",
-    "Mislukte verzoeken werden binnen ongeveer 28 tot 80 seconden aangepast en opnieuw geprobeerd; in één geval duurde het vijf minuten van zoeken op GitHub tot het leeghalen van Azure Key Vault.",
-    "Microsoft noemt de foutcodes AADSTS7000215 (ongeldig geheim) en AADSTS7000222 (verlopen geheim) als teken dat iemand een sleutel van je app gebruikt."
+    "CVE-2026-119977 is een TOCTOU-race condition in het updateproces van WordPress Core; CISA zette het lek op 3 november 2026 in de KEV-lijst.",
+    "WordPress 7.1.4 (28 oktober 2026) dicht het lek; volgens Picus is de fix teruggezet naar onderhouden versies tot en met 4.7, en hebben 2.7 tot en met 4.6 geen fix.",
+    "Volgens Picus zijn versies 2.7.0 tot en met 7.1.3 kwetsbaar onder voorwaarden: een lopende volledige update, een voorspelbare naam van de tijdelijke map en een via het web bereikbare map wp-content/upgrade/ waar PHP draait.",
+    "Wordfence meldde 13.095 geblokkeerde aanvallen in 24 uur; volgens BleepingComputer is geen inlog nodig, maar is de aanval complex.",
+    "Ontdekt door Umut Bayram van Picus Security; Picus noemt een CVSS-score van 8,1.",
+    "De fix gebruikt een willekeurige mapnaam, houdt upgrade/index.php in stand en kopieert wp-config.php niet meer; de eerste update naar 7.1.4 loopt nog via de oude code."
    ],
    "article_type": "nieuws",
    "showcase": {
-    "caption": "Zo zoek je in Microsoft Sentinel naar adressen die met een ongeldig of verlopen geheim proberen in te loggen als een app. Regel 1 kiest de aanmeldingen van service principals, regel 3 filtert op de twee foutcodes, regel 4 telt per adres het aantal pogingen en verschillende apps.",
-    "language": "kql",
-    "code": "AADServicePrincipalSignInLogs\n| where TimeGenerated > ago(30d)\n| where ResultType in (\"7000215\", \"7000222\")\n| summarize Pogingen = count(), Apps = dcount(AppId) by IPAddress\n| order by Pogingen desc",
-    "note": "Nagebouwd voorbeeld. Microsoft noemt de foutcodes en andere tabellen (zoals EntraIdSpnSignInEvents); controleer de tabel- en kolomnamen in je eigen omgeving.",
-    "result": {
-     "columns": [
-      "IPAddress",
-      "Pogingen",
-      "Apps"
-     ],
-     "rows": [
-      [
-       "203.0.113.10",
-       "41",
-       "6"
-      ],
-      [
-       "198.51.100.7",
-       "2",
-       "1"
-      ]
-     ]
-    }
+    "caption": "Zo kan een verdacht verzoek eruitzien in het log van de webserver. Het vraagt het installatiescherm op in de tijdelijke updatemap. Een normale bezoeker of beheerder hoeft daar nooit te komen; na afscherming hoort het antwoord 403 (geweigerd) te zijn, zoals in regel 2.",
+    "language": "log",
+    "code": "203.0.113.10 - - [04/Nov/2026:03:14:07 +0100] \"GET /wp-content/upgrade/wordpress-voorbeeld/wordpress/wp-admin/setup-config.php HTTP/1.1\" 200 4310\n203.0.113.10 - - [04/Nov/2026:03:14:09 +0100] \"GET /wp-content/upgrade/wordpress-voorbeeld/wordpress/wp-admin/setup-config.php HTTP/1.1\" 403 199",
+    "note": "Nagebouwd voorbeeld met een voorbeeldadres en verzonnen mapnaam; Picus noemt verzoeken naar setup-config.php onder wp-content/upgrade/ als signaal."
    },
    "terms": [
     {
-     "term": "service principal",
-     "explanation": "De identiteit van een applicatie binnen een Microsoft-cloudomgeving, een soort serviceaccount. Hierop staan de rechten die de app in die omgeving heeft."
+     "term": "KEV-lijst",
+     "explanation": "Known Exploited Vulnerabilities: de lijst van CISA met kwetsbaarheden waarvan bewezen is dat ze worden misbruikt. Een goede graadmeter voor wat je als eerste moet patchen."
     },
     {
-     "term": "client secret",
-     "explanation": "Een geheim waarmee een applicatie zelf inlogt bij een clouddienst, een soort wachtwoord voor software. Wie het heeft, kan alles wat die app mag."
+     "term": "plug-in",
+     "explanation": "Een uitbreiding voor WordPress die extra functies toevoegt. Plug-ins draaien als PHP-code op de server, dus wie er een mag installeren, kan code laten draaien."
     },
     {
-     "term": "Key Vaults",
-     "explanation": "Kluizen in Azure voor geheimen, zoals wachtwoorden, sleutels en certificaten. Wie ze kan uitlezen, krijgt vaak toegang tot nog meer systemen."
+     "term": "race condition",
+     "explanation": "Een fout waarbij de uitkomst afhangt van welke van twee gelijktijdige taken het eerst is. Zoals twee mensen die tegelijk in hetzelfde schrift schrijven."
     },
     {
-     "term": "Run Command",
-     "explanation": "Een functie in Azure waarmee beheerders vanuit de cloudconsole een script op een virtuele server laten draaien, zonder daar zelf in te loggen."
+     "term": "TOCTOU",
+     "explanation": "Time-of-check to time-of-use: software controleert iets en gebruikt het pas later. Verandert een aanvaller de situatie in die tussentijd, dan klopt de controle niet meer."
     },
     {
-     "term": "managed identities",
-     "explanation": "Identiteiten die Azure zelf voor een app beheert. De app krijgt toegang zonder dat er een geheim in de code of configuratie hoeft te staan."
-    },
-    {
-     "term": "secret scanning",
-     "explanation": "Automatisch zoeken in code naar geheimen zoals wachtwoorden en API-sleutels. Met push protection wordt code met een geheim tegengehouden voordat die online komt."
+     "term": "wp-content/upgrade/",
+     "explanation": "De map waarin WordPress updates tijdelijk uitpakt. Hij staat meestal in het openbare deel van de website, terwijl bezoekers er nooit iets te zoeken hebben."
     }
    ],
-   "learning": "Aanvalstechnieken uitgelegd",
-   "soort": "onderzoek",
+   "soort": "kwetsbaarheid",
    "fit": {
-    "score": 0.5,
-    "why": "Nog geen duimpjes; een technisch onderzoek met concrete detectietips voor cloudaanvallen."
+    "score": 0.55,
+    "why": "Nog geen duimpjes; uitgebreide uitleg van een misbruikt lek in webtechniek, met concrete detectie."
    },
-   "takeaway": "Een geheim in openbare code is binnen minuten te vinden en te misbruiken, ook door een AI-agent. Behandel elk gelekt geheim als gestolen en kijk naar aanmeldingen van apps, niet alleen van mensen.",
-   "region": "world"
+   "takeaway": "Een TOCTOU-fout ontstaat als software iets controleert en pas later gebruikt: in die tussentijd kan een aanvaller de situatie veranderen. Tijdelijke bestanden in een openbare webmap zijn daarom een risico, hoe kort ze er ook staan.",
+   "region": "world",
+   "exploitation": "actief_misbruikt",
+   "patch_status": "patch_beschikbaar"
   },
   {
    "id": "7d35c70e6708",
@@ -2544,7 +2426,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.16,
+    "recency": 0.15,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -2634,7 +2516,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.16,
+    "recency": 0.15,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -2733,7 +2615,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.16,
+    "recency": 0.15,
     "source": 0.68,
     "quality": 0.73,
     "fit": 0.05
@@ -2802,108 +2684,6 @@
    "region": "world"
   },
   {
-   "id": "cd6455aacef5",
-   "title": "Cisco BroadWorks and Openwave Flaws Actively Exploited Despite Available Patches",
-   "url": "https://thehackernews.com/2026/11/cisco-broadworks-and-openwave-flaws.html",
-   "source_id": "the_hacker_news",
-   "published_at": "2026-11-11T06:04:02Z",
-   "fetched_at": "2026-11-11T07:00:36.915552Z",
-   "summary": "CISA meldt misbruik van een al in augustus gedicht lek in Cisco BroadWorks en van een lek in Openwave-webmail. Volgens één onderzoeksbureau voerde een AI-agent de aanval op een Europese telecomaanbieder grotendeels zelf uit.",
-   "personal_relevance": "Klanten vragen of ze een 'oude' kwetsbaarheid nog moeten prioriteren. Dit voorbeeld laat zien waarom de KEV-status zwaarder weegt dan de CVSS-score of de leeftijd van de patch.",
-   "limitations": [
-    "Het verband tussen Operation Snowball en de KEV-toevoeging komt uit het artikel en het onderzoek van Malbear Labs; CISA zegt niet wie de lekken misbruikt.",
-    "Welke telecomaanbieder en welke bedrijven getroffen zijn, is niet bekend gemaakt.",
-    "Hoe het Openwave-lek wordt misbruikt en door wie, staat niet in de bronnen.",
-    "Het advies van Cisco en het rapport van Malbear Labs zijn in deze run niet zelf geopend."
-   ],
-   "topics": [
-    "exploited_vulnerabilities",
-    "attack_techniques",
-    "vulnerability_management",
-    "web_software_security"
-   ],
-   "groups": [
-    "kwetsbaarheden",
-    "aanvallen",
-    "vm",
-    "web"
-   ],
-   "relevance_score": 80,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.16,
-    "source": 0.68,
-    "quality": 0.67,
-    "region": 0.02,
-    "fit": 0.0
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-12T05:10:00Z",
-   "reading_minutes": 4,
-   "format_version": 2,
-   "headline": "XXE-lek in Cisco BroadWorks misbruikt, volgens onderzoekers door AI-agent",
-   "story": [
-    "CISA zette op 10 november twee lekken op de KEV-lijst, omdat ze worden misbruikt. Het belangrijkste is CVE-2026-20320 in Cisco BroadWorks, een platform waarmee telecomaanbieders telefonie- en communicatiediensten leveren. Cisco dichtte het lek al in augustus. Het tweede lek, CVE-2026-111793, zit in de Media Transcoder van Openwave-webmail en is in oktober gedicht.",
-    "Hoe werkt het BroadWorks-lek? Programma's praten met BroadWorks via een interface die berichten in XML gebruikt. XML kent 'entiteiten': verwijzingen die de lezer van het bestand vervangt door iets anders. Een externe entiteit kan verwijzen naar een bestand op de server zelf. Bij een XXE-fout volgt de server zo'n verwijzing blind. Een aanvaller zonder account kan zo gevoelige configuratiebestanden laten uitlezen.",
-    "Het onderzoeksbureau Malbear Labs koppelt het lek aan 'Operation Snowball'. Een onbekende, Chineessprekende aanvaller gebruikte volgens Malbear een AI-agent op basis van een gekraakt taalmodel. Die drong via het lek een Europese telecomaanbieder en 13 bedrijven op diens netwerk binnen. In ongeveer twee weken stal de agent tientallen inloggegevens, privésleutels en duizenden rijen klant- en factuurgegevens. Voor blijvende toegang gebruikte hij onder meer een webshell en de tunneltool Chisel. De agent paste zich volgens de onderzoekers zelf aan verdedigingsmaatregelen aan.",
-    "Waarom urgent? Het lek vraagt geen inlog en de patch bestaat al maanden: wie hem nog niet heeft, loopt achter op aanvallers. Vulnerability management laat zien welke BroadWorks-systemen nog een oude versie draaien; de KEV-lijst zegt dat het nu moet. In de logs let je op nieuwe bestanden in webmappen en op tunnels naar buiten vanaf de server.",
-    "Voor organisaties is de les dubbel. Een oud, gedicht lek wordt pas gevaarlijk als het blijft liggen. En een AI-agent kan zo'n achterstand sneller en op grotere schaal benutten dan een mens."
-   ],
-   "key_facts": [
-    "CISA zette CVE-2026-20320 (Cisco BroadWorks) en CVE-2026-111793 (Openwave Messaging Webtop Media Transcoder) op 10 november 2026 op de KEV-lijst; Amerikaanse federale instanties moeten uiterlijk 24 november 2026 patchen.",
-    "CVE-2026-20320 (CVSS 7,5) is een XXE-fout in de OCI XML-parser van BroadWorks; een aanvaller zonder inlog kan op afstand gevoelige configuratiegegevens lezen met de rechten van de BroadWorks-gebruiker. Gedicht in augustus 2026.",
-    "CVE-2026-111793 (CVSS 4,3) laat een ingelogde gebruiker documenttypen laten omzetten die niet bedoeld zijn; via een speciaal bestand kan gevoelige informatie lekken. Gedicht in oktober 2026; volgens het Japanse JVN-advies meldt de ontwikkelaar dat misbruik is gezien.",
-    "Malbear Labs koppelt CVE-2026-20320 aan 'Operation Snowball' van een onbekende, Chineessprekende aanvaller met een autonome AI-agent op basis van een gejailbreakte versie van DeepSeek Flash; doelwit was BroadWorks XSP release 23.0.1.1075 op poort 2208.",
-    "Slachtoffers waren volgens Malbear Labs een Europese telecomaanbieder en 13 bedrijven op diens infrastructuur; in ongeveer twee weken werden honderden systemen in kaart gebracht, tientallen sets inloggegevens buitgemaakt en duizenden rijen abonnee-, factuur- en apparaatgegevens weggesluisd.",
-    "Buit en middelen volgens Malbear Labs: de privésleutel voor de systeemidentiteit, drie sets SSL-gegevens en drie andere privésleutels; tools Sliver, Chisel en de webshell Behinder."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "XXE voorkomen zit vaak in één instelling van de XML-lezer. Bovenaan een lezer die externe entiteiten volgt; onderaan dezelfde lezer met die functie uit, zodat verwijzingen naar bestanden of adressen worden genegeerd.",
-    "language": "python",
-    "code": "from lxml import etree\n\n# Kwetsbaar: de lezer vervangt entiteiten, ook als ze naar een bestand verwijzen\nonveilig = etree.XMLParser(resolve_entities=True)\n\n# Veiliger: entiteiten niet invullen en geen netwerk gebruiken\nveilig = etree.XMLParser(resolve_entities=False, no_network=True)\n\ndoc = etree.fromstring(bericht_van_buiten, parser=veilig)",
-    "note": "Leerboekvoorbeeld in Python met de bibliotheek lxml; BroadWorks zelf werkt anders en de bron toont geen code."
-   },
-   "terms": [
-    {
-     "term": "KEV-lijst",
-     "explanation": "Known Exploited Vulnerabilities: de lijst van CISA met kwetsbaarheden waarvan bewezen is dat ze worden misbruikt. Een goede graadmeter voor wat je als eerste moet patchen."
-    },
-    {
-     "term": "XML",
-     "explanation": "Een tekstformaat om gegevens gestructureerd op te slaan en uit te wisselen, met labels tussen punthaken zoals in HTML. Browsers en veel andere software lezen het automatisch in."
-    },
-    {
-     "term": "XXE",
-     "explanation": "XML External Entity: een fout waarbij een server in een XML-bestand ook verwijzingen naar andere bestanden of adressen volgt. Een aanvaller kan zo gegevens lezen of verzoeken laten doen die niet bedoeld zijn."
-    },
-    {
-     "term": "AI-agent",
-     "explanation": "Een programma dat een taalmodel zelf acties laat uitvoeren, zoals opdrachten draaien en resultaten lezen, en dan zelf de volgende stap kiest."
-    },
-    {
-     "term": "privésleutels",
-     "explanation": "Het geheime deel van een sleutelpaar waarmee een systeem bewijst wie het is of versleutelde gegevens opent. Wie de privésleutel steelt, kan zich als dat systeem voordoen."
-    },
-    {
-     "term": "webshell",
-     "explanation": "Een klein programma dat een aanvaller op een gehackte webserver zet. Het werkt als een achterdeur: via de browser kan hij daarna opdrachten geven aan de server."
-    }
-   ],
-   "learning": "Aanvalstechnieken uitgelegd",
-   "soort": "kwetsbaarheid",
-   "fit": {
-    "score": 0.5,
-    "why": "Nog geen duimpjes; misbruikt weblek met een uitgewerkte aanvalsketen."
-   },
-   "takeaway": "Bij XXE volgt een XML-lezer verwijzingen naar bestanden of adressen die een aanvaller in het bericht stopt. De oplossing is de lezer zo instellen dat hij externe entiteiten negeert, en patchen.",
-   "region": "eu",
-   "exploitation": "actief_misbruikt",
-   "patch_status": "patch_beschikbaar"
-  },
-  {
    "id": "7bb9dcd14586",
    "title": "Microsoft dicht ruim duizend kwetsbaarheden tijdens Patch Tuesday",
    "url": "https://www.security.nl/posting/961158/Microsoft+dicht+ruim+duizend+kwetsbaarheden+tijdens+Patch+Tuesday?channel=rss",
@@ -2932,7 +2712,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.16,
+    "recency": 0.15,
     "source": 0.85,
     "quality": 0.67,
     "fit": 0.05
@@ -3032,7 +2812,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.17,
+    "recency": 0.16,
     "source": 0.68,
     "quality": 0.73,
     "fit": 0.05
@@ -3135,7 +2915,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.18,
+    "recency": 0.17,
     "source": 0.68,
     "quality": 0.72,
     "fit": 0.05
@@ -3198,149 +2978,6 @@
    "patch_status": "patch_beschikbaar"
   },
   {
-   "id": "30b15a7c5706",
-   "title": "Shutting the Door on the XCPE Botnet",
-   "url": "https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet/",
-   "source_id": "google_threat_intel",
-   "published_at": "2026-11-02T14:00:00Z",
-   "fetched_at": "2026-11-03T21:07:38.601172Z",
-   "summary": "Google en partners hebben het XCPE-botnet ontmanteld. Volgens Google zat de achterdeur al in de fabriekssoftware van Android-tv-kastjes en zette de fabrikant die er zelf in om geld te verdienen.",
-   "personal_relevance": "Niet elk risico komt via een lek of een phishingmail: soms zit het al in het apparaat. Een goed voorbeeld om met klanten te praten over wat er onbeheerd in hun netwerk hangt.",
-   "limitations": [
-    "Google noemt geen merken, modellen of verdeling per land; onbekend is of er ook in Nederland apparaten besmet zijn.",
-    "Het getal van 10 miljoen extra apparaten is een schatting van Google.",
-    "Een reactie van Videostrong staat niet in de bron.",
-    "De precieze datum van de actie en de rechtbank worden niet genoemd."
-   ],
-   "official_docs": [
-    {
-     "label": "Google Threat Intelligence: Shutting the Door on the XCPE Botnet",
-     "url": "https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet"
-    }
-   ],
-   "topics": [
-    "threat_intelligence",
-    "supply_chain",
-    "malware"
-   ],
-   "groups": [
-    "ti",
-    "web",
-    "aanvallen"
-   ],
-   "relevance_score": 79,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.1,
-    "source": 0.8,
-    "quality": 0.7,
-    "fit": 0.0
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-03T21:37:00Z",
-   "reading_minutes": 5,
-   "format_version": 2,
-   "headline": "Fabrikant bouwde achterdeur in 1,3 miljoen tv-kastjes, zegt Google",
-   "story": [
-    "Google en partners hebben eind oktober de XCPE-achterdeur uitgeschakeld. Die had ruim 1,3 miljoen apparaten in een botnet opgenomen, vooral Android-tv-kastjes, maar ook digitale reclameborden en karaoke-apparaten. Door ook de infrastructuur van andere criminelen aan te pakken, verliezen die volgens Google de toegang tot nog minstens 10 miljoen besmette apparaten.",
-    "Google schat met grote zekerheid in dat de fabrikant Videostrong de achterdeur zelf heeft ontwikkeld en gebruikt om geld te verdienen. Volgens Google ging het niet om één kwaadwillende medewerker of een vergissing. Google heeft de banden met Videostrong verbroken."
-   ],
-   "key_facts": [
-    "Google en partners ontmantelden eind oktober 2026 de XCPE-achterdeur, die ruim 1,3 miljoen apparaten in een botnet had opgenomen (Google Threat Intelligence, 2 november 2026).",
-    "Volgens Google verliezen andere criminelen hierdoor de toegang tot naar schatting minstens 10 miljoen extra besmette apparaten.",
-    "Google schat met grote zekerheid in dat Videostrong Technology Co. de achterdeur bewust ontwikkelde en gebruikte voor geldelijk gewin.",
-    "De achterdeur zat voorgeïnstalleerd in de systeempartitie van de firmware en laadde de kwaadaardige code pas na de eerste keer opstarten.",
-    "Partners waren onder meer de Japanse nationale politie, Lumen, HUMAN Security, Plume, Synthient en TrendAI.",
-    "Google verbrak de banden met Videostrong en sloot het bedrijf uit van het maken van gecertificeerde Android-apparaten."
-   ],
-   "article_type": "nieuws",
-   "terms": [
-    {
-     "term": "botnet",
-     "explanation": "Een netwerk van besmette apparaten die een aanvaller op afstand samen aanstuurt, bijvoorbeeld voor fraude of aanvallen."
-    },
-    {
-     "term": "firmware",
-     "explanation": "De basissoftware die vast in een apparaat zit en het apparaat laat werken. Gebruikers kunnen die meestal niet zelf aanpassen."
-    },
-    {
-     "term": "supply chain",
-     "explanation": "De toeleveringsketen. Bij een supply-chain-aanval wordt software of hardware al besmet voordat die bij de klant aankomt."
-    },
-    {
-     "term": "residential proxy",
-     "explanation": "Een dienst die internetverkeer van anderen via gewone thuisaansluitingen stuurt. Zo lijkt het verkeer van een normaal huishouden te komen."
-    },
-    {
-     "term": "C2",
-     "explanation": "Command and control: de server waarmee een aanvaller zijn malware opdrachten geeft en gegevens terugkrijgt."
-    },
-    {
-     "term": "IOC's",
-     "explanation": "Indicators of Compromise: sporen van een aanval, zoals IP-adressen, domeinnamen of hashes van bestanden, waarmee je in je eigen omgeving kunt zoeken."
-    }
-   ],
-   "soort": "onderzoek",
-   "fit": {
-    "score": 0.5,
-    "why": "Nog geen duimpjes; onderzoek naar malware via de toeleveringsketen, minder over bedrijfssoftware."
-   },
-   "sections": [
-    {
-     "heading": "Wat is de technologie?",
-     "paragraphs": [
-      "Veel goedkope Android-apparaten worden niet door het merk zelf gemaakt, maar door een ontwerper en fabrikant op de achtergrond (een ODM). Die levert ook de firmware: de basissoftware die al op het apparaat staat als je het uitpakt.",
-      "Google test zulke apparaten voordat ze als gecertificeerd Android-apparaat mogen worden verkocht. Videostrong gebruikte volgens Google verhullingstechnieken om een gat in die tests te benutten: de kwaadaardige code werd pas geladen nadat het apparaat de eerste keer was opgestart."
-     ]
-    },
-    {
-     "heading": "Wat gaat er technisch fout?",
-     "paragraphs": [
-      "Hier is geen lek misbruikt. De achterdeur zat al in de systeempartitie van de firmware, met systeemrechten. Dit is een aanval via de toeleveringsketen (supply chain): het product is al besmet voordat de klant het koopt.",
-      "Dat maakt het zo lastig. De gebruiker kan de achterdeur niet verwijderen: na het wissen zet het apparaat hem bij de volgende herstart terug uit een beschermde map. Sinds augustus 2026 zag Google ook varianten die zich via een debugverbinding diep in het systeem nestelen en hun tijdstempels vervalsen."
-     ]
-    },
-    {
-     "heading": "Hoe kan een aanvaller dit misbruiken?",
-     "paragraphs": [
-      "De achterdeur werkt in drie stappen. Eerst neemt hij contact op met een commandoserver (C2) en houdt die verbinding open. Dan laadt een tweede onderdeel opdrachten en modules binnen. De derde stap zijn de modules die geld opleveren.",
-      "Volgens Google kon de achterdeur stilletjes apps installeren, de beveiligingscontrole Play Protect uitzetten, opdrachten uitvoeren, het scherm vastleggen en het lokale netwerk scannen. Hij verzamelde ook account- en apparaatgegevens.",
-      "Het geld kwam vooral uit twee bronnen. Het apparaat werd een residential proxy: anderen stuurden hun internetverkeer via jouw thuisaansluiting. En het apparaat deed advertentiefraude. Toegang tot de apparaten werd ook doorverkocht aan andere criminelen."
-     ]
-    },
-    {
-     "heading": "Wat is de mogelijke impact?",
-     "paragraphs": [
-      "Voor de eigenaar: zijn internetaansluiting wordt gebruikt door onbekenden, en het apparaat kan zijn thuis- of bedrijfsnetwerk verkennen. Kwaadaardig verkeer lijkt dan van zijn adres te komen.",
-      "Voor organisaties: zulke apparaten staan ook op kantoren, in wachtkamers en als reclamescherm. Een besmet apparaat in het bedrijfsnetwerk is een onbewaakt startpunt, want er draait geen EDR op."
-     ]
-    },
-    {
-     "heading": "Hoe zie je dit?",
-     "paragraphs": [
-      "Google noemt netwerksignalen: een vaste verbinding via het berichtenprotocol MQTT op ongebruikelijke poorten (3885 tot 3887) en HTTP-verkeer naar poort 8000. Dat is in firewall- of netwerklogs te zien, ook als het apparaat zelf niets logt.",
-      "Op het apparaat zelf: een app die terugkomt na verwijderen, uitgeschakelde Play Protect-controle en nieuwe bestanden in systeemmappen. Google publiceerde ook indicatoren (IOC's) zoals hashes en domeinen."
-     ]
-    },
-    {
-     "heading": "Hoe voorkom je dit?",
-     "paragraphs": [
-      "Koop apparaten van bekende fabrikanten; Google houdt een lijst met Android TV-partners bij. Laat Play Protect aanstaan en wees wantrouwig bij apps die geld bieden voor je 'ongebruikte bandbreedte'.",
-      "Zet slimme apparaten zoals schermen en mediaspelers in een apart netwerksegment, zonder toegang tot werkplekken en servers. Dan kan een besmet apparaat weinig kwaad in het bedrijfsnetwerk."
-     ]
-    }
-   ],
-   "customer_questions": [
-    "Weten jullie welke slimme apparaten (schermen, mediaspelers, camera's) in jullie netwerk hangen?",
-    "Staan die apparaten in een apart netwerksegment?",
-    "Ziet jullie monitoring het als een apparaat een vaste verbinding opzet naar een onbekende server op een ongebruikelijke poort?"
-   ],
-   "takeaway": "Bij een supply-chain-aanval is het product al besmet vóór de koop, en kan de gebruiker de malware niet verwijderen. Netwerksegmentatie en het bekijken van uitgaand verkeer zijn dan de belangrijkste verdediging.",
-   "region": "world"
-  },
-  {
    "id": "a665869d02d2",
    "title": "Zyxel GS1900 Patch Fails to Block Zero-Day Exploit Allowing Root Command Execution",
    "url": "https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html",
@@ -3368,7 +3005,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.0
@@ -3462,6 +3099,124 @@
    "region": "world"
   },
   {
+   "id": "9fcf62b29cf8",
+   "title": "Threat actors use agentic AI tooling to find and abuse exposed secrets",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/",
+   "source_id": "microsoft_threat_intel",
+   "published_at": "2026-11-05T23:46:50Z",
+   "fetched_at": "2026-11-06T01:23:37.390589Z",
+   "summary": "Microsoft ziet aanvallers die het AI-framework ARTEX op GitHub laten zoeken naar gelekte geheimen. In één geval ging een agent in vijf minuten van zoeken naar het leeghalen van een Azure Key Vault.",
+   "personal_relevance": "Veel klanten hebben apps met geheimen in Entra en code op GitHub. Vragen die je kunt stellen: monitoren jullie aanmeldingen van service principals, en scannen jullie code op geheimen voordat die online komt?",
+   "limitations": [
+    "Microsoft noemt geen aanvallersgroep en geen aantal getroffen organisaties.",
+    "Microsoft vermoedt dat de aanvaller gestolen AI-resources wilde gebruiken voor verdere activiteit; dat is niet bevestigd.",
+    "Microsoft is zelf leverancier van de cloud en van beveiligingsproducten; een deel van de adviezen verwijst naar eigen producten.",
+    "Of dezelfde aanvallers achter eerdere ARTEX-campagnes zitten, zoals bij ConnectWise, staat niet in het stuk."
+   ],
+   "topics": [
+    "attack_techniques",
+    "siem_detection",
+    "threat_intelligence",
+    "cloud_attacks"
+   ],
+   "groups": [
+    "aanvallen",
+    "detectie",
+    "ti",
+    "incidenten"
+   ],
+   "relevance_score": 79,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.12,
+    "source": 0.8,
+    "quality": 0.73,
+    "fit": 0.0
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-07T01:30:00Z",
+   "reading_minutes": 4,
+   "format_version": 2,
+   "headline": "AI-agenten zoeken op GitHub naar gelekte app-sleutels en breken in",
+   "story": [
+    "Microsoft Threat Intelligence ziet sinds augustus 2026 aanvallers die het AI-framework ARTEX op GitHub laten zoeken naar geheimen. Het gaat om inloggegevens van applicaties, OAuth-geheimen en API-sleutels voor AI-diensten. Ontwikkelaars hadden die in openbare code gezet. Vanaf 28 oktober gebruikten AI-agenten de gevonden sleutels om binnen te komen bij de organisaties erachter. Microsoft noemt geen naam van een aanvallersgroep.",
+    "Hoe werkt dat? Een applicatie die bij Microsoft 365 of Azure wil, heeft daar een eigen identiteit: een service principal. Die logt in met een client secret, een soort wachtwoord voor software. Ontwikkelaars zetten zo'n geheim soms in een configuratiebestand of script, om snel iets werkend te krijgen. Staat die code openbaar op GitHub, dan kan iedereen het lezen. Zoeken naar zulke geheimen is niet nieuw. Nieuw is de snelheid: de agent doorzoekt veel code tegelijk, beoordeelt wat hij vindt en gaat zelf verder met de aanval.",
+    "Wat deden de agenten daarna? Ze logden in als de app en zochten naar functies die nog meer geheimen teruggeven, zoals opslagsleutels en connection strings. Ze downloadden bestanden uit SharePoint en OneDrive en lazen mail. Ze haalden geheimen uit Key Vaults en voerden met Run Command scripts uit op virtuele servers. Mislukte een verzoek, dan paste de agent het binnen 28 tot 80 seconden aan. In één geval zat er vijf minuten tussen zoeken op GitHub en het leeghalen van een Key Vault.",
+    "Je ziet dit in de aanmeldingen van service principals in Entra, niet bij die van gewone gebruikers. Microsoft wijst op twee foutcodes: AADSTS7000215 (ongeldig geheim) en AADSTS7000222 (verlopen geheim). Die betekenen dat iemand een sleutel van jouw app probeert. Een mislukte poging gevolgd door een gelukte is urgent. Verdacht is ook één adres dat bij drie of meer service principals inlogt, of één app die in korte tijd toegang vraagt tot veel verschillende diensten.",
+    "De les: een geheim dat ooit openbaar stond, moet je als gestolen beschouwen. Ook als je het verwijdert, staat het nog in de geschiedenis van de code en in kopieën. Microsoft adviseert zulke geheimen meteen te vervangen en apps te laten inloggen met managed identities, zonder geheim. Zet ook secret scanning aan met push protection. Die houdt een geheim tegen voordat het online komt."
+   ],
+   "key_facts": [
+    "Microsoft Threat Intelligence publiceerde de analyse op 5 november 2026; de zoekactiviteit op GitHub zag Microsoft vanaf augustus 2026.",
+    "Het agentische aanvalsframework ARTEX zocht in openbare GitHub-repositories naar inloggegevens, OAuth client secrets van applicaties en API-sleutels voor AI-diensten.",
+    "Vanaf 28 oktober 2026 logden agenten met gelekte applicatiegegevens in bij Entra ID-omgevingen; de aanmeldingen kwamen vooral van twee IP-adressen, waarvan één een Tor-exitnode.",
+    "Vervolgacties: credentials opvragen (opslagsleutels, connection strings), bestanden uit SharePoint en OneDrive downloaden, mail lezen, Key Vault-geheimen stelen, Azure DevOps doorzoeken en scripts draaien via Azure Run Command.",
+    "Mislukte verzoeken werden binnen ongeveer 28 tot 80 seconden aangepast en opnieuw geprobeerd; in één geval duurde het vijf minuten van zoeken op GitHub tot het leeghalen van Azure Key Vault.",
+    "Microsoft noemt de foutcodes AADSTS7000215 (ongeldig geheim) en AADSTS7000222 (verlopen geheim) als teken dat iemand een sleutel van je app gebruikt."
+   ],
+   "article_type": "nieuws",
+   "showcase": {
+    "caption": "Zo zoek je in Microsoft Sentinel naar adressen die met een ongeldig of verlopen geheim proberen in te loggen als een app. Regel 1 kiest de aanmeldingen van service principals, regel 3 filtert op de twee foutcodes, regel 4 telt per adres het aantal pogingen en verschillende apps.",
+    "language": "kql",
+    "code": "AADServicePrincipalSignInLogs\n| where TimeGenerated > ago(30d)\n| where ResultType in (\"7000215\", \"7000222\")\n| summarize Pogingen = count(), Apps = dcount(AppId) by IPAddress\n| order by Pogingen desc",
+    "note": "Nagebouwd voorbeeld. Microsoft noemt de foutcodes en andere tabellen (zoals EntraIdSpnSignInEvents); controleer de tabel- en kolomnamen in je eigen omgeving.",
+    "result": {
+     "columns": [
+      "IPAddress",
+      "Pogingen",
+      "Apps"
+     ],
+     "rows": [
+      [
+       "203.0.113.10",
+       "41",
+       "6"
+      ],
+      [
+       "198.51.100.7",
+       "2",
+       "1"
+      ]
+     ]
+    }
+   },
+   "terms": [
+    {
+     "term": "service principal",
+     "explanation": "De identiteit van een applicatie binnen een Microsoft-cloudomgeving, een soort serviceaccount. Hierop staan de rechten die de app in die omgeving heeft."
+    },
+    {
+     "term": "client secret",
+     "explanation": "Een geheim waarmee een applicatie zelf inlogt bij een clouddienst, een soort wachtwoord voor software. Wie het heeft, kan alles wat die app mag."
+    },
+    {
+     "term": "Key Vaults",
+     "explanation": "Kluizen in Azure voor geheimen, zoals wachtwoorden, sleutels en certificaten. Wie ze kan uitlezen, krijgt vaak toegang tot nog meer systemen."
+    },
+    {
+     "term": "Run Command",
+     "explanation": "Een functie in Azure waarmee beheerders vanuit de cloudconsole een script op een virtuele server laten draaien, zonder daar zelf in te loggen."
+    },
+    {
+     "term": "managed identities",
+     "explanation": "Identiteiten die Azure zelf voor een app beheert. De app krijgt toegang zonder dat er een geheim in de code of configuratie hoeft te staan."
+    },
+    {
+     "term": "secret scanning",
+     "explanation": "Automatisch zoeken in code naar geheimen zoals wachtwoorden en API-sleutels. Met push protection wordt code met een geheim tegengehouden voordat die online komt."
+    }
+   ],
+   "learning": "Aanvalstechnieken uitgelegd",
+   "soort": "onderzoek",
+   "fit": {
+    "score": 0.5,
+    "why": "Nog geen duimpjes; een technisch onderzoek met concrete detectietips voor cloudaanvallen."
+   },
+   "takeaway": "Een geheim in openbare code is binnen minuten te vinden en te misbruiken, ook door een AI-agent. Behandel elk gelekt geheim als gestolen en kijk naar aanmeldingen van apps, niet alleen van mensen.",
+   "region": "world"
+  },
+  {
    "id": "a40dff3d749a",
    "title": "Hackers Target OpenSSH SSHole Flaw Within Hours of Disclosure, Gain Root on Honeypot",
    "url": "https://thehackernews.com/2026/11/hackers-exploited-openssh-sshole-flaw.html",
@@ -3489,7 +3244,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.13,
+    "recency": 0.12,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.0
@@ -3583,7 +3338,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.15,
+    "recency": 0.14,
     "source": 0.68,
     "quality": 0.7,
     "fit": 0.05
@@ -3748,6 +3503,108 @@
    "patch_status": "patch_beschikbaar"
   },
   {
+   "id": "cd6455aacef5",
+   "title": "Cisco BroadWorks and Openwave Flaws Actively Exploited Despite Available Patches",
+   "url": "https://thehackernews.com/2026/11/cisco-broadworks-and-openwave-flaws.html",
+   "source_id": "the_hacker_news",
+   "published_at": "2026-11-11T06:04:02Z",
+   "fetched_at": "2026-11-11T07:00:36.915552Z",
+   "summary": "CISA meldt misbruik van een al in augustus gedicht lek in Cisco BroadWorks en van een lek in Openwave-webmail. Volgens één onderzoeksbureau voerde een AI-agent de aanval op een Europese telecomaanbieder grotendeels zelf uit.",
+   "personal_relevance": "Klanten vragen of ze een 'oude' kwetsbaarheid nog moeten prioriteren. Dit voorbeeld laat zien waarom de KEV-status zwaarder weegt dan de CVSS-score of de leeftijd van de patch.",
+   "limitations": [
+    "Het verband tussen Operation Snowball en de KEV-toevoeging komt uit het artikel en het onderzoek van Malbear Labs; CISA zegt niet wie de lekken misbruikt.",
+    "Welke telecomaanbieder en welke bedrijven getroffen zijn, is niet bekend gemaakt.",
+    "Hoe het Openwave-lek wordt misbruikt en door wie, staat niet in de bronnen.",
+    "Het advies van Cisco en het rapport van Malbear Labs zijn in deze run niet zelf geopend."
+   ],
+   "topics": [
+    "exploited_vulnerabilities",
+    "attack_techniques",
+    "vulnerability_management",
+    "web_software_security"
+   ],
+   "groups": [
+    "kwetsbaarheden",
+    "aanvallen",
+    "vm",
+    "web"
+   ],
+   "relevance_score": 79,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.15,
+    "source": 0.68,
+    "quality": 0.67,
+    "region": 0.02,
+    "fit": 0.0
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-12T05:10:00Z",
+   "reading_minutes": 4,
+   "format_version": 2,
+   "headline": "XXE-lek in Cisco BroadWorks misbruikt, volgens onderzoekers door AI-agent",
+   "story": [
+    "CISA zette op 10 november twee lekken op de KEV-lijst, omdat ze worden misbruikt. Het belangrijkste is CVE-2026-20320 in Cisco BroadWorks, een platform waarmee telecomaanbieders telefonie- en communicatiediensten leveren. Cisco dichtte het lek al in augustus. Het tweede lek, CVE-2026-111793, zit in de Media Transcoder van Openwave-webmail en is in oktober gedicht.",
+    "Hoe werkt het BroadWorks-lek? Programma's praten met BroadWorks via een interface die berichten in XML gebruikt. XML kent 'entiteiten': verwijzingen die de lezer van het bestand vervangt door iets anders. Een externe entiteit kan verwijzen naar een bestand op de server zelf. Bij een XXE-fout volgt de server zo'n verwijzing blind. Een aanvaller zonder account kan zo gevoelige configuratiebestanden laten uitlezen.",
+    "Het onderzoeksbureau Malbear Labs koppelt het lek aan 'Operation Snowball'. Een onbekende, Chineessprekende aanvaller gebruikte volgens Malbear een AI-agent op basis van een gekraakt taalmodel. Die drong via het lek een Europese telecomaanbieder en 13 bedrijven op diens netwerk binnen. In ongeveer twee weken stal de agent tientallen inloggegevens, privésleutels en duizenden rijen klant- en factuurgegevens. Voor blijvende toegang gebruikte hij onder meer een webshell en de tunneltool Chisel. De agent paste zich volgens de onderzoekers zelf aan verdedigingsmaatregelen aan.",
+    "Waarom urgent? Het lek vraagt geen inlog en de patch bestaat al maanden: wie hem nog niet heeft, loopt achter op aanvallers. Vulnerability management laat zien welke BroadWorks-systemen nog een oude versie draaien; de KEV-lijst zegt dat het nu moet. In de logs let je op nieuwe bestanden in webmappen en op tunnels naar buiten vanaf de server.",
+    "Voor organisaties is de les dubbel. Een oud, gedicht lek wordt pas gevaarlijk als het blijft liggen. En een AI-agent kan zo'n achterstand sneller en op grotere schaal benutten dan een mens."
+   ],
+   "key_facts": [
+    "CISA zette CVE-2026-20320 (Cisco BroadWorks) en CVE-2026-111793 (Openwave Messaging Webtop Media Transcoder) op 10 november 2026 op de KEV-lijst; Amerikaanse federale instanties moeten uiterlijk 24 november 2026 patchen.",
+    "CVE-2026-20320 (CVSS 7,5) is een XXE-fout in de OCI XML-parser van BroadWorks; een aanvaller zonder inlog kan op afstand gevoelige configuratiegegevens lezen met de rechten van de BroadWorks-gebruiker. Gedicht in augustus 2026.",
+    "CVE-2026-111793 (CVSS 4,3) laat een ingelogde gebruiker documenttypen laten omzetten die niet bedoeld zijn; via een speciaal bestand kan gevoelige informatie lekken. Gedicht in oktober 2026; volgens het Japanse JVN-advies meldt de ontwikkelaar dat misbruik is gezien.",
+    "Malbear Labs koppelt CVE-2026-20320 aan 'Operation Snowball' van een onbekende, Chineessprekende aanvaller met een autonome AI-agent op basis van een gejailbreakte versie van DeepSeek Flash; doelwit was BroadWorks XSP release 23.0.1.1075 op poort 2208.",
+    "Slachtoffers waren volgens Malbear Labs een Europese telecomaanbieder en 13 bedrijven op diens infrastructuur; in ongeveer twee weken werden honderden systemen in kaart gebracht, tientallen sets inloggegevens buitgemaakt en duizenden rijen abonnee-, factuur- en apparaatgegevens weggesluisd.",
+    "Buit en middelen volgens Malbear Labs: de privésleutel voor de systeemidentiteit, drie sets SSL-gegevens en drie andere privésleutels; tools Sliver, Chisel en de webshell Behinder."
+   ],
+   "article_type": "nieuws",
+   "showcase": {
+    "caption": "XXE voorkomen zit vaak in één instelling van de XML-lezer. Bovenaan een lezer die externe entiteiten volgt; onderaan dezelfde lezer met die functie uit, zodat verwijzingen naar bestanden of adressen worden genegeerd.",
+    "language": "python",
+    "code": "from lxml import etree\n\n# Kwetsbaar: de lezer vervangt entiteiten, ook als ze naar een bestand verwijzen\nonveilig = etree.XMLParser(resolve_entities=True)\n\n# Veiliger: entiteiten niet invullen en geen netwerk gebruiken\nveilig = etree.XMLParser(resolve_entities=False, no_network=True)\n\ndoc = etree.fromstring(bericht_van_buiten, parser=veilig)",
+    "note": "Leerboekvoorbeeld in Python met de bibliotheek lxml; BroadWorks zelf werkt anders en de bron toont geen code."
+   },
+   "terms": [
+    {
+     "term": "KEV-lijst",
+     "explanation": "Known Exploited Vulnerabilities: de lijst van CISA met kwetsbaarheden waarvan bewezen is dat ze worden misbruikt. Een goede graadmeter voor wat je als eerste moet patchen."
+    },
+    {
+     "term": "XML",
+     "explanation": "Een tekstformaat om gegevens gestructureerd op te slaan en uit te wisselen, met labels tussen punthaken zoals in HTML. Browsers en veel andere software lezen het automatisch in."
+    },
+    {
+     "term": "XXE",
+     "explanation": "XML External Entity: een fout waarbij een server in een XML-bestand ook verwijzingen naar andere bestanden of adressen volgt. Een aanvaller kan zo gegevens lezen of verzoeken laten doen die niet bedoeld zijn."
+    },
+    {
+     "term": "AI-agent",
+     "explanation": "Een programma dat een taalmodel zelf acties laat uitvoeren, zoals opdrachten draaien en resultaten lezen, en dan zelf de volgende stap kiest."
+    },
+    {
+     "term": "privésleutels",
+     "explanation": "Het geheime deel van een sleutelpaar waarmee een systeem bewijst wie het is of versleutelde gegevens opent. Wie de privésleutel steelt, kan zich als dat systeem voordoen."
+    },
+    {
+     "term": "webshell",
+     "explanation": "Een klein programma dat een aanvaller op een gehackte webserver zet. Het werkt als een achterdeur: via de browser kan hij daarna opdrachten geven aan de server."
+    }
+   ],
+   "learning": "Aanvalstechnieken uitgelegd",
+   "soort": "kwetsbaarheid",
+   "fit": {
+    "score": 0.5,
+    "why": "Nog geen duimpjes; misbruikt weblek met een uitgewerkte aanvalsketen."
+   },
+   "takeaway": "Bij XXE volgt een XML-lezer verwijzingen naar bestanden of adressen die een aanvaller in het bericht stopt. De oplossing is de lezer zo instellen dat hij externe entiteiten negeert, en patchen.",
+   "region": "eu",
+   "exploitation": "actief_misbruikt",
+   "patch_status": "patch_beschikbaar"
+  },
+  {
    "id": "bee0f7d9c4fe",
    "title": "Hackers plant GSocket on Linux servers for persistent access",
    "url": "https://www.bleepingcomputer.com/news/security/hackers-plant-gsocket-on-linux-servers-for-persistent-access/",
@@ -3774,7 +3631,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.17,
+    "recency": 0.16,
     "source": 0.68,
     "quality": 0.7,
     "fit": 0.05
@@ -3876,7 +3733,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.17,
+    "recency": 0.16,
     "source": 0.68,
     "quality": 0.67,
     "fit": 0.05
@@ -3971,7 +3828,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.18,
+    "recency": 0.17,
     "source": 0.8,
     "quality": 0.68,
     "fit": 0.0
@@ -4059,7 +3916,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.06,
+    "recency": 0.05,
     "source": 0.68,
     "quality": 0.73,
     "fit": 0.05
@@ -4154,7 +4011,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.06,
+    "recency": 0.05,
     "source": 0.8,
     "quality": 0.67,
     "fit": 0.05
@@ -4249,7 +4106,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.8,
     "quality": 0.65,
     "fit": 0.05
@@ -4314,6 +4171,149 @@
    "region": "world"
   },
   {
+   "id": "30b15a7c5706",
+   "title": "Shutting the Door on the XCPE Botnet",
+   "url": "https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet/",
+   "source_id": "google_threat_intel",
+   "published_at": "2026-11-02T14:00:00Z",
+   "fetched_at": "2026-11-03T21:07:38.601172Z",
+   "summary": "Google en partners hebben het XCPE-botnet ontmanteld. Volgens Google zat de achterdeur al in de fabriekssoftware van Android-tv-kastjes en zette de fabrikant die er zelf in om geld te verdienen.",
+   "personal_relevance": "Niet elk risico komt via een lek of een phishingmail: soms zit het al in het apparaat. Een goed voorbeeld om met klanten te praten over wat er onbeheerd in hun netwerk hangt.",
+   "limitations": [
+    "Google noemt geen merken, modellen of verdeling per land; onbekend is of er ook in Nederland apparaten besmet zijn.",
+    "Het getal van 10 miljoen extra apparaten is een schatting van Google.",
+    "Een reactie van Videostrong staat niet in de bron.",
+    "De precieze datum van de actie en de rechtbank worden niet genoemd."
+   ],
+   "official_docs": [
+    {
+     "label": "Google Threat Intelligence: Shutting the Door on the XCPE Botnet",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet"
+    }
+   ],
+   "topics": [
+    "threat_intelligence",
+    "supply_chain",
+    "malware"
+   ],
+   "groups": [
+    "ti",
+    "web",
+    "aanvallen"
+   ],
+   "relevance_score": 78,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.1,
+    "source": 0.8,
+    "quality": 0.7,
+    "fit": 0.0
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-03T21:37:00Z",
+   "reading_minutes": 5,
+   "format_version": 2,
+   "headline": "Fabrikant bouwde achterdeur in 1,3 miljoen tv-kastjes, zegt Google",
+   "story": [
+    "Google en partners hebben eind oktober de XCPE-achterdeur uitgeschakeld. Die had ruim 1,3 miljoen apparaten in een botnet opgenomen, vooral Android-tv-kastjes, maar ook digitale reclameborden en karaoke-apparaten. Door ook de infrastructuur van andere criminelen aan te pakken, verliezen die volgens Google de toegang tot nog minstens 10 miljoen besmette apparaten.",
+    "Google schat met grote zekerheid in dat de fabrikant Videostrong de achterdeur zelf heeft ontwikkeld en gebruikt om geld te verdienen. Volgens Google ging het niet om één kwaadwillende medewerker of een vergissing. Google heeft de banden met Videostrong verbroken."
+   ],
+   "key_facts": [
+    "Google en partners ontmantelden eind oktober 2026 de XCPE-achterdeur, die ruim 1,3 miljoen apparaten in een botnet had opgenomen (Google Threat Intelligence, 2 november 2026).",
+    "Volgens Google verliezen andere criminelen hierdoor de toegang tot naar schatting minstens 10 miljoen extra besmette apparaten.",
+    "Google schat met grote zekerheid in dat Videostrong Technology Co. de achterdeur bewust ontwikkelde en gebruikte voor geldelijk gewin.",
+    "De achterdeur zat voorgeïnstalleerd in de systeempartitie van de firmware en laadde de kwaadaardige code pas na de eerste keer opstarten.",
+    "Partners waren onder meer de Japanse nationale politie, Lumen, HUMAN Security, Plume, Synthient en TrendAI.",
+    "Google verbrak de banden met Videostrong en sloot het bedrijf uit van het maken van gecertificeerde Android-apparaten."
+   ],
+   "article_type": "nieuws",
+   "terms": [
+    {
+     "term": "botnet",
+     "explanation": "Een netwerk van besmette apparaten die een aanvaller op afstand samen aanstuurt, bijvoorbeeld voor fraude of aanvallen."
+    },
+    {
+     "term": "firmware",
+     "explanation": "De basissoftware die vast in een apparaat zit en het apparaat laat werken. Gebruikers kunnen die meestal niet zelf aanpassen."
+    },
+    {
+     "term": "supply chain",
+     "explanation": "De toeleveringsketen. Bij een supply-chain-aanval wordt software of hardware al besmet voordat die bij de klant aankomt."
+    },
+    {
+     "term": "residential proxy",
+     "explanation": "Een dienst die internetverkeer van anderen via gewone thuisaansluitingen stuurt. Zo lijkt het verkeer van een normaal huishouden te komen."
+    },
+    {
+     "term": "C2",
+     "explanation": "Command and control: de server waarmee een aanvaller zijn malware opdrachten geeft en gegevens terugkrijgt."
+    },
+    {
+     "term": "IOC's",
+     "explanation": "Indicators of Compromise: sporen van een aanval, zoals IP-adressen, domeinnamen of hashes van bestanden, waarmee je in je eigen omgeving kunt zoeken."
+    }
+   ],
+   "soort": "onderzoek",
+   "fit": {
+    "score": 0.5,
+    "why": "Nog geen duimpjes; onderzoek naar malware via de toeleveringsketen, minder over bedrijfssoftware."
+   },
+   "sections": [
+    {
+     "heading": "Wat is de technologie?",
+     "paragraphs": [
+      "Veel goedkope Android-apparaten worden niet door het merk zelf gemaakt, maar door een ontwerper en fabrikant op de achtergrond (een ODM). Die levert ook de firmware: de basissoftware die al op het apparaat staat als je het uitpakt.",
+      "Google test zulke apparaten voordat ze als gecertificeerd Android-apparaat mogen worden verkocht. Videostrong gebruikte volgens Google verhullingstechnieken om een gat in die tests te benutten: de kwaadaardige code werd pas geladen nadat het apparaat de eerste keer was opgestart."
+     ]
+    },
+    {
+     "heading": "Wat gaat er technisch fout?",
+     "paragraphs": [
+      "Hier is geen lek misbruikt. De achterdeur zat al in de systeempartitie van de firmware, met systeemrechten. Dit is een aanval via de toeleveringsketen (supply chain): het product is al besmet voordat de klant het koopt.",
+      "Dat maakt het zo lastig. De gebruiker kan de achterdeur niet verwijderen: na het wissen zet het apparaat hem bij de volgende herstart terug uit een beschermde map. Sinds augustus 2026 zag Google ook varianten die zich via een debugverbinding diep in het systeem nestelen en hun tijdstempels vervalsen."
+     ]
+    },
+    {
+     "heading": "Hoe kan een aanvaller dit misbruiken?",
+     "paragraphs": [
+      "De achterdeur werkt in drie stappen. Eerst neemt hij contact op met een commandoserver (C2) en houdt die verbinding open. Dan laadt een tweede onderdeel opdrachten en modules binnen. De derde stap zijn de modules die geld opleveren.",
+      "Volgens Google kon de achterdeur stilletjes apps installeren, de beveiligingscontrole Play Protect uitzetten, opdrachten uitvoeren, het scherm vastleggen en het lokale netwerk scannen. Hij verzamelde ook account- en apparaatgegevens.",
+      "Het geld kwam vooral uit twee bronnen. Het apparaat werd een residential proxy: anderen stuurden hun internetverkeer via jouw thuisaansluiting. En het apparaat deed advertentiefraude. Toegang tot de apparaten werd ook doorverkocht aan andere criminelen."
+     ]
+    },
+    {
+     "heading": "Wat is de mogelijke impact?",
+     "paragraphs": [
+      "Voor de eigenaar: zijn internetaansluiting wordt gebruikt door onbekenden, en het apparaat kan zijn thuis- of bedrijfsnetwerk verkennen. Kwaadaardig verkeer lijkt dan van zijn adres te komen.",
+      "Voor organisaties: zulke apparaten staan ook op kantoren, in wachtkamers en als reclamescherm. Een besmet apparaat in het bedrijfsnetwerk is een onbewaakt startpunt, want er draait geen EDR op."
+     ]
+    },
+    {
+     "heading": "Hoe zie je dit?",
+     "paragraphs": [
+      "Google noemt netwerksignalen: een vaste verbinding via het berichtenprotocol MQTT op ongebruikelijke poorten (3885 tot 3887) en HTTP-verkeer naar poort 8000. Dat is in firewall- of netwerklogs te zien, ook als het apparaat zelf niets logt.",
+      "Op het apparaat zelf: een app die terugkomt na verwijderen, uitgeschakelde Play Protect-controle en nieuwe bestanden in systeemmappen. Google publiceerde ook indicatoren (IOC's) zoals hashes en domeinen."
+     ]
+    },
+    {
+     "heading": "Hoe voorkom je dit?",
+     "paragraphs": [
+      "Koop apparaten van bekende fabrikanten; Google houdt een lijst met Android TV-partners bij. Laat Play Protect aanstaan en wees wantrouwig bij apps die geld bieden voor je 'ongebruikte bandbreedte'.",
+      "Zet slimme apparaten zoals schermen en mediaspelers in een apart netwerksegment, zonder toegang tot werkplekken en servers. Dan kan een besmet apparaat weinig kwaad in het bedrijfsnetwerk."
+     ]
+    }
+   ],
+   "customer_questions": [
+    "Weten jullie welke slimme apparaten (schermen, mediaspelers, camera's) in jullie netwerk hangen?",
+    "Staan die apparaten in een apart netwerksegment?",
+    "Ziet jullie monitoring het als een apparaat een vaste verbinding opzet naar een onbekende server op een ongebruikelijke poort?"
+   ],
+   "takeaway": "Bij een supply-chain-aanval is het product al besmet vóór de koop, en kan de gebruiker de malware niet verwijderen. Netwerksegmentatie en het bekijken van uitgaand verkeer zijn dan de belangrijkste verdediging.",
+   "region": "world"
+  },
+  {
    "id": "d37e24abb537",
    "title": "Hackers Deploy Malware in Fresh ScreenConnect Campaign",
    "url": "https://www.securityweek.com/hackers-deploy-malware-in-fresh-screenconnect-campaign/",
@@ -4343,7 +4343,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.17,
+    "recency": 0.16,
     "source": 0.51,
     "quality": 0.7,
     "fit": 0.05
@@ -4448,7 +4448,7 @@
    "relevance_score": 77,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.68,
     "quality": 0.65,
     "fit": 0.05
@@ -4640,7 +4640,7 @@
    "relevance_score": 77,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.17,
+    "recency": 0.16,
     "source": 0.51,
     "quality": 0.7,
     "fit": 0.0
@@ -4841,7 +4841,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.85,
     "quality": 0.53,
     "fit": 0.0
@@ -4901,85 +4901,6 @@
    "region": "world"
   },
   {
-   "id": "201b2063f67c",
-   "title": "mSecure password manager hack prompts password reset warnings",
-   "url": "https://www.bleepingcomputer.com/news/security/msecure-password-manager-hack-prompts-password-reset-warnings/",
-   "source_id": "bleepingcomputer",
-   "published_at": "2026-11-04T16:00:18Z",
-   "fetched_at": "2026-11-05T01:23:20.052203Z",
-   "summary": "De maker van mSecure vraagt huidige en oud-klanten hun wachtwoorden te wijzigen, tweestapsverificatie opnieuw in te stellen en passkeys te verwijderen. Volgens de klantenservice werd een versleutelde database gestolen.",
-   "personal_relevance": "Klanten vragen vaak of een gelekte, versleutelde kluis erg is. Het antwoord hangt af van de sterkte van de hoofdwachtwoorden; dat is een goede vraag om terug te stellen.",
-   "limitations": [
-    "De diefstal van de database staat niet in de officiële melding; het komt uit antwoorden van de klantenservice die klanten deelden.",
-    "Hoe de aanvaller binnenkwam, welke systemen geraakt zijn en hoeveel gebruikers het betreft, is onbekend.",
-    "Waarom ook passkeys verwijderd moeten worden, legt mSeven niet uit.",
-    "mSeven reageerde niet op vragen van BleepingComputer."
-   ],
-   "topics": [
-    "incidents_breaches",
-    "phishing_identity"
-   ],
-   "groups": [
-    "incidenten",
-    "aanvallen"
-   ],
-   "relevance_score": 76,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.12,
-    "source": 0.68,
-    "quality": 0.55,
-    "region": 0.01,
-    "fit": 0.0
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-05T01:41:39Z",
-   "reading_minutes": 3,
-   "format_version": 2,
-   "headline": "Wachtwoordmanager mSecure meldt aanval: klanten moeten alles resetten",
-   "story": [
-    "mSeven Software, maker van de wachtwoordmanager mSecure, waarschuwde op 3 november 2026 huidige en oud-klanten. Het bedrijf zag verdachte activiteit en doet onderzoek met externe specialisten. Klanten moeten hun wachtwoorden wijzigen, hun tweestapsverificatie opnieuw instellen en hun passkeys verwijderen. Volgens antwoorden van de klantenservice, die klanten deelden, stal een aanvaller een versleutelde database uit mSecure Cloud. Dat staat niet in de officiële melding.",
-    "Hoe werkt een wachtwoordmanager? Al je wachtwoorden staan in een kluis. mSecure versleutelt die kluis met AES-256 op je eigen apparaat, voordat hij naar de cloud gaat. Dat heet zero-knowledge: het bedrijf heeft de sleutel niet en kan je kluis dus niet lezen. Bij zulke wachtwoordmanagers hangt die sleutel meestal af van je hoofdwachtwoord.",
-    "Waarom dan toch alles resetten? Een gestolen versleutelde kluis kan een aanvaller op zijn eigen computers proberen te kraken, zonder dat iemand het ziet. Dat heet offline kraken. Bij een sterk hoofdwachtwoord is dat praktisch onbegonnen werk, bij een zwak wachtwoord kan het lukken. BleepingComputer wijst op LastPass in 2022: gestolen kluisback-ups werden later in verband gebracht met diefstal van cryptovaluta.",
-    "Veel is nog onbekend: hoe de aanvaller binnenkwam, welke systemen geraakt zijn en hoeveel gebruikers het betreft. Volgens de klantenservice gaat het alleen om gebruikers die via mSecure Cloud synchroniseerden, en is er geen bewijs dat de inhoud is gelezen. Voor organisaties is de les: zero-knowledge beschermt de kluis, maar het hoofdwachtwoord is de laatste verdedigingslinie."
-   ],
-   "key_facts": [
-    "mSeven Software stuurde op 3 november 2026 een beveiligingsmelding aan huidige en oud-klanten van mSecure.",
-    "Het bedrijf meldt verdachte activiteit, een onderzoek, maatregelen en de inzet van externe cybersecurityspecialisten.",
-    "Advies aan klanten: wachtwoorden wijzigen, tweestapsverificatie opnieuw instellen en bestaande passkeys verwijderen.",
-    "Volgens door klanten gedeelde antwoorden van de klantenservice werd een versleutelde database uit mSecure Cloud gestolen, gaat het alleen om gebruikers van mSecure Cloud en is er geen bewijs dat de inhoud is ingezien.",
-    "mSecure versleutelt volgens eigen documentatie met AES-256 op het apparaat (zero-knowledge)."
-   ],
-   "article_type": "nieuws",
-   "terms": [
-    {
-     "term": "passkeys",
-     "explanation": "Een inlogmethode zonder wachtwoord: je apparaat bewaart een geheime sleutel en bewijst daarmee wie je bent, bijvoorbeeld na je vingerafdruk."
-    },
-    {
-     "term": "AES-256",
-     "explanation": "Een veelgebruikte, sterke versleutelingsmethode. Zonder de juiste sleutel is versleutelde data in de praktijk niet te lezen."
-    },
-    {
-     "term": "zero-knowledge",
-     "explanation": "Een opzet waarbij gegevens op je eigen apparaat worden versleuteld, zodat de dienstverlener ze zelf niet kan lezen."
-    },
-    {
-     "term": "offline kraken",
-     "explanation": "Een gestolen versleuteld bestand op eigen computers proberen te openen door heel veel wachtwoorden te proberen, buiten het zicht van het slachtoffer."
-    }
-   ],
-   "soort": "incident",
-   "fit": {
-    "score": 0.5,
-    "why": "Nog geen duimpjes; een incident met een korte uitleg van versleuteling, neutraal ingeschat."
-   },
-   "takeaway": "Versleuteling op je eigen apparaat (zero-knowledge) betekent dat de leverancier je kluis niet kan lezen. Wordt de kluis gestolen, dan kan een aanvaller hem wel ongestoord offline proberen te kraken; een sterk hoofdwachtwoord is dan je bescherming.",
-   "region": "na"
-  },
-  {
    "id": "987ba3712202",
    "title": "DreamHost confirms data breach exposed FTP logins and webmail sessions",
    "url": "https://www.bleepingcomputer.com/news/security/dreamhost-confirms-data-breach-exposed-ftp-logins-and-webmail-sessions/",
@@ -5007,7 +4928,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.68,
     "quality": 0.57,
     "region": 0.01,
@@ -5103,7 +5024,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.68,
     "quality": 0.57,
     "region": 0.01,
@@ -5199,7 +5120,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.13,
+    "recency": 0.12,
     "source": 0.68,
     "quality": 0.63,
     "fit": 0.0
@@ -5291,7 +5212,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.2,
+    "recency": 0.19,
     "source": 0.68,
     "quality": 0.57,
     "fit": 0.0
@@ -5481,6 +5402,85 @@
    "region": "na"
   },
   {
+   "id": "201b2063f67c",
+   "title": "mSecure password manager hack prompts password reset warnings",
+   "url": "https://www.bleepingcomputer.com/news/security/msecure-password-manager-hack-prompts-password-reset-warnings/",
+   "source_id": "bleepingcomputer",
+   "published_at": "2026-11-04T16:00:18Z",
+   "fetched_at": "2026-11-05T01:23:20.052203Z",
+   "summary": "De maker van mSecure vraagt huidige en oud-klanten hun wachtwoorden te wijzigen, tweestapsverificatie opnieuw in te stellen en passkeys te verwijderen. Volgens de klantenservice werd een versleutelde database gestolen.",
+   "personal_relevance": "Klanten vragen vaak of een gelekte, versleutelde kluis erg is. Het antwoord hangt af van de sterkte van de hoofdwachtwoorden; dat is een goede vraag om terug te stellen.",
+   "limitations": [
+    "De diefstal van de database staat niet in de officiële melding; het komt uit antwoorden van de klantenservice die klanten deelden.",
+    "Hoe de aanvaller binnenkwam, welke systemen geraakt zijn en hoeveel gebruikers het betreft, is onbekend.",
+    "Waarom ook passkeys verwijderd moeten worden, legt mSeven niet uit.",
+    "mSeven reageerde niet op vragen van BleepingComputer."
+   ],
+   "topics": [
+    "incidents_breaches",
+    "phishing_identity"
+   ],
+   "groups": [
+    "incidenten",
+    "aanvallen"
+   ],
+   "relevance_score": 75,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.11,
+    "source": 0.68,
+    "quality": 0.55,
+    "region": 0.01,
+    "fit": 0.0
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-05T01:41:39Z",
+   "reading_minutes": 3,
+   "format_version": 2,
+   "headline": "Wachtwoordmanager mSecure meldt aanval: klanten moeten alles resetten",
+   "story": [
+    "mSeven Software, maker van de wachtwoordmanager mSecure, waarschuwde op 3 november 2026 huidige en oud-klanten. Het bedrijf zag verdachte activiteit en doet onderzoek met externe specialisten. Klanten moeten hun wachtwoorden wijzigen, hun tweestapsverificatie opnieuw instellen en hun passkeys verwijderen. Volgens antwoorden van de klantenservice, die klanten deelden, stal een aanvaller een versleutelde database uit mSecure Cloud. Dat staat niet in de officiële melding.",
+    "Hoe werkt een wachtwoordmanager? Al je wachtwoorden staan in een kluis. mSecure versleutelt die kluis met AES-256 op je eigen apparaat, voordat hij naar de cloud gaat. Dat heet zero-knowledge: het bedrijf heeft de sleutel niet en kan je kluis dus niet lezen. Bij zulke wachtwoordmanagers hangt die sleutel meestal af van je hoofdwachtwoord.",
+    "Waarom dan toch alles resetten? Een gestolen versleutelde kluis kan een aanvaller op zijn eigen computers proberen te kraken, zonder dat iemand het ziet. Dat heet offline kraken. Bij een sterk hoofdwachtwoord is dat praktisch onbegonnen werk, bij een zwak wachtwoord kan het lukken. BleepingComputer wijst op LastPass in 2022: gestolen kluisback-ups werden later in verband gebracht met diefstal van cryptovaluta.",
+    "Veel is nog onbekend: hoe de aanvaller binnenkwam, welke systemen geraakt zijn en hoeveel gebruikers het betreft. Volgens de klantenservice gaat het alleen om gebruikers die via mSecure Cloud synchroniseerden, en is er geen bewijs dat de inhoud is gelezen. Voor organisaties is de les: zero-knowledge beschermt de kluis, maar het hoofdwachtwoord is de laatste verdedigingslinie."
+   ],
+   "key_facts": [
+    "mSeven Software stuurde op 3 november 2026 een beveiligingsmelding aan huidige en oud-klanten van mSecure.",
+    "Het bedrijf meldt verdachte activiteit, een onderzoek, maatregelen en de inzet van externe cybersecurityspecialisten.",
+    "Advies aan klanten: wachtwoorden wijzigen, tweestapsverificatie opnieuw instellen en bestaande passkeys verwijderen.",
+    "Volgens door klanten gedeelde antwoorden van de klantenservice werd een versleutelde database uit mSecure Cloud gestolen, gaat het alleen om gebruikers van mSecure Cloud en is er geen bewijs dat de inhoud is ingezien.",
+    "mSecure versleutelt volgens eigen documentatie met AES-256 op het apparaat (zero-knowledge)."
+   ],
+   "article_type": "nieuws",
+   "terms": [
+    {
+     "term": "passkeys",
+     "explanation": "Een inlogmethode zonder wachtwoord: je apparaat bewaart een geheime sleutel en bewijst daarmee wie je bent, bijvoorbeeld na je vingerafdruk."
+    },
+    {
+     "term": "AES-256",
+     "explanation": "Een veelgebruikte, sterke versleutelingsmethode. Zonder de juiste sleutel is versleutelde data in de praktijk niet te lezen."
+    },
+    {
+     "term": "zero-knowledge",
+     "explanation": "Een opzet waarbij gegevens op je eigen apparaat worden versleuteld, zodat de dienstverlener ze zelf niet kan lezen."
+    },
+    {
+     "term": "offline kraken",
+     "explanation": "Een gestolen versleuteld bestand op eigen computers proberen te openen door heel veel wachtwoorden te proberen, buiten het zicht van het slachtoffer."
+    }
+   ],
+   "soort": "incident",
+   "fit": {
+    "score": 0.5,
+    "why": "Nog geen duimpjes; een incident met een korte uitleg van versleuteling, neutraal ingeschat."
+   },
+   "takeaway": "Versleuteling op je eigen apparaat (zero-knowledge) betekent dat de leverancier je kluis niet kan lezen. Wordt de kluis gestolen, dan kan een aanvaller hem wel ongestoord offline proberen te kraken; een sterk hoofdwachtwoord is dan je bescherming.",
+   "region": "na"
+  },
+  {
    "id": "94ac3c3bdec2",
    "title": "Vercel rolls out new protection against stolen session cookie attacks",
    "url": "https://www.bleepingcomputer.com/news/security/vercel-rolls-out-new-protection-against-stolen-session-cookie-attacks/",
@@ -5513,7 +5513,7 @@
    "relevance_score": 70,
    "score_parts": {
     "topic": 0.85,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.68,
     "quality": 0.7,
     "fit": 0.05
@@ -8909,14 +8909,14 @@
  ],
  "quality_report": {
   "fetched_items": 310,
-  "unique_after_dedupe": 2029,
+  "unique_after_dedupe": 2084,
   "merged_duplicates": 1,
   "shown": 50,
   "decisions": {
-   "included": 726,
-   "below_threshold": 549,
-   "no_topic": 578,
-   "excluded": 160,
+   "included": 743,
+   "below_threshold": 568,
+   "no_topic": 593,
+   "excluded": 164,
    "source_cap": 16
   },
   "processing": {
@@ -8938,9 +8938,9 @@
    "microsoft_threat_intel": 3,
    "huntress_blog": 5,
    "cisco_talos": 3,
-   "bleepingcomputer": 12,
    "datadog_security_labs": 1,
    "the_hacker_news": 12,
+   "bleepingcomputer": 12,
    "project_zero": 1,
    "securityweek": 3,
    "the_record": 1
@@ -9000,7 +9000,7 @@
    "api_key_present": false,
    "processed": 0,
    "failed": [],
-   "skipped_no_key": 1225
+   "skipped_no_key": 1261
   },
   "queue_size": 10,
   "invalid_enrichment": [],
@@ -9013,14 +9013,6 @@
   "max_per_source": 12,
   "not_shown": [
    {
-    "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
-    "relevance_score": 91,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
     "title": "Antivirusbedrijf Trend Micro getroffen door datalek na hack van IIS-server",
     "source_id": "security_nl",
     "url": "https://www.security.nl/posting/966066/Antivirusbedrijf+Trend+Micro+getroffen+door+datalek+na+hack+van+IIS-server?channel=rss",
@@ -9029,162 +9021,22 @@
     "excluded_by": []
    },
    {
+    "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
+    "relevance_score": 90,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
     "title": "NCSC-2026-0588 [1.00] [M/H] Kwetsbaarheden verholpen in PHP",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0588",
-    "relevance_score": 89,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0585 [1.00] [M/H] Kwetsbaarheid verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0585",
     "relevance_score": 88,
     "decision": "excluded",
     "excluded_by": [
      "ncsc_lower_likelihood"
     ]
-   },
-   {
-    "title": "NCSC-2026-0583 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hospitality Applications",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0583",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0581 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Virtualization",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0581",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0580 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Siebel CRM",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0580",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0579 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle PeopleSoft Enterprise",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0579",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0578 [1.00] [M/H] Kwetsbaarheid verholpen in Oracle Financial Services",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0578",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0577 [1.00] [M/H] Kwetsbaarheid verholpen in JD Edwards EnterpriseOne",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0577",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0576 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Enterprise Manager",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0576",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0575 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle E-Business Suite",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0575",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0574 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Communications",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0574",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0573 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hyperion",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0573",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0572 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Commerce",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0572",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0571 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Analytics",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0571",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0570 [1.00] [H/H] Kwetsbaarheden verholpen in Oracle Database Server",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0570",
-    "relevance_score": 88,
-    "decision": "included",
-    "excluded_by": []
    },
    {
     "title": "NCSC-2026-0587 [1.00] [H/H] Kwetsbaarheid verholpen in Barracuda Email Security Gateway",
@@ -9205,6 +9057,54 @@
     ]
    },
    {
+    "title": "NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0593",
+    "relevance_score": 88,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0592 [1.00] [M/H] Kwetsbaarheid verholpen in Node.js",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0592",
+    "relevance_score": 88,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0591",
+    "relevance_score": 88,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "NCSC-2026-0590 [1.00] [M/H] Kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0590",
+    "relevance_score": 88,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0589 [1.00] [M/H] Kwetsbaarheid verholpen in Ping Identity PingAM",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0589",
+    "relevance_score": 88,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
     "title": "NCSC-2026-0568 [1.00] [M/H] Kwetsbaarheden verholpen in Trellix HX Console",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0568",
@@ -9215,17 +9115,149 @@
     ]
    },
    {
-    "title": "Palo Alto Networks waarschuwt voor misbruik van firewall-lek",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/965307/Palo+Alto+Networks+waarschuwt+voor+misbruik+van+firewall-lek?channel=rss",
+    "title": "NCSC-2026-0585 [1.00] [M/H] Kwetsbaarheid verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0585",
     "relevance_score": 87,
-    "decision": "included",
-    "excluded_by": []
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
    },
    {
-    "title": "Citrix meldt kritieke kwetsbaarheden in NetScaler ADC en Gateway",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/965296/Citrix+meldt+kritieke+kwetsbaarheden+in+NetScaler+ADC+en+Gateway?channel=rss",
+    "title": "NCSC-2026-0583 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hospitality Applications",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0583",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0581 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Virtualization",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0581",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0580 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Siebel CRM",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0580",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0579 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle PeopleSoft Enterprise",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0579",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0578 [1.00] [M/H] Kwetsbaarheid verholpen in Oracle Financial Services",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0578",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0577 [1.00] [M/H] Kwetsbaarheid verholpen in JD Edwards EnterpriseOne",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0577",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0576 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Enterprise Manager",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0576",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0575 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle E-Business Suite",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0575",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0574 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Communications",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0574",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0573 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hyperion",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0573",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0572 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Commerce",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0572",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0571 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Analytics",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0571",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0570 [1.00] [H/H] Kwetsbaarheden verholpen in Oracle Database Server",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0570",
     "relevance_score": 87,
     "decision": "included",
     "excluded_by": []
@@ -9241,62 +9273,36 @@
     ]
    },
    {
-    "title": "NCSC-2026-0563 [1.00] [M/H] Kwetsbaarheden verholpen in SolarWinds Web Help Desk",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0563",
-    "relevance_score": 85,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
+    "title": "Palo Alto Networks waarschuwt voor misbruik van firewall-lek",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/965307/Palo+Alto+Networks+waarschuwt+voor+misbruik+van+firewall-lek?channel=rss",
+    "relevance_score": 86,
+    "decision": "included",
+    "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0562 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Windows componenten",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0562",
-    "relevance_score": 85,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
+    "title": "Citrix meldt kritieke kwetsbaarheden in NetScaler ADC en Gateway",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/965296/Citrix+meldt+kritieke+kwetsbaarheden+in+NetScaler+ADC+en+Gateway?channel=rss",
+    "relevance_score": 86,
+    "decision": "included",
+    "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
+    "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+    "source_id": "project_zero",
+    "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
     "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0549 [1.00] [M/H] Kwetsbaarheden verholpen in Ivanti IT Service Management en Virtual Traffic Manager",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0549",
+    "title": "Oracle24Shell: Pre-authentication RCE in Oracle Database (CVE-2026-127507)",
+    "source_id": "datadog_security_labs",
+    "url": "https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/",
     "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0548 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe ColdFusion",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0548",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0546 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Dynamics",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0546",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
+    "decision": "included",
+    "excluded_by": []
    },
    {
     "title": "NCSC-2026-0560 [1.00] [H/H] Kwetsbaarheden verholpen in Citrix NetScaler",
@@ -9355,58 +9361,30 @@
     "excluded_by": []
    },
    {
+    "title": "NCSC-2026-0563 [1.00] [M/H] Kwetsbaarheden verholpen in SolarWinds Web Help Desk",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0563",
+    "relevance_score": 84,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0562 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Windows componenten",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0562",
+    "relevance_score": 84,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
     "title": "NCSC-2026-0561 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft Internet Information Services (IIS)",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0561",
     "relevance_score": 84,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Inside the Lorem Ipsum Loader",
-    "source_id": "huntress_blog",
-    "url": "https://www.huntress.com/blog/inside-lorem-ipsum-loader",
-    "relevance_score": 84,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Booking.com warns of third-party breach exposing ID verification data",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-    "relevance_score": 84,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-    "relevance_score": 84,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-    "relevance_score": 84,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-    "relevance_score": 84,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-    "source_id": "microsoft_threat_intel",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-    "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
    },
@@ -9421,9 +9399,37 @@
     ]
    },
    {
-    "title": "NCSC-2026-0532 [1.00] [M/H] Kwetsbaarheden verholpen in Veeam Backup & Replication",
+    "title": "NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
     "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0532",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "NCSC-2026-0549 [1.00] [M/H] Kwetsbaarheden verholpen in Ivanti IT Service Management en Virtual Traffic Manager",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0549",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0548 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe ColdFusion",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0548",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0546 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Dynamics",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0546",
     "relevance_score": 83,
     "decision": "excluded",
     "excluded_by": [
@@ -9501,65 +9507,65 @@
     ]
    },
    {
-    "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+    "title": "Inside the Lorem Ipsum Loader",
+    "source_id": "huntress_blog",
+    "url": "https://www.huntress.com/blog/inside-lorem-ipsum-loader",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Booking.com warns of third-party breach exposing ID verification data",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
     "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+    "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+    "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "Hostelworld data breach exposes guest bookings, contact details",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
