@@ -520,14 +520,6 @@
    "fetched_at": "2026-11-03T21:07:37.824805Z",
    "excerpt": "Adversaries are turning the tools businesses trust into delivery mechanisms for malicious activity. Cisco Talos observed abuse of more than 25 legitimate platforms over the past year, exploiting the built-in trust of collaboration, file-sharing, payment and other services to reach their targets."
   },
-  "cisco_talos:37b85c3ffeef": {
-   "source_id": "cisco_talos",
-   "title": "There's only so much code: the rise in vulnerability numbers",
-   "url": "https://blog.talosintelligence.com/theres-only-so-much-code-the-rise-in-vulnerability-numbers/",
-   "published_raw": "Tue, 20 Oct 2026 15:31:22 GMT",
-   "fetched_at": "2026-11-03T21:07:37.824805Z",
-   "excerpt": "The September Microsoft Patch Tuesday release included 975 vulnerability advisories. This month, 1,415 vulnerabilities were just dropped. Compared to a pre-June average of 100 a month, that increase is staggering. Where did they come from? And what does the future look like?"
-  },
   "project_zero:843f0669e299": {
    "source_id": "project_zero",
    "title": "Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines",
@@ -656,14 +648,6 @@
    "fetched_at": "2026-11-03T21:07:40.082335Z",
    "excerpt": "<p>An investigation into a threat actor bypassing AI safety controls to coordinate credential theft, VoIP fraud planning, and database exfiltration.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/ai-assisted-cybercrime-analysis/\">“Next Exploit Opportunities”: How a Threat Actor Used AI to Help Plan and Execute Multiple Types of Cybercrime Activities</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>"
   },
-  "unit42:0968634953ed": {
-   "source_id": "unit42",
-   "title": "Active Exploitation of May 2026 PAN-OS CVE-2026-0257 (Updated October 20)",
-   "url": "https://unit42.paloaltonetworks.com/active-exploitation-of-pan-os-cve-2026-0257/",
-   "published_raw": "Tue, 20 Oct 2026 20:30:42 +0000",
-   "fetched_at": "2026-11-03T21:07:40.082335Z",
-   "excerpt": "<p>Ransomware operators including Spikey Scorpius (aka Qilin) and Tarnished Scorpius (aka Inc) are exploiting PAN-OS vulnerability CVE-2026-0257.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/active-exploitation-of-pan-os-cve-2026-0257/\">Active Exploitation of May 2026 PAN-OS CVE-2026-0257 (Updated October 20)</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>"
-  },
   "datadog_security_labs:cd7b22559e95": {
    "source_id": "datadog_security_labs",
    "title": "Node2Shell: Reproducing CVE-2026-111497 in the Node.js Brotli decoder",
@@ -679,22 +663,6 @@
    "published_raw": "2026-10-26T00:00:00Z",
    "fetched_at": "2026-11-03T21:07:40.181305Z",
    "excerpt": "This post breaks down essential code security terms and tools so that you can build safely from the start."
-  },
-  "datadog_security_labs:3a059de067d0": {
-   "source_id": "datadog_security_labs",
-   "title": "PHP2Shell - Critical vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619): detection, analysis, and remediation",
-   "url": "https://securitylabs.datadoghq.com/articles/php2shell-critical-vulnerabilities-in-php/",
-   "published_raw": "2026-10-21T00:00:00Z",
-   "fetched_at": "2026-11-03T21:07:40.181305Z",
-   "excerpt": "Learn about the two critical vulnerabilities in PHP dubbed PHP2Shell."
-  },
-  "datadog_security_labs:17bbdea9a22c": {
-   "source_id": "datadog_security_labs",
-   "title": "LiteLLM supply chain compromise: What you need to know",
-   "url": "https://securitylabs.datadoghq.com/articles/litellm-compromised-pypi-docker/",
-   "published_raw": "2026-10-21T00:00:00Z",
-   "fetched_at": "2026-11-03T21:07:40.181305Z",
-   "excerpt": "Malicious releases of LiteLLM v1.107.0 were published to PyPI and container registries following multiple maintainer account compromises."
   },
   "huntress_blog:e808ee03c7b1": {
    "source_id": "huntress_blog",
@@ -791,30 +759,6 @@
    "published_raw": "2026-10-21T13:00:00Z",
    "fetched_at": "2026-11-03T21:07:40.290040Z",
    "excerpt": "ClickFix tricks users into pasting malicious commands into the Windows Run dialog. See how Attack Reduction in Huntress ESPM helps prevent that from happening."
-  },
-  "huntress_blog:82e9316ac12e": {
-   "source_id": "huntress_blog",
-   "title": "Rapid Response: php2shell, Leaked Critical PHP Vulnerabilities (CVE-2026-109618 & CVE-2026-109619)",
-   "url": "https://www.huntress.com/blog/php2shell-leaked-critical-php-vulnerabilities",
-   "published_raw": "2026-10-21T04:00:00Z",
-   "fetched_at": "2026-11-03T21:07:40.290040Z",
-   "excerpt": "Two critical PHP RCEs, CVE-2026-109618 and CVE-2026-109619, leaked before the patch. Learn what's known, who's exposed, and how to prepare now."
-  },
-  "huntress_blog:3141a1ccfc4c": {
-   "source_id": "huntress_blog",
-   "title": "Introducing ITDR Lookback: Find Out Who Was in Your Microsoft 365 Tenant Before You Were",
-   "url": "https://www.huntress.com/blog/managed-itdr-lookback-feature",
-   "published_raw": "2026-10-20T13:00:00Z",
-   "fetched_at": "2026-11-03T21:07:40.290040Z",
-   "excerpt": "Attackers may be in your tenant before you connect it. Huntress Managed ITDR Lookback reviews 180 days of Microsoft 365 logins & our SOC acts on active incidents."
-  },
-  "huntress_blog:eaafee8f08d8": {
-   "source_id": "huntress_blog",
-   "title": "Identity Posture Assessment for Microsoft 365 | Managed ISPM",
-   "url": "https://www.huntress.com/blog/identity-posture-assessment-microsoft-365",
-   "published_raw": "2026-10-20T13:00:00Z",
-   "fetched_at": "2026-11-03T21:07:40.290040Z",
-   "excerpt": "Build identity resilience with Identity Posture Assessment, an on-demand Microsoft 365 report that scores your identity defenses and shows how fast you can fix the gaps."
   },
   "crowdstrike_blog:be233234ce13": {
    "source_id": "crowdstrike_blog",
@@ -16679,7 +16623,71 @@
    "published_raw": "Fri, 18 Dec 2026 09:06:31 +0000",
    "fetched_at": "2026-12-19T05:40:28.197802Z",
    "excerpt": "<p>An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system.</p>\n<p>The post <a href=\"https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/\">SonicWall Fixes SMA 1000 Flaw After Suspected Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "ncsc_nl_advisories:e21482f6ad30": {
+   "source_id": "ncsc_nl_advisories",
+   "title": "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594",
+   "published_raw": "Sat, 19 Dec 2026 14:56:24 +0000",
+   "fetched_at": "2026-12-20T05:34:08.755553Z",
+   "excerpt": "Mitel heeft meerdere kwetsbaarheden verholpen in Mitel MiCollab, specifiek in de componenten:  NuPoint Unified Messaging; Audio; Web;  Video Conferencing (AWV) en de MiCollab Client Service Van de vijftien kwetsbaarheden in Mitel MiCollab hebben CVE-2026-155120 en CVE-2026-155121 de hoogste CVSS 3.1-score van 10.0. Via beide kwetsbaarheden kan een aanvaller zonder authenticatie of gebruikersinteractie op afstand willekeurige commando’s uitvoeren in de voicemailcomponent NuPoint.\n\nIn de conferentiedienst is dit ook mogelijk via CVE-2026-146888 als de aanvaller de identificatiecode van een actieve conferentie kent. MiVoice Business Solution Virtual Instance (MiVB SVI) is alleen getroffen door CVE-2026-146868. Via deze kwetsbaarheid in de MiCollab Client Service kan een aangemelde aanvaller een bestand uploaden en code uitvoeren met de rechten van de webserver. De herstelversies zijn MiCollab 10.3 HF1 (10.3.0.105) en MiVB SVI R2.1.0.9-6. \n\nMitel bevestigt actief misbruik van acht kwetsbaarheden, waaronder CVE-2026-146888 en CVE-2026-146868."
+  },
+  "bleepingcomputer:76627a7979ad": {
+   "source_id": "bleepingcomputer",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "published_raw": "Sat, 19 Dec 2026 10:26:32 -0500",
+   "fetched_at": "2026-12-20T05:34:20.863193Z",
+   "excerpt": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]"
+  },
+  "bleepingcomputer:0d306d1f55e0": {
+   "source_id": "bleepingcomputer",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "published_raw": "Sat, 19 Dec 2026 10:17:34 -0500",
+   "fetched_at": "2026-12-20T05:34:20.863193Z",
+   "excerpt": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]"
+  },
+  "the_hacker_news:a325a7c33da2": {
+   "source_id": "the_hacker_news",
+   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "published_raw": "Sat, 19 Dec 2026 12:53:54 +0530",
+   "fetched_at": "2026-12-20T05:34:21.227632Z",
+   "excerpt": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.\n\nA kernel fix has been available since October. Horn ran the test on a modified kernel that widened the"
+  },
+  "the_hacker_news:2bccd7938749": {
+   "source_id": "the_hacker_news",
+   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "published_raw": "Sat, 19 Dec 2026 12:27:04 +0530",
+   "fetched_at": "2026-12-20T05:34:21.227632Z",
+   "excerpt": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.\n\n\"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said.\n\nThe company has described Interests as"
+  },
+  "the_hacker_news:fb7a1aeafc60": {
+   "source_id": "the_hacker_news",
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "published_raw": "Sat, 19 Dec 2026 12:19:06 +0530",
+   "fetched_at": "2026-12-20T05:34:21.227632Z",
+   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.\n\nThe pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux"
+  },
+  "securityweek:2203b0ee8bb5": {
+   "source_id": "securityweek",
+   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+   "published_raw": "Sat, 19 Dec 2026 12:58:06 +0000",
+   "fetched_at": "2026-12-20T05:34:21.657155Z",
+   "excerpt": "<p>Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.</p>\n<p>The post <a href=\"https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/\">Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:89bb8063630b": {
+   "source_id": "securityweek",
+   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+   "published_raw": "Sat, 19 Dec 2026 12:24:27 +0000",
+   "fetched_at": "2026-12-20T05:34:21.657155Z",
+   "excerpt": "<p>Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.</p>\n<p>The post <a href=\"https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/\">Russian Jailed in US for Role in ICS Hacking Spree</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
   }
  },
- "updated_at": "2026-12-19T05:40:20.492049Z"
+ "updated_at": "2026-12-20T05:34:07.922317Z"
 }
