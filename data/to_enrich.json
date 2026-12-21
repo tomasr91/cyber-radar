@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T05:34:07.922317Z",
+ "generated_at": "2026-12-21T06:11:34.627267Z",
  "instructions": "Zie taken/UITLEGGEN.md. Schrijf per artikel data/enrichment/<id>.json.",
  "items": [
   {
@@ -10,7 +10,7 @@
    "source_name": "Security.NL",
    "published_at": "2026-12-17T09:33:22Z",
    "excerpt": "Een kritieke kwetsbaarheid in de vpn-webserver van Cisco-firewalls wordt al zeker sinds november misbruikt bij aanvallen, zo ...",
-   "preliminary_score": 90,
+   "preliminary_score": 89,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "edge_devices",
@@ -25,7 +25,7 @@
    "source_name": "NCSC-NL beveiligingsadviezen",
    "published_at": "2026-12-19T14:56:24Z",
    "excerpt": "Mitel heeft meerdere kwetsbaarheden verholpen in Mitel MiCollab, specifiek in de componenten: NuPoint Unified Messaging; Audio; Web; Video Conferencing (AWV) en de MiCollab Client Service Van de vijftien kwetsbaarheden in Mitel MiCollab hebben CVE-2026-155120 en CVE-2026-155121 de hoogste CVSS 3.1-score van 10.0. Via beide kwetsbaarheden kan een aanvaller zonder authenticatie of gebruikersinteractie op afstand willekeurige commando’s uitvoeren in de voicemailcomponent NuPoint. In de conferentiedienst is dit ook mogelijk via CVE-2026-146888 als de aanvaller de identificatiecode van een actieve conferentie kent. MiVoice Business Solution Virtual Instance (MiVB SVI) is alleen getroffen door CVE-2026-146868. Via deze kwetsbaarheid in de MiCollab Client Service kan een aangemelde aanvaller een bestand uploaden en code uitvoeren met de rechten van de webserver. De herstelversies zijn MiCollab 10.3 HF1 (10.3.0.105) en MiVB SVI R2.1.0.9-6. Mitel bevestigt actief misbruik van acht kwetsbaarheden, waaronder CVE-2026-146888 en CVE-2026-146868.",
-   "preliminary_score": 89,
+   "preliminary_score": 88,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "vulnerability_management",
@@ -40,7 +40,7 @@
    "source_name": "Security.NL",
    "published_at": "2026-12-16T10:36:00Z",
    "excerpt": "Antivirusbedrijf Trend Micro waarschuwt klanten voor een datalek, nadat aanvallers via de NemesIIS-kwetsbaarheid toegang tot ...",
-   "preliminary_score": 89,
+   "preliminary_score": 88,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "incidents_breaches",
@@ -55,7 +55,7 @@
    "source_name": "NCSC-NL beveiligingsadviezen",
    "published_at": "2026-12-18T10:31:53Z",
    "excerpt": "SonicWall heeft een kritieke kwetsbaarheid bekendgemaakt in SonicWall Secure Mobile Access (SMA) 1000 Series. De kwetsbaarheid treft de modellen 6210, 7210 en 8200v met firmwareversie 12.4.3-03670 en oudere 12.4.x-versies. SonicWall meldt vermoedelijke pogingen tot misbruik van de kwetsbaarheid. Voor succesvol misbruik moet de kwaadwillende netwerktoegang hebben tot de beheerinterface. Succesvol misbruik op systemen van klanten is vooralsnog niet bevestigd. De kwetsbaarheid met kenmerk CVE-2026-152654, met een CVSS-score van 9.8, betreft het omzeilen van authenticatie binnen de REST API van de beheerinterface. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om de configuratie uit te lezen en beveiligingsinstellingen te wijzigen. Indien SSH bereikbaar is, kan de kwaadwillende mogelijk het onderliggende besturingssysteem overnemen. Voor succesvol misbruik moet de kwaadwillende netwerktoegang hebben tot de beheerinterface.",
-   "preliminary_score": 88,
+   "preliminary_score": 87,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "vulnerability_management",
@@ -71,7 +71,7 @@
    "source_name": "NCSC-NL beveiligingsadviezen",
    "published_at": "2026-12-16T13:42:09Z",
    "excerpt": "Oracle heeft 3 kwetsbaarheden verholpen in Oracle Database Server, waaronder in Oracle Text & XML Database. Van de 3 kwetsbaarheden hebben er 2 een CVSS-score van 9.0 of hoger, variërend van 9.8 tot 9.9. Één van deze 2 kwetsbaarheden kan zonder authenticatie op afstand via het netwerk worden misbruikt. Op dit moment is er publieke proof-of-concept voor CVE-2026-127507. NCSC kan de werking hiervan niet verifiëren. De kwetsbaarheid met kenmerk CVE-2026-127506 heeft een CVSS-score van 9.9 en bevindt zich in Oracle Text van Oracle Database Server. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via Oracle Net misbruiken om Oracle Database Server over te nemen. De kwetsbaarheid met kenmerk CVE-2026-127507 heeft een CVSS-score van 9.8 en bevindt zich in XML Database van Oracle Database Server. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTPS misbruiken om Oracle Database Server over te nemen.",
-   "preliminary_score": 87,
+   "preliminary_score": 86,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "vulnerability_management"
@@ -85,7 +85,7 @@
    "source_name": "NCSC-NL beveiligingsadviezen",
    "published_at": "2026-12-17T13:01:13Z",
    "excerpt": "Barracuda heeft een kritieke kwetsbaarheid verholpen in Barracuda Email Security Gateway (ESG). De kwetsbaarheid treft firmwareversies 9.4.x en ouder. Barracuda heeft succesvol misbruik van de kwetsbaarheid waargenomen op een beperkt aantal ESG-appliances. De kwetsbaarheid met kenmerk CVE-2026-151754, met CVSS-score 9.2, betreft OS-command-injectie in de webinterface van ESG. Een kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige commando's uit te voeren. Barracuda heeft waargenomen dat kwaadwillenden hierbij rootrechten hebben verkregen, kwaadaardige bestanden hebben geïnstalleerd en loggegevens hebben verwijderd. Voor succesvol misbruik zijn geen authenticatie of gebruikersinteractie vereist. De kwaadwillende moet wel netwerktoegang hebben tot de kwetsbare webinterface.",
-   "preliminary_score": 87,
+   "preliminary_score": 86,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "vulnerability_management"
@@ -99,7 +99,7 @@
    "source_name": "Security.NL",
    "published_at": "2026-12-10T16:21:55Z",
    "excerpt": "Aanvallers maken actief misbruik van een kwetsbaarheid in firewalls van Palo Alto Networks waardoor de apparaten zijn plat te ...",
-   "preliminary_score": 86,
+   "preliminary_score": 85,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "edge_devices",
@@ -114,7 +114,7 @@
    "source_name": "Security.NL",
    "published_at": "2026-12-10T15:45:40Z",
    "excerpt": "Citrix heeft vandaag belangrijke beveiligingsupdates uitgebracht voor meerdere kritieke kwetsbaarheden in de Citrix NetScaler ...",
-   "preliminary_score": 86,
+   "preliminary_score": 85,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "edge_devices"
@@ -128,7 +128,7 @@
    "source_name": "Google Project Zero",
    "published_at": "2026-12-18T08:00:00Z",
    "excerpt": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes an alternate way to cause such concurrent processing through the interaction of Receive-Side Scaling and IP fragmentation. My goal here is not to explore how feasible it is to exploit this bug in practice, since that likely depends on environmental factors and the process model used by the targeted userspace TCP server. Instead, I want to show the mechanism of how this type of concurrency can occur to encourage comprehensive remediation of the issue. Thanks to Willem de Bruijn for discussing the idea and pointing me to relevant documentation.",
-   "preliminary_score": 84,
+   "preliminary_score": 83,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "exploited_vulnerabilities",

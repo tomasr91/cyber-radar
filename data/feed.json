@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T05:34:07.922317Z",
+ "generated_at": "2026-12-21T06:11:34.627267Z",
  "mode": "partial",
  "mode_note": "17 van 18 feeds opgehaald; zie bronstatus.",
  "last_article_added_at": "2026-11-16T05:10:00Z",
- "last_successful_update": "2026-12-20T05:34:07.922317Z",
+ "last_successful_update": "2026-12-21T06:11:34.627267Z",
  "groups": [
   {
    "id": "incidenten",
@@ -143,7 +143,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.security.nl/rss/headlines.xml",
-   "checked_at": "2026-12-20T05:34:07.950881Z"
+   "checked_at": "2026-12-21T06:11:34.685966Z"
   },
   {
    "id": "ncsc_nl_advisories",
@@ -157,7 +157,7 @@
    "status": "ok",
    "items": 25,
    "message": "25 items via https://advisories.ncsc.nl/rss/advisories",
-   "checked_at": "2026-12-20T05:34:08.755553Z"
+   "checked_at": "2026-12-21T06:11:35.157607Z"
   },
   {
    "id": "fox_it",
@@ -171,7 +171,7 @@
    "status": "failed",
    "items": 0,
    "message": "HTTP 404 bij https://blog.fox-it.com/feed/",
-   "checked_at": "2026-12-20T05:34:09.751832Z"
+   "checked_at": "2026-12-21T06:11:35.719808Z"
   },
   {
    "id": "divd",
@@ -185,7 +185,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.divd.nl/index.xml",
-   "checked_at": "2026-12-20T05:34:10.549174Z"
+   "checked_at": "2026-12-21T06:11:36.208312Z"
   },
   {
    "id": "watchtowr_labs",
@@ -199,7 +199,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://labs.watchtowr.com/rss/",
-   "checked_at": "2026-12-20T05:34:11.957317Z"
+   "checked_at": "2026-12-21T06:11:37.062332Z"
   },
   {
    "id": "dfir_report",
@@ -213,7 +213,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://thedfirreport.com/feed/",
-   "checked_at": "2026-12-20T05:34:12.092268Z"
+   "checked_at": "2026-12-21T06:11:37.196134Z"
   },
   {
    "id": "cisco_talos",
@@ -227,7 +227,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://blog.talosintelligence.com/rss/",
-   "checked_at": "2026-12-20T05:34:12.198250Z"
+   "checked_at": "2026-12-21T06:11:37.269011Z"
   },
   {
    "id": "project_zero",
@@ -241,7 +241,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://googleprojectzero.blogspot.com/feeds/posts/default",
-   "checked_at": "2026-12-20T05:34:12.314302Z"
+   "checked_at": "2026-12-21T06:11:37.335547Z"
   },
   {
    "id": "google_threat_intel",
@@ -255,7 +255,7 @@
    "status": "ok",
    "items": 20,
    "message": "20 items via https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
-   "checked_at": "2026-12-20T05:34:12.724362Z"
+   "checked_at": "2026-12-21T06:11:37.513985Z"
   },
   {
    "id": "microsoft_threat_intel",
@@ -269,7 +269,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
-   "checked_at": "2026-12-20T05:34:19.259903Z"
+   "checked_at": "2026-12-21T06:11:38.869257Z"
   },
   {
    "id": "unit42",
@@ -283,7 +283,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://unit42.paloaltonetworks.com/feed/",
-   "checked_at": "2026-12-20T05:34:19.387057Z"
+   "checked_at": "2026-12-21T06:11:38.967027Z"
   },
   {
    "id": "datadog_security_labs",
@@ -297,7 +297,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://securitylabs.datadoghq.com/rss/feed.xml",
-   "checked_at": "2026-12-20T05:34:19.494836Z"
+   "checked_at": "2026-12-21T06:11:39.014123Z"
   },
   {
    "id": "huntress_blog",
@@ -311,7 +311,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.huntress.com/blog/rss.xml",
-   "checked_at": "2026-12-20T05:34:19.822708Z"
+   "checked_at": "2026-12-21T06:11:39.080493Z"
   },
   {
    "id": "crowdstrike_blog",
@@ -325,7 +325,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.crowdstrike.com/en-us/blog/feed",
-   "checked_at": "2026-12-20T05:34:20.511520Z"
+   "checked_at": "2026-12-21T06:11:39.604495Z"
   },
   {
    "id": "bleepingcomputer",
@@ -339,7 +339,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://www.bleepingcomputer.com/feed/",
-   "checked_at": "2026-12-20T05:34:20.863193Z"
+   "checked_at": "2026-12-21T06:11:39.669502Z"
   },
   {
    "id": "the_record",
@@ -353,7 +353,7 @@
    "status": "ok",
    "items": 5,
    "message": "5 items via https://therecord.media/feed/",
-   "checked_at": "2026-12-20T05:34:20.961335Z"
+   "checked_at": "2026-12-21T06:11:39.726686Z"
   },
   {
    "id": "the_hacker_news",
@@ -367,7 +367,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://feeds.feedburner.com/TheHackersNews",
-   "checked_at": "2026-12-20T05:34:21.227632Z"
+   "checked_at": "2026-12-21T06:11:39.816974Z"
   },
   {
    "id": "securityweek",
@@ -381,15 +381,15 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.securityweek.com/feed/",
-   "checked_at": "2026-12-20T05:34:21.657155Z"
+   "checked_at": "2026-12-21T06:11:40.145344Z"
   }
  ],
  "daily_top": [
   "11af3bdb9908",
   "8b5f34b85bf1",
   "df100ad46108",
-  "f8af8b71c7c1",
-  "63028db311b2"
+  "63028db311b2",
+  "4d33a21d5cc6"
  ],
  "articles": [
   {
@@ -446,10 +446,10 @@
     "detectie",
     "web"
    ],
-   "relevance_score": 84,
+   "relevance_score": 83,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.8,
     "quality": 0.82,
     "fit": 0.15
@@ -877,105 +877,6 @@
    "patch_status": "patch_beschikbaar"
   },
   {
-   "id": "f8af8b71c7c1",
-   "title": "AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/",
-   "source_id": "microsoft_threat_intel",
-   "published_at": "2026-10-21T18:23:55Z",
-   "fetched_at": "2026-11-03T21:07:39.907698Z",
-   "summary": "Microsoft koppelt de inbraak bij ConnectWise Cloud Backup aan Storm-0940. Met gestolen identiteiten van ConnectWise-apps en de AI-tool ARTEX probeerde de groep in te loggen bij meer dan 2.250 Microsoft 365-omgevingen van klanten.",
-   "personal_relevance": "Veel klanten hebben apps van leveranciers met brede rechten in Microsoft 365. Een goede vraag: welke externe apps hebben bij jullie rechten op mail of de hele omgeving, en monitoren jullie wat die apps doen?",
-   "limitations": [
-    "De toeschrijving aan Storm-0940 en aan de Chinese staat is een inschatting van Microsoft.",
-    "Hoe de aanvaller de app-identiteiten van ConnectWise in handen kreeg, staat niet in het stuk.",
-    "Een geslaagde aanmelding betekent volgens Microsoft niet automatisch dat er gegevens zijn ingezien of gestolen.",
-    "Microsoft noemt eigen beveiligingsproducten als oplossing; het stuk is ook reclame."
-   ],
-   "topics": [
-    "threat_intelligence",
-    "siem_detection",
-    "supply_chain",
-    "cloud_attacks"
-   ],
-   "groups": [
-    "ti",
-    "detectie",
-    "web",
-    "incidenten"
-   ],
-   "relevance_score": 82,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.05,
-    "source": 0.8,
-    "quality": 0.8,
-    "fit": 0.1
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-04T01:44:55Z",
-   "reading_minutes": 4,
-   "format_version": 2,
-   "headline": "Microsoft: Chinese groep misbruikt app-sleutels van ConnectWise met AI",
-   "story": [
-    "Microsoft schrijft de inbraak bij ConnectWise Cloud Backup toe aan Storm-0940, een groep die volgens Microsoft aan de Chinese staat gelieerd is. De groep kreeg controle over de identiteiten van meerdere cloudapplicaties van ConnectWise. Daarmee probeerden AI-agenten van het framework ARTEX in te loggen bij meer dan 2.250 Microsoft 365-omgevingen van klanten. Volgens Microsoft zat er geen fout in de eigen systemen.",
-    "Hoe werkt dat normaal? Een back-updienst moet bij de mail en bestanden van klanten kunnen. Daarvoor registreert de leverancier één app die bij veel klanten tegelijk werkt. Elke klant geeft die app eenmalig toestemming. Daarna logt de app zelf in met een eigen sleutel, zonder gebruiker: dat heet app-only. In de klantomgeving bestaat de app als service principal, een soort serviceaccount. Wie de sleutel van zo'n app steelt, krijgt in één keer toegang bij alle klanten, zonder wachtwoord of MFA van een gebruiker. Dat maakt dit een supply chain-aanval: de aanvaller misbruikt vertrouwen dat al bestond.",
-    "In sommige omgevingen ging het verder dan inloggen. Via Microsoft Graph verkenden de agenten de omgeving, voegden ze extra inloggegevens aan apps toe en probeerden ze rechten te veranderen. Een app gaf zichzelf zelfs de rol Global Administrator. In Azure lazen ze in korte tijd geheimen uit meerdere Key Vaults. Microsoft telde meer dan 200 aanmeldingen in minder dan vier minuten. Daarnaast deed dezelfde infrastructuur van 10 tot 14 oktober aan password spraying: 151.000 mislukte pogingen, zonder succes.",
-    "Je ziet dit niet in de gewone aanmeldingen van gebruikers. Je moet kijken naar de aanmeldingen van service principals en naar de auditlogs van Entra: nieuwe sleutels op een app, nieuwe rollen en nieuwe toestemmingen. Koppel die aan wat er daarna via Graph gebeurt. Microsoft adviseert de getroffen apps uit te schakelen, maar niet meteen te verwijderen: eerst bewijs bewaren. Controleer vanaf minstens 15 oktober, en aanmeldingen van service principals zo mogelijk vanaf 1 oktober.",
-    "Voor organisaties is de les breder dan ConnectWise. Elke app van een leverancier met hoge rechten is een sleutel tot je omgeving. Een extra sleutel die een aanvaller aan zo'n app hangt, blijft werken als achterdeur, ook nadat de oorspronkelijke fout is opgelost. Weet dus welke apps welke rechten hebben, en geef ze niet meer dan nodig (least privilege)."
-   ],
-   "key_facts": [
-    "Microsoft publiceerde de analyse op 21 oktober 2026 en schrijft de ConnectWise-inbraak toe aan Storm-0940, volgens Microsoft gelieerd aan de Chinese staat en actief sinds 2021.",
-    "Het getroffen product is ConnectWise Cloud Backup; ConnectWise publiceerde op 16 oktober 2026 een eerste advies.",
-    "Met gestolen app-identiteiten probeerden ARTEX-agenten in te loggen bij meer dan 2.250 tenants; meer dan 200 aanmeldingen in minder dan vier minuten met vier app-sleutels.",
-    "In sommige omgevingen volgden verkenning via Microsoft Graph, extra inloggegevens op apps, rolwijzigingen (waaronder een app die zichzelf Global Administrator maakte) en het uitlezen van Azure Key Vaults.",
-    "Van 10 tot 14 oktober 2026: password spraying op 327 accounts bij acht organisaties, meer dan 151.000 mislukte pogingen en geen geslaagde aanmelding.",
-    "Microsoft zag meerdere gevallen waarin het minder dan drie uur duurde van eerste doelwit tot beheerdersrechten, maar de meeste pogingen mislukten."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Een eenvoudige zoekopdracht in de auditlogs van Entra. Regel 1 kiest de auditlogs. Regel 2 kijkt vanaf 15 oktober. Regel 3 zoekt naar nieuwe sleutels op een app, nieuwe rollen en nieuwe app-rechten. Regel 4 houdt alleen wijzigingen over die door een app zijn gedaan, niet door een mens. Regel 5 toont wanneer, wat, wie en waarop.",
-    "language": "kql",
-    "code": "AuditLogs\n| where TimeGenerated > datetime(2026-10-15)\n| where OperationName in (\"Add service principal credentials\", \"Add member to role\", \"Add app role assignment to service principal\")\n| where isnotempty(InitiatedBy.app.displayName)\n| project TimeGenerated, OperationName, InitiatedBy, TargetResources",
-    "note": "Nagebouwd voorbeeld. Microsoft publiceert zelf uitgebreidere zoekopdrachten in het oorspronkelijke stuk."
-   },
-   "terms": [
-    {
-     "term": "app-only",
-     "explanation": "Een manier van inloggen waarbij een applicatie zelf inlogt met een eigen sleutel of certificaat, zonder dat er een gebruiker bij is. Er is dus ook geen MFA van een gebruiker."
-    },
-    {
-     "term": "service principal",
-     "explanation": "De identiteit van een applicatie binnen een Microsoft-cloudomgeving, een soort serviceaccount. Hierop staan de rechten die de app in die omgeving heeft."
-    },
-    {
-     "term": "supply chain",
-     "explanation": "De toeleveringsketen. Bij een supply-chain-aanval wordt software of hardware al besmet voordat die bij de klant aankomt."
-    },
-    {
-     "term": "Microsoft Graph",
-     "explanation": "De centrale toegangsweg (API) tot gegevens in Microsoft 365, zoals mail, bestanden, gebruikers en groepen. Apps en beheertools gebruiken het, aanvallers ook."
-    },
-    {
-     "term": "Key Vaults",
-     "explanation": "Kluizen in Azure voor geheimen, zoals wachtwoorden, sleutels en certificaten. Wie ze kan uitlezen, krijgt vaak toegang tot nog meer systemen."
-    },
-    {
-     "term": "password spraying",
-     "explanation": "Eén of enkele veelgebruikte wachtwoorden proberen op heel veel accounts. Zo blijft de aanvaller onder de grens waarbij een account wordt geblokkeerd."
-    }
-   ],
-   "learning": "SIEM, logs en detectie",
-   "soort": "onderzoek",
-   "fit": {
-    "score": 0.6,
-    "why": "Nog geen duimpjes; een concrete aanvalsketen in de cloud met detectie in de logs past bij wat je wilt leren."
-   },
-   "takeaway": "Een app met toestemming in je cloudomgeving logt zelf in, zonder MFA. Wie de sleutel van die app steelt, erft al die toegang; daarom horen aanmeldingen en sleutelwijzigingen van apps in je SIEM.",
-   "region": "world"
-  },
-  {
    "id": "63028db311b2",
    "title": "The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources",
    "url": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/",
@@ -1192,7 +1093,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.13,
+    "recency": 0.12,
     "source": 0.8,
     "quality": 0.73,
     "fit": 0.05
@@ -1408,7 +1309,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.16,
+    "recency": 0.15,
     "source": 0.68,
     "quality": 0.78,
     "fit": 0.05
@@ -1656,7 +1557,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -1851,7 +1752,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.14,
+    "recency": 0.13,
     "source": 0.68,
     "quality": 0.7,
     "region": 0.02,
@@ -1949,7 +1850,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.14,
+    "recency": 0.13,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -2047,7 +1948,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.14,
+    "recency": 0.13,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -2137,7 +2038,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.14,
+    "recency": 0.13,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -2208,103 +2109,6 @@
    "patch_status": "patch_beschikbaar"
   },
   {
-   "id": "27d0d882d07e",
-   "title": "Hackers exploit trusted AWS access to breach multiple cloud environments",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-trusted-aws-access-to-breach-multiple-cloud-environments/",
-   "source_id": "bleepingcomputer",
-   "published_at": "2026-11-10T19:31:11Z",
-   "fetched_at": "2026-11-11T01:23:37.468553Z",
-   "summary": "Een aanvaller stal toegang tot het AWS-account van dataplatform Qubole. Omdat klanten dat account vertrouwden, kon hij in hun eigen AWS-omgevingen geheimen en bestanden ophalen.",
-   "personal_relevance": "Klanten met AWS hebben vaak koppelingen met tientallen externe diensten. Een goede vraag: hebben jullie een overzicht van alle externe accounts die rollen in jullie cloud mogen aannemen, en worden ongebruikte koppelingen opgeruimd?",
-   "limitations": [
-    "Hoe de IAM-gebruikers van Qubole werden gehackt, is niet bekend.",
-    "Qubole heeft niets openbaar gemaakt en had bij publicatie niet gereageerd.",
-    "Het precieze aantal getroffen klanten is onbekend; Sentra spreekt van tientallen.",
-    "Wiz en Sentra zijn securityleveranciers die cloudbeveiliging verkopen."
-   ],
-   "topics": [
-    "incidents_breaches",
-    "siem_detection",
-    "cloud_attacks",
-    "supply_chain"
-   ],
-   "groups": [
-    "incidenten",
-    "detectie",
-    "web"
-   ],
-   "relevance_score": 80,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.14,
-    "source": 0.68,
-    "quality": 0.73,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-11T01:54:00Z",
-   "reading_minutes": 3,
-   "format_version": 2,
-   "headline": "Via gehackt account van Qubole bij tientallen AWS-klanten binnen",
-   "story": [
-    "Van 14 tot 26 oktober heeft een aanvaller data gestolen uit de AWS-omgevingen van tientallen bedrijven. Hij gebruikte daarvoor twee gehackte IAM-gebruikers van Qubole, een platform voor het verwerken van grote hoeveelheden data. Wiz onderzocht de aanval, nadat Sentra verdachte activiteit had gemeld. Volgens Sentra werden bij één klant alleen al miljoenen bestanden gestolen. Hoe Qubole zelf werd gehackt, is niet bekend.",
-    "Eerst de normale werking. Wil je een externe dienst toegang geven tot je cloudomgeving, dan geef je hem geen wachtwoord. Je maakt een rol aan met bepaalde rechten en zet in een trust policy welk extern account die rol mag 'aannemen'. De dienst vraagt dan tijdelijke sleutels op via AssumeRole. Dat is veilig, zolang het vertrouwde account veilig is. Hier was dat niet zo: wie het account van Qubole had, mocht de rollen van alle klanten aannemen die Qubole vertrouwden, ook rollen die niet meer werden gebruikt.",
-    "Volgens Wiz deed de aanvaller overal hetzelfde. Eerst de rol aannemen. Dan geheimen ophalen uit Secrets Manager, Parameter Store en de instellingen van Lambda-functies. Gevonden sleutels testte hij met de openbare tool TruffleHog, ook voor Entra ID en Okta. Daarna vroeg hij een lijst van opslagbuckets op, bekeek hij de inhoud en downloadde hij alles wat hij kon bereiken. Volgens Sentra verzamelde hij zo ongeveer 100 wachtwoorden en sleutels per zeven minuten.",
-    "Hoe zie je dit? In CloudTrail, het logboek van AWS, staat elke AssumeRole met het account dat erom vroeg. Getroffen beheerders moeten volgens het advies terugkijken vanaf 1 oktober naar toegang vanuit het Qubole-account, en daarna naar het ophalen van geheimen en S3-bestanden. Daarna: sleutels vervangen, actieve sessies intrekken, ongebruikte koppelingen verwijderen en de rechten van overgebleven rollen beperken.",
-    "Dit is een supply chain-aanval op cloudniveau. Je eigen omgeving kan goed beveiligd zijn, maar een vergeten koppeling met een leverancier blijft een open deur. Een lijst van alle externe accounts die je vertrouwt, is daarom net zo belangrijk als een lijst van je eigen gebruikers."
-   ],
-   "key_facts": [
-    "De aanval liep van 14 tot 26 oktober 2026; de aanvaller gebruikte twee gehackte IAM-gebruikers van Qubole (BleepingComputer, 10 november 2026, op basis van Wiz).",
-    "Hij nam via cross-account-rollen, ook ongebruikte, toegang over in AWS-accounts van klanten die het Qubole-account vertrouwden.",
-    "Wiz beschrijft de volgorde: AssumeRole, geheimen ophalen uit Secrets Manager, SSM Parameter Store en Lambda-omgevingsvariabelen, sleutels valideren met TruffleHog, dan ListBuckets, ListObjects, HeadObject en GetObject.",
-    "Sentra bevestigt tientallen slachtoffers, miljoenen gestolen bestanden bij één klant en een tempo van ongeveer 100 wachtwoorden en sleutels per zeven minuten; Mandiant was bij het onderzoek betrokken.",
-    "Advies: CloudTrail vanaf 1 oktober nakijken op toegang vanuit het Qubole-account, sleutels roteren, sessies intrekken, ongebruikte integraties verwijderen en rechten van rollen beperken."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Zo ziet een AssumeRole er vereenvoudigd uit in CloudTrail. Belangrijk zijn het account dat de rol aanneemt (userIdentity) en de rol die wordt aangenomen. Een SIEM kan alarm slaan als een extern account een rol aanneemt die maanden niet gebruikt is.",
-    "language": "json",
-    "code": "{\n  \"eventTime\": \"2026-10-14T09:12:44Z\",\n  \"eventSource\": \"sts.amazonaws.com\",\n  \"eventName\": \"AssumeRole\",\n  \"userIdentity\": {\"type\": \"AWSAccount\", \"accountId\": \"111122223333\"},\n  \"sourceIPAddress\": \"203.0.113.10\",\n  \"requestParameters\": {\n    \"roleArn\": \"arn:aws:iam::444455556666:role/leverancier-integratie\",\n    \"roleSessionName\": \"sessie-01\"\n  }\n}",
-    "note": "Nagebouwd en ingekort voorbeeld met verzonnen accountnummers en een voorbeeldadres."
-   },
-   "terms": [
-    {
-     "term": "IAM-gebruikers",
-     "explanation": "Accounts in AWS Identity and Access Management. Ze bepalen wie in een AWS-omgeving mag inloggen en wat die persoon of applicatie daar mag doen."
-    },
-    {
-     "term": "trust policy",
-     "explanation": "Een regel bij een rol in AWS die zegt welke andere accounts die rol mogen aannemen. Het is de gastenlijst van de rol."
-    },
-    {
-     "term": "AssumeRole",
-     "explanation": "Een functie van AWS waarmee een account tijdelijke sleutels krijgt voor een rol in een ander account, met alleen de rechten van die rol."
-    },
-    {
-     "term": "CloudTrail",
-     "explanation": "Het logboek van AWS. Het legt vast wie welke actie uitvoerde in een AWS-omgeving, wanneer en vanaf welk adres."
-    },
-    {
-     "term": "opslagbuckets",
-     "explanation": "Mappen in de clouddienst Amazon S3 waarin organisaties bestanden bewaren. Wie leesrechten heeft, kan de inhoud oplijsten en downloaden."
-    },
-    {
-     "term": "supply chain",
-     "explanation": "De toeleveringsketen. Bij een supply-chain-aanval wordt software of hardware al besmet voordat die bij de klant aankomt."
-    }
-   ],
-   "learning": "SIEM, logs en detectie",
-   "soort": "incident",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; cloudincident met duidelijke aanvalsstappen en logadvies."
-   },
-   "takeaway": "In de cloud geef je een leverancier toegang door zijn account te vertrouwen. Wordt dat account gehackt, dan erft de aanvaller dat vertrouwen bij al zijn klanten tegelijk.",
-   "region": "world"
-  },
-  {
    "id": "7bb9dcd14586",
    "title": "Microsoft dicht ruim duizend kwetsbaarheden tijdens Patch Tuesday",
    "url": "https://www.security.nl/posting/961158/Microsoft+dicht+ruim+duizend+kwetsbaarheden+tijdens+Patch+Tuesday?channel=rss",
@@ -2333,7 +2137,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.15,
+    "recency": 0.14,
     "source": 0.85,
     "quality": 0.67,
     "fit": 0.05
@@ -2523,7 +2327,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.16,
+    "recency": 0.15,
     "source": 0.68,
     "quality": 0.73,
     "fit": 0.05
@@ -2617,7 +2421,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.16,
+    "recency": 0.15,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -2686,104 +2490,6 @@
    "region": "world"
   },
   {
-   "id": "e05f7a78ce38",
-   "title": "PostgreSQL Patches 52 Flaws, Including 22-Year-Old Bug Enabling Authenticated RCE",
-   "url": "https://thehackernews.com/2026/11/postgresql-patches-52-flaws-including.html",
-   "source_id": "the_hacker_news",
-   "published_at": "2026-11-13T16:53:08Z",
-   "fetched_at": "2026-11-14T01:23:29.055944Z",
-   "summary": "Via CVE-2026-6460 kan een databasegebruiker die objecten mag maken code uitvoeren op de server. De update helpt pas helemaal als ook C-extensies opnieuw worden gebouwd.",
-   "personal_relevance": "Bij klanten met PostgreSQL is de vraag niet alleen 'is er gepatcht?', maar ook 'zijn de C-extensies herbouwd?'. Dat ziet een versiescan niet.",
-   "limitations": [
-    "Het artikel van The Hacker News kon niet direct worden geopend; de uitleg steunt op de adviezen en release notes van PostgreSQL en een ingekorte overname van het artikel.",
-    "Welke extensies codeaanpassingen nodig hebben, staat niet in de gelezen bronnen.",
-    "De ouderdom van 22 jaar komt uit het nieuwsbericht en staat niet in het officiële advies.",
-    "Over misbruik zeggen de adviezen niets; geen misbruik bekend betekent niet dat het uitgesloten is."
-   ],
-   "official_docs": [
-    {
-     "label": "PostgreSQL: CVE-2026-6460",
-     "url": "https://www.postgresql.org/support/security/CVE-2026-6460/"
-    },
-    {
-     "label": "PostgreSQL 18.7 release notes",
-     "url": "https://www.postgresql.org/docs/release/18.7"
-    }
-   ],
-   "topics": [
-    "vulnerabilities_cve",
-    "vulnerability_management"
-   ],
-   "groups": [
-    "kwetsbaarheden",
-    "vm"
-   ],
-   "relevance_score": 80,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.16,
-    "source": 0.68,
-    "quality": 0.72,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-14T01:36:09Z",
-   "reading_minutes": 3,
-   "format_version": 2,
-   "headline": "PostgreSQL dicht 52 lekken, waaronder een 22 jaar oude typefout",
-   "story": [
-    "Het PostgreSQL-project bracht op 12 november updates uit voor alle ondersteunde versies: 18.7, 17.12, 16.16, 15.20 en 14.25. Ze dichten 52 beveiligingslekken. Het opvallendste is CVE-2026-6460 (CVSS 8,8). Volgens The Hacker News zit die fout al 22 jaar in de software. Tientallen andere lekken in dezelfde release hebben ook score 8,8 en kunnen eveneens tot het uitvoeren van code leiden.",
-    "Hoe werkt het? Een database bewaart gegevens met een vast type, zoals tekst of een getal. Een beheerder kan dat type later veranderen, bijvoorbeeld met ALTER ... SET DATA TYPE. Op dat moment kunnen er nog oude waarden in omloop zijn, bijvoorbeeld in variabelen van PL/pgSQL, de programmeertaal in de database. Volgens het advies hield PostgreSQL niet goed bij welk type zo'n waarde had, en een waarde zegt niet zelf wat ze is. De server leest de oude bytes dan als een ander type. Dat heet type confusion. Zo kan een gewone waarde bijvoorbeeld worden gelezen als een verwijzing naar een plek in het geheugen, en daarmee kan een aanvaller code laten uitvoeren.",
-    "Hoe urgent is het? De aanvaller moet kunnen inloggen en objecten mogen maken, zoals een tabel of een type. Hij krijgt dan de rechten van het besturingssysteemaccount waaronder de database draait. Dat is minder urgent dan een lek zonder inlog. Maar het is serieus waar veel gebruikers of applicaties een eigen databaseaccount hebben, zoals bij gedeelde databaseplatforms. De adviezen melden geen misbruik.",
-    "Wat moet je doen? Installeer de update. Een herstart met de nieuwe versie is genoeg; de database hoeft niet opnieuw te worden ingeladen. Let op een addertje: volgens de release notes vraagt volledige bescherming ook het opnieuw bouwen van C-extensies, en sommige extensies hebben codeaanpassingen nodig. Een scanner voor vulnerability management ziet wel het nieuwe versienummer, maar niet of extensies zijn herbouwd. Verder is 14.25 de laatste update van PostgreSQL 14: die versie is nu end-of-life."
-   ],
-   "key_facts": [
-    "CVE-2026-6460 (CVSS 8,8): type confusion na ALTER ... SET DATA TYPE laat een objectmaker code uitvoeren als het besturingssysteemaccount van de database (PostgreSQL-advies).",
-    "Opgelost in 18.7, 17.12, 16.16, 15.20 en 14.25, uitgebracht op 12 november 2026; de release dicht 52 beveiligingslekken.",
-    "Release notes 18.7: volledige bescherming vereist het herbouwen van C-extensies, sommige extensies vragen codewijzigingen; de nieuwe instelling composite_type_mismatch kan de controles uitzetten, met beveiligingsrisico.",
-    "Melders volgens de release notes onder meer Mehmet Ince, het OpenAI Security Research Team, het Anthropic OSS-programma en Ada Logics.",
-    "Veel andere lekken in dezelfde release (CVSS 8,8) leiden ook tot code-uitvoering, onder meer use-after-free-fouten in plperl en pltcl.",
-    "14.25 is de laatste release van PostgreSQL 14; The Hacker News noemt de fout 22 jaar oud."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Twee gewone beheerqueries om na de update te controleren. De eerste toont de draaiende versie (moet 18.7, 17.12, 16.16, 15.20 of 14.25 of hoger zijn). De tweede toont welke extensies geïnstalleerd zijn: dat is je lijst om na te lopen of de C-extensies zijn herbouwd.",
-    "language": "sql",
-    "code": "-- Welke versie draait er?\nSELECT version();\n\n-- Welke extensies zijn geïnstalleerd?\nSELECT extname, extversion FROM pg_extension ORDER BY extname;",
-    "note": "Deze queries lezen alleen informatie. Of een extensie in C is geschreven, staat in de documentatie van die extensie."
-   },
-   "terms": [
-    {
-     "term": "PL/pgSQL",
-     "explanation": "De ingebouwde programmeertaal van PostgreSQL. Ontwikkelaars schrijven er functies mee die in de database zelf draaien."
-    },
-    {
-     "term": "type confusion",
-     "explanation": "Een fout waarbij software gegevens van het ene type leest alsof het een ander type is. Zo kan een getal per ongeluk als geheugenadres worden gebruikt, wat een aanvaller kan misbruiken."
-    },
-    {
-     "term": "C-extensies",
-     "explanation": "Uitbreidingen van PostgreSQL die in de programmeertaal C zijn geschreven en tot een programma zijn omgezet. Ze draaien in de database zelf en moeten passen bij de versie van de kern."
-    },
-    {
-     "term": "end-of-life",
-     "explanation": "De fase waarin een maker een product niet meer ondersteunt. Er komen geen updates meer, ook niet voor nieuwe beveiligingslekken."
-    }
-   ],
-   "learning": "Vulnerability management en prioriteren",
-   "soort": "kwetsbaarheid",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; databaselek met een concrete valkuil voor vulnerability management."
-   },
-   "takeaway": "Type confusion ontstaat als software bytes leest als een ander type dan waarmee ze zijn geschreven. Een fix in de kern helpt soms pas helemaal als ook de onderdelen die erop aansluiten opnieuw worden gebouwd.",
-   "region": "world",
-   "exploitation": "geen_misbruik_bekend",
-   "patch_status": "patch_beschikbaar"
-  },
-  {
    "id": "a665869d02d2",
    "title": "Zyxel GS1900 Patch Fails to Block Zero-Day Exploit Allowing Root Command Execution",
    "url": "https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html",
@@ -2811,7 +2517,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.11,
+    "recency": 0.1,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.0
@@ -3050,7 +2756,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.0
@@ -3144,7 +2850,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.14,
+    "recency": 0.13,
     "source": 0.68,
     "quality": 0.7,
     "fit": 0.05
@@ -3237,7 +2943,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.14,
+    "recency": 0.13,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.0
@@ -3309,6 +3015,103 @@
    "patch_status": "patch_beschikbaar"
   },
   {
+   "id": "27d0d882d07e",
+   "title": "Hackers exploit trusted AWS access to breach multiple cloud environments",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-trusted-aws-access-to-breach-multiple-cloud-environments/",
+   "source_id": "bleepingcomputer",
+   "published_at": "2026-11-10T19:31:11Z",
+   "fetched_at": "2026-11-11T01:23:37.468553Z",
+   "summary": "Een aanvaller stal toegang tot het AWS-account van dataplatform Qubole. Omdat klanten dat account vertrouwden, kon hij in hun eigen AWS-omgevingen geheimen en bestanden ophalen.",
+   "personal_relevance": "Klanten met AWS hebben vaak koppelingen met tientallen externe diensten. Een goede vraag: hebben jullie een overzicht van alle externe accounts die rollen in jullie cloud mogen aannemen, en worden ongebruikte koppelingen opgeruimd?",
+   "limitations": [
+    "Hoe de IAM-gebruikers van Qubole werden gehackt, is niet bekend.",
+    "Qubole heeft niets openbaar gemaakt en had bij publicatie niet gereageerd.",
+    "Het precieze aantal getroffen klanten is onbekend; Sentra spreekt van tientallen.",
+    "Wiz en Sentra zijn securityleveranciers die cloudbeveiliging verkopen."
+   ],
+   "topics": [
+    "incidents_breaches",
+    "siem_detection",
+    "cloud_attacks",
+    "supply_chain"
+   ],
+   "groups": [
+    "incidenten",
+    "detectie",
+    "web"
+   ],
+   "relevance_score": 79,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.14,
+    "source": 0.68,
+    "quality": 0.73,
+    "fit": 0.05
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-11T01:54:00Z",
+   "reading_minutes": 3,
+   "format_version": 2,
+   "headline": "Via gehackt account van Qubole bij tientallen AWS-klanten binnen",
+   "story": [
+    "Van 14 tot 26 oktober heeft een aanvaller data gestolen uit de AWS-omgevingen van tientallen bedrijven. Hij gebruikte daarvoor twee gehackte IAM-gebruikers van Qubole, een platform voor het verwerken van grote hoeveelheden data. Wiz onderzocht de aanval, nadat Sentra verdachte activiteit had gemeld. Volgens Sentra werden bij één klant alleen al miljoenen bestanden gestolen. Hoe Qubole zelf werd gehackt, is niet bekend.",
+    "Eerst de normale werking. Wil je een externe dienst toegang geven tot je cloudomgeving, dan geef je hem geen wachtwoord. Je maakt een rol aan met bepaalde rechten en zet in een trust policy welk extern account die rol mag 'aannemen'. De dienst vraagt dan tijdelijke sleutels op via AssumeRole. Dat is veilig, zolang het vertrouwde account veilig is. Hier was dat niet zo: wie het account van Qubole had, mocht de rollen van alle klanten aannemen die Qubole vertrouwden, ook rollen die niet meer werden gebruikt.",
+    "Volgens Wiz deed de aanvaller overal hetzelfde. Eerst de rol aannemen. Dan geheimen ophalen uit Secrets Manager, Parameter Store en de instellingen van Lambda-functies. Gevonden sleutels testte hij met de openbare tool TruffleHog, ook voor Entra ID en Okta. Daarna vroeg hij een lijst van opslagbuckets op, bekeek hij de inhoud en downloadde hij alles wat hij kon bereiken. Volgens Sentra verzamelde hij zo ongeveer 100 wachtwoorden en sleutels per zeven minuten.",
+    "Hoe zie je dit? In CloudTrail, het logboek van AWS, staat elke AssumeRole met het account dat erom vroeg. Getroffen beheerders moeten volgens het advies terugkijken vanaf 1 oktober naar toegang vanuit het Qubole-account, en daarna naar het ophalen van geheimen en S3-bestanden. Daarna: sleutels vervangen, actieve sessies intrekken, ongebruikte koppelingen verwijderen en de rechten van overgebleven rollen beperken.",
+    "Dit is een supply chain-aanval op cloudniveau. Je eigen omgeving kan goed beveiligd zijn, maar een vergeten koppeling met een leverancier blijft een open deur. Een lijst van alle externe accounts die je vertrouwt, is daarom net zo belangrijk als een lijst van je eigen gebruikers."
+   ],
+   "key_facts": [
+    "De aanval liep van 14 tot 26 oktober 2026; de aanvaller gebruikte twee gehackte IAM-gebruikers van Qubole (BleepingComputer, 10 november 2026, op basis van Wiz).",
+    "Hij nam via cross-account-rollen, ook ongebruikte, toegang over in AWS-accounts van klanten die het Qubole-account vertrouwden.",
+    "Wiz beschrijft de volgorde: AssumeRole, geheimen ophalen uit Secrets Manager, SSM Parameter Store en Lambda-omgevingsvariabelen, sleutels valideren met TruffleHog, dan ListBuckets, ListObjects, HeadObject en GetObject.",
+    "Sentra bevestigt tientallen slachtoffers, miljoenen gestolen bestanden bij één klant en een tempo van ongeveer 100 wachtwoorden en sleutels per zeven minuten; Mandiant was bij het onderzoek betrokken.",
+    "Advies: CloudTrail vanaf 1 oktober nakijken op toegang vanuit het Qubole-account, sleutels roteren, sessies intrekken, ongebruikte integraties verwijderen en rechten van rollen beperken."
+   ],
+   "article_type": "nieuws",
+   "showcase": {
+    "caption": "Zo ziet een AssumeRole er vereenvoudigd uit in CloudTrail. Belangrijk zijn het account dat de rol aanneemt (userIdentity) en de rol die wordt aangenomen. Een SIEM kan alarm slaan als een extern account een rol aanneemt die maanden niet gebruikt is.",
+    "language": "json",
+    "code": "{\n  \"eventTime\": \"2026-10-14T09:12:44Z\",\n  \"eventSource\": \"sts.amazonaws.com\",\n  \"eventName\": \"AssumeRole\",\n  \"userIdentity\": {\"type\": \"AWSAccount\", \"accountId\": \"111122223333\"},\n  \"sourceIPAddress\": \"203.0.113.10\",\n  \"requestParameters\": {\n    \"roleArn\": \"arn:aws:iam::444455556666:role/leverancier-integratie\",\n    \"roleSessionName\": \"sessie-01\"\n  }\n}",
+    "note": "Nagebouwd en ingekort voorbeeld met verzonnen accountnummers en een voorbeeldadres."
+   },
+   "terms": [
+    {
+     "term": "IAM-gebruikers",
+     "explanation": "Accounts in AWS Identity and Access Management. Ze bepalen wie in een AWS-omgeving mag inloggen en wat die persoon of applicatie daar mag doen."
+    },
+    {
+     "term": "trust policy",
+     "explanation": "Een regel bij een rol in AWS die zegt welke andere accounts die rol mogen aannemen. Het is de gastenlijst van de rol."
+    },
+    {
+     "term": "AssumeRole",
+     "explanation": "Een functie van AWS waarmee een account tijdelijke sleutels krijgt voor een rol in een ander account, met alleen de rechten van die rol."
+    },
+    {
+     "term": "CloudTrail",
+     "explanation": "Het logboek van AWS. Het legt vast wie welke actie uitvoerde in een AWS-omgeving, wanneer en vanaf welk adres."
+    },
+    {
+     "term": "opslagbuckets",
+     "explanation": "Mappen in de clouddienst Amazon S3 waarin organisaties bestanden bewaren. Wie leesrechten heeft, kan de inhoud oplijsten en downloaden."
+    },
+    {
+     "term": "supply chain",
+     "explanation": "De toeleveringsketen. Bij een supply-chain-aanval wordt software of hardware al besmet voordat die bij de klant aankomt."
+    }
+   ],
+   "learning": "SIEM, logs en detectie",
+   "soort": "incident",
+   "fit": {
+    "score": 0.55,
+    "why": "Nog geen duimpjes; cloudincident met duidelijke aanvalsstappen en logadvies."
+   },
+   "takeaway": "In de cloud geef je een leverancier toegang door zijn account te vertrouwen. Wordt dat account gehackt, dan erft de aanvaller dat vertrouwen bij al zijn klanten tegelijk.",
+   "region": "world"
+  },
+  {
    "id": "cd6455aacef5",
    "title": "Cisco BroadWorks and Openwave Flaws Actively Exploited Despite Available Patches",
    "url": "https://thehackernews.com/2026/11/cisco-broadworks-and-openwave-flaws.html",
@@ -3338,7 +3141,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.15,
+    "recency": 0.14,
     "source": 0.68,
     "quality": 0.67,
     "region": 0.02,
@@ -3507,6 +3310,99 @@
    "region": "world"
   },
   {
+   "id": "1acaa8e77a2e",
+   "title": "New SignDrop Zero-Day Exploit Turns Windows CLFS Security Feature Into SYSTEM Access",
+   "url": "https://thehackernews.com/2026/11/new-signdrop-zero-day-exploit-turns.html",
+   "source_id": "the_hacker_news",
+   "published_at": "2026-11-12T17:50:27Z",
+   "fetched_at": "2026-11-13T01:23:10.741225Z",
+   "summary": "Openbare aanvalscode laat een gewone Windows-gebruiker SYSTEM-rechten krijgen via de CLFS-driver en Microsoft Defender. Er is nog geen CVE en geen patch; misbruik is niet gemeld.",
+   "personal_relevance": "Klanten vragen bij zo'n zero-day zonder patch wat ze nu kunnen doen. Het eerlijke antwoord: het is een tweede stap, dus detectie van de eerste toegang en van plotselinge SYSTEM-rechten telt meer dan paniek over deze ene fout.",
+   "limitations": [
+    "Microsoft heeft de fout niet bevestigd; de technische beschrijving komt van de onderzoeker zelf.",
+    "De claim dat het werkt met elke antimalwaredienst met hoge rechten, is niet getest.",
+    "Of en wanneer er een patch komt, is onbekend.",
+    "De bron noemt geen concrete logkenmerken om SignDrop zelf te herkennen."
+   ],
+   "topics": [
+    "vulnerabilities_cve",
+    "attack_techniques",
+    "siem_detection"
+   ],
+   "groups": [
+    "kwetsbaarheden",
+    "aanvallen",
+    "detectie"
+   ],
+   "relevance_score": 79,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.15,
+    "source": 0.68,
+    "quality": 0.73,
+    "fit": 0.0
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-13T01:32:30Z",
+   "reading_minutes": 4,
+   "format_version": 2,
+   "headline": "SignDrop: beveiliging van Windows-logbestanden wordt opstap naar SYSTEM",
+   "story": [
+    "Een onderzoeker die zich MSNightmare noemt, zette op GitHub 'SignDrop' online: proof of concept-code waarmee een gewone gebruiker op Windows SYSTEM-rechten zou krijgen. Dat gebeurde op de dag van de Windows-updates van november. Er is geen CVE-nummer en geen patch, en Microsoft heeft de fout nog niet bevestigd.",
+    "Eerst de normale werking. CLFS (Common Log File System) is een Windows-onderdeel dat logbestanden bijhoudt, met een driver in de kernel: clfs.sys. Omdat gemanipuleerde logbestanden een bekende aanvalsroute waren, voegde Microsoft in oktober 2025 een controle toe. De driver hangt een HMAC aan elk log, met een geheime sleutel per computer. Zo leest hij alleen logs die hij zelf schreef. Naast elk log maakt hij een begeleidend .cnpf-bestand met dezelfde rechten als het log.",
+    "Daar zit de zwakke plek. Een gewone gebruiker maakt een log met paden die hij zelf kiest. Opent een proces met hoge rechten dat log, dan maakt de driver het .cnpf-bestand aan namens dat proces. Met een symbolische koppeling, een soort doorverwijzing in Windows, stuurt de aanvaller die aanmaak naar een plek naar keuze. Het resultaat is een bestand dat SYSTEM aanmaakte, maar waarin de gewone gebruiker mag schrijven. In de gepubliceerde code is het proces met hoge rechten de antimalwaredienst van Microsoft Defender. Een beveiligingsfunctie wordt zo een opstap.",
+    "Hoe urgent is het? Dit is rechtenverhoging: de aanvaller moet al op de computer zijn. Het is dus de tweede stap van een aanval, niet de eerste. Volgens de onderzoeker zijn systemen kwetsbaar waar de CLFS-controle aan staat of in de leerstand, en dat is de standaard. Onderzoekers van 78researchlab bevestigen dat de exploit werkt, maar vinden hem niet betrouwbaar genoeg voor echte aanvallen. Defender moet aan staan, en de UAC-meldingen veranderen zichtbaar. SignDrop staat niet in de KEV-lijst en misbruik is niet gemeld. Wel zijn drie eerdere Defender-lekken van dezelfde onderzoeker later misbruikt.",
+    "Wat kun je doen? Beheerders kunnen de CLFS-instelling in het register controleren. De controle uitzetten haalt je buiten bereik, maar is riskant omdat je dan een beveiliging weghaalt. Volg de updates van Microsoft. Omdat SignDrop een eerste toegang nodig heeft, blijft vroege detectie van die eerste stap, bijvoorbeeld met EDR en een SIEM, de beste verdediging."
+   ],
+   "key_facts": [
+    "SignDrop is op GitHub gepubliceerd door een onderzoeker met de naam MSNightmare, op de dag van de Windows-updates van november 2026.",
+    "Er is geen CVE en geen patch; Microsoft heeft de fout niet bevestigd en noemt hem niet in de novemberupdates.",
+    "Getest op Windows 11 26H2, een experimentele build van 26H2 en Windows Server 2025 Experimental; in scope bij CLFS-authenticatiemodus 0 (afdwingen) of 1 (leren), de standaard.",
+    "Microsoft voegde de CLFS-logauthenticatie (HMAC per computer) in oktober 2025 toe aan Windows 11 25H2 en 26H1 en Windows Server 2025.",
+    "Heewon Song van 78researchlab bevestigde dat de exploit werkt, maar noemt hem niet betrouwbaar genoeg; Defender moet aan staan en UAC-meldingen veranderen zichtbaar.",
+    "SignDrop staat niet in de KEV-lijst van CISA en er zijn geen aanvallen gemeld; drie eerdere Defender-lekken van dezelfde onderzoeker zijn wel misbruikt."
+   ],
+   "article_type": "nieuws",
+   "terms": [
+    {
+     "term": "SYSTEM-rechten",
+     "explanation": "De hoogste rechten op een Windows-computer, nog boven die van een gewone beheerder."
+    },
+    {
+     "term": "driver",
+     "explanation": "Een programma dat diep in het besturingssysteem draait, met de hoogste rechten. Een fout in een driver is daarom een geliefd doelwit voor rechtenverhoging."
+    },
+    {
+     "term": "HMAC",
+     "explanation": "Een cryptografische controlecode die aan gegevens wordt gehangen. Alleen wie de geheime sleutel kent, kan een geldige code maken; zo zie je of iets is nagemaakt of aangepast."
+    },
+    {
+     "term": "symbolische koppeling",
+     "explanation": "Een verwijzing die zegt: 'dit pad is eigenlijk dat andere pad'. Wie zo'n verwijzing slim zet, kan een programma ongemerkt naar een andere plek laten schrijven."
+    },
+    {
+     "term": "rechtenverhoging",
+     "explanation": "Een aanval waarbij iemand met beperkte rechten zichzelf meer rechten geeft, bijvoorbeeld van gewone gebruiker naar beheerder (privilege escalation)."
+    },
+    {
+     "term": "UAC",
+     "explanation": "User Account Control: de Windows-melding die vraagt of een programma wijzigingen mag aanbrengen. Hij beschermt tegen ongemerkt beheerdersgebruik."
+    }
+   ],
+   "learning": "Aanvalstechnieken uitgelegd",
+   "soort": "kwetsbaarheid",
+   "fit": {
+    "score": 0.5,
+    "why": "Nog geen duimpjes; diepe uitleg van rechtenverhoging in Windows, zonder direct misbruik."
+   },
+   "takeaway": "Rechtenverhoging misbruikt vaak een proces met hoge rechten dat iets doet namens een gewone gebruiker. Kan de gebruiker bepalen wáár dat proces een bestand aanmaakt, dan kan hij de hoge rechten van dat proces lenen.",
+   "region": "world",
+   "exploitation": "poc_openbaar",
+   "patch_status": "geen_patch"
+  },
+  {
    "id": "1838248a60d9",
    "title": "Policy and Disclosure: 2026 Edition",
    "url": "https://projectzero.google/2026/11/disclosure-policy.html",
@@ -3541,7 +3437,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.16,
+    "recency": 0.15,
     "source": 0.8,
     "quality": 0.68,
     "fit": 0.0
@@ -3602,196 +3498,6 @@
    "region": "world"
   },
   {
-   "id": "6852a83cc063",
-   "title": "Amazon-Themed ClickFix Campaign Serves Up Finger-Licking Malware",
-   "url": "https://www.huntress.com/blog/amazon-clickfix-finger",
-   "source_id": "huntress_blog",
-   "published_at": "2026-10-21T13:00:00Z",
-   "fetched_at": "2026-11-03T21:07:40.290040Z",
-   "summary": "Een advertentie in Google leidde naar een nagemaakte Amazon-pagina met een nep-CAPTCHA. Wie de instructies volgde, startte zelf een keten die eindigde in een wachtwoorddief en software voor overname op afstand.",
-   "personal_relevance": "ClickFix komt in veel incidenten terug. Met dit voorbeeld kun je klanten uitleggen waarom detectie op ongewone ingebouwde Windows-programma's en ongewone poorten waardevol is, naast bewustwording bij gebruikers.",
-   "limitations": [
-    "Huntress beschrijft niet hoe de malware zich na een herstart handhaaft.",
-    "Dat de eindlading Lumma Stealer is, noemt Huntress 'vermoedelijk'.",
-    "De macOS-variant van de aanval kon niet worden onderzocht, omdat de lading offline was.",
-    "Een deel van de aanbevelingen verwijst naar een product van Huntress."
-   ],
-   "topics": [
-    "attack_techniques",
-    "siem_detection",
-    "phishing_identity",
-    "malware"
-   ],
-   "groups": [
-    "aanvallen",
-    "detectie"
-   ],
-   "relevance_score": 78,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.05,
-    "source": 0.68,
-    "quality": 0.73,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-04T01:47:36Z",
-   "reading_minutes": 3,
-   "format_version": 2,
-   "headline": "Nep-CAPTCHA laat slachtoffer zelf malware starten met oud Windows-commando",
-   "story": [
-    "Huntress beschrijft een campagne die begint bij Google. Een gesponsord zoekresultaat voor \"amazon business\" leidde naar een nagemaakte Amazon-inlogpagina op Google Sites. Na het invullen van een e-mailadres verscheen een nep-CAPTCHA. Minstens drie klanten van Huntress zijn de afgelopen maanden getroffen. Google heeft de advertentie inmiddels verwijderd.",
-    "Dit heet ClickFix. Een klik op \"I'm not a robot\" kopieert stilletjes een opdracht naar het klembord. Daarna vraagt de pagina om het Uitvoeren-venster van Windows te openen, te plakken en op Enter te drukken. Het slachtoffer start de aanval dus zelf. Dat omzeilt beveiliging die vooral let op gedownloade bestanden. De opdracht was opgevuld met spaties en streepjes, zodat in het venster alleen een onschuldige zin zichtbaar was. Ze gebruikte finger.exe: een oud Windows-hulpprogramma dat via poort 79 informatie over een gebruiker op een andere computer opvraagt. De server van de aanvaller antwoordde met tekst die in werkelijkheid een script was, en dat script werd uitgevoerd.",
-    "Daarna volgde een lange keten. Het script haalde een legitieme Python-versie van GitHub op, vermomd als pdf, en startte een verborgen loader. Die laadde de Doina-loader in het geheugen. Vervolgens kwam een Node.js-pakket dat volgens Huntress vermoedelijk Lumma Stealer laadde: een infostealer die wachtwoorden, browsergegevens en cryptowallets steelt. Ook werd een illegale kopie van NetSupport geïnstalleerd, een RMM-programma voor overname op afstand. De server voegde bij elke download willekeurige bytes toe. Zo had elk bestand een andere hash, en heb je weinig aan een lijst met bekende hashes.",
-    "Hoe zie je het? Huntress raadt aan te alarmeren op het gebruik van finger.exe en op uitgaand verkeer via poort 79. Dat komt in de meeste netwerken bijna nooit voor. Verkeer via poort 725 kan op NetSupport wijzen. Je kunt het Uitvoeren-venster blokkeren voor gebruikers die het niet nodig hebben, al stopt dat varianten via PowerShell niet. En de belangrijkste les voor gebruikers: geen echte CAPTCHA vraagt je om tekst in een opdrachtvenster te plakken."
-   ],
-   "key_facts": [
-    "Huntress publiceerde het onderzoek op 21 oktober 2026; minstens drie Huntress-klanten zijn de afgelopen maanden getroffen.",
-    "De keten begon met een gesponsord Google-resultaat voor \"amazon business\" en een nagemaakte Amazon-pagina op Google Sites; Google heeft de advertentie verwijderd.",
-    "De ClickFix-opdracht gebruikte finger.exe; finger werkt standaard via TCP-poort 79.",
-    "Geïnstalleerde onderdelen: een Python-loader, de Doina-loader, een Node.js-pakket dat volgens Huntress vermoedelijk Lumma Stealer laadde, en een illegale kopie van NetSupport Client die via TCP-poort 725 communiceerde.",
-    "De server voegde willekeurige null-bytes toe, waardoor elke download een unieke hash had.",
-    "Huntress: ClickFix was dit jaar goed voor ongeveer 2,2 procent van de detectiesignalen in zijn EDR-dienst."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Een eenvoudige Sigma-regel die alarm slaat als finger.exe wordt gestart. Regel 1 tot 4 geven naam en ernst. Logsource zegt dat het om het starten van processen op Windows gaat. Bij selection staat waarop gezocht wordt: een programma waarvan het pad eindigt op finger.exe. Condition zegt dat dat genoeg is voor een melding.",
-    "language": "sigma",
-    "code": "title: Start van finger.exe\nstatus: experimental\ndescription: Finger wordt bijna nooit legitiem gebruikt en komt voor in ClickFix-aanvallen\nlevel: high\nlogsource:\n  product: windows\n  category: process_creation\ndetection:\n  selection:\n    Image|endswith: '\\finger.exe'\n  condition: selection",
-    "note": "Nagebouwd voorbeeld op basis van het advies van Huntress om op finger.exe te alarmeren; het stuk geeft zelf geen detectieregel."
-   },
-   "terms": [
-    {
-     "term": "CAPTCHA",
-     "explanation": "Een controle op websites die moet aantonen dat er een mens achter de computer zit, bijvoorbeeld een vinkje 'I'm not a robot' of het herkennen van plaatjes."
-    },
-    {
-     "term": "ClickFix",
-     "explanation": "Een misleidingstruc waarbij een website de bezoeker vraagt een gekopieerde opdracht zelf in Windows te plakken en uit te voeren, zogenaamd om een probleem op te lossen of te bewijzen dat hij een mens is."
-    },
-    {
-     "term": "poort",
-     "explanation": "Een genummerd 'loket' op een computer waarlangs een bepaald soort netwerkverkeer binnenkomt of vertrekt, zoals 443 voor beveiligde websites."
-    },
-    {
-     "term": "loader",
-     "explanation": "Een klein stukje malware dat alleen de volgende, grotere malware ophaalt en start. Zo blijft de eerste stap klein en minder opvallend."
-    },
-    {
-     "term": "infostealer",
-     "explanation": "Malware die gegevens van een computer steelt, zoals opgeslagen wachtwoorden, browsercookies en cryptowallets, en die naar de aanvaller stuurt."
-    },
-    {
-     "term": "RMM",
-     "explanation": "Remote monitoring and management: software waarmee IT-beheerders computers op afstand overnemen en beheren. Aanvallers misbruiken het omdat het legitiem lijkt."
-    }
-   ],
-   "learning": "Aanvalstechnieken uitgelegd",
-   "soort": "onderzoek",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; een concrete aanvalsketen met heldere detectiesignalen."
-   },
-   "takeaway": "Bij ClickFix voert het slachtoffer zelf de aanval uit, vaak met een ingebouwd Windows-programma. Detectie werkt daarom beter op gedrag (welk programma maakt welke verbinding) dan op bekende bestanden.",
-   "region": "world"
-  },
-  {
-   "id": "1204de495376",
-   "title": "“Next Exploit Opportunities”: How a Threat Actor Used AI to Help Plan and Execute Multiple Types of Cybercrime Activities",
-   "url": "https://unit42.paloaltonetworks.com/ai-assisted-cybercrime-analysis/",
-   "source_id": "unit42",
-   "published_at": "2026-10-21T14:00:24Z",
-   "fetched_at": "2026-11-03T21:07:40.082335Z",
-   "summary": "Unit 42 volgde een crimineel die met een 'gekraakt' AI-model inbraken plande en tools liet bouwen. Bij een Indiase universiteit haalde hij met een zwak beheerderswachtwoord een database met studentgegevens leeg.",
-   "personal_relevance": "Klanten vragen vaak of AI aanvallers 'superkrachten' geeft. Dit voorbeeld laat zien dat AI vooral het werk versnelt, en dat basismaatregelen zoals sterke wachtwoorden en afgeschermde databases nog steeds het verschil maken.",
-   "limitations": [
-    "Unit 42 geeft geen data of tijdlijn van de aanvallen.",
-    "Of de geldige WordPress-inlog daarna is gebruikt, staat niet in het stuk.",
-    "Unit 42 is onderdeel van Palo Alto Networks en noemt eigen producten als bescherming."
-   ],
-   "topics": [
-    "attack_techniques",
-    "threat_intelligence",
-    "incidents_breaches"
-   ],
-   "groups": [
-    "aanvallen",
-    "ti",
-    "incidenten"
-   ],
-   "relevance_score": 78,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.05,
-    "source": 0.8,
-    "quality": 0.67,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-04T01:44:55Z",
-   "reading_minutes": 3,
-   "format_version": 2,
-   "headline": "Crimineel laat AI-assistent hacks plannen en scripts schrijven",
-   "story": [
-    "Unit 42, het onderzoeksteam van Palo Alto Networks, beschrijft een aanvaller met de schuilnaam BUGSTER. Hij is volgens Unit 42 uit op geld en richtte zich vooral op doelwitten in India. Hij gebruikte AI-assistenten om aanvallen te plannen en tools te schrijven. Bevestigd is een inbraak bij een Indiase openbare universiteit. Daar kwam hij binnen met een zwak wachtwoord van een beheerder en haalde hij een MongoDB-database leeg, met onder meer duizenden gegevens van studenten en docenten.",
-    "AI-modellen hebben veiligheidsregels: ze weigeren te helpen bij aanvallen. BUGSTER omzeilde dat met een jailbreak. Hij overschreef de basisinstructies van het model, de system prompt. Hij testte meerdere modellen en schreef zelfs een script dat bijhield welk model weigerde. Uiteindelijk koos hij DeepSeek V4, dat hij via Telegram aanstuurde. Code liet hij maken in de programmeeromgeving Cursor, waarbij een eigen script de ingebouwde controles uitschakelde.",
-    "Bij een andere universiteit liet hij zien hoe eenvoudig verkenning kan zijn. WordPress, een veelgebruikt systeem voor websites, toont bij berichten de naam van de auteur. De directe lijst met gebruikers werd geblokkeerd door een WAF. Maar via de auteursvelden en een lijst met auteurspagina's vond hij toch 13 actieve gebruikers met hun echte naam. Daarna probeerde een zelfgebouwde tool 117 gebruikersnamen met 28 veelgebruikte wachtwoorden: een brute force-aanval. Eén combinatie werd als geldig gemeld. Een andere tool zocht op websites naar uitgelekte geheimen, zoals cloudsleutels in configuratiebestanden.",
-    "Unit 42 noemt de tools eenvoudig. Het effect kwam vooral van basisfouten bij de slachtoffers: zwakke wachtwoorden, een database die bereikbaar was en uitgelekte sleutels. In de logs van een webserver valt zo'n aanval op als een reeks inlogpogingen op dezelfde inlogpagina, vanaf één adres. Plannen voor telefoonfraude via VoIP en het kraken van wifi waren volgens Unit 42 nog in voorbereiding of alleen ingeschat. De les: AI verlaagt de drempel voor minder ervaren criminelen, maar de verdediging blijft de basis."
-   ],
-   "key_facts": [
-    "Unit 42 publiceerde het onderzoek op 21 oktober 2026; de aanvaller gebruikt de naam BUGSTER en is volgens Unit 42 financieel gemotiveerd.",
-    "Bevestigd: een inbraak bij een Indiase openbare universiteit via een beheerdersaccount met een zwak wachtwoord, waarbij een MongoDB-database met gegevens van studenten en docenten werd leeggehaald.",
-    "De aanvaller gebruikte DeepSeek V4 via het Hermes Agent-framework en Telegram, en omzeilde de veiligheidsregels met een aangepaste system prompt; code liet hij schrijven in Cursor.",
-    "Bij een andere Indiase universiteit vond hij 13 actieve WordPress-gebruikers ondanks een WAF-blokkade, en meldde een brute-forcetool met 117 gebruikersnamen en 28 wachtwoorden één geldige inlog.",
-    "VoIP-fraude was volgens Unit 42 nog in de planningsfase; wifi-kraken en het in kaart brengen van cryptobezitters zijn inschattingen van Unit 42."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Zo ziet een brute force-aanval op een WordPress-site eruit in het log van de webserver. Eerst vraagt de aanvaller de lijst met auteurspagina's op. Daarna volgen snel achter elkaar inlogpogingen. Een 200 betekent dat de inlogpagina terugkwam (mislukt), de 302 is een doorverwijzing na een geslaagde inlog.",
-    "language": "log",
-    "code": "203.0.113.25 - - [12/Oct/2026:03:10:02 +0000] \"GET /author-sitemap.xml HTTP/1.1\" 200 1840\n203.0.113.25 - - [12/Oct/2026:03:11:40 +0000] \"POST /wp-login.php HTTP/1.1\" 200 4120\n203.0.113.25 - - [12/Oct/2026:03:11:41 +0000] \"POST /wp-login.php HTTP/1.1\" 200 4120\n203.0.113.25 - - [12/Oct/2026:03:11:41 +0000] \"POST /wp-login.php HTTP/1.1\" 200 4120\n203.0.113.25 - - [12/Oct/2026:03:11:42 +0000] \"POST /wp-login.php HTTP/1.1\" 302 0",
-    "note": "Nagebouwd voorbeeld met een voorbeeldadres en verzonnen tijden; het onderzoek geeft geen logregels."
-   },
-   "terms": [
-    {
-     "term": "jailbreak",
-     "explanation": "Een truc om de veiligheidsregels van een AI-model te omzeilen, zodat het toch helpt bij iets wat het normaal weigert."
-    },
-    {
-     "term": "system prompt",
-     "explanation": "De basisinstructies die een AI-model vóór elk gesprek meekrijgt, bijvoorbeeld welke vragen het mag beantwoorden. Wie die kan overschrijven, kan het gedrag van het model veranderen."
-    },
-    {
-     "term": "WAF",
-     "explanation": "Web application firewall: een filter voor een website dat verdachte webverzoeken herkent en tegenhoudt, zoals bekende aanvalspatronen."
-    },
-    {
-     "term": "brute force",
-     "explanation": "Heel veel combinaties van gebruikersnaam en wachtwoord achter elkaar proberen tot er één werkt. Meestal geautomatiseerd met een script."
-    },
-    {
-     "term": "MongoDB",
-     "explanation": "Een veelgebruikte database die gegevens als documenten opslaat in plaats van in tabellen. Staat hij zonder goede beveiliging open, dan kan iedereen de gegevens uitlezen."
-    },
-    {
-     "term": "VoIP",
-     "explanation": "Voice over IP: bellen via internet in plaats van via het klassieke telefoonnet."
-    }
-   ],
-   "learning": "Aanvalstechnieken uitgelegd",
-   "soort": "onderzoek",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; een concreet voorbeeld van hoe aanvallers AI inzetten, met herkenbare aanvalsstappen."
-   },
-   "takeaway": "Een jailbreak omzeilt de veiligheidsregels van een AI-model met slimme instructies. Maar de inbraak zelf lukte door klassieke fouten: een zwak beheerderswachtwoord en een bereikbare database.",
-   "region": "world"
-  },
-  {
    "id": "08252db330fb",
    "title": "IR trends Q3 2026: Actors impersonate IT help desks in vishing attacks as ransomware activity increases",
    "url": "https://blog.talosintelligence.com/ir-trends-q3-2026/",
@@ -3819,7 +3525,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.8,
     "quality": 0.65,
     "fit": 0.05
@@ -4059,7 +3765,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.16,
+    "recency": 0.15,
     "source": 0.68,
     "quality": 0.67,
     "fit": 0.05
@@ -4218,107 +3924,6 @@
    "region": "world"
   },
   {
-   "id": "875e59480304",
-   "title": "Fake-download campaign uses trojanized installers to deliver monetization payloads",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/03/fake-download-campaign-uses-trojanized-installers-deliver-monetization-payloads/",
-   "source_id": "microsoft_threat_intel",
-   "published_at": "2026-11-03T17:32:47Z",
-   "fetched_at": "2026-11-03T21:07:39.907698Z",
-   "summary": "Microsoft beschrijft een campagne met nagemaakte installatieprogramma's voor gekraakte software. Die installeren stilletjes software die je internetverbinding doorverkoopt of je pc laat rekenen.",
-   "personal_relevance": "Niet elke besmetting is ransomware: dit soort 'grijze' software kost rekenkracht, bandbreedte en reputatie. Een goed voorbeeld van hoe EDR- en SIEM-gegevens samen een installatieketen zichtbaar maken.",
-   "limitations": [
-    "Microsoft noemt geen aantallen slachtoffers, geen tijdvak en geen dader.",
-    "Het artikel spreekt elkaar tegen over het aantal bevestigde verdienmodellen (drie in de tekst, twee in een tabel).",
-    "De betekenis van een aantal onderdelen in de webadressen is volgens Microsoft niet bevestigd."
-   ],
-   "official_docs": [
-    {
-     "label": "Microsoft Threat Intelligence: fake-download campaign",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/11/03/fake-download-campaign-uses-trojanized-installers-deliver-monetization-payloads/"
-    }
-   ],
-   "topics": [
-    "siem_detection",
-    "threat_intelligence",
-    "malware"
-   ],
-   "groups": [
-    "detectie",
-    "ti",
-    "aanvallen"
-   ],
-   "relevance_score": 77,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.1,
-    "source": 0.8,
-    "quality": 0.6,
-    "fit": 0.0
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-03T21:46:00Z",
-   "reading_minutes": 3,
-   "format_version": 2,
-   "headline": "Nep-installers voor gekraakte software maken van je pc een verdienmodel",
-   "story": [
-    "Wie zoekt naar gekraakte software, gratis games, activators of plug-ins, komt op downloadsites met nep-installers. Microsoft Threat Intelligence beschrijft hoe die installers eruitzien als een normale Windows-installatie met Inno Setup, een veelgebruikt programma om installers te maken. Maar op de achtergrond installeren ze andere software.",
-    "Die software verdient geld met jouw computer. Microsoft bevestigt onder meer een proxyprogramma dat internetverkeer van anderen via de besmette computer stuurt, en rekensoftware die de processor en schijf laat werken (resource hijacking). Ook adware-achtige hulpprogramma's kwamen mee. Volgens Microsoft gebeurt dit vaak zonder dat de gebruiker het weet of ermee instemt.",
-    "Hoe blijft het zitten? Het proxyprogramma maakt drie geplande taken die met SYSTEM-rechten draaien: bij het opstarten, elke vijf minuten via een verborgen PowerShell-script, en elk uur. Tijdens de installatie meldt de installer bij een wisselend domein of elk onderdeel gelukt is.",
-    "Microsoft adviseert geen gekraakte software te gebruiken, bescherming tegen mogelijk ongewenste software (PUA) aan te zetten en geplande taken met SYSTEM-rechten na te lopen. Belangrijker voor organisaties: kijk naar de hele installatiesessie, niet naar losse gebeurtenissen."
-   ],
-   "key_facts": [
-    "Microsoft Threat Intelligence publiceerde op 3 november 2026 over een campagne met nagemaakte Inno Setup-installers.",
-    "Lokmiddelen waren onder meer audio-plug-ins, een kraak van een databasetool, autoclickers, een drivertool en een stemvervormer.",
-    "Bevestigde verdienmodellen: een proxy- of bandbreedteprogramma, rekensoftware (BOINC met VirtualBox) en adware-achtige hulpprogramma's.",
-    "Het proxyprogramma maakt drie geplande taken met SYSTEM-rechten, waarvan één elke vijf minuten een verborgen PowerShell-script draait.",
-    "Er is geen kwetsbaarheid misbruikt; de besmetting hangt af van een gebruiker die de installer zelf start."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Een zoekopdracht in KQL uit het advies van Microsoft. Regel 1 kiest de netwerkgebeurtenissen. Regel 2 zoekt webadressen met de code van de installer. Regel 3 houdt alleen de meldingen over geslaagde of mislukte installaties over. Regel 4 toont tijd, computer, adres en het programma dat het verzoek deed.",
-    "language": "kql",
-    "code": "DeviceNetworkEvents\n| where RemoteUrl has \"d=inno\"\n| where RemoteUrl has_any (\"r=offer_execution\", \"r=offer_execution_fail\")\n| project Timestamp, DeviceName, RemoteUrl, InitiatingProcessFileName",
-    "note": "Overgenomen uit het artikel van Microsoft; controleer de velden tegen je eigen omgeving voordat je hem gebruikt."
-   },
-   "terms": [
-    {
-     "term": "resource hijacking",
-     "explanation": "Het stiekem gebruiken van de rekenkracht, schijf of internetverbinding van een andermans computer, bijvoorbeeld om geld te verdienen."
-    },
-    {
-     "term": "adware",
-     "explanation": "Software die ongevraagd advertenties toont of verkeer naar reclame stuurt. Niet altijd strikt kwaadaardig, maar meestal ongewenst."
-    },
-    {
-     "term": "geplande taken",
-     "explanation": "Taken die Windows automatisch op vaste momenten of bij het opstarten uitvoert. Aanvallers gebruiken ze om hun software steeds opnieuw te laten draaien."
-    },
-    {
-     "term": "SYSTEM-rechten",
-     "explanation": "De hoogste rechten op een Windows-computer, nog boven die van een gewone beheerder."
-    },
-    {
-     "term": "PUA",
-     "explanation": "Potentially unwanted application: software die geen echte malware is, maar wel ongewenst, zoals adware of meegeïnstalleerde extra's."
-    }
-   ],
-   "learning": "SIEM, logs en detectie",
-   "soort": "onderzoek",
-   "fit": {
-    "score": 0.5,
-    "why": "Nog geen duimpjes; malware-onderzoek met een concrete zoekopdracht, maar minder ernstig dan een inbraak."
-   },
-   "customer_questions": [
-    "Mogen medewerkers bij jullie zelf software installeren, en zie je dat terug in de logs?",
-    "Staat de bescherming tegen mogelijk ongewenste software (PUA) aan?",
-    "Kijken jullie wel eens naar nieuwe geplande taken met SYSTEM-rechten?"
-   ],
-   "takeaway": "Gekraakte software is een klassieke besmettingsroute: de gebruiker start zelf de installer. Geplande taken zijn een veelgebruikte manier om software na een herstart terug te laten komen, en daarom een goed punt om op te monitoren.",
-   "region": "world"
-  },
-  {
    "id": "d37e24abb537",
    "title": "Hackers Deploy Malware in Fresh ScreenConnect Campaign",
    "url": "https://www.securityweek.com/hackers-deploy-malware-in-fresh-screenconnect-campaign/",
@@ -4418,6 +4023,107 @@
    "region": "world",
    "exploitation": "actief_misbruikt",
    "patch_status": "workaround"
+  },
+  {
+   "id": "875e59480304",
+   "title": "Fake-download campaign uses trojanized installers to deliver monetization payloads",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/03/fake-download-campaign-uses-trojanized-installers-deliver-monetization-payloads/",
+   "source_id": "microsoft_threat_intel",
+   "published_at": "2026-11-03T17:32:47Z",
+   "fetched_at": "2026-11-03T21:07:39.907698Z",
+   "summary": "Microsoft beschrijft een campagne met nagemaakte installatieprogramma's voor gekraakte software. Die installeren stilletjes software die je internetverbinding doorverkoopt of je pc laat rekenen.",
+   "personal_relevance": "Niet elke besmetting is ransomware: dit soort 'grijze' software kost rekenkracht, bandbreedte en reputatie. Een goed voorbeeld van hoe EDR- en SIEM-gegevens samen een installatieketen zichtbaar maken.",
+   "limitations": [
+    "Microsoft noemt geen aantallen slachtoffers, geen tijdvak en geen dader.",
+    "Het artikel spreekt elkaar tegen over het aantal bevestigde verdienmodellen (drie in de tekst, twee in een tabel).",
+    "De betekenis van een aantal onderdelen in de webadressen is volgens Microsoft niet bevestigd."
+   ],
+   "official_docs": [
+    {
+     "label": "Microsoft Threat Intelligence: fake-download campaign",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/11/03/fake-download-campaign-uses-trojanized-installers-deliver-monetization-payloads/"
+    }
+   ],
+   "topics": [
+    "siem_detection",
+    "threat_intelligence",
+    "malware"
+   ],
+   "groups": [
+    "detectie",
+    "ti",
+    "aanvallen"
+   ],
+   "relevance_score": 76,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.1,
+    "source": 0.8,
+    "quality": 0.6,
+    "fit": 0.0
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-03T21:46:00Z",
+   "reading_minutes": 3,
+   "format_version": 2,
+   "headline": "Nep-installers voor gekraakte software maken van je pc een verdienmodel",
+   "story": [
+    "Wie zoekt naar gekraakte software, gratis games, activators of plug-ins, komt op downloadsites met nep-installers. Microsoft Threat Intelligence beschrijft hoe die installers eruitzien als een normale Windows-installatie met Inno Setup, een veelgebruikt programma om installers te maken. Maar op de achtergrond installeren ze andere software.",
+    "Die software verdient geld met jouw computer. Microsoft bevestigt onder meer een proxyprogramma dat internetverkeer van anderen via de besmette computer stuurt, en rekensoftware die de processor en schijf laat werken (resource hijacking). Ook adware-achtige hulpprogramma's kwamen mee. Volgens Microsoft gebeurt dit vaak zonder dat de gebruiker het weet of ermee instemt.",
+    "Hoe blijft het zitten? Het proxyprogramma maakt drie geplande taken die met SYSTEM-rechten draaien: bij het opstarten, elke vijf minuten via een verborgen PowerShell-script, en elk uur. Tijdens de installatie meldt de installer bij een wisselend domein of elk onderdeel gelukt is.",
+    "Microsoft adviseert geen gekraakte software te gebruiken, bescherming tegen mogelijk ongewenste software (PUA) aan te zetten en geplande taken met SYSTEM-rechten na te lopen. Belangrijker voor organisaties: kijk naar de hele installatiesessie, niet naar losse gebeurtenissen."
+   ],
+   "key_facts": [
+    "Microsoft Threat Intelligence publiceerde op 3 november 2026 over een campagne met nagemaakte Inno Setup-installers.",
+    "Lokmiddelen waren onder meer audio-plug-ins, een kraak van een databasetool, autoclickers, een drivertool en een stemvervormer.",
+    "Bevestigde verdienmodellen: een proxy- of bandbreedteprogramma, rekensoftware (BOINC met VirtualBox) en adware-achtige hulpprogramma's.",
+    "Het proxyprogramma maakt drie geplande taken met SYSTEM-rechten, waarvan één elke vijf minuten een verborgen PowerShell-script draait.",
+    "Er is geen kwetsbaarheid misbruikt; de besmetting hangt af van een gebruiker die de installer zelf start."
+   ],
+   "article_type": "nieuws",
+   "showcase": {
+    "caption": "Een zoekopdracht in KQL uit het advies van Microsoft. Regel 1 kiest de netwerkgebeurtenissen. Regel 2 zoekt webadressen met de code van de installer. Regel 3 houdt alleen de meldingen over geslaagde of mislukte installaties over. Regel 4 toont tijd, computer, adres en het programma dat het verzoek deed.",
+    "language": "kql",
+    "code": "DeviceNetworkEvents\n| where RemoteUrl has \"d=inno\"\n| where RemoteUrl has_any (\"r=offer_execution\", \"r=offer_execution_fail\")\n| project Timestamp, DeviceName, RemoteUrl, InitiatingProcessFileName",
+    "note": "Overgenomen uit het artikel van Microsoft; controleer de velden tegen je eigen omgeving voordat je hem gebruikt."
+   },
+   "terms": [
+    {
+     "term": "resource hijacking",
+     "explanation": "Het stiekem gebruiken van de rekenkracht, schijf of internetverbinding van een andermans computer, bijvoorbeeld om geld te verdienen."
+    },
+    {
+     "term": "adware",
+     "explanation": "Software die ongevraagd advertenties toont of verkeer naar reclame stuurt. Niet altijd strikt kwaadaardig, maar meestal ongewenst."
+    },
+    {
+     "term": "geplande taken",
+     "explanation": "Taken die Windows automatisch op vaste momenten of bij het opstarten uitvoert. Aanvallers gebruiken ze om hun software steeds opnieuw te laten draaien."
+    },
+    {
+     "term": "SYSTEM-rechten",
+     "explanation": "De hoogste rechten op een Windows-computer, nog boven die van een gewone beheerder."
+    },
+    {
+     "term": "PUA",
+     "explanation": "Potentially unwanted application: software die geen echte malware is, maar wel ongewenst, zoals adware of meegeïnstalleerde extra's."
+    }
+   ],
+   "learning": "SIEM, logs en detectie",
+   "soort": "onderzoek",
+   "fit": {
+    "score": 0.5,
+    "why": "Nog geen duimpjes; malware-onderzoek met een concrete zoekopdracht, maar minder ernstig dan een inbraak."
+   },
+   "customer_questions": [
+    "Mogen medewerkers bij jullie zelf software installeren, en zie je dat terug in de logs?",
+    "Staat de bescherming tegen mogelijk ongewenste software (PUA) aan?",
+    "Kijken jullie wel eens naar nieuwe geplande taken met SYSTEM-rechten?"
+   ],
+   "takeaway": "Gekraakte software is een klassieke besmettingsroute: de gebruiker start zelf de installer. Geplande taken zijn een veelgebruikte manier om software na een herstart terug te laten komen, en daarom een goed punt om op te monitoren.",
+   "region": "world"
   },
   {
    "id": "842bc764ab47",
@@ -4637,7 +4343,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.11,
+    "recency": 0.1,
     "source": 0.68,
     "quality": 0.57,
     "region": 0.01,
@@ -4733,7 +4439,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.11,
+    "recency": 0.1,
     "source": 0.68,
     "quality": 0.57,
     "region": 0.01,
@@ -4829,7 +4535,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.68,
     "quality": 0.63,
     "fit": 0.0
@@ -5018,7 +4724,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.18,
+    "recency": 0.17,
     "source": 0.68,
     "quality": 0.57,
     "fit": 0.0
@@ -5319,7 +5025,7 @@
    "relevance_score": 70,
    "score_parts": {
     "topic": 0.85,
-    "recency": 0.11,
+    "recency": 0.1,
     "source": 0.68,
     "quality": 0.7,
     "fit": 0.05
@@ -5966,17 +5672,6 @@
    ]
   },
   {
-   "term": "app-only",
-   "explanation": "Een manier van inloggen waarbij een applicatie zelf inlogt met een eigen sleutel of certificaat, zonder dat er een gebruiker bij is. Er is dus ook geen MFA van een gebruiker.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "f8af8b71c7c1",
-     "title": "Microsoft: Chinese groep misbruikt app-sleutels van ConnectWise met AI"
-    }
-   ]
-  },
-  {
    "term": "applicatiecontrole",
    "explanation": "Beleid dat bepaalt welke programma's en bestanden op een computer mogen draaien; alles wat niet is toegestaan, wordt geblokkeerd.",
    "refs": [
@@ -6075,17 +5770,6 @@
    ]
   },
   {
-   "term": "brute force",
-   "explanation": "Heel veel combinaties van gebruikersnaam en wachtwoord achter elkaar proberen tot er één werkt. Meestal geautomatiseerd met een script.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "1204de495376",
-     "title": "Crimineel laat AI-assistent hacks plannen en scripts schrijven"
-    }
-   ]
-  },
-  {
    "term": "buffer overflow",
    "explanation": "Een fout waarbij een programma meer gegevens in een stuk geheugen schrijft dan erin past. Het teveel overschrijft wat ernaast staat, soms zelfs instructies van het programma.",
    "refs": [
@@ -6104,17 +5788,6 @@
      "kind": "a",
      "id": "08252db330fb",
      "title": "Talos: aanvallers bellen als 'IT-helpdesk', ransomware neemt toe"
-    }
-   ]
-  },
-  {
-   "term": "C-extensies",
-   "explanation": "Uitbreidingen van PostgreSQL die in de programmeertaal C zijn geschreven en tot een programma zijn omgezet. Ze draaien in de database zelf en moeten passen bij de versie van de kern.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "e05f7a78ce38",
-     "title": "PostgreSQL dicht 52 lekken, waaronder een 22 jaar oude typefout"
     }
    ]
   },
@@ -6142,17 +5815,6 @@
      "kind": "a",
      "id": "bee0f7d9c4fe",
      "title": "Aanvallers houden toegang tot Linux-servers met legitiem GSocket"
-    }
-   ]
-  },
-  {
-   "term": "CAPTCHA",
-   "explanation": "Een controle op websites die moet aantonen dat er een mens achter de computer zit, bijvoorbeeld een vinkje 'I'm not a robot' of het herkennen van plaatjes.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "6852a83cc063",
-     "title": "Nep-CAPTCHA laat slachtoffer zelf malware starten met oud Windows-commando"
     }
    ]
   },
@@ -6191,11 +5853,6 @@
      "kind": "a",
      "id": "11515cc0259f",
      "title": "ClickFix wordt volwassen: van nep-CAPTCHA tot de domeincontroller"
-    },
-    {
-     "kind": "a",
-     "id": "6852a83cc063",
-     "title": "Nep-CAPTCHA laat slachtoffer zelf malware starten met oud Windows-commando"
     }
    ]
   },
@@ -6473,6 +6130,17 @@
    ]
   },
   {
+   "term": "driver",
+   "explanation": "Een programma dat diep in het besturingssysteem draait, met de hoogste rechten. Een fout in een driver is daarom een geliefd doelwit voor rechtenverhoging.",
+   "refs": [
+    {
+     "kind": "a",
+     "id": "1acaa8e77a2e",
+     "title": "SignDrop: beveiliging van Windows-logbestanden wordt opstap naar SYSTEM"
+    }
+   ]
+  },
+  {
    "term": "EdgeTransport.exe",
    "explanation": "Het Windows-proces van Exchange dat de mailstroom verwerkt: inkomende en uitgaande berichten gaan erdoorheen. Code die daarin draait, ziet dus alle mail.",
    "refs": [
@@ -6519,11 +6187,6 @@
    "term": "end-of-life",
    "explanation": "De fase waarin een maker een product niet meer ondersteunt. Er komen geen updates meer, ook niet voor nieuwe beveiligingslekken.",
    "refs": [
-    {
-     "kind": "a",
-     "id": "e05f7a78ce38",
-     "title": "PostgreSQL dicht 52 lekken, waaronder een 22 jaar oude typefout"
-    },
     {
      "kind": "a",
      "id": "ce55129e00e3",
@@ -6690,6 +6353,17 @@
    ]
   },
   {
+   "term": "HMAC",
+   "explanation": "Een cryptografische controlecode die aan gegevens wordt gehangen. Alleen wie de geheime sleutel kent, kan een geldige code maken; zo zie je of iets is nagemaakt of aangepast.",
+   "refs": [
+    {
+     "kind": "a",
+     "id": "1acaa8e77a2e",
+     "title": "SignDrop: beveiliging van Windows-logbestanden wordt opstap naar SYSTEM"
+    }
+   ]
+  },
+  {
    "term": "honeypot",
    "explanation": "Een lokserver die verdedigers expres neerzetten om aanvallers te lokken en te zien wat ze doen.",
    "refs": [
@@ -6768,11 +6442,6 @@
      "kind": "a",
      "id": "94ac3c3bdec2",
      "title": "Vercel koppelt inlogsessies aan je apparaat tegen gestolen cookies"
-    },
-    {
-     "kind": "a",
-     "id": "6852a83cc063",
-     "title": "Nep-CAPTCHA laat slachtoffer zelf malware starten met oud Windows-commando"
     }
    ]
   },
@@ -6816,17 +6485,6 @@
      "kind": "a",
      "id": "7b72d51a9df2",
      "title": "KeyDrift: malware op Cisco SD-WAN steelt de sleutels van het netwerk"
-    }
-   ]
-  },
-  {
-   "term": "jailbreak",
-   "explanation": "Een truc om de veiligheidsregels van een AI-model te omzeilen, zodat het toch helpt bij iets wat het normaal weigert.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "1204de495376",
-     "title": "Crimineel laat AI-assistent hacks plannen en scripts schrijven"
     }
    ]
   },
@@ -6902,11 +6560,6 @@
      "kind": "a",
      "id": "9fcf62b29cf8",
      "title": "AI-agenten zoeken op GitHub naar gelekte app-sleutels en breken in"
-    },
-    {
-     "kind": "a",
-     "id": "f8af8b71c7c1",
-     "title": "Microsoft: Chinese groep misbruikt app-sleutels van ConnectWise met AI"
     }
    ]
   },
@@ -6971,17 +6624,6 @@
    ]
   },
   {
-   "term": "loader",
-   "explanation": "Een klein stukje malware dat alleen de volgende, grotere malware ophaalt en start. Zo blijft de eerste stap klein en minder opvallend.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "6852a83cc063",
-     "title": "Nep-CAPTCHA laat slachtoffer zelf malware starten met oud Windows-commando"
-    }
-   ]
-  },
-  {
    "term": "lokale accounts",
    "explanation": "Accounts die direct op een apparaat zelf zijn aangemaakt, los van de centrale gebruikersadministratie. Ze vallen daardoor vaak buiten centrale regels zoals MFA.",
    "refs": [
@@ -7037,28 +6679,6 @@
      "kind": "a",
      "id": "08252db330fb",
      "title": "Talos: aanvallers bellen als 'IT-helpdesk', ransomware neemt toe"
-    }
-   ]
-  },
-  {
-   "term": "Microsoft Graph",
-   "explanation": "De centrale toegangsweg (API) tot gegevens in Microsoft 365, zoals mail, bestanden, gebruikers en groepen. Apps en beheertools gebruiken het, aanvallers ook.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "f8af8b71c7c1",
-     "title": "Microsoft: Chinese groep misbruikt app-sleutels van ConnectWise met AI"
-    }
-   ]
-  },
-  {
-   "term": "MongoDB",
-   "explanation": "Een veelgebruikte database die gegevens als documenten opslaat in plaats van in tabellen. Staat hij zonder goede beveiliging open, dan kan iedereen de gegevens uitlezen.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "1204de495376",
-     "title": "Crimineel laat AI-assistent hacks plannen en scripts schrijven"
     }
    ]
   },
@@ -7237,11 +6857,6 @@
    "refs": [
     {
      "kind": "a",
-     "id": "f8af8b71c7c1",
-     "title": "Microsoft: Chinese groep misbruikt app-sleutels van ConnectWise met AI"
-    },
-    {
-     "kind": "a",
      "id": "df100ad46108",
      "title": "Drie zero-days in Ivanti-vpn samen gebruikt om root te worden"
     }
@@ -7329,17 +6944,6 @@
    ]
   },
   {
-   "term": "PL/pgSQL",
-   "explanation": "De ingebouwde programmeertaal van PostgreSQL. Ontwikkelaars schrijven er functies mee die in de database zelf draaien.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "e05f7a78ce38",
-     "title": "PostgreSQL dicht 52 lekken, waaronder een 22 jaar oude typefout"
-    }
-   ]
-  },
-  {
    "term": "plug-in",
    "explanation": "Een uitbreiding voor WordPress die extra functies toevoegt. Plug-ins draaien als PHP-code op de server, dus wie er een mag installeren, kan code laten draaien.",
    "refs": [
@@ -7347,17 +6951,6 @@
      "kind": "a",
      "id": "0914d818aa9e",
      "title": "Misbruikt WordPress-lek: aanval tijdens de update zelf"
-    }
-   ]
-  },
-  {
-   "term": "poort",
-   "explanation": "Een genummerd 'loket' op een computer waarlangs een bepaald soort netwerkverkeer binnenkomt of vertrekt, zoals 443 voor beveiligde websites.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "6852a83cc063",
-     "title": "Nep-CAPTCHA laat slachtoffer zelf malware starten met oud Windows-commando"
     }
    ]
   },
@@ -7461,6 +7054,11 @@
      "kind": "a",
      "id": "c0eea237828e",
      "title": "Check Point-gateways via PHP2Shell gehackt, daarna ESXi gewist"
+    },
+    {
+     "kind": "a",
+     "id": "1acaa8e77a2e",
+     "title": "SignDrop: beveiliging van Windows-logbestanden wordt opstap naar SYSTEM"
     }
    ]
   },
@@ -7559,11 +7157,6 @@
      "kind": "a",
      "id": "ed98e46a8b24",
      "title": "N-able haalt N-central offline na publicatie van ruim 30 lekken"
-    },
-    {
-     "kind": "a",
-     "id": "6852a83cc063",
-     "title": "Nep-CAPTCHA laat slachtoffer zelf malware starten met oud Windows-commando"
     },
     {
      "kind": "a",
@@ -7726,11 +7319,6 @@
      "kind": "a",
      "id": "9fcf62b29cf8",
      "title": "AI-agenten zoeken op GitHub naar gelekte app-sleutels en breken in"
-    },
-    {
-     "kind": "a",
-     "id": "f8af8b71c7c1",
-     "title": "Microsoft: Chinese groep misbruikt app-sleutels van ConnectWise met AI"
     }
    ]
   },
@@ -7904,11 +7492,6 @@
     },
     {
      "kind": "a",
-     "id": "f8af8b71c7c1",
-     "title": "Microsoft: Chinese groep misbruikt app-sleutels van ConnectWise met AI"
-    },
-    {
-     "kind": "a",
      "id": "30b15a7c5706",
      "title": "Fabrikant bouwde achterdeur in 1,3 miljoen tv-kastjes, zegt Google"
     }
@@ -7926,13 +7509,13 @@
    ]
   },
   {
-   "term": "system prompt",
-   "explanation": "De basisinstructies die een AI-model vóór elk gesprek meekrijgt, bijvoorbeeld welke vragen het mag beantwoorden. Wie die kan overschrijven, kan het gedrag van het model veranderen.",
+   "term": "symbolische koppeling",
+   "explanation": "Een verwijzing die zegt: 'dit pad is eigenlijk dat andere pad'. Wie zo'n verwijzing slim zet, kan een programma ongemerkt naar een andere plek laten schrijven.",
    "refs": [
     {
      "kind": "a",
-     "id": "1204de495376",
-     "title": "Crimineel laat AI-assistent hacks plannen en scripts schrijven"
+     "id": "1acaa8e77a2e",
+     "title": "SignDrop: beveiliging van Windows-logbestanden wordt opstap naar SYSTEM"
     }
    ]
   },
@@ -7940,6 +7523,11 @@
    "term": "SYSTEM-rechten",
    "explanation": "De hoogste rechten op een Windows-computer, nog boven die van een gewone beheerder.",
    "refs": [
+    {
+     "kind": "a",
+     "id": "1acaa8e77a2e",
+     "title": "SignDrop: beveiliging van Windows-logbestanden wordt opstap naar SYSTEM"
+    },
     {
      "kind": "a",
      "id": "875e59480304",
@@ -8061,13 +7649,13 @@
    ]
   },
   {
-   "term": "type confusion",
-   "explanation": "Een fout waarbij software gegevens van het ene type leest alsof het een ander type is. Zo kan een getal per ongeluk als geheugenadres worden gebruikt, wat een aanvaller kan misbruiken.",
+   "term": "UAC",
+   "explanation": "User Account Control: de Windows-melding die vraagt of een programma wijzigingen mag aanbrengen. Hij beschermt tegen ongemerkt beheerdersgebruik.",
    "refs": [
     {
      "kind": "a",
-     "id": "e05f7a78ce38",
-     "title": "PostgreSQL dicht 52 lekken, waaronder een 22 jaar oude typefout"
+     "id": "1acaa8e77a2e",
+     "title": "SignDrop: beveiliging van Windows-logbestanden wordt opstap naar SYSTEM"
     }
    ]
   },
@@ -8132,17 +7720,6 @@
    ]
   },
   {
-   "term": "VoIP",
-   "explanation": "Voice over IP: bellen via internet in plaats van via het klassieke telefoonnet.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "1204de495376",
-     "title": "Crimineel laat AI-assistent hacks plannen en scripts schrijven"
-    }
-   ]
-  },
-  {
    "term": "W3C",
    "explanation": "Het internationale consortium dat de standaarden voor het web vastlegt, zodat browsers en websites op dezelfde manier werken.",
    "refs": [
@@ -8161,11 +7738,6 @@
      "kind": "a",
      "id": "9398616ade4d",
      "title": "Misbruikt lek in Xen Orchestra: lege cookie geeft beheerdersrechten"
-    },
-    {
-     "kind": "a",
-     "id": "1204de495376",
-     "title": "Crimineel laat AI-assistent hacks plannen en scripts schrijven"
     }
    ]
   },
@@ -8635,38 +8207,38 @@
  ],
  "quality_report": {
   "fetched_items": 310,
-  "unique_after_dedupe": 2085,
-  "merged_duplicates": 1,
-  "shown": 48,
+  "unique_after_dedupe": 2079,
+  "merged_duplicates": 0,
+  "shown": 45,
   "decisions": {
-   "included": 734,
-   "below_threshold": 575,
-   "no_topic": 596,
-   "excluded": 164,
+   "included": 722,
+   "below_threshold": 584,
+   "no_topic": 597,
+   "excluded": 160,
    "source_cap": 16
   },
   "processing": {
-   "enriched": 48
+   "enriched": 45
   },
   "without_date": 0,
   "per_group": {
    "kwetsbaarheden": 21,
-   "aanvallen": 8,
-   "ti": 5,
+   "aanvallen": 6,
    "detectie": 4,
+   "ti": 4,
    "incidenten": 8,
    "vm": 2
   },
   "per_source": {
-   "unit42": 2,
+   "unit42": 1,
    "google_threat_intel": 3,
    "security_nl": 3,
-   "microsoft_threat_intel": 3,
-   "huntress_blog": 5,
+   "huntress_blog": 4,
    "datadog_security_labs": 1,
    "the_hacker_news": 12,
    "cisco_talos": 2,
    "bleepingcomputer": 12,
+   "microsoft_threat_intel": 2,
    "project_zero": 1,
    "securityweek": 3,
    "the_record": 1
@@ -8742,7 +8314,7 @@
     "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
     "source_id": "security_nl",
     "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
-    "relevance_score": 90,
+    "relevance_score": 89,
     "decision": "included",
     "excluded_by": []
    },
@@ -8750,7 +8322,7 @@
     "title": "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594",
-    "relevance_score": 89,
+    "relevance_score": 88,
     "decision": "included",
     "excluded_by": []
    },
@@ -8758,203 +8330,7 @@
     "title": "Antivirusbedrijf Trend Micro getroffen door datalek na hack van IIS-server",
     "source_id": "security_nl",
     "url": "https://www.security.nl/posting/966066/Antivirusbedrijf+Trend+Micro+getroffen+door+datalek+na+hack+van+IIS-server?channel=rss",
-    "relevance_score": 89,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0593",
     "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0592 [1.00] [M/H] Kwetsbaarheid verholpen in Node.js",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0592",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0591",
-    "relevance_score": 88,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0590 [1.00] [M/H] Kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0590",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0589 [1.00] [M/H] Kwetsbaarheid verholpen in Ping Identity PingAM",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0589",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0585 [1.00] [M/H] Kwetsbaarheid verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0585",
-    "relevance_score": 87,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0583 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hospitality Applications",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0583",
-    "relevance_score": 87,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582",
-    "relevance_score": 87,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0581 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Virtualization",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0581",
-    "relevance_score": 87,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0580 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Siebel CRM",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0580",
-    "relevance_score": 87,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0579 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle PeopleSoft Enterprise",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0579",
-    "relevance_score": 87,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0578 [1.00] [M/H] Kwetsbaarheid verholpen in Oracle Financial Services",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0578",
-    "relevance_score": 87,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0577 [1.00] [M/H] Kwetsbaarheid verholpen in JD Edwards EnterpriseOne",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0577",
-    "relevance_score": 87,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0576 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Enterprise Manager",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0576",
-    "relevance_score": 87,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0575 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle E-Business Suite",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0575",
-    "relevance_score": 87,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0574 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Communications",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0574",
-    "relevance_score": 87,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0573 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hyperion",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0573",
-    "relevance_score": 87,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0572 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Commerce",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0572",
-    "relevance_score": 87,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0571 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Analytics",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0571",
-    "relevance_score": 87,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0570 [1.00] [H/H] Kwetsbaarheden verholpen in Oracle Database Server",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0570",
-    "relevance_score": 87,
     "decision": "included",
     "excluded_by": []
    },
@@ -8969,10 +8345,206 @@
     ]
    },
    {
+    "title": "NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0593",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0592 [1.00] [M/H] Kwetsbaarheid verholpen in Node.js",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0592",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0591",
+    "relevance_score": 87,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "NCSC-2026-0590 [1.00] [M/H] Kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0590",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0589 [1.00] [M/H] Kwetsbaarheid verholpen in Ping Identity PingAM",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0589",
+    "relevance_score": 87,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0585 [1.00] [M/H] Kwetsbaarheid verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0585",
+    "relevance_score": 86,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0583 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hospitality Applications",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0583",
+    "relevance_score": 86,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582",
+    "relevance_score": 86,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0581 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Virtualization",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0581",
+    "relevance_score": 86,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0580 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Siebel CRM",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0580",
+    "relevance_score": 86,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0579 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle PeopleSoft Enterprise",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0579",
+    "relevance_score": 86,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0578 [1.00] [M/H] Kwetsbaarheid verholpen in Oracle Financial Services",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0578",
+    "relevance_score": 86,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0577 [1.00] [M/H] Kwetsbaarheid verholpen in JD Edwards EnterpriseOne",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0577",
+    "relevance_score": 86,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0576 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Enterprise Manager",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0576",
+    "relevance_score": 86,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0575 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle E-Business Suite",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0575",
+    "relevance_score": 86,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0574 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Communications",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0574",
+    "relevance_score": 86,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0573 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hyperion",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0573",
+    "relevance_score": 86,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0572 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Commerce",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0572",
+    "relevance_score": 86,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0571 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Analytics",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0571",
+    "relevance_score": 86,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0570 [1.00] [H/H] Kwetsbaarheden verholpen in Oracle Database Server",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0570",
+    "relevance_score": 86,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
     "title": "NCSC-2026-0587 [1.00] [H/H] Kwetsbaarheid verholpen in Barracuda Email Security Gateway",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0587",
-    "relevance_score": 87,
+    "relevance_score": 86,
     "decision": "included",
     "excluded_by": []
    },
@@ -8980,37 +8552,11 @@
     "title": "NCSC-2026-0586 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Fusion Middleware",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0586",
-    "relevance_score": 87,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0568 [1.00] [M/H] Kwetsbaarheden verholpen in Trellix HX Console",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0568",
     "relevance_score": 86,
     "decision": "excluded",
     "excluded_by": [
      "ncsc_lower_likelihood"
     ]
-   },
-   {
-    "title": "Palo Alto Networks waarschuwt voor misbruik van firewall-lek",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/965307/Palo+Alto+Networks+waarschuwt+voor+misbruik+van+firewall-lek?channel=rss",
-    "relevance_score": 86,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Citrix meldt kritieke kwetsbaarheden in NetScaler ADC en Gateway",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/965296/Citrix+meldt+kritieke+kwetsbaarheden+in+NetScaler+ADC+en+Gateway?channel=rss",
-    "relevance_score": 86,
-    "decision": "included",
-    "excluded_by": []
    },
    {
     "title": "NCSC-2026-0566 [1.00] [M/H] Kwetsbaarheden verholpen in Citrix NetScaler Console en NetScaler Console Agent",
@@ -9023,32 +8569,38 @@
     ]
    },
    {
-    "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
-    "source_id": "project_zero",
-    "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
-    "relevance_score": 84,
+    "title": "NCSC-2026-0568 [1.00] [M/H] Kwetsbaarheden verholpen in Trellix HX Console",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0568",
+    "relevance_score": 85,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "Palo Alto Networks waarschuwt voor misbruik van firewall-lek",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/965307/Palo+Alto+Networks+waarschuwt+voor+misbruik+van+firewall-lek?channel=rss",
+    "relevance_score": 85,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0563 [1.00] [M/H] Kwetsbaarheden verholpen in SolarWinds Web Help Desk",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0563",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
+    "title": "Citrix meldt kritieke kwetsbaarheden in NetScaler ADC en Gateway",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/965296/Citrix+meldt+kritieke+kwetsbaarheden+in+NetScaler+ADC+en+Gateway?channel=rss",
+    "relevance_score": 85,
+    "decision": "included",
+    "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0562 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Windows componenten",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0562",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
+    "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+    "source_id": "project_zero",
+    "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
    },
    {
     "title": "Oracle24Shell: Pre-authentication RCE in Oracle Database (CVE-2026-127507)",
@@ -9057,114 +8609,6 @@
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0549 [1.00] [M/H] Kwetsbaarheden verholpen in Ivanti IT Service Management en Virtual Traffic Manager",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0549",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0548 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe ColdFusion",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0548",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0546 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Dynamics",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0546",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0545 [1.01] [M/H] Kwetsbaarheden verholpen in Microsoft System Center",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0545",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0544 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Developer Tools",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0544",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0543 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft SQL Server",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0543",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0542 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Azure",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0542",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0541 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Office",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0541",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0540 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Exchange server",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0540",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0539 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Windows",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0539",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
    },
    {
     "title": "NCSC-2026-0560 [1.00] [H/H] Kwetsbaarheden verholpen in Citrix NetScaler",
@@ -9223,65 +8667,29 @@
     "excluded_by": []
    },
    {
+    "title": "NCSC-2026-0563 [1.00] [M/H] Kwetsbaarheden verholpen in SolarWinds Web Help Desk",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0563",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0562 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Windows componenten",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0562",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
     "title": "NCSC-2026-0561 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft Internet Information Services (IIS)",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0561",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-    "source_id": "the_record",
-    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
-    "source_id": "the_record",
-    "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
@@ -9295,6 +8703,172 @@
     "excluded_by": [
      "ncsc_lower_likelihood"
     ]
+   },
+   {
+    "title": "NCSC-2026-0532 [1.00] [M/H] Kwetsbaarheden verholpen in Veeam Backup & Replication",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0532",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "NCSC-2026-0549 [1.00] [M/H] Kwetsbaarheden verholpen in Ivanti IT Service Management en Virtual Traffic Manager",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0549",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0548 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe ColdFusion",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0548",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0546 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Dynamics",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0546",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0545 [1.01] [M/H] Kwetsbaarheden verholpen in Microsoft System Center",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0545",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0544 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Developer Tools",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0544",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0543 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft SQL Server",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0543",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0542 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Azure",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0542",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0541 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Office",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0541",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0540 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Exchange server",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0540",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0539 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Windows",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0539",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "Inside the Lorem Ipsum Loader",
+    "source_id": "huntress_blog",
+    "url": "https://www.huntress.com/blog/inside-lorem-ipsum-loader",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
    }
   ],
   "topics_without_source": []

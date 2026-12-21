@@ -400,46 +400,6 @@
    "fetched_at": "2026-11-03T21:07:35.533723Z",
    "excerpt": "Oracle heeft meerdere kwetsbaarheden verholpen in Oracle JD Edwards EnterpriseOne Tools, specifiek in versies 9.2.0.0 tot en met 9.2.26.5. De kwetsbaarheden in Oracle JD Edwards EnterpriseOne Tools stellen een aanvaller in staat om via verschillende netwerkprotocollen zoals HTTP, HTTPS, SMTP zonder authenticatie of met lage privileges toegang te verkrijgen tot het systeem. Hierdoor kan een aanvaller data creëren, wijzigen of verwijderen, en in sommige gevallen volledige controle over het systeem verkrijgen. Sommige kwetsbaarheden vereisen gebruikersinteractie, andere niet. De impact betreft de vertrouwelijkheid, integriteit en beschikbaarheid van het systeem en de data."
   },
-  "ncsc_nl_advisories:a0d70fa56ea4": {
-   "source_id": "ncsc_nl_advisories",
-   "title": "NCSC-2026-0445 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Analytics",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0445",
-   "published_raw": "Wed, 21 Oct 2026 14:44:10 +0000",
-   "fetched_at": "2026-11-03T21:07:35.533723Z",
-   "excerpt": "Oracle heeft 33 kwetsbaarheden verholpen in diverse Oracle Analytics-producten, waaronder Oracle Business Intelligence Enterprise Edition en Oracle BI Publisher. In de patchnote staan 33 kwetsbaarheden, waarvan 14 kwetsbaarheden op afstand kunnen worden misbruikt zonder dat authenticatie vereist is. Afhankelijk van de kwetsbaarheid, de getroffen productversie en de configuratie kan misbruik leiden tot ongeautoriseerde toegang tot gevoelige gegevens, het aanmaken, wijzigen of verwijderen van gegevens, verstoring van de dienstverlening of compromittering van de getroffen component. De hoogst gerapporteerde CVSS 3.1-basisscore voor Oracle Analytics bedraagt 9,1 op een schaal van 10."
-  },
-  "ncsc_nl_advisories:58bdccacf9f7": {
-   "source_id": "ncsc_nl_advisories",
-   "title": "NCSC-2026-0444 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Communications",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0444",
-   "published_raw": "Wed, 21 Oct 2026 14:43:10 +0000",
-   "fetched_at": "2026-11-03T21:07:35.533723Z",
-   "excerpt": "Oracle heeft 110 kwetsbaarheden verholpen in diverse Oracle Communications-producten, waaronder Oracle Communications Unified Assurance, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle Communications Service Catalog and Design en Oracle Communications Operations Monitor. De kwetsbaarheden betreffen verschillende beveiligingsproblemen in Oracle Communications-producten, waaronder mogelijkheden voor niet-geauthenticeerde en laaggeprivilegieerde kwaadwillenden om via netwerktoegang ongeautoriseerde acties uit te voeren. De kwetsbaarheden hebben CVSS-scores variërend van laag tot kritiek, met een maximale score van 9,8. De update bevat in totaal 110 kwetsbaarheden voor Oracle Communications, waarvan 77 kwetsbaarheden op afstand zonder authenticatie kunnen worden misbruikt. Succesvol misbruik kan, afhankelijk van de specifieke kwetsbaarheid, leiden tot ongeautoriseerde toegang tot gevoelige informatie, het wijzigen van gegevens of het verstoren van de beschikbaarheid van getroffen systemen. Sommige kwetsbaarheden vereisen voorafgaande toegangsrechten of gebruikersinteractie, terwijl andere via netwerktoegang zonder authenticatie kunnen worden misbruikt."
-  },
-  "ncsc_nl_advisories:6a6d5082414c": {
-   "source_id": "ncsc_nl_advisories",
-   "title": "NCSC-2026-0443 [1.00] [H/H] Kwetsbaarheden verholpen in PHP",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0443",
-   "published_raw": "Wed, 21 Oct 2026 14:01:37 +0000",
-   "fetched_at": "2026-11-03T21:07:35.533723Z",
-   "excerpt": "PHP heeft twee kritieke kwetsbaarheden verholpen. De kwetsbaarheden kunnen zonder authenticatie op afstand worden misbruikt voor het uitvoeren van willekeurige code. Alle PHP-installaties die webverzoeken verwerken zijn getroffen. De kwetsbaarheid met kenmerk CVE-2026-109618 betreft geheugenbeschadiging bij de afhandeling van een Out-of-Memory-situatie. Hierdoor kunnen interne requestgegevens slechts gedeeltelijk worden geïnitialiseerd en tijdens de verwerking als geldige gegevens worden behandeld, wat kan leiden tot Remote Code Execution.\n\nDe kwetsbaarheid met kenmerk CVE-2026-109619 betreft het achterblijven van interne globale status nadat het bijbehorende geheugen is vrijgegeven. Een volgend verzoek dat door dezelfde worker wordt verwerkt, kan deze verouderde status gebruiken voordat deze opnieuw wordt geïnitialiseerd, wat eveneens kan leiden tot Remote Code Execution.\n\nBeide kwetsbaarheden kunnen zonder authenticatie via webverzoeken worden misbruikt en kunnen leiden tot het uitvoeren van willekeurige code op de getroffen server. Het PHP-team adviseert alle gebruikers dringend om onmiddellijk te updaten. Het NCSC adviseert daarom de beveiligingsupdates met spoed toe te passen."
-  },
-  "ncsc_nl_advisories:30e00d2124e3": {
-   "source_id": "ncsc_nl_advisories",
-   "title": "NCSC-2026-0442 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle E-Business Suite",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0442",
-   "published_raw": "Wed, 21 Oct 2026 12:33:43 +0000",
-   "fetched_at": "2026-11-03T21:07:35.533723Z",
-   "excerpt": "Oracle heeft 194 kwetsbaarheden verholpen in Oracle E-Business Suite en gerelateerde componenten, specifiek voor versies 12.2.3 tot en met 12.2.15. Afhankelijk van de specifieke kwetsbaarheid kunnen deze door een aanvaller met netwerktoegang worden misbruikt om ongeautoriseerde toegang tot gegevens te verkrijgen of om gegevens aan te maken, in te zien, te wijzigen of te verwijderen. In ernstige gevallen kan misbruik leiden tot Remote Code Execution (RCE), waardoor een aanvaller willekeurige code kan uitvoeren op het getroffen systeem.\n\nEen deel van de kwetsbaarheden kan op afstand worden misbruikt zonder authenticatie. Voor andere kwetsbaarheden zijn geldige inloggegevens, specifieke toegangsrechten of gebruikersinteractie vereist. De impact en de voorwaarden voor misbruik verschillen per kwetsbaarheid en getroffen component. De CVSS 3.1-scores lopen op tot de maximale score van 10,0."
-  },
-  "ncsc_nl_advisories:520f3e5dd3db": {
-   "source_id": "ncsc_nl_advisories",
-   "title": "NCSC-2026-0441 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle MySQL",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0441",
-   "published_raw": "Wed, 21 Oct 2026 09:35:18 +0000",
-   "fetched_at": "2026-11-03T21:07:35.533723Z",
-   "excerpt": "Oracle heeft kwetsbaarheden verholpen in diverse producten, waaronder Oracle MySQL Server, MySQL Cluster, MySQL Enterprise Backup, MySQL Connectors (waaronder Connector/ODBC) en MySQL Router. De kwetsbaarheden in Oracle MySQL betreffen diverse componenten, waaronder MySQL Server, MySQL Cluster, MySQL Enterprise Backup, MySQL Connectors en MySQL Router. De potentiële impact omvat ongeautoriseerde toegang tot of wijziging van gegevens en verstoring van de beschikbaarheid van systemen (denial-of-service). De Oracle Critical Patch Update van oktober 2026 bevat 98 nieuwe beveiligingspatches, waarvan 29 kwetsbaarheden op afstand kunnen worden misbruikt zonder authenticatie. De hoogste CVSS-score bedraagt 9,8. De ernst en impact verschillen per kwetsbaarheid en zijn afhankelijk van de getroffen component en configuratie."
-  },
   "cisco_talos:5b0ac3b976a1": {
    "source_id": "cisco_talos",
    "title": "Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer",
@@ -495,30 +455,6 @@
    "published_raw": "Thu, 22 Oct 2026 18:04:32 GMT",
    "fetched_at": "2026-11-03T21:07:37.824805Z",
    "excerpt": "The Earth is speeding up, the leap second is being abolished, oh, and there's critical vulnerabilities in PHP."
-  },
-  "cisco_talos:19756bf00810": {
-   "source_id": "cisco_talos",
-   "title": "Compromised eMudhra intermediate certificates",
-   "url": "https://blog.talosintelligence.com/compromised-intermediate-certificates/",
-   "published_raw": "Wed, 21 Oct 2026 20:43:29 GMT",
-   "fetched_at": "2026-11-03T21:07:37.824805Z",
-   "excerpt": "Cisco Talos is aware of eight intermediate certificates belonging to the intermediate certificate authority, eMudhra."
-  },
-  "cisco_talos:a541865b6172": {
-   "source_id": "cisco_talos",
-   "title": "Two critical RCEs in PHP core",
-   "url": "https://blog.talosintelligence.com/two-critical-rces-in-php-core/",
-   "published_raw": "Wed, 21 Oct 2026 15:10:53 GMT",
-   "fetched_at": "2026-11-03T21:07:37.824805Z",
-   "excerpt": "Two critical remote code execution vulnerabilities in PHP core could have implications across its wider ecosystem. Talos has published a blog to explain what we know so far, and details the Snort coverage available, including rules in the Community Ruleset."
-  },
-  "cisco_talos:2a36129955cd": {
-   "source_id": "cisco_talos",
-   "title": "Parasitizing trust: How legitimate infrastructure becomes a delivery pipeline for attackers",
-   "url": "https://blog.talosintelligence.com/parasitizing-trust-how-legitimate-infrastructure-becomes-a-delivery-pipeline-for-attackers/",
-   "published_raw": "Wed, 21 Oct 2026 10:00:00 GMT",
-   "fetched_at": "2026-11-03T21:07:37.824805Z",
-   "excerpt": "Adversaries are turning the tools businesses trust into delivery mechanisms for malicious activity. Cisco Talos observed abuse of more than 25 legitimate platforms over the past year, exploiting the built-in trust of collaboration, file-sharing, payment and other services to reach their targets."
   },
   "project_zero:843f0669e299": {
    "source_id": "project_zero",
@@ -592,14 +528,6 @@
    "fetched_at": "2026-11-03T21:07:39.907698Z",
    "excerpt": "<p>As Microsoft Threat Intelligence continues to track how threat actors operationalize AI to increase the speed and efficiency of attacks, we’ve identified North Korean threat actors expanding their use of AI with varying levels of adoption. This blog breaks down how North Korean threat actors are utilizing AI across their operations, reflecting a broader trend of threat actors incorporating AI into their attack chains.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/\">Tracking AI adoption in North Korean threat actor tradecraft</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>"
   },
-  "microsoft_threat_intel:f8af8b71c7c1": {
-   "source_id": "microsoft_threat_intel",
-   "title": "AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/",
-   "published_raw": "Wed, 21 Oct 2026 18:23:55 +0000",
-   "fetched_at": "2026-11-03T21:07:39.907698Z",
-   "excerpt": "<p>Storm-0940 used ARTEX agentic AI to accelerate a ConnectWise supply chain compromise, enabling application credential abuse across Microsoft 365 environments.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/\">AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>"
-  },
   "unit42:dffecfa43dde": {
    "source_id": "unit42",
    "title": "Unit 42 Threat Intelligence Highlights - Nov. 2, 2026",
@@ -639,14 +567,6 @@
    "published_raw": "Thu, 22 Oct 2026 17:00:25 +0000",
    "fetched_at": "2026-11-03T21:07:40.082335Z",
    "excerpt": "<p>Unit 42 explores modern OAuth threats and actionable steps organizations can take to protect their environments.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/current-landscape-oauth-attacks/\">The Current Landscape of OAuth Attacks</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>"
-  },
-  "unit42:1204de495376": {
-   "source_id": "unit42",
-   "title": "“Next Exploit Opportunities”: How a Threat Actor Used AI to Help Plan and Execute Multiple Types of Cybercrime Activities",
-   "url": "https://unit42.paloaltonetworks.com/ai-assisted-cybercrime-analysis/",
-   "published_raw": "Wed, 21 Oct 2026 14:00:24 +0000",
-   "fetched_at": "2026-11-03T21:07:40.082335Z",
-   "excerpt": "<p>An investigation into a threat actor bypassing AI safety controls to coordinate credential theft, VoIP fraud planning, and database exfiltration.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/ai-assisted-cybercrime-analysis/\">“Next Exploit Opportunities”: How a Threat Actor Used AI to Help Plan and Execute Multiple Types of Cybercrime Activities</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>"
   },
   "datadog_security_labs:cd7b22559e95": {
    "source_id": "datadog_security_labs",
@@ -743,22 +663,6 @@
    "published_raw": "2026-10-22T13:00:00Z",
    "fetched_at": "2026-11-03T21:07:40.290040Z",
    "excerpt": "Huntress tracked a 10-week Microsoft 365 campaign pairing AiTM relays with token replay, rogue Entra devices, MFA tampering, and hidden inbox rules."
-  },
-  "huntress_blog:6852a83cc063": {
-   "source_id": "huntress_blog",
-   "title": "Amazon-Themed ClickFix Campaign Serves Up Finger-Licking Malware",
-   "url": "https://www.huntress.com/blog/amazon-clickfix-finger",
-   "published_raw": "2026-10-21T13:00:00Z",
-   "fetched_at": "2026-11-03T21:07:40.290040Z",
-   "excerpt": "A Google search for Amazon business led to a ClickFix lure that dropped multiple malicious payloads onto the victim machine, including versions of Lumma Stealer and NetSupport Client RMM."
-  },
-  "huntress_blog:2e248a844eee": {
-   "source_id": "huntress_blog",
-   "title": "Attack Reduction in Huntress Managed ESPM: Disrupting ClickFix",
-   "url": "https://www.huntress.com/blog/espm-attack-reduction-clickfix",
-   "published_raw": "2026-10-21T13:00:00Z",
-   "fetched_at": "2026-11-03T21:07:40.290040Z",
-   "excerpt": "ClickFix tricks users into pasting malicious commands into the Windows Run dialog. See how Attack Reduction in Huntress ESPM helps prevent that from happening."
   },
   "crowdstrike_blog:be233234ce13": {
    "source_id": "crowdstrike_blog",
@@ -16687,7 +16591,47 @@
    "published_raw": "Sat, 19 Dec 2026 12:24:27 +0000",
    "fetched_at": "2026-12-20T05:34:21.657155Z",
    "excerpt": "<p>Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.</p>\n<p>The post <a href=\"https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/\">Russian Jailed in US for Role in ICS Hacking Spree</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "bleepingcomputer:b7b11506069f": {
+   "source_id": "bleepingcomputer",
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "published_raw": "Sun, 20 Dec 2026 22:53:54 -0500",
+   "fetched_at": "2026-12-21T06:11:39.669502Z",
+   "excerpt": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]"
+  },
+  "bleepingcomputer:8969c2a95be7": {
+   "source_id": "bleepingcomputer",
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "published_raw": "Sun, 20 Dec 2026 10:26:44 -0500",
+   "fetched_at": "2026-12-21T06:11:39.669502Z",
+   "excerpt": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]"
+  },
+  "the_record:e31a255f46a9": {
+   "source_id": "the_record",
+   "title": "Senate approves FISA renewal, sending it to Trump",
+   "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+   "published_raw": "Sun, 20 Dec 2026 16:43:00 GMT",
+   "fetched_at": "2026-12-21T06:11:39.726686Z",
+   "excerpt": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month."
+  },
+  "the_record:9b26e0db5744": {
+   "source_id": "the_record",
+   "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+   "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+   "published_raw": "Sun, 20 Dec 2026 16:22:00 GMT",
+   "fetched_at": "2026-12-21T06:11:39.726686Z",
+   "excerpt": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January."
+  },
+  "securityweek:1284d3d05bca": {
+   "source_id": "securityweek",
+   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+   "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+   "published_raw": "Sun, 20 Dec 2026 11:00:00 +0000",
+   "fetched_at": "2026-12-21T06:11:40.145344Z",
+   "excerpt": "<p>CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days.</p>\n<p>The post <a href=\"https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/\">Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
   }
  },
- "updated_at": "2026-12-20T05:34:07.922317Z"
+ "updated_at": "2026-12-21T06:11:34.627267Z"
 }
