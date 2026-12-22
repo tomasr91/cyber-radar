@@ -1,37 +1,7 @@
 {
- "generated_at": "2026-12-21T06:11:34.627267Z",
+ "generated_at": "2026-12-22T06:59:02.106571Z",
  "instructions": "Zie taken/UITLEGGEN.md. Schrijf per artikel data/enrichment/<id>.json.",
  "items": [
-  {
-   "id": "289f59d146a2",
-   "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
-   "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
-   "source_id": "security_nl",
-   "source_name": "Security.NL",
-   "published_at": "2026-12-17T09:33:22Z",
-   "excerpt": "Een kritieke kwetsbaarheid in de vpn-webserver van Cisco-firewalls wordt al zeker sinds november misbruikt bij aanvallen, zo ...",
-   "preliminary_score": 89,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "edge_devices",
-    "web_software_security"
-   ]
-  },
-  {
-   "id": "e21482f6ad30",
-   "title": "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-12-19T14:56:24Z",
-   "excerpt": "Mitel heeft meerdere kwetsbaarheden verholpen in Mitel MiCollab, specifiek in de componenten: NuPoint Unified Messaging; Audio; Web; Video Conferencing (AWV) en de MiCollab Client Service Van de vijftien kwetsbaarheden in Mitel MiCollab hebben CVE-2026-155120 en CVE-2026-155121 de hoogste CVSS 3.1-score van 10.0. Via beide kwetsbaarheden kan een aanvaller zonder authenticatie of gebruikersinteractie op afstand willekeurige commando’s uitvoeren in de voicemailcomponent NuPoint. In de conferentiedienst is dit ook mogelijk via CVE-2026-146888 als de aanvaller de identificatiecode van een actieve conferentie kent. MiVoice Business Solution Virtual Instance (MiVB SVI) is alleen getroffen door CVE-2026-146868. Via deze kwetsbaarheid in de MiCollab Client Service kan een aangemelde aanvaller een bestand uploaden en code uitvoeren met de rechten van de webserver. De herstelversies zijn MiCollab 10.3 HF1 (10.3.0.105) en MiVB SVI R2.1.0.9-6. Mitel bevestigt actief misbruik van acht kwetsbaarheden, waaronder CVE-2026-146888 en CVE-2026-146868.",
-   "preliminary_score": 88,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "vulnerability_management",
-    "web_software_security"
-   ]
-  },
   {
    "id": "dce1004068ab",
    "title": "Antivirusbedrijf Trend Micro getroffen door datalek na hack van IIS-server",
@@ -48,6 +18,50 @@
    ]
   },
   {
+   "id": "289f59d146a2",
+   "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
+   "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
+   "source_id": "security_nl",
+   "source_name": "Security.NL",
+   "published_at": "2026-12-17T09:33:22Z",
+   "excerpt": "Een kritieke kwetsbaarheid in de vpn-webserver van Cisco-firewalls wordt al zeker sinds november misbruikt bij aanvallen, zo ...",
+   "preliminary_score": 88,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "edge_devices",
+    "web_software_security"
+   ]
+  },
+  {
+   "id": "e21482f6ad30",
+   "title": "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-19T14:56:24Z",
+   "excerpt": "Mitel heeft meerdere kwetsbaarheden verholpen in Mitel MiCollab, specifiek in de componenten: NuPoint Unified Messaging; Audio; Web; Video Conferencing (AWV) en de MiCollab Client Service Van de vijftien kwetsbaarheden in Mitel MiCollab hebben CVE-2026-155120 en CVE-2026-155121 de hoogste CVSS 3.1-score van 10.0. Via beide kwetsbaarheden kan een aanvaller zonder authenticatie of gebruikersinteractie op afstand willekeurige commando’s uitvoeren in de voicemailcomponent NuPoint. In de conferentiedienst is dit ook mogelijk via CVE-2026-146888 als de aanvaller de identificatiecode van een actieve conferentie kent. MiVoice Business Solution Virtual Instance (MiVB SVI) is alleen getroffen door CVE-2026-146868. Via deze kwetsbaarheid in de MiCollab Client Service kan een aangemelde aanvaller een bestand uploaden en code uitvoeren met de rechten van de webserver. De herstelversies zijn MiCollab 10.3 HF1 (10.3.0.105) en MiVB SVI R2.1.0.9-6. Mitel bevestigt actief misbruik van acht kwetsbaarheden, waaronder CVE-2026-146888 en CVE-2026-146868.",
+   "preliminary_score": 87,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "vulnerability_management",
+    "web_software_security"
+   ]
+  },
+  {
+   "id": "d9c2950ee9f8",
+   "title": "NCSC-2026-0587 [1.00] [H/H] Kwetsbaarheid verholpen in Barracuda Email Security Gateway",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0587",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-17T13:01:13Z",
+   "excerpt": "Barracuda heeft een kritieke kwetsbaarheid verholpen in Barracuda Email Security Gateway (ESG). De kwetsbaarheid treft firmwareversies 9.4.x en ouder. Barracuda heeft succesvol misbruik van de kwetsbaarheid waargenomen op een beperkt aantal ESG-appliances. De kwetsbaarheid met kenmerk CVE-2026-151754, met CVSS-score 9.2, betreft OS-command-injectie in de webinterface van ESG. Een kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige commando's uit te voeren. Barracuda heeft waargenomen dat kwaadwillenden hierbij rootrechten hebben verkregen, kwaadaardige bestanden hebben geïnstalleerd en loggegevens hebben verwijderd. Voor succesvol misbruik zijn geen authenticatie of gebruikersinteractie vereist. De kwaadwillende moet wel netwerktoegang hebben tot de kwetsbare webinterface.",
+   "preliminary_score": 86,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "vulnerability_management"
+   ]
+  },
+  {
    "id": "b75ed8c3d294",
    "title": "NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0591",
@@ -55,7 +69,7 @@
    "source_name": "NCSC-NL beveiligingsadviezen",
    "published_at": "2026-12-18T10:31:53Z",
    "excerpt": "SonicWall heeft een kritieke kwetsbaarheid bekendgemaakt in SonicWall Secure Mobile Access (SMA) 1000 Series. De kwetsbaarheid treft de modellen 6210, 7210 en 8200v met firmwareversie 12.4.3-03670 en oudere 12.4.x-versies. SonicWall meldt vermoedelijke pogingen tot misbruik van de kwetsbaarheid. Voor succesvol misbruik moet de kwaadwillende netwerktoegang hebben tot de beheerinterface. Succesvol misbruik op systemen van klanten is vooralsnog niet bevestigd. De kwetsbaarheid met kenmerk CVE-2026-152654, met een CVSS-score van 9.8, betreft het omzeilen van authenticatie binnen de REST API van de beheerinterface. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om de configuratie uit te lezen en beveiligingsinstellingen te wijzigen. Indien SSH bereikbaar is, kan de kwaadwillende mogelijk het onderliggende besturingssysteem overnemen. Voor succesvol misbruik moet de kwaadwillende netwerktoegang hebben tot de beheerinterface.",
-   "preliminary_score": 87,
+   "preliminary_score": 86,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "vulnerability_management",
@@ -71,21 +85,7 @@
    "source_name": "NCSC-NL beveiligingsadviezen",
    "published_at": "2026-12-16T13:42:09Z",
    "excerpt": "Oracle heeft 3 kwetsbaarheden verholpen in Oracle Database Server, waaronder in Oracle Text & XML Database. Van de 3 kwetsbaarheden hebben er 2 een CVSS-score van 9.0 of hoger, variërend van 9.8 tot 9.9. Één van deze 2 kwetsbaarheden kan zonder authenticatie op afstand via het netwerk worden misbruikt. Op dit moment is er publieke proof-of-concept voor CVE-2026-127507. NCSC kan de werking hiervan niet verifiëren. De kwetsbaarheid met kenmerk CVE-2026-127506 heeft een CVSS-score van 9.9 en bevindt zich in Oracle Text van Oracle Database Server. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via Oracle Net misbruiken om Oracle Database Server over te nemen. De kwetsbaarheid met kenmerk CVE-2026-127507 heeft een CVSS-score van 9.8 en bevindt zich in XML Database van Oracle Database Server. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTPS misbruiken om Oracle Database Server over te nemen.",
-   "preliminary_score": 86,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "vulnerability_management"
-   ]
-  },
-  {
-   "id": "d9c2950ee9f8",
-   "title": "NCSC-2026-0587 [1.00] [H/H] Kwetsbaarheid verholpen in Barracuda Email Security Gateway",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0587",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-12-17T13:01:13Z",
-   "excerpt": "Barracuda heeft een kritieke kwetsbaarheid verholpen in Barracuda Email Security Gateway (ESG). De kwetsbaarheid treft firmwareversies 9.4.x en ouder. Barracuda heeft succesvol misbruik van de kwetsbaarheid waargenomen op een beperkt aantal ESG-appliances. De kwetsbaarheid met kenmerk CVE-2026-151754, met CVSS-score 9.2, betreft OS-command-injectie in de webinterface van ESG. Een kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige commando's uit te voeren. Barracuda heeft waargenomen dat kwaadwillenden hierbij rootrechten hebben verkregen, kwaadaardige bestanden hebben geïnstalleerd en loggegevens hebben verwijderd. Voor succesvol misbruik zijn geen authenticatie of gebruikersinteractie vereist. De kwaadwillende moet wel netwerktoegang hebben tot de kwetsbare webinterface.",
-   "preliminary_score": 86,
+   "preliminary_score": 85,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "vulnerability_management"
@@ -121,14 +121,14 @@
    ]
   },
   {
-   "id": "088f77620a60",
-   "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
-   "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
-   "source_id": "project_zero",
-   "source_name": "Google Project Zero",
-   "published_at": "2026-12-18T08:00:00Z",
-   "excerpt": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes an alternate way to cause such concurrent processing through the interaction of Receive-Side Scaling and IP fragmentation. My goal here is not to explore how feasible it is to exploit this bug in practice, since that likely depends on environmental factors and the process model used by the targeted userspace TCP server. Instead, I want to show the mechanism of how this type of concurrency can occur to encourage comprehensive remediation of the issue. Thanks to Willem de Bruijn for discussing the idea and pointing me to relevant documentation.",
-   "preliminary_score": 83,
+   "id": "faf1780da4d8",
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-22T02:39:40Z",
+   "excerpt": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
+   "preliminary_score": 84,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "exploited_vulnerabilities",
@@ -136,17 +136,18 @@
    ]
   },
   {
-   "id": "fe4c31161c9c",
-   "title": "Oracle24Shell: Pre-authentication RCE in Oracle Database (CVE-2026-127507)",
-   "url": "https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/",
-   "source_id": "datadog_security_labs",
-   "source_name": "Datadog Security Labs",
-   "published_at": "2026-12-18T00:00:00Z",
-   "excerpt": "CVE-2026-127507 (Oracle24Shell) is a pre-authentication RCE in Oracle Database XML DB, present since 2002 and fixed in the December 2026 CPU. Datadog Security Research reproduced command execution on the default configuration and built detection content for the crash telemetry it leaves behind.",
-   "preliminary_score": 83,
+   "id": "abccb1d5f0ad",
+   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-22T02:28:11Z",
+   "excerpt": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access",
+   "preliminary_score": 84,
    "preliminary_topics": [
-    "vulnerabilities_cve",
-    "siem_detection"
+    "threat_intelligence",
+    "edge_devices",
+    "phishing_identity"
    ]
   }
  ]

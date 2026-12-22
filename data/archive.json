@@ -344,62 +344,6 @@
    "fetched_at": "2026-11-03T21:07:35.533723Z",
    "excerpt": "Google heeft een kwetsbaarheid verholpen in de Brotli-decompressiebibliotheek. Deze bibliotheek wordt onder meer gebruikt in Node.js.  Een ongeauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken door speciaal vervaardigde Brotli-gecomprimeerde gegevens te laten verwerken. Succesvol misbruik kan leiden tot een denial-of-service, toegang tot gevoelige gegevens uit het procesgeheugen of het uitvoeren van willekeurige code met de rechten van het getroffen proces."
   },
-  "ncsc_nl_advisories:5def8646c8b6": {
-   "source_id": "ncsc_nl_advisories",
-   "title": "NCSC-2026-0452 [1.00] [M/H] Kwetsbaarheden verholpen in FreeBSD bhyve hypervisor",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0452",
-   "published_raw": "Thu, 22 Oct 2026 12:59:18 +0000",
-   "fetched_at": "2026-11-03T21:07:35.533723Z",
-   "excerpt": "De FreeBSD community heeft meerdere kwetsbaarheden verholpen in bhyve Hypervisor De kwetsbaarheden betreffen race conditions, onjuiste validatie en synchronisatieproblemen in verschillende device modellen binnen de bhyve hypervisor. Een kwaadwillende gast-virtuele machine kan deze fouten misbruiken om een denial of service te veroorzaken door het bhyve proces te laten crashen of om arbitraire code uit te voeren in de host userspace. Dit kan plaatsvinden via manipulatie van event ring size en Transfer Request Block (TRB) velden in de USB 3 device model, het triggeren van out-of-bounds geheugen toegang door onjuiste controle van zero-length Buffer Descriptor List entries in de HDA audio device model, en door het misbruiken van duplicaten, unsynchronized constanten en ontbrekende validatie van resolutieparameters in de framebuffer device model. Deze kwetsbaarheden zijn specifiek voor systemen die de bhyve hypervisor gebruiken."
-  },
-  "ncsc_nl_advisories:bc08379faf91": {
-   "source_id": "ncsc_nl_advisories",
-   "title": "NCSC-2026-0451 [1.00] [M/H] Kwetsbaarheden verholpen in Cisco Expressway Series",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0451",
-   "published_raw": "Thu, 22 Oct 2026 12:09:18 +0000",
-   "fetched_at": "2026-11-03T21:07:35.533723Z",
-   "excerpt": "Cisco heeft meerdere kwetsbaarheden verholpen in Cisco Expressway Series. De kwetsbaarheden betreffen onder andere onvoldoende autorisatiecontroles tijdens Mobile en Remote Access provisioning, waardoor ongeauthenticeerde externe aanvallers toegang kunnen krijgen tot gevoelige informatie. Daarnaast is er een kwetsbaarheid in de databaseservice die het mogelijk maakt voor ongeauthenticeerde aanvallers met netwerktoegang om root-commando's uit te voeren via onvoldoende validatie van clientcertificaten bij TLS Verify Mode voor clustering.\n\nVerder zijn er diverse kwetsbaarheden geïdentificeerd door interne security reviews, waaronder problemen met improper resource control, authenticatie, input validatie, SQL-injectie, access control, pathname limitation, exception handling, out-of-bounds write, reachable assertions, null pointer dereference, uncaught exceptions, code injection, incorrect permission assignments, improper link resolutions en insecure handling of temporary files. Deze kwetsbaarheden kunnen leiden tot het omzeilen van toegangscontroles, het uitvoeren van ongeautoriseerde code, het verkrijgen van root-toegang en het blootstellen van gevoelige data. De kwetsbaarheden zijn intern ontdekt en worden aangepakt met software hardening updates."
-  },
-  "ncsc_nl_advisories:28fc1fea12bf": {
-   "source_id": "ncsc_nl_advisories",
-   "title": "NCSC-2026-0450 [1.00] [M/H] Kwetsbaarheden verholpen in Snort 3 van Cisco",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0450",
-   "published_raw": "Thu, 22 Oct 2026 12:06:34 +0000",
-   "fetched_at": "2026-11-03T21:07:35.533723Z",
-   "excerpt": "Cisco heeft meerdere kwetsbaarheden verholpen in Snort 3, het open source intrusion detection en prevention systeem dat in diverse Cisco-producten wordt gebruikt. De kwetsbaarheden bevinden zich in verschillende componenten van de Snort 3 Detection Engine, waaronder de SMTP MIME Decoder, NetFlow Detection Engine, GRE Detection Engine, Teredo Detection Engine, VBA Decompression Engine, en de memory management. Ongeauthenticeerde remote aanvallers kunnen speciaal vervaardigde pakketten of datagrammen versturen die leiden tot onverwachte herstarts van de detectie-engine, wat resulteert in een denial of service. Daarnaast is er een kwetsbaarheid in de control channel socket die een geauthenticeerde lokale aanvaller met lage privileges in staat stelt om arbitrary commands uit te voeren en toegang te krijgen tot het geheugen van het Snort 3 proces. De kwetsbaarheden beïnvloeden de stabiliteit, betrouwbaarheid en continuïteit van netwerkverkeersinspectie en dreigingsdetectie binnen de getroffen Cisco-producten."
-  },
-  "ncsc_nl_advisories:a382a19de068": {
-   "source_id": "ncsc_nl_advisories",
-   "title": "NCSC-2026-0449 [1.00] [M/H] Meerdere kwetsbaarheden verholpen in Oracle Java",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0449",
-   "published_raw": "Thu, 22 Oct 2026 12:04:56 +0000",
-   "fetched_at": "2026-11-03T21:07:35.533723Z",
-   "excerpt": "Oracle heeft meerdere kwetsbaarheden verholpen in Oracle Java. In Oracle Java SE, JavaFX en GraalVM Enterprise Edition zijn diverse kwetsbaarheden aanwezig die door ongeauthenticeerde netwerkaanvallers kunnen worden misbruikt via blootgestelde API's of sandboxed Java-applicaties.\n\nDeze kwetsbaarheden maken het mogelijk om denial of service te veroorzaken, ongeautoriseerde lees- en schrijfacties op data uit te voeren, en in sommige gevallen beperkte data toegang te verkrijgen. Exploitatie kan plaatsvinden via netwerktoegang, soms met vereiste van gebruikersinteractie, en betreft meerdere componenten zoals de compiler, networking, JAXP, JDBC, RMI, ImageIO, Lightweight HTTP Server en CORBA. Daarnaast zijn er kwetsbaarheden die leiden tot crashes of het vastlopen van systemen bij het uitvoeren van onbetrouwbare code in sandboxed omgevingen."
-  },
-  "ncsc_nl_advisories:1d820fad715a": {
-   "source_id": "ncsc_nl_advisories",
-   "title": "NCSC-2026-0448 [1.00] [H/H] Kwetsbaarheden verholpen in Oracle Fusion Middleware",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0448",
-   "published_raw": "Thu, 22 Oct 2026 09:49:08 +0000",
-   "fetched_at": "2026-11-03T21:07:35.533723Z",
-   "excerpt": "Oracle heeft meerdere kwetsbaarheden verholpen in diverse producten, waaronder Oracle SOA Suite, Oracle WebLogic Server, Oracle Data Integrator, Oracle Identity Manager, Oracle Access Manager, Oracle WebCenter Content, Oracle Fusion Middleware (inclusief Helidon) en Oracle HTTP Server. De kwetsbaarheden betreffen onder andere onveilige deserialisatie, onvoldoende authenticatie- en toegangscontroles, kwetsbaarheden in netwerkprotocollen zoals HTTP, HTTP/2, SOAP, T3, IIOP en LDAP, en fouten in cryptografische bibliotheken zoals Bouncy Castle en Jackson-databind. Aanvallers kunnen hierdoor onder meer:\n\n- Arbitrary code execution uitvoeren via crafted input of deserialisatieprocessen.\n- Volledige systeemcompromittering bereiken via netwerktoegang zonder authenticatie.\n- Ongeautoriseerde toegang verkrijgen tot gevoelige of kritieke data.\n- Data manipuleren, creëren, verwijderen of wijzigen zonder juiste rechten.\n- Denial-of-Service veroorzaken door resource-uitputting, crashes of hangs.\n- Privilege escalation uitvoeren binnen het systeem.\n- Cross-site scripting en spoofing aanvallen uitvoeren.\n- Kwetsbaarheden in authenticatie- en autorisatiemechanismen misbruiken.\n\nDe kwetsbaarheden zijn aanwezig in specifieke versies van de genoemde Oracle producten en sommige onderliggende open source componenten die Oracle gebruikt. Exploitatie kan plaatsvinden via netwerktoegang, vaak zonder authenticatie, en in sommige gevallen is gebruikersinteractie vereist. Diverse kwetsbaarheden hebben een CVSS score tot 10.0, wat duidt op een hoog potentieel impactniveau. Er is (nog) geen specifieke proof-of-concept-code (PoC) bekend, maar de aard van de kwetsbaarheden maakt exploitatie mogelijk via gerichte netwerkverzoeken of gemanipuleerde data en het NCSC verwacht, vanwege de wijde verspreiding van deze producten, op korte termijn een toename in scan- en misbruikverkeer."
-  },
-  "ncsc_nl_advisories:64e6f15084a6": {
-   "source_id": "ncsc_nl_advisories",
-   "title": "NCSC-2026-0447 [1.00] [M/H] Kwetsbaarheden verholpen in GitLab door GitLab Inc.",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0447",
-   "published_raw": "Thu, 22 Oct 2026 09:12:12 +0000",
-   "fetched_at": "2026-11-03T21:07:35.533723Z",
-   "excerpt": "GitLab heeft 12 kwetsbaarheden verholpen in GitLab Community Edition (CE) en Enterprise Edition (EE). Eén kwetsbaarheid is als kritiek aangemerkt.\n\n\nGitLab heeft een kwetsbaarheid verholpen in GitLab Community Edition en Enterprise Edition binnen de versies vanaf 7.0 tot bepaalde 19.x releases. De kwetsbaarheid met kenmerk CVE-2026-110264 heeft een CVSS-score van 10,0 en betreft een integer overflow bij het compileren van een speciaal vervaardigde reguliere expressie. Onder bepaalde omstandigheden kan een niet-geauthenticeerde kwaadwillende de kwetsbaarheid op afstand misbruiken  om willekeurige code op de GitLab-serveruit te voeren. De kwetsbaarheid treft GitLab-versies vanaf 7.0.\n\nDe kwetsbaarheden met kenmerk CVE-2026-15723 en CVE-2026-112212 zijn als High aangemerkt. CVE-2026-15723 kan door een geauthenticeerd aanvaller bij specifieke SAML- en LDAP-configuraties leiden tot overname van een bestaand account. CVE-2026-112212 betreft cache poisoning in OAuth/OIDC-discovery-endpoints en kan bepaalde authenticatiestromen omleiden naar een door een kwaadwillende beheerde server. De overige kwetsbaarheden kunnen onder meer leiden tot ongeautoriseerde toegang tot informatie en het omzeilen van toegangs- en beveiligingscontroles.\n\nGitLab heeft twee detectieregels gepubliceerd waarmee beheerders van self-managed GitLab-installaties kunnen zoeken naar mogelijke exploitatiepogingen van CVE-2026-110264. GitLab meldt vooralsnog geen actief misbruik van de kwetsbaarheid."
-  },
-  "ncsc_nl_advisories:a3f5fe2f6144": {
-   "source_id": "ncsc_nl_advisories",
-   "title": "NCSC-2026-0446 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle JD Edwards EnterpriseOne",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0446",
-   "published_raw": "Thu, 22 Oct 2026 09:02:46 +0000",
-   "fetched_at": "2026-11-03T21:07:35.533723Z",
-   "excerpt": "Oracle heeft meerdere kwetsbaarheden verholpen in Oracle JD Edwards EnterpriseOne Tools, specifiek in versies 9.2.0.0 tot en met 9.2.26.5. De kwetsbaarheden in Oracle JD Edwards EnterpriseOne Tools stellen een aanvaller in staat om via verschillende netwerkprotocollen zoals HTTP, HTTPS, SMTP zonder authenticatie of met lage privileges toegang te verkrijgen tot het systeem. Hierdoor kan een aanvaller data creëren, wijzigen of verwijderen, en in sommige gevallen volledige controle over het systeem verkrijgen. Sommige kwetsbaarheden vereisen gebruikersinteractie, andere niet. De impact betreft de vertrouwelijkheid, integriteit en beschikbaarheid van het systeem en de data."
-  },
   "cisco_talos:5b0ac3b976a1": {
    "source_id": "cisco_talos",
    "title": "Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer",
@@ -447,14 +391,6 @@
    "published_raw": "Tue, 27 Oct 2026 10:00:21 GMT",
    "fetched_at": "2026-11-03T21:07:37.824805Z",
    "excerpt": "What does it mean to be \"blue collar\" for the blue team? Ryan Fetterman discusses the realities of detection engineering, and shares his philosophy on building a career in security without burning out."
-  },
-  "cisco_talos:ae3a132dc890": {
-   "source_id": "cisco_talos",
-   "title": "I had plans for that second",
-   "url": "https://blog.talosintelligence.com/i-had-plans-for-that-second/",
-   "published_raw": "Thu, 22 Oct 2026 18:04:32 GMT",
-   "fetched_at": "2026-11-03T21:07:37.824805Z",
-   "excerpt": "The Earth is speeding up, the leap second is being abolished, oh, and there's critical vulnerabilities in PHP."
   },
   "project_zero:843f0669e299": {
    "source_id": "project_zero",
@@ -552,22 +488,6 @@
    "fetched_at": "2026-11-03T21:07:40.082335Z",
    "excerpt": "<p>Unit 42 explores key peak shopping season retail cyber threats, from ransomware to AI attacks, and shares how to defend operations and customer trust.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/unwrapping-retail-cyber-threats/\">Unwrapping Retail Peak Season Cyber Threats</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>"
   },
-  "unit42:01e4cb452dcd": {
-   "source_id": "unit42",
-   "title": "EMudhra Intermediate CA Certificates Compromised",
-   "url": "https://unit42.paloaltonetworks.com/emudhra-certificate-compromise/",
-   "published_raw": "Thu, 22 Oct 2026 17:15:32 +0000",
-   "fetched_at": "2026-11-03T21:07:40.082335Z",
-   "excerpt": "<p>Eight compromised eMudhra intermediate CA private keys risk unauthorized TLS signing and MitM interception. Read our analysis and containment guide.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/emudhra-certificate-compromise/\">EMudhra Intermediate CA Certificates Compromised</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>"
-  },
-  "unit42:90412f7b1dcb": {
-   "source_id": "unit42",
-   "title": "The Current Landscape of OAuth Attacks",
-   "url": "https://unit42.paloaltonetworks.com/current-landscape-oauth-attacks/",
-   "published_raw": "Thu, 22 Oct 2026 17:00:25 +0000",
-   "fetched_at": "2026-11-03T21:07:40.082335Z",
-   "excerpt": "<p>Unit 42 explores modern OAuth threats and actionable steps organizations can take to protect their environments.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/current-landscape-oauth-attacks/\">The Current Landscape of OAuth Attacks</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>"
-  },
   "datadog_security_labs:cd7b22559e95": {
    "source_id": "datadog_security_labs",
    "title": "Node2Shell: Reproducing CVE-2026-111497 in the Node.js Brotli decoder",
@@ -647,22 +567,6 @@
    "published_raw": "2026-10-26T16:00:00Z",
    "fetched_at": "2026-11-03T21:07:40.290040Z",
    "excerpt": "Learn more about how Huntress protects MSPs with our Neighborhood Watch Program. Test the agentic platform and 24/7 SOC in your environment before rolling out to clients."
-  },
-  "huntress_blog:7a574f24ba3a": {
-   "source_id": "huntress_blog",
-   "title": "Unboxing Phishing Kits: Huntress Examines 3 Real Kits",
-   "url": "https://www.huntress.com/blog/unboxing-phishing-kits",
-   "published_raw": "2026-10-22T15:00:00Z",
-   "fetched_at": "2026-11-03T21:07:40.290040Z",
-   "excerpt": "Huntress examines 3 phishing kits that hand beginner attackers everything they need to steal tokens. See what the attacks look like from the inside."
-  },
-  "huntress_blog:4d33a21d5cc6": {
-   "source_id": "huntress_blog",
-   "title": "M365 Token Spray and Replay Campaign Compromises Business Email Accounts",
-   "url": "https://www.huntress.com/blog/token-replay-spray",
-   "published_raw": "2026-10-22T13:00:00Z",
-   "fetched_at": "2026-11-03T21:07:40.290040Z",
-   "excerpt": "Huntress tracked a 10-week Microsoft 365 campaign pairing AiTM relays with token replay, rogue Entra devices, MFA tampering, and hidden inbox rules."
   },
   "crowdstrike_blog:be233234ce13": {
    "source_id": "crowdstrike_blog",
@@ -16631,7 +16535,447 @@
    "published_raw": "Sun, 20 Dec 2026 11:00:00 +0000",
    "fetched_at": "2026-12-21T06:11:40.145344Z",
    "excerpt": "<p>CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days.</p>\n<p>The post <a href=\"https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/\">Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "security_nl:8088563d7783": {
+   "source_id": "security_nl",
+   "title": "'Besmette Volvo-websites probeerden iPhones met malware te infecteren'",
+   "url": "https://www.security.nl/posting/966913/%27Besmette+Volvo-websites+probeerden+iPhones+met+malware+te+infecteren%27?channel=rss",
+   "published_raw": "Mon, 21 Dec 2026 17:26:26 +0100",
+   "fetched_at": "2026-12-22T06:59:02.141148Z",
+   "excerpt": "Onderzoekers waarschuwen dat op verschillende websites van Volvo malafide code is aangetroffen die iPhones met malware probeert ..."
+  },
+  "security_nl:76141e6e36bf": {
+   "source_id": "security_nl",
+   "title": "Politie: 'Ga ervan uit dat je persoonlijke gegevens worden misbruikt'",
+   "url": "https://www.security.nl/posting/966910/Politie%3A+%27Ga+ervan+uit+dat+je+persoonlijke+gegevens+worden+misbruikt%27?channel=rss",
+   "published_raw": "Mon, 21 Dec 2026 17:03:22 +0100",
+   "fetched_at": "2026-12-22T06:59:02.141148Z",
+   "excerpt": "Mensen moeten ervan uitgaan dat hun persoonlijke gegevens door criminelen worden misbruikt, zo stelt de politie vandaag. \"Het ..."
+  },
+  "security_nl:9d61c988c848": {
+   "source_id": "security_nl",
+   "title": "ProRail gaat onderzoek doen naar AI-cameratoezicht op treinstations",
+   "url": "https://www.security.nl/posting/966902/ProRail+gaat+onderzoek+doen+naar+AI-cameratoezicht+op+treinstations?channel=rss",
+   "published_raw": "Mon, 21 Dec 2026 16:34:26 +0100",
+   "fetched_at": "2026-12-22T06:59:02.141148Z",
+   "excerpt": "ProRail gaat onderzoek doen naar AI-cameratoezicht op treinstations, zo laat staatssecretaris Bertram van Infrastructuur en ..."
+  },
+  "security_nl:60e02a7d1f86": {
+   "source_id": "security_nl",
+   "title": "Advocatenkantoor NautaDutilh meldt inbraak op Microsoft 365-omgeving",
+   "url": "https://www.security.nl/posting/966880/Advocatenkantoor+NautaDutilh+meldt+inbraak+op+Microsoft+365-omgeving?channel=rss",
+   "published_raw": "Mon, 21 Dec 2026 15:47:23 +0100",
+   "fetched_at": "2026-12-22T06:59:02.141148Z",
+   "excerpt": "Aanvallers zijn erin geslaagd om in te breken op de Microsoft 365-omgeving van advocatenkantoor NautaDutilh, waarbij ook ..."
+  },
+  "security_nl:097ead3c744e": {
+   "source_id": "security_nl",
+   "title": "EFF: iedereen moet AI in Google Search eenvoudig kunnen uitzetten",
+   "url": "https://www.security.nl/posting/966874/EFF%3A+iedereen+moet+AI+in+Google+Search+eenvoudig+kunnen+uitzetten?channel=rss",
+   "published_raw": "Mon, 21 Dec 2026 15:28:11 +0100",
+   "fetched_at": "2026-12-22T06:59:02.141148Z",
+   "excerpt": "Iedereen moet de AI-functie in Google Search eenvoudig kunnen uitzetten, zo vindt de Amerikaanse burgerrechtenbeweging EFF. ..."
+  },
+  "security_nl:e733ef676923": {
+   "source_id": "security_nl",
+   "title": "Britse fiscus lekte data 8,5 miljoen mensen door niet installeren Oracle-patch",
+   "url": "https://www.security.nl/posting/966852/Britse+fiscus+lekte+data+8%2C5+miljoen+mensen+door+niet+installeren+Oracle-patch?channel=rss",
+   "published_raw": "Mon, 21 Dec 2026 14:41:00 +0100",
+   "fetched_at": "2026-12-22T06:59:02.141148Z",
+   "excerpt": "De Britse belastingdienst HMRC heeft de persoonlijke gegevens van 8,5 miljoen mensen gelekt omdat het er bewust voor koos een ..."
+  },
+  "security_nl:5aca6c6f273f": {
+   "source_id": "security_nl",
+   "title": "Cadeaukaarten als gevolg van hack pas in 2027 weer te gebruiken",
+   "url": "https://www.security.nl/posting/966847/Cadeaukaarten+als+gevolg+van+hack+pas+in+2027+weer+te+gebruiken?channel=rss",
+   "published_raw": "Mon, 21 Dec 2026 14:09:00 +0100",
+   "fetched_at": "2026-12-22T06:59:02.141148Z",
+   "excerpt": "Cadeaukaarten van honderden bedrijven zijn wegens een cyberaanval pas in 2027 weer te gebruiken en aan te schaffen. Dat heeft ..."
+  },
+  "security_nl:a38104a20b11": {
+   "source_id": "security_nl",
+   "title": "Kamervragen over cyberincident bij platform voor sportverenigingen",
+   "url": "https://www.security.nl/posting/966830/Kamervragen+over+cyberincident+bij+platform+voor+sportverenigingen?channel=rss",
+   "published_raw": "Mon, 21 Dec 2026 13:21:00 +0100",
+   "fetched_at": "2026-12-22T06:59:02.141148Z",
+   "excerpt": "In de Tweede Kamer zijn vragen gesteld aan ministers Sterk van Langdurige Zorg, Jeugd en Sport en Van Weel van Justitie en ..."
+  },
+  "security_nl:0d79b759bde4": {
+   "source_id": "security_nl",
+   "title": "Criminelen stelen bij Belgische belastingdienst gegevens 600.000 mensen",
+   "url": "https://www.security.nl/posting/966817/Criminelen+stelen+bij+Belgische+belastingdienst+gegevens+600_000+mensen?channel=rss",
+   "published_raw": "Mon, 21 Dec 2026 12:27:08 +0100",
+   "fetched_at": "2026-12-22T06:59:02.141148Z",
+   "excerpt": "Bij een cyberaanval op de Belgische belastingdienst FOD Financiën hebben criminelen de persoonlijke gegevens van 600.000 ..."
+  },
+  "security_nl:423b5b86d1c0": {
+   "source_id": "security_nl",
+   "title": "1Password-extensie kon gegevens uit wachtwoordkluis aan websites lekken",
+   "url": "https://www.security.nl/posting/966808/1Password-extensie+kon+gegevens+uit+wachtwoordkluis+aan+websites+lekken?channel=rss",
+   "published_raw": "Mon, 21 Dec 2026 12:11:55 +0100",
+   "fetched_at": "2026-12-22T06:59:02.141148Z",
+   "excerpt": "Een kwetsbaarheid in de browser-extensie van wachtwoordmanager 1Password maakte het mogelijk voor malafide websites om gegevens ..."
+  },
+  "security_nl:e14ceda3a47b": {
+   "source_id": "security_nl",
+   "title": "Cloudflare dns-dienst vertrekt week later uit België: 'Geeft gebruikers meer tijd'",
+   "url": "https://www.security.nl/posting/966801/Cloudflare+dns-dienst+vertrekt+week+later+uit+Belgi%C3%AB%3A+%27Geeft+gebruikers+meer+tijd%27?channel=rss",
+   "published_raw": "Mon, 21 Dec 2026 11:26:43 +0100",
+   "fetched_at": "2026-12-22T06:59:02.141148Z",
+   "excerpt": "Internetbedrijf Cloudflare heeft besloten om een week later dan eerst aangekondigd te stoppen met het aanbieden van dns-dienst ..."
+  },
+  "security_nl:a9469bfda8b3": {
+   "source_id": "security_nl",
+   "title": "Zweedse toezichthouder wil onderzoek naar verbod op camerabrillen",
+   "url": "https://www.security.nl/posting/966799/Zweedse+toezichthouder+wil+onderzoek+naar+verbod+op+camerabrillen?channel=rss",
+   "published_raw": "Mon, 21 Dec 2026 10:59:24 +0100",
+   "fetched_at": "2026-12-22T06:59:02.141148Z",
+   "excerpt": "De Zweedse privacytoezichthouder IMY wil dat er een onderzoek komt naar het verbieden van camerabrillen in bepaalde onderdelen ..."
+  },
+  "security_nl:53f5a977ea98": {
+   "source_id": "security_nl",
+   "title": "FBI: programmeurs cryptobedrijven doelwit van nepsollicitaties",
+   "url": "https://www.security.nl/posting/966793/FBI%3A+programmeurs+cryptobedrijven+doelwit+van+nepsollicitaties?channel=rss",
+   "published_raw": "Mon, 21 Dec 2026 10:43:32 +0100",
+   "fetched_at": "2026-12-22T06:59:02.141148Z",
+   "excerpt": "Programmeurs van crypto- en blockchainbedrijven zijn het doelwit geworden van nepsollicitaties, uitgevoerd door een fictief ..."
+  },
+  "security_nl:06d4a6ab84df": {
+   "source_id": "security_nl",
+   "title": "Eurostar meldt datalek met persoonsgegevens van reizigers",
+   "url": "https://www.security.nl/posting/966791/Eurostar+meldt+datalek+met+persoonsgegevens+van+reizigers?channel=rss",
+   "published_raw": "Mon, 21 Dec 2026 09:49:34 +0100",
+   "fetched_at": "2026-12-22T06:59:02.141148Z",
+   "excerpt": "Hogesnelheidstreindienst Eurostar is getroffen door een datalek, waarbij criminelen toegang hebben gekregen tot ..."
+  },
+  "security_nl:53b3608410f5": {
+   "source_id": "security_nl",
+   "title": "Voip-platform Mitel MiCollab waarschuwt voor misbruik van kritieke lekken",
+   "url": "https://www.security.nl/posting/966788/Voip-platform+Mitel+MiCollab+waarschuwt+voor+misbruik+van+kritieke+lekken?channel=rss",
+   "published_raw": "Mon, 21 Dec 2026 09:29:25 +0100",
+   "fetched_at": "2026-12-22T06:59:02.141148Z",
+   "excerpt": "Voip-platform Mitel MiCollab waarschuwt klanten dat aanvallers actief misbruik maken van kritieke kwetsbaarheden in het product ..."
+  },
+  "security_nl:d8b24411b978": {
+   "source_id": "security_nl",
+   "title": "Belgische bank Argenta haalt website offline wegens cyberaanval",
+   "url": "https://www.security.nl/posting/966786/Belgische+bank+Argenta+haalt+website+offline+wegens+cyberaanval?channel=rss",
+   "published_raw": "Mon, 21 Dec 2026 09:14:00 +0100",
+   "fetched_at": "2026-12-22T06:59:02.141148Z",
+   "excerpt": "De Belgische bank Argenta heeft haar website wegens een cyberaanval uit voorzorg offline gehaald. Argenta.be geeft op dit ..."
+  },
+  "dfir_report:91945e4c82f5": {
+   "source_id": "dfir_report",
+   "title": "CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware",
+   "url": "https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/",
+   "published_raw": "Mon, 14 Dec 2026 14:44:06 +0000",
+   "fetched_at": "2026-12-22T06:59:06.423985Z",
+   "excerpt": "<p>Key Takeaways The threat actor gained initial access by exploiting CVE-2025-54309 on a public-facing CrushFTP server and creating a new administrative account. SimpleHelp and AnyDesk were used for persistent remote access, while SoftPerfect Network Scanner supported internal network discovery. Credential access included Mimikatz, DonPAPI, Pass-the-Hash, Zerologon (CVE-2020-1472), and the collection of NTDS.dit from a domain [&#8230;]</p>\n<p>The post <a href=\"https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/\">CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware</a> appeared first on <a href=\"https://thedfirreport.com\">The DFIR Report</a>.</p>"
+  },
+  "microsoft_threat_intel:0eef6dfb5a0b": {
+   "source_id": "microsoft_threat_intel",
+   "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+   "published_raw": "Mon, 21 Dec 2026 16:48:41 +0000",
+   "fetched_at": "2026-12-22T06:59:08.641266Z",
+   "excerpt": "<p>CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/\">Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>"
+  },
+  "unit42:46150f97ea00": {
+   "source_id": "unit42",
+   "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+   "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+   "published_raw": "Mon, 21 Dec 2026 22:15:05 +0000",
+   "fetched_at": "2026-12-22T06:59:08.791753Z",
+   "excerpt": "<p>We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/\">Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>"
+  },
+  "huntress_blog:ea4c5a9b11b7": {
+   "source_id": "huntress_blog",
+   "title": "How Cybercrime Became 2026’s Business of the Year",
+   "url": "https://www.huntress.com/blog/how-cybercrime-became-2026-business-of-the-year",
+   "published_raw": "2026-12-21T08:00:00Z",
+   "fetched_at": "2026-12-22T06:59:08.915155Z",
+   "excerpt": "Organized cybercrime scaled like a business in 2026. See how AI, specialization, and social engineering fueled attacks—and what defenders can do to slow them."
+  },
+  "huntress_blog:7fda179bf973": {
+   "source_id": "huntress_blog",
+   "title": "AI Agent Governance Needs Human Oversight | Huntress",
+   "url": "https://www.huntress.com/blog/ai-agent-governance-human-oversight",
+   "published_raw": "2026-12-21T08:00:00Z",
+   "fetched_at": "2026-12-22T06:59:08.915155Z",
+   "excerpt": "AI agents need clear limits, audit trails, and a human who can intervene. Huntress proposes a practical governance test for small organizations."
+  },
+  "bleepingcomputer:d4ab6c418a03": {
+   "source_id": "bleepingcomputer",
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "published_raw": "Mon, 21 Dec 2026 18:00:16 -0500",
+   "fetched_at": "2026-12-22T06:59:09.745104Z",
+   "excerpt": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]"
+  },
+  "bleepingcomputer:6b0a9f7f1395": {
+   "source_id": "bleepingcomputer",
+   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+   "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "published_raw": "Mon, 21 Dec 2026 16:02:55 -0500",
+   "fetched_at": "2026-12-22T06:59:09.745104Z",
+   "excerpt": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]"
+  },
+  "bleepingcomputer:e43d861a90e2": {
+   "source_id": "bleepingcomputer",
+   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "published_raw": "Mon, 21 Dec 2026 14:02:59 -0500",
+   "fetched_at": "2026-12-22T06:59:09.745104Z",
+   "excerpt": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]"
+  },
+  "bleepingcomputer:f82017361591": {
+   "source_id": "bleepingcomputer",
+   "title": "LastPass warns of new phishing attacks targeting master passwords",
+   "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "published_raw": "Mon, 21 Dec 2026 11:01:21 -0500",
+   "fetched_at": "2026-12-22T06:59:09.745104Z",
+   "excerpt": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]"
+  },
+  "bleepingcomputer:b8f736ba84a1": {
+   "source_id": "bleepingcomputer",
+   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+   "published_raw": "Mon, 21 Dec 2026 10:26:55 -0500",
+   "fetched_at": "2026-12-22T06:59:09.745104Z",
+   "excerpt": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]"
+  },
+  "bleepingcomputer:31f153484e3f": {
+   "source_id": "bleepingcomputer",
+   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "published_raw": "Mon, 21 Dec 2026 10:01:11 -0500",
+   "fetched_at": "2026-12-22T06:59:09.745104Z",
+   "excerpt": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]"
+  },
+  "bleepingcomputer:cee0994cfa65": {
+   "source_id": "bleepingcomputer",
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "published_raw": "Mon, 21 Dec 2026 07:56:24 -0500",
+   "fetched_at": "2026-12-22T06:59:09.745104Z",
+   "excerpt": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]"
+  },
+  "bleepingcomputer:4817596680dc": {
+   "source_id": "bleepingcomputer",
+   "title": "European railway operator Eurostar discloses data breach",
+   "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+   "published_raw": "Mon, 21 Dec 2026 06:38:02 -0500",
+   "fetched_at": "2026-12-22T06:59:09.745104Z",
+   "excerpt": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]"
+  },
+  "the_record:4dd8e20cb6ef": {
+   "source_id": "the_record",
+   "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+   "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+   "published_raw": "Mon, 21 Dec 2026 21:20:00 GMT",
+   "fetched_at": "2026-12-22T06:59:09.785974Z",
+   "excerpt": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum."
+  },
+  "the_record:facaf60185df": {
+   "source_id": "the_record",
+   "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+   "url": "https://therecord.media/quest-cyberattack-data-sec",
+   "published_raw": "Mon, 21 Dec 2026 16:15:00 GMT",
+   "fetched_at": "2026-12-22T06:59:09.785974Z",
+   "excerpt": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission."
+  },
+  "the_record:52d266e1514d": {
+   "source_id": "the_record",
+   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+   "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+   "published_raw": "Mon, 21 Dec 2026 15:00:00 GMT",
+   "fetched_at": "2026-12-22T06:59:09.785974Z",
+   "excerpt": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services."
+  },
+  "the_record:4607a28f0db9": {
+   "source_id": "the_record",
+   "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+   "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+   "published_raw": "Mon, 21 Dec 2026 13:15:00 GMT",
+   "fetched_at": "2026-12-22T06:59:09.785974Z",
+   "excerpt": "European high-speed rail operator Eurostar disclosed that some customers’ personal and travel information may have been compromised in a cybersecurity incident involving a third-party software provider."
+  },
+  "the_hacker_news:faf1780da4d8": {
+   "source_id": "the_hacker_news",
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "published_raw": "Tue, 22 Dec 2026 08:09:40 +0530",
+   "fetched_at": "2026-12-22T06:59:10.036161Z",
+   "excerpt": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.\n\nThe vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database.\n\nThe iPhone maker said the issue was addressed by restricting"
+  },
+  "the_hacker_news:abccb1d5f0ad": {
+   "source_id": "the_hacker_news",
+   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "published_raw": "Tue, 22 Dec 2026 07:58:11 +0530",
+   "fetched_at": "2026-12-22T06:59:10.036161Z",
+   "excerpt": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026.\n\nThe campaign is being tracked by the tech giant under the moniker Storm-3429.\n\n\"The activity involved unauthorized access and use of application credentials used to access"
+  },
+  "the_hacker_news:42169fa881ff": {
+   "source_id": "the_hacker_news",
+   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+   "published_raw": "Tue, 22 Dec 2026 07:56:28 +0530",
+   "fetched_at": "2026-12-22T06:59:10.036161Z",
+   "excerpt": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets.\n\n\"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert.\n\n\"We are treating this matter as a high priority and are working"
+  },
+  "the_hacker_news:dfc95b7439e7": {
+   "source_id": "the_hacker_news",
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "published_raw": "Tue, 22 Dec 2026 00:23:31 +0530",
+   "fetched_at": "2026-12-22T06:59:10.036161Z",
+   "excerpt": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory.\n\nCredentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in"
+  },
+  "the_hacker_news:9adcd3568737": {
+   "source_id": "the_hacker_news",
+   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "published_raw": "Tue, 22 Dec 2026 00:03:29 +0530",
+   "fetched_at": "2026-12-22T06:59:10.036161Z",
+   "excerpt": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members.\n\nThey named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the researcher as Austin Larsen, a threat intelligence specialist who worked at"
+  },
+  "the_hacker_news:9559a4de8ece": {
+   "source_id": "the_hacker_news",
+   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "published_raw": "Mon, 21 Dec 2026 23:39:44 +0530",
+   "fetched_at": "2026-12-22T06:59:10.036161Z",
+   "excerpt": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.\n\nThe attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break"
+  },
+  "the_hacker_news:31472bf1e922": {
+   "source_id": "the_hacker_news",
+   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+   "published_raw": "Mon, 21 Dec 2026 23:26:57 +0530",
+   "fetched_at": "2026-12-22T06:59:10.036161Z",
+   "excerpt": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint.\n\nThe activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The"
+  },
+  "the_hacker_news:2bfa370fefb6": {
+   "source_id": "the_hacker_news",
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "published_raw": "Mon, 21 Dec 2026 20:40:41 +0530",
+   "fetched_at": "2026-12-22T06:59:10.036161Z",
+   "excerpt": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it.\n\nThe newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner"
+  },
+  "the_hacker_news:e28c0645ad00": {
+   "source_id": "the_hacker_news",
+   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "published_raw": "Mon, 21 Dec 2026 17:59:54 +0530",
+   "fetched_at": "2026-12-22T06:59:10.036161Z",
+   "excerpt": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.\n\nThe campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial.\n\nA coding agent that installs one of the skills is"
+  },
+  "the_hacker_news:448dec40e642": {
+   "source_id": "the_hacker_news",
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "published_raw": "Mon, 21 Dec 2026 17:51:36 +0530",
+   "fetched_at": "2026-12-22T06:59:10.036161Z",
+   "excerpt": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.\n\nThe clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from"
+  },
+  "the_hacker_news:993e626fc65e": {
+   "source_id": "the_hacker_news",
+   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "published_raw": "Mon, 21 Dec 2026 17:00:25 +0530",
+   "fetched_at": "2026-12-22T06:59:10.036161Z",
+   "excerpt": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx.\n\nThe threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating"
+  },
+  "the_hacker_news:5d21b2cf1a70": {
+   "source_id": "the_hacker_news",
+   "title": "Your Post-Quantum Migration Needs Five Deadlines",
+   "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+   "published_raw": "Mon, 21 Dec 2026 17:00:00 +0530",
+   "fetched_at": "2026-12-22T06:59:10.036161Z",
+   "excerpt": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027.\n\nBoth moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and"
+  },
+  "the_hacker_news:f22b26f96187": {
+   "source_id": "the_hacker_news",
+   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+   "published_raw": "Mon, 21 Dec 2026 12:57:23 +0530",
+   "fetched_at": "2026-12-22T06:59:10.036161Z",
+   "excerpt": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets.\n\n\"TraderTraitor actors operated a fictitious company, 'CITA"
+  },
+  "securityweek:c14e402e5a70": {
+   "source_id": "securityweek",
+   "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+   "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+   "published_raw": "Mon, 21 Dec 2026 16:59:49 +0000",
+   "fetched_at": "2026-12-22T06:59:10.200850Z",
+   "excerpt": "<p>Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline.</p>\n<p>The post <a href=\"https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/\">AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:b72223bc0a61": {
+   "source_id": "securityweek",
+   "title": "2026: The Year Cybersecurity Changed Speed",
+   "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+   "published_raw": "Mon, 21 Dec 2026 14:00:00 +0000",
+   "fetched_at": "2026-12-22T06:59:10.200850Z",
+   "excerpt": "<p>AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies.</p>\n<p>The post <a href=\"https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/\">2026: The Year Cybersecurity Changed Speed</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:e86dec660cf7": {
+   "source_id": "securityweek",
+   "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+   "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+   "published_raw": "Mon, 21 Dec 2026 13:45:35 +0000",
+   "fetched_at": "2026-12-22T06:59:10.200850Z",
+   "excerpt": "<p>Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system.</p>\n<p>The post <a href=\"https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/\">Quest Diagnostics Data Breach Impacts 2.45 Million People</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:b882573885c2": {
+   "source_id": "securityweek",
+   "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+   "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+   "published_raw": "Mon, 21 Dec 2026 13:10:55 +0000",
+   "fetched_at": "2026-12-22T06:59:10.200850Z",
+   "excerpt": "<p>Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low.</p>\n<p>The post <a href=\"https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/\">Max-Severity Vulnerabilities Patched in Apache Traffic Server</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:1fa91f3576ba": {
+   "source_id": "securityweek",
+   "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+   "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+   "published_raw": "Mon, 21 Dec 2026 11:17:50 +0000",
+   "fetched_at": "2026-12-22T06:59:10.200850Z",
+   "excerpt": "<p>OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude.</p>\n<p>The post <a href=\"https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/\">OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:39960ed6310c": {
+   "source_id": "securityweek",
+   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+   "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+   "published_raw": "Mon, 21 Dec 2026 10:40:10 +0000",
+   "fetched_at": "2026-12-22T06:59:10.200850Z",
+   "excerpt": "<p>HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch.</p>\n<p>The post <a href=\"https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/\">British Tax Agency Data Breach Impacts 8.5 Million</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:3f0cc0246ea7": {
+   "source_id": "securityweek",
+   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+   "published_raw": "Mon, 21 Dec 2026 09:50:31 +0000",
+   "fetched_at": "2026-12-22T06:59:10.200850Z",
+   "excerpt": "<p>Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data.</p>\n<p>The post <a href=\"https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/\">Guitar Center Data Breach Hits Nearly 4.4 Million People</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:09dcaf8013de": {
+   "source_id": "securityweek",
+   "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+   "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+   "published_raw": "Mon, 21 Dec 2026 08:37:18 +0000",
+   "fetched_at": "2026-12-22T06:59:10.200850Z",
+   "excerpt": "<p>Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China.</p>\n<p>The post <a href=\"https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/\">Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:82f654375b3a": {
+   "source_id": "securityweek",
+   "title": "Konami Data Breach May Affect 2.2 Million Records",
+   "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+   "published_raw": "Mon, 21 Dec 2026 08:26:35 +0000",
+   "fetched_at": "2026-12-22T06:59:10.200850Z",
+   "excerpt": "<p>Hackers compromised the Konami Style online service and potentially leaked account data, including personal information.</p>\n<p>The post <a href=\"https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/\">Konami Data Breach May Affect 2.2 Million Records</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
   }
  },
- "updated_at": "2026-12-21T06:11:34.627267Z"
+ "updated_at": "2026-12-22T06:59:02.106571Z"
 }
