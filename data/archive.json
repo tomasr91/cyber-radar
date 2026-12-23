@@ -336,14 +336,6 @@
    "fetched_at": "2026-11-03T21:07:35.533723Z",
    "excerpt": "HPE heeft 72 kwetsbaarheden verholpen in HPE Networking AOS-8 en AOS-10, waaronder Mobility Conductors, Mobility Controllers, Mobility Gateways en Access Points. De kwetsbaarheden betreffen verschillende beveiligingsproblemen, waaronder authenticatieomzeiling, command- en SQL-injectie, buffer-overflows en onvoldoende toegangscontrole. Van de in totaal 72 kwetsbaarheden zijn 33 als kritiek aangemerkt. Hiervan kunnen 19 volgens HPE Networking zonder authenticatie op afstand via het netwerk worden misbruikt. Voor de overige 14 kritieke kwetsbaarheden is volgens HPE Networking eveneens geen authenticatie vereist, maar moet de aanvaller toegang hebben tot een aangrenzend netwerk. Succesvol misbruik kan onder meer leiden tot het uitvoeren van willekeurige code, het verkrijgen van administratieve toegang, het wijzigen van configuraties, het uitlezen van gevoelige informatie en Denial-of-Service.\n\nVan de 33 kritieke kwetsbaarheden hebben acht een CVSS-score van 10.0. De kwetsbaarheden met kenmerk CVE-2026-79844, CVE-2026-79845, CVE-2026-79846, CVE-2026-79847, CVE-2026-79848, CVE-2026-79849, CVE-2026-79850 en CVE-2026-79851 kunnen zonder authenticatie en gebruikersinteractie op afstand worden misbruikt. Zeven hiervan kunnen leiden tot het uitvoeren van willekeurige code. CVE-2026-79845 kan leiden tot het verkrijgen van administratieve toegang en het wijzigen of uitlezen van gevoelige gegevens. Voor sommige kwetsbaarheden gelden aanvullende voorwaarden. Hoewel CVE-2026-79844 en CVE-2026-79846 een CVSS-score van 10.0 hebben, vermeldt HPE dat misbruik afhankelijk kan zijn van voorwaarden buiten de controle van de aanvaller.\n\nDe kwetsbaarheden met kenmerk CVE-2026-79857 en CVE-2026-79860 in het PAPI-protocol van AOS-8, kunnen zonder authenticatie op afstand worden misbruikt door speciaal vervaardigde UDP-pakketten te versturen. Succesvol misbruik kan leiden tot het uitvoeren van willekeurige code met verhoogde rechten en mogelijk volledige compromittering van het systeem. \n\nHPE Networking meldt niet op de hoogte te zijn van publieke exploitcode en zijn geen bevestigde gevallen van actief misbruik bekend. Het NCSC adviseert om de beveiligingsupdates voor de kritieke kwetsbaarheden met voorrang toe te passen."
   },
-  "ncsc_nl_advisories:48627fc933ef": {
-   "source_id": "ncsc_nl_advisories",
-   "title": "NCSC-2026-0453 [1.00] [M/H] Kwetsbaarheid in Google Brotli-decoder",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0453",
-   "published_raw": "Fri, 23 Oct 2026 09:55:26 +0000",
-   "fetched_at": "2026-11-03T21:07:35.533723Z",
-   "excerpt": "Google heeft een kwetsbaarheid verholpen in de Brotli-decompressiebibliotheek. Deze bibliotheek wordt onder meer gebruikt in Node.js.  Een ongeauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken door speciaal vervaardigde Brotli-gecomprimeerde gegevens te laten verwerken. Succesvol misbruik kan leiden tot een denial-of-service, toegang tot gevoelige gegevens uit het procesgeheugen of het uitvoeren van willekeurige code met de rechten van het getroffen proces."
-  },
   "cisco_talos:5b0ac3b976a1": {
    "source_id": "cisco_talos",
    "title": "Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer",
@@ -16975,7 +16967,383 @@
    "published_raw": "Mon, 21 Dec 2026 08:26:35 +0000",
    "fetched_at": "2026-12-22T06:59:10.200850Z",
    "excerpt": "<p>Hackers compromised the Konami Style online service and potentially leaked account data, including personal information.</p>\n<p>The post <a href=\"https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/\">Konami Data Breach May Affect 2.2 Million Records</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "security_nl:55849e5aa05f": {
+   "source_id": "security_nl",
+   "title": "OpenWrt-routers via kritiek beveiligingslek volledig over te nemen",
+   "url": "https://www.security.nl/posting/967093/OpenWrt-routers+via+kritiek+beveiligingslek+volledig+over+te+nemen?channel=rss",
+   "published_raw": "Tue, 22 Dec 2026 16:50:18 +0100",
+   "fetched_at": "2026-12-23T06:28:29.620656Z",
+   "excerpt": "OpenWrt-routers zijn via een kritieke kwetsbaarheid volledig door ongeauthenticeerde aanvallers over te nemen. Er is een ..."
+  },
+  "security_nl:911dad7df1d4": {
+   "source_id": "security_nl",
+   "title": "ABN Amro moet fraudeslachtoffers 228.000 euro betalen: 'Zorgplicht geschonden'",
+   "url": "https://www.security.nl/posting/967087/ABN+Amro+moet+fraudeslachtoffers+228_000+euro+betalen%3A+%27Zorgplicht+geschonden%27?channel=rss",
+   "published_raw": "Tue, 22 Dec 2026 16:29:32 +0100",
+   "fetched_at": "2026-12-23T06:28:29.620656Z",
+   "excerpt": "ABN Amro moet klanten die het slachtoffer van bankhelpdeskfraude zijn geworden in totaal 228.000 euro betalen, zo heeft de ..."
+  },
+  "security_nl:f62e32e6fab9": {
+   "source_id": "security_nl",
+   "title": "Autoriteit Persoonsgegevens staakt onderzoek naar gemeente Dordrecht",
+   "url": "https://www.security.nl/posting/967080/Autoriteit+Persoonsgegevens+staakt+onderzoek+naar+gemeente+Dordrecht?channel=rss",
+   "published_raw": "Tue, 22 Dec 2026 15:24:25 +0100",
+   "fetched_at": "2026-12-23T06:28:29.620656Z",
+   "excerpt": "De Autoriteit Persoonsgegevens (AP) is het onderzoek dat het naar de gemeente Dordrecht deed gestaakt. Volgens de ..."
+  },
+  "security_nl:6a4b699bbffd": {
+   "source_id": "security_nl",
+   "title": "Dieet-app Yazio lekt persoonlijke gegevens van gebruikers",
+   "url": "https://www.security.nl/posting/967067/Dieet-app+Yazio+lekt+persoonlijke+gegevens+van+gebruikers?channel=rss",
+   "published_raw": "Tue, 22 Dec 2026 14:21:13 +0100",
+   "fetched_at": "2026-12-23T06:28:29.620656Z",
+   "excerpt": "Dieet-app en calorieteller Yazio heeft de persoonlijke gegevens van gebruikers gelekt. Een aanvaller wist toegang tot interne ..."
+  },
+  "security_nl:c214101ba7a5": {
+   "source_id": "security_nl",
+   "title": "Ivanti haalt ITSM-cloudomgeving wegens security-incident offline",
+   "url": "https://www.security.nl/posting/967023/Ivanti+haalt+ITSM-cloudomgeving+wegens+security-incident+offline?channel=rss",
+   "published_raw": "Tue, 22 Dec 2026 13:23:18 +0100",
+   "fetched_at": "2026-12-23T06:28:29.620656Z",
+   "excerpt": "Cybersecuritybedrijf Ivanti heeft wegens een security-incident de Ivanti IT Service Management (ITSM) cloudomgeving van alle ..."
+  },
+  "security_nl:d2319fae0cab": {
+   "source_id": "security_nl",
+   "title": "Arbeidsinspectie beëindigt toezicht op C2000-systeem politie",
+   "url": "https://www.security.nl/posting/967021/Arbeidsinspectie+be%C3%ABindigt+toezicht+op+C2000-systeem+politie?channel=rss",
+   "published_raw": "Tue, 22 Dec 2026 12:20:29 +0100",
+   "fetched_at": "2026-12-23T06:28:29.620656Z",
+   "excerpt": "De Arbeidsinspectie heeft het toezicht op het C2000-systeem van de politie beëindigd. C2000 is het systeem waar de ..."
+  },
+  "security_nl:a4af1060fa6b": {
+   "source_id": "security_nl",
+   "title": "Schotse gezondheidsdienst krijgt boete voor zeer gevoelig datalek",
+   "url": "https://www.security.nl/posting/967004/Schotse+gezondheidsdienst+krijgt+boete+voor+zeer+gevoelig+datalek?channel=rss",
+   "published_raw": "Tue, 22 Dec 2026 12:01:07 +0100",
+   "fetched_at": "2026-12-23T06:28:29.620656Z",
+   "excerpt": "De Schotse gezondheidsdienst NHS Dumfries and Galloway heeft wegens een zeer gevoelig datalek, waarbij de gegevens van meer dan ..."
+  },
+  "security_nl:a55b1acdb5c5": {
+   "source_id": "security_nl",
+   "title": "Privacyorganisaties kritisch over AI-cameratoezicht op treinstations",
+   "url": "https://www.security.nl/posting/967000/Privacyorganisaties+kritisch+over+AI-cameratoezicht+op+treinstations?channel=rss",
+   "published_raw": "Tue, 22 Dec 2026 10:53:33 +0100",
+   "fetched_at": "2026-12-23T06:28:29.620656Z",
+   "excerpt": "Privacyorganisaties Bits of Freedom en stichting Privacy First zijn kritisch over plannen van het kabinet en ProRail voor ..."
+  },
+  "security_nl:cf96fb43c5c0": {
+   "source_id": "security_nl",
+   "title": "Noordelijke ziekenhuizen werken aan gezamenlijk elektronisch patiëntendossier",
+   "url": "https://www.security.nl/posting/966997/Noordelijke+ziekenhuizen+werken+aan+gezamenlijk+elektronisch+pati%C3%ABntendossier?channel=rss",
+   "published_raw": "Tue, 22 Dec 2026 10:36:24 +0100",
+   "fetched_at": "2026-12-23T06:28:29.620656Z",
+   "excerpt": "Drie Noordelijke ziekenhuizen werken aan een gezamenlijk elektronisch patiëntendossier en vragen patiënten nu toestemming om ..."
+  },
+  "security_nl:7dbd00dd9583": {
+   "source_id": "security_nl",
+   "title": "Apple dicht lek ingezet bij 'zeer geraffineerde' aanval tegen iPhone-gebruikers",
+   "url": "https://www.security.nl/posting/966988/Apple+dicht+lek+ingezet+bij+%27zeer+geraffineerde%27+aanval+tegen+iPhone-gebruikers?channel=rss",
+   "published_raw": "Tue, 22 Dec 2026 10:16:00 +0100",
+   "fetched_at": "2026-12-23T06:28:29.620656Z",
+   "excerpt": "Apple heeft updates uitgebracht voor een iOS-kwetsbaarheid die bij een 'zeer geraffineerde' aanval tegen iPhone-gebruikers is ..."
+  },
+  "security_nl:d50a0c427387": {
+   "source_id": "security_nl",
+   "title": "Coinbase meldt datalek met identiteitsbewijzen van gebruikers",
+   "url": "https://www.security.nl/posting/966983/Coinbase+meldt+datalek+met+identiteitsbewijzen+van+gebruikers?channel=rss",
+   "published_raw": "Tue, 22 Dec 2026 09:51:00 +0100",
+   "fetched_at": "2026-12-23T06:28:29.620656Z",
+   "excerpt": "Cryptobeurs Coinbase heeft gebruikers gewaarschuwd dat hun id-bewijzen, die voor online verificatie waren verstrekt, door ..."
+  },
+  "security_nl:2b53c8870647": {
+   "source_id": "security_nl",
+   "title": "Consumentenbond waarschuwt voor Meta AI-agent Muse: 'Niet gebruiken'",
+   "url": "https://www.security.nl/posting/966982/Consumentenbond+waarschuwt+voor+Meta+AI-agent+Muse%3A+%27Niet+gebruiken%27?channel=rss",
+   "published_raw": "Tue, 22 Dec 2026 09:26:04 +0100",
+   "fetched_at": "2026-12-23T06:28:29.620656Z",
+   "excerpt": "De Consumentenbond waarschuwt mensen voor de AI-agent Muse van Meta en raadt aan die niet te gebruiken. De bond stelt op basis ..."
+  },
+  "microsoft_threat_intel:b0a7dc124790": {
+   "source_id": "microsoft_threat_intel",
+   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+   "published_raw": "Wed, 23 Dec 2026 03:35:12 +0000",
+   "fetched_at": "2026-12-23T06:28:35.825840Z",
+   "excerpt": "<p>Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/\">Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>"
+  },
+  "microsoft_threat_intel:f820af7b4d9c": {
+   "source_id": "microsoft_threat_intel",
+   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+   "published_raw": "Wed, 23 Dec 2026 02:43:08 +0000",
+   "fetched_at": "2026-12-23T06:28:35.825840Z",
+   "excerpt": "<p>CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/\">Defending against a critical JSON.parse vulnerability in Node.js</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>"
+  },
+  "unit42:557ca2a6c3a4": {
+   "source_id": "unit42",
+   "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+   "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+   "published_raw": "Tue, 22 Dec 2026 23:00:48 +0000",
+   "fetched_at": "2026-12-23T06:28:36.093654Z",
+   "excerpt": "<p>Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/\">A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>"
+  },
+  "huntress_blog:fde34f4cacef": {
+   "source_id": "huntress_blog",
+   "title": "Where Cybercrime Scam Money Goes: From Fake Ads to Spy Ring",
+   "url": "https://www.huntress.com/blog/declassified-apac-follow-the-money",
+   "published_raw": "2026-12-22T08:00:00Z",
+   "fetched_at": "2026-12-23T06:28:36.191563Z",
+   "excerpt": "A fake JB Hi-Fi ad, a $30 robot puppy and a Russian spy ring show how cybercrime scam money moves across borders. See where it goes and how to cut it off."
+  },
+  "bleepingcomputer:c86ed26079b5": {
+   "source_id": "bleepingcomputer",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "published_raw": "Tue, 22 Dec 2026 17:32:06 -0500",
+   "fetched_at": "2026-12-23T06:28:36.997024Z",
+   "excerpt": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]"
+  },
+  "bleepingcomputer:17e9cae0bcc8": {
+   "source_id": "bleepingcomputer",
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "published_raw": "Tue, 22 Dec 2026 16:25:12 -0500",
+   "fetched_at": "2026-12-23T06:28:36.997024Z",
+   "excerpt": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]"
+  },
+  "bleepingcomputer:45e0deef213d": {
+   "source_id": "bleepingcomputer",
+   "title": "German police investigate teen behind AI-built Prime Market drug platform",
+   "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "published_raw": "Tue, 22 Dec 2026 13:50:58 -0500",
+   "fetched_at": "2026-12-23T06:28:36.997024Z",
+   "excerpt": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]"
+  },
+  "bleepingcomputer:d397d73a6353": {
+   "source_id": "bleepingcomputer",
+   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "published_raw": "Tue, 22 Dec 2026 11:32:08 -0500",
+   "fetched_at": "2026-12-23T06:28:36.997024Z",
+   "excerpt": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]"
+  },
+  "bleepingcomputer:ef7b0ec75524": {
+   "source_id": "bleepingcomputer",
+   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "published_raw": "Tue, 22 Dec 2026 10:36:47 -0500",
+   "fetched_at": "2026-12-23T06:28:36.997024Z",
+   "excerpt": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]"
+  },
+  "bleepingcomputer:31f714532ea1": {
+   "source_id": "bleepingcomputer",
+   "title": "Archetyp dark web marketplace admin gets nine years in prison",
+   "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+   "published_raw": "Tue, 22 Dec 2026 07:17:34 -0500",
+   "fetched_at": "2026-12-23T06:28:36.997024Z",
+   "excerpt": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]"
+  },
+  "bleepingcomputer:c1fdfe0d7aed": {
+   "source_id": "bleepingcomputer",
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "published_raw": "Tue, 22 Dec 2026 06:11:31 -0500",
+   "fetched_at": "2026-12-23T06:28:36.997024Z",
+   "excerpt": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]"
+  },
+  "bleepingcomputer:b00c4ebae728": {
+   "source_id": "bleepingcomputer",
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "published_raw": "Tue, 22 Dec 2026 05:05:05 -0500",
+   "fetched_at": "2026-12-23T06:28:36.997024Z",
+   "excerpt": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]"
+  },
+  "bleepingcomputer:89a9169ede9a": {
+   "source_id": "bleepingcomputer",
+   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "published_raw": "Tue, 22 Dec 2026 04:01:11 -0500",
+   "fetched_at": "2026-12-23T06:28:36.997024Z",
+   "excerpt": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]"
+  },
+  "the_record:8f586e49341d": {
+   "source_id": "the_record",
+   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+   "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+   "published_raw": "Tue, 22 Dec 2026 18:51:00 GMT",
+   "fetched_at": "2026-12-23T06:28:37.036481Z",
+   "excerpt": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications."
+  },
+  "the_record:a93e102c773a": {
+   "source_id": "the_record",
+   "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+   "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+   "published_raw": "Tue, 22 Dec 2026 18:14:00 GMT",
+   "fetched_at": "2026-12-23T06:28:37.036481Z",
+   "excerpt": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players."
+  },
+  "the_record:3e9c6ee4d100": {
+   "source_id": "the_record",
+   "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+   "url": "https://therecord.media/uk-labor-party-data-breach",
+   "published_raw": "Tue, 22 Dec 2026 17:39:00 GMT",
+   "fetched_at": "2026-12-23T06:28:37.036481Z",
+   "excerpt": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised."
+  },
+  "the_record:dfc21351ab94": {
+   "source_id": "the_record",
+   "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+   "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+   "published_raw": "Tue, 22 Dec 2026 16:20:00 GMT",
+   "fetched_at": "2026-12-23T06:28:37.036481Z",
+   "excerpt": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI."
+  },
+  "the_record:e492fc310c7c": {
+   "source_id": "the_record",
+   "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+   "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+   "published_raw": "Tue, 22 Dec 2026 15:30:00 GMT",
+   "fetched_at": "2026-12-23T06:28:37.036481Z",
+   "excerpt": "After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”"
+  },
+  "the_hacker_news:b0131a4859cc": {
+   "source_id": "the_hacker_news",
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "published_raw": "Tue, 22 Dec 2026 23:12:41 +0530",
+   "fetched_at": "2026-12-23T06:28:37.332346Z",
+   "excerpt": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.\n\nThe attacker got in late last week and moved through internal systems for 32 hours before being cut off.\n\nThe attacker also read or"
+  },
+  "the_hacker_news:4e3d83064b28": {
+   "source_id": "the_hacker_news",
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "published_raw": "Tue, 22 Dec 2026 23:01:20 +0530",
+   "fetched_at": "2026-12-23T06:28:37.332346Z",
+   "excerpt": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.\n\nThe discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure"
+  },
+  "the_hacker_news:7633dadf49bd": {
+   "source_id": "the_hacker_news",
+   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "published_raw": "Tue, 22 Dec 2026 20:23:38 +0530",
+   "fetched_at": "2026-12-23T06:28:37.332346Z",
+   "excerpt": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp;\n\nAccording to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline.\n\nThe"
+  },
+  "the_hacker_news:8823f98bd34d": {
+   "source_id": "the_hacker_news",
+   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "published_raw": "Tue, 22 Dec 2026 17:31:04 +0530",
+   "fetched_at": "2026-12-23T06:28:37.332346Z",
+   "excerpt": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.\n\nAnthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5.\n\n\"Like previous models, Opus 5.6 and Sonnet 5.6"
+  },
+  "the_hacker_news:1d74cd32766a": {
+   "source_id": "the_hacker_news",
+   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+   "published_raw": "Tue, 22 Dec 2026 17:30:00 +0530",
+   "fetched_at": "2026-12-23T06:28:37.332346Z",
+   "excerpt": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation."
+  },
+  "the_hacker_news:6897a54dd161": {
+   "source_id": "the_hacker_news",
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "published_raw": "Tue, 22 Dec 2026 14:21:20 +0530",
+   "fetched_at": "2026-12-23T06:28:37.332346Z",
+   "excerpt": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said.\n\nThe flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers.\n\nThe default firewall blocks access to the web server from the internet, so with standard"
+  },
+  "the_hacker_news:bc872b7ed567": {
+   "source_id": "the_hacker_news",
+   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+   "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+   "published_raw": "Tue, 22 Dec 2026 13:03:08 +0530",
+   "fetched_at": "2026-12-23T06:28:37.332346Z",
+   "excerpt": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.\n\nThe indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two"
+  },
+  "securityweek:67bc015e92ea": {
+   "source_id": "securityweek",
+   "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+   "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+   "published_raw": "Tue, 22 Dec 2026 16:33:51 +0000",
+   "fetched_at": "2026-12-23T06:28:37.705345Z",
+   "excerpt": "<p>Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information.</p>\n<p>The post <a href=\"https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/\">Hackers Accessed Data of 26.5 Million Yazio Users</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:49f7f8a320e6": {
+   "source_id": "securityweek",
+   "title": "Game Over: Continue?",
+   "url": "https://www.securityweek.com/game-over-continue/",
+   "published_raw": "Tue, 22 Dec 2026 14:30:00 +0000",
+   "fetched_at": "2026-12-23T06:28:37.705345Z",
+   "excerpt": "<p>Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever.</p>\n<p>The post <a href=\"https://www.securityweek.com/game-over-continue/\">Game Over: Continue?</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:0a4ea2ff4014": {
+   "source_id": "securityweek",
+   "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+   "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+   "published_raw": "Tue, 22 Dec 2026 13:47:29 +0000",
+   "fetched_at": "2026-12-23T06:28:37.705345Z",
+   "excerpt": "<p>GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches.</p>\n<p>The post <a href=\"https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/\">OpenAI&#8217;s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:92a9c78e5f99": {
+   "source_id": "securityweek",
+   "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+   "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+   "published_raw": "Tue, 22 Dec 2026 13:33:46 +0000",
+   "fetched_at": "2026-12-23T06:28:37.705345Z",
+   "excerpt": "<p>The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries.</p>\n<p>The post <a href=\"https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/\">Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:d60267da4ed5": {
+   "source_id": "securityweek",
+   "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+   "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+   "published_raw": "Tue, 22 Dec 2026 12:26:58 +0000",
+   "fetched_at": "2026-12-23T06:28:37.705345Z",
+   "excerpt": "<p>A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names.</p>\n<p>The post <a href=\"https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/\">1 Million Email Addresses Exposed in Nestle Data Breach</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:d439150abf67": {
+   "source_id": "securityweek",
+   "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+   "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+   "published_raw": "Tue, 22 Dec 2026 12:18:55 +0000",
+   "fetched_at": "2026-12-23T06:28:37.705345Z",
+   "excerpt": "<p>AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools.</p>\n<p>The post <a href=\"https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/\">Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:daf49481dc1f": {
+   "source_id": "securityweek",
+   "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+   "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+   "published_raw": "Tue, 22 Dec 2026 11:52:33 +0000",
+   "fetched_at": "2026-12-23T06:28:37.705345Z",
+   "excerpt": "<p>Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023.</p>\n<p>The post <a href=\"https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/\">US Charges Two Suspected ShinyHunters Hackers Held in France</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:ea414bfd9c94": {
+   "source_id": "securityweek",
+   "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+   "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+   "published_raw": "Tue, 22 Dec 2026 10:50:26 +0000",
+   "fetched_at": "2026-12-23T06:28:37.705345Z",
+   "excerpt": "<p>Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. </p>\n<p>The post <a href=\"https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/\">Microsoft CEO Satya Nadella Takes Aim at AI Labs&#8217; Pricing for Cyber Defense</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:7f18dc0b5d93": {
+   "source_id": "securityweek",
+   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+   "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+   "published_raw": "Tue, 22 Dec 2026 09:44:41 +0000",
+   "fetched_at": "2026-12-23T06:28:37.705345Z",
+   "excerpt": "<p>The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance.</p>\n<p>The post <a href=\"https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/\">Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "securityweek:3ba3970125b9": {
+   "source_id": "securityweek",
+   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+   "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+   "published_raw": "Tue, 22 Dec 2026 07:06:58 +0000",
+   "fetched_at": "2026-12-23T06:28:37.705345Z",
+   "excerpt": "<p>OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution.</p>\n<p>The post <a href=\"https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/\">Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
   }
  },
- "updated_at": "2026-12-22T06:59:02.106571Z"
+ "updated_at": "2026-12-23T06:28:29.585936Z"
 }
