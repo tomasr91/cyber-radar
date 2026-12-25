@@ -1,20 +1,19 @@
 {
- "generated_at": "2026-12-24T06:38:43.430196Z",
+ "generated_at": "2026-12-25T06:53:38.795788Z",
  "instructions": "Zie taken/UITLEGGEN.md. Schrijf per artikel data/enrichment/<id>.json.",
  "items": [
   {
-   "id": "dce1004068ab",
-   "title": "Antivirusbedrijf Trend Micro getroffen door datalek na hack van IIS-server",
-   "url": "https://www.security.nl/posting/966066/Antivirusbedrijf+Trend+Micro+getroffen+door+datalek+na+hack+van+IIS-server?channel=rss",
-   "source_id": "security_nl",
-   "source_name": "Security.NL",
-   "published_at": "2026-12-16T10:36:00Z",
-   "excerpt": "Antivirusbedrijf Trend Micro waarschuwt klanten voor een datalek, nadat aanvallers via de NemesIIS-kwetsbaarheid toegang tot ...",
-   "preliminary_score": 87,
+   "id": "c29fccc39789",
+   "title": "NCSC-2026-0597 [1.00] [H/H] kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0597",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-24T08:45:19Z",
+   "excerpt": "IBM heeft 27 kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access. De kwetsbaarheden treffen IBM Security Verify Access versies 10.0 tot en met 10.0.9.4 Interim Fix 001 en IBM Verify Identity Access versies 11.0 tot en met 11.0.3.2 Interim Fix 001. Van de 27 kwetsbaarheden hebben er vijf een CVSS-score van 9.0 of hoger. De CVSS-scores variëren van 2.9 tot 9.8. De vijf kritieke kwetsbaarheden kunnen op afstand zonder authenticatie en zonder gebruikersinteractie worden misbruikt. IBM maakt in het beveiligingsadvies geen melding van waargenomen misbruik of pogingen daartoe. Gezien de centrale rol van IBM Security Verify Access binnen de authenticatie en toegangsbeveiliging, de mogelijkheid om de kwetsbaarheden met kenmerk CVE-2026-17205, CVE-2026-16820, CVE-2026-19495 en CVE-2026-16995 zonder authenticatie op afstand te misbruiken, en de potentiële gevolgen daarvan, acht het NCSC het aannemelijk dat kwaadwillenden pogingen tot misbruik zullen ondernemen. De meest kritieke kwetsbaarheid met kenmerk CVE-2026-17205, met CVSS-score 9.8, betreft onvoldoende authenticatie- en certificaatvalidatie in IBM Security Verify Access. Een niet-geauthenticeerde kwaadw",
+   "preliminary_score": 88,
    "preliminary_topics": [
     "vulnerabilities_cve",
-    "incidents_breaches",
-    "web_software_security"
+    "vulnerability_management"
    ]
   },
   {
@@ -33,32 +32,18 @@
    ]
   },
   {
-   "id": "e21482f6ad30",
-   "title": "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-12-19T14:56:24Z",
-   "excerpt": "Mitel heeft meerdere kwetsbaarheden verholpen in Mitel MiCollab, specifiek in de componenten: NuPoint Unified Messaging; Audio; Web; Video Conferencing (AWV) en de MiCollab Client Service Van de vijftien kwetsbaarheden in Mitel MiCollab hebben CVE-2026-155120 en CVE-2026-155121 de hoogste CVSS 3.1-score van 10.0. Via beide kwetsbaarheden kan een aanvaller zonder authenticatie of gebruikersinteractie op afstand willekeurige commando’s uitvoeren in de voicemailcomponent NuPoint. In de conferentiedienst is dit ook mogelijk via CVE-2026-146888 als de aanvaller de identificatiecode van een actieve conferentie kent. MiVoice Business Solution Virtual Instance (MiVB SVI) is alleen getroffen door CVE-2026-146868. Via deze kwetsbaarheid in de MiCollab Client Service kan een aangemelde aanvaller een bestand uploaden en code uitvoeren met de rechten van de webserver. De herstelversies zijn MiCollab 10.3 HF1 (10.3.0.105) en MiVB SVI R2.1.0.9-6. Mitel bevestigt actief misbruik van acht kwetsbaarheden, waaronder CVE-2026-146888 en CVE-2026-146868.",
+   "id": "dce1004068ab",
+   "title": "Antivirusbedrijf Trend Micro getroffen door datalek na hack van IIS-server",
+   "url": "https://www.security.nl/posting/966066/Antivirusbedrijf+Trend+Micro+getroffen+door+datalek+na+hack+van+IIS-server?channel=rss",
+   "source_id": "security_nl",
+   "source_name": "Security.NL",
+   "published_at": "2026-12-16T10:36:00Z",
+   "excerpt": "Antivirusbedrijf Trend Micro waarschuwt klanten voor een datalek, nadat aanvallers via de NemesIIS-kwetsbaarheid toegang tot ...",
    "preliminary_score": 86,
    "preliminary_topics": [
     "vulnerabilities_cve",
-    "vulnerability_management",
+    "incidents_breaches",
     "web_software_security"
-   ]
-  },
-  {
-   "id": "d9c2950ee9f8",
-   "title": "NCSC-2026-0587 [1.00] [H/H] Kwetsbaarheid verholpen in Barracuda Email Security Gateway",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0587",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-12-17T13:01:13Z",
-   "excerpt": "Barracuda heeft een kritieke kwetsbaarheid verholpen in Barracuda Email Security Gateway (ESG). De kwetsbaarheid treft firmwareversies 9.4.x en ouder. Barracuda heeft succesvol misbruik van de kwetsbaarheid waargenomen op een beperkt aantal ESG-appliances. De kwetsbaarheid met kenmerk CVE-2026-151754, met CVSS-score 9.2, betreft OS-command-injectie in de webinterface van ESG. Een kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige commando's uit te voeren. Barracuda heeft waargenomen dat kwaadwillenden hierbij rootrechten hebben verkregen, kwaadaardige bestanden hebben geïnstalleerd en loggegevens hebben verwijderd. Voor succesvol misbruik zijn geen authenticatie of gebruikersinteractie vereist. De kwaadwillende moet wel netwerktoegang hebben tot de kwetsbare webinterface.",
-   "preliminary_score": 85,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "vulnerability_management"
    ]
   },
   {
@@ -78,16 +63,17 @@
    ]
   },
   {
-   "id": "f820af7b4d9c",
-   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
-   "source_id": "microsoft_threat_intel",
-   "source_name": "Microsoft Threat Intelligence",
-   "published_at": "2026-12-23T02:43:08Z",
-   "excerpt": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog .",
-   "preliminary_score": 84,
+   "id": "e21482f6ad30",
+   "title": "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-19T14:56:24Z",
+   "excerpt": "Mitel heeft meerdere kwetsbaarheden verholpen in Mitel MiCollab, specifiek in de componenten: NuPoint Unified Messaging; Audio; Web; Video Conferencing (AWV) en de MiCollab Client Service Van de vijftien kwetsbaarheden in Mitel MiCollab hebben CVE-2026-155120 en CVE-2026-155121 de hoogste CVSS 3.1-score van 10.0. Via beide kwetsbaarheden kan een aanvaller zonder authenticatie of gebruikersinteractie op afstand willekeurige commando’s uitvoeren in de voicemailcomponent NuPoint. In de conferentiedienst is dit ook mogelijk via CVE-2026-146888 als de aanvaller de identificatiecode van een actieve conferentie kent. MiVoice Business Solution Virtual Instance (MiVB SVI) is alleen getroffen door CVE-2026-146868. Via deze kwetsbaarheid in de MiCollab Client Service kan een aangemelde aanvaller een bestand uploaden en code uitvoeren met de rechten van de webserver. De herstelversies zijn MiCollab 10.3 HF1 (10.3.0.105) en MiVB SVI R2.1.0.9-6. Mitel bevestigt actief misbruik van acht kwetsbaarheden, waaronder CVE-2026-146888 en CVE-2026-146868.",
+   "preliminary_score": 85,
    "preliminary_topics": [
     "vulnerabilities_cve",
+    "vulnerability_management",
     "web_software_security"
    ]
   },
@@ -99,6 +85,20 @@
    "source_name": "NCSC-NL beveiligingsadviezen",
    "published_at": "2026-12-16T13:42:09Z",
    "excerpt": "Oracle heeft 3 kwetsbaarheden verholpen in Oracle Database Server, waaronder in Oracle Text & XML Database. Van de 3 kwetsbaarheden hebben er 2 een CVSS-score van 9.0 of hoger, variërend van 9.8 tot 9.9. Één van deze 2 kwetsbaarheden kan zonder authenticatie op afstand via het netwerk worden misbruikt. Op dit moment is er publieke proof-of-concept voor CVE-2026-127507. NCSC kan de werking hiervan niet verifiëren. De kwetsbaarheid met kenmerk CVE-2026-127506 heeft een CVSS-score van 9.9 en bevindt zich in Oracle Text van Oracle Database Server. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via Oracle Net misbruiken om Oracle Database Server over te nemen. De kwetsbaarheid met kenmerk CVE-2026-127507 heeft een CVSS-score van 9.8 en bevindt zich in XML Database van Oracle Database Server. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTPS misbruiken om Oracle Database Server over te nemen.",
+   "preliminary_score": 84,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "vulnerability_management"
+   ]
+  },
+  {
+   "id": "d9c2950ee9f8",
+   "title": "NCSC-2026-0587 [1.00] [H/H] Kwetsbaarheid verholpen in Barracuda Email Security Gateway",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0587",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-17T13:01:13Z",
+   "excerpt": "Barracuda heeft een kritieke kwetsbaarheid verholpen in Barracuda Email Security Gateway (ESG). De kwetsbaarheid treft firmwareversies 9.4.x en ouder. Barracuda heeft succesvol misbruik van de kwetsbaarheid waargenomen op een beperkt aantal ESG-appliances. De kwetsbaarheid met kenmerk CVE-2026-151754, met CVSS-score 9.2, betreft OS-command-injectie in de webinterface van ESG. Een kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige commando's uit te voeren. Barracuda heeft waargenomen dat kwaadwillenden hierbij rootrechten hebben verkregen, kwaadaardige bestanden hebben geïnstalleerd en loggegevens hebben verwijderd. Voor succesvol misbruik zijn geen authenticatie of gebruikersinteractie vereist. De kwaadwillende moet wel netwerktoegang hebben tot de kwetsbare webinterface.",
    "preliminary_score": 84,
    "preliminary_topics": [
     "vulnerabilities_cve",
@@ -135,18 +135,17 @@
    ]
   },
   {
-   "id": "c3b19866b4e3",
-   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-24T05:48:28Z",
-   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
-   "preliminary_score": 84,
+   "id": "f820af7b4d9c",
+   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+   "source_id": "microsoft_threat_intel",
+   "source_name": "Microsoft Threat Intelligence",
+   "published_at": "2026-12-23T02:43:08Z",
+   "excerpt": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog .",
+   "preliminary_score": 83,
    "preliminary_topics": [
     "vulnerabilities_cve",
-    "exploited_vulnerabilities",
-    "vulnerability_management"
+    "web_software_security"
    ]
   }
  ]
