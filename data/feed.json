@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T06:53:38.795788Z",
+ "generated_at": "2026-12-26T06:33:07.285816Z",
  "mode": "partial",
  "mode_note": "17 van 18 feeds opgehaald; zie bronstatus.",
  "last_article_added_at": "2026-11-16T05:10:00Z",
- "last_successful_update": "2026-12-25T06:53:38.795788Z",
+ "last_successful_update": "2026-12-26T06:33:07.285816Z",
  "groups": [
   {
    "id": "incidenten",
@@ -143,7 +143,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.security.nl/rss/headlines.xml",
-   "checked_at": "2026-12-25T06:53:38.854642Z"
+   "checked_at": "2026-12-26T06:33:07.327771Z"
   },
   {
    "id": "ncsc_nl_advisories",
@@ -157,7 +157,7 @@
    "status": "ok",
    "items": 25,
    "message": "25 items via https://advisories.ncsc.nl/rss/advisories",
-   "checked_at": "2026-12-25T06:53:39.348728Z"
+   "checked_at": "2026-12-26T06:33:07.811857Z"
   },
   {
    "id": "fox_it",
@@ -171,7 +171,7 @@
    "status": "failed",
    "items": 0,
    "message": "HTTP 404 bij https://blog.fox-it.com/feed/",
-   "checked_at": "2026-12-25T06:53:39.967675Z"
+   "checked_at": "2026-12-26T06:33:08.414202Z"
   },
   {
    "id": "divd",
@@ -185,7 +185,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.divd.nl/index.xml",
-   "checked_at": "2026-12-25T06:53:40.451915Z"
+   "checked_at": "2026-12-26T06:33:08.915204Z"
   },
   {
    "id": "watchtowr_labs",
@@ -199,7 +199,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://labs.watchtowr.com/rss/",
-   "checked_at": "2026-12-25T06:53:41.403388Z"
+   "checked_at": "2026-12-26T06:33:09.879922Z"
   },
   {
    "id": "dfir_report",
@@ -213,7 +213,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://thedfirreport.com/feed/",
-   "checked_at": "2026-12-25T06:53:41.539999Z"
+   "checked_at": "2026-12-26T06:33:10.078633Z"
   },
   {
    "id": "cisco_talos",
@@ -227,7 +227,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://blog.talosintelligence.com/rss/",
-   "checked_at": "2026-12-25T06:53:41.624080Z"
+   "checked_at": "2026-12-26T06:33:10.184888Z"
   },
   {
    "id": "project_zero",
@@ -241,7 +241,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://googleprojectzero.blogspot.com/feeds/posts/default",
-   "checked_at": "2026-12-25T06:53:41.728569Z"
+   "checked_at": "2026-12-26T06:33:10.286927Z"
   },
   {
    "id": "google_threat_intel",
@@ -255,7 +255,7 @@
    "status": "ok",
    "items": 20,
    "message": "20 items via https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
-   "checked_at": "2026-12-25T06:53:41.987165Z"
+   "checked_at": "2026-12-26T06:33:10.643709Z"
   },
   {
    "id": "microsoft_threat_intel",
@@ -269,7 +269,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
-   "checked_at": "2026-12-25T06:53:43.468290Z"
+   "checked_at": "2026-12-26T06:33:12.065192Z"
   },
   {
    "id": "unit42",
@@ -283,7 +283,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://unit42.paloaltonetworks.com/feed/",
-   "checked_at": "2026-12-25T06:53:43.623330Z"
+   "checked_at": "2026-12-26T06:33:12.212623Z"
   },
   {
    "id": "datadog_security_labs",
@@ -297,7 +297,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://securitylabs.datadoghq.com/rss/feed.xml",
-   "checked_at": "2026-12-25T06:53:43.789466Z"
+   "checked_at": "2026-12-26T06:33:12.372406Z"
   },
   {
    "id": "huntress_blog",
@@ -311,7 +311,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.huntress.com/blog/rss.xml",
-   "checked_at": "2026-12-25T06:53:43.927436Z"
+   "checked_at": "2026-12-26T06:33:12.446011Z"
   },
   {
    "id": "crowdstrike_blog",
@@ -325,7 +325,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.crowdstrike.com/en-us/blog/feed",
-   "checked_at": "2026-12-25T06:53:44.079934Z"
+   "checked_at": "2026-12-26T06:33:12.576671Z"
   },
   {
    "id": "bleepingcomputer",
@@ -339,7 +339,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://www.bleepingcomputer.com/feed/",
-   "checked_at": "2026-12-25T06:53:44.255195Z"
+   "checked_at": "2026-12-26T06:33:12.904800Z"
   },
   {
    "id": "the_record",
@@ -353,7 +353,7 @@
    "status": "ok",
    "items": 5,
    "message": "5 items via https://therecord.media/feed/",
-   "checked_at": "2026-12-25T06:53:44.356286Z"
+   "checked_at": "2026-12-26T06:33:12.982332Z"
   },
   {
    "id": "the_hacker_news",
@@ -367,7 +367,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://feeds.feedburner.com/TheHackersNews",
-   "checked_at": "2026-12-25T06:53:44.468493Z"
+   "checked_at": "2026-12-26T06:33:13.210317Z"
   },
   {
    "id": "securityweek",
@@ -381,7 +381,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.securityweek.com/feed/",
-   "checked_at": "2026-12-25T06:53:44.797075Z"
+   "checked_at": "2026-12-26T06:33:13.510462Z"
   }
  ],
  "daily_top": [
@@ -996,7 +996,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.68,
     "quality": 0.8,
     "fit": 0.05
@@ -1454,7 +1454,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.11,
+    "recency": 0.1,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -1552,7 +1552,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.11,
+    "recency": 0.1,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -1713,97 +1713,6 @@
    "patch_status": "patch_beschikbaar"
   },
   {
-   "id": "7bb9dcd14586",
-   "title": "Microsoft dicht ruim duizend kwetsbaarheden tijdens Patch Tuesday",
-   "url": "https://www.security.nl/posting/961158/Microsoft+dicht+ruim+duizend+kwetsbaarheden+tijdens+Patch+Tuesday?channel=rss",
-   "source_id": "security_nl",
-   "published_at": "2026-11-11T08:36:00Z",
-   "fetched_at": "2026-11-12T01:23:35.896506Z",
-   "summary": "Microsoft dichtte in november ruim duizend lekken. Eén lek in Outlook wordt al misbruikt: een bestand openen is genoeg om je NTLM-inloggegevens naar een server van de aanvaller te sturen.",
-   "personal_relevance": "Klanten vragen na zo'n enorme Patch Tuesday vaak waar ze moeten beginnen. Je kunt ze helpen prioriteren: eerst wat misbruikt wordt, dan wat zonder klik of inlog werkt, dan wat vanaf internet bereikbaar is.",
-   "limitations": [
-    "Microsoft geeft geen details over wie het Outlook-lek misbruikt, hoe vaak en tegen wie.",
-    "Andere bronnen noemen andere totalen voor deze Patch Tuesday (Cisco Talos spreekt van 1.328 kwetsbaarheden); het verschil hangt waarschijnlijk af van wat er wordt meegeteld.",
-    "Het artikel noemt geen CVSS-scores en geen technische details over hoe de Schannel- en Windows Search-lekken precies werken.",
-    "De tip over uitgaand SMB- of WebDAV-verkeer is algemene uitleg over het lekken van NTLM-hashes, niet iets wat Microsoft of Security.NL voor dit lek beschrijft."
-   ],
-   "topics": [
-    "exploited_vulnerabilities",
-    "vulnerabilities_cve",
-    "vulnerability_management",
-    "phishing_identity"
-   ],
-   "groups": [
-    "kwetsbaarheden",
-    "vm",
-    "aanvallen"
-   ],
-   "relevance_score": 80,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.11,
-    "source": 0.85,
-    "quality": 0.67,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-12T01:37:05Z",
-   "reading_minutes": 4,
-   "format_version": 2,
-   "headline": "Patch Tuesday: misbruikt Outlook-lek lekt inloggegevens naar aanvaller",
-   "story": [
-    "Microsoft heeft tijdens de Patch Tuesday van november 1.094 kwetsbaarheden verholpen, meldt Security.NL. Daarvan zitten er 726 in Windows. Het is de derde maand op rij met zo'n grote hoeveelheid updates. Eén lek, CVE-2026-124194 in Outlook, wordt volgens Microsoft al door aanvallers misbruikt. Details over die aanvallen geeft Microsoft niet.",
-    "Om dat lek te begrijpen, eerst de normale werking. Windows-computers kunnen zich bij een andere server aanmelden met NTLM, een oud inlogprotocol. Daarbij stuurt de computer niet het wachtwoord zelf mee, maar een afgeleide waarde: de NTLMv2-hash. Bij het Outlook-lek stuurt een aanvaller zonder inlog een speciaal gemaakt bestand. Opent het slachtoffer dat in een kwetsbare Outlook, dan maakt Outlook verbinding met een server van de aanvaller en geeft daar zijn NTLMv2-hash af. Met die hash kan de aanvaller zich vervolgens als die gebruiker aanmelden.",
-    "Twee andere lekken zijn vooral gevaarlijk omdat er geen klik voor nodig is. Bij CVE-2026-116928 in Windows Search hoeft een aanvaller alleen een bijlage naar een Exchange-mailserver te mailen: het lek gaat af als de server die bijlage automatisch indexeert. Bij CVE-2026-119952 in Schannel, het onderdeel dat versleutelde verbindingen regelt, is één speciaal pakket genoeg om code uit te voeren. Microsoft verwacht dat aanvallers dat lek gaan misbruiken. Bij tien Office-lekken is het voorbeeldvenster al genoeg; de gebruiker hoeft het bestand dus niet eens te openen. Dustin Childs van ZDI telt dertig lekken die 'wormable' zijn: een worm kan zich er zonder menselijke hulp mee verspreiden.",
-    "Hoe ga je hiermee om? Met ruim duizend lekken kun je niet alles tegelijk doen. Vulnerability management helpt dan door eerst te kijken naar wat al misbruikt wordt (de Outlook-fout), wat zonder klik of inlog werkt (Schannel, Windows Search op Exchange) en wat vanaf internet bereikbaar is. In de logs kun je letten op werkstations die via SMB of WebDAV contact zoeken met onbekende servers buiten het netwerk; zo lekken NTLM-hashes meestal weg. Uitgaand SMB-verkeer naar internet blokkeren is een bekende maatregel tegen dit soort lekken.",
-    "Voor organisaties betekent dit vooral: snel patchen, te beginnen bij mailservers en de werkplekken met Outlook. Updates installeren zich op de meeste systemen automatisch, maar in bedrijven duurt de uitrol vaak langer. Juist die tussenperiode is wat aanvallers proberen te benutten."
-   ],
-   "key_facts": [
-    "Microsoft verhielp in de Patch Tuesday van november 2026 1.094 kwetsbaarheden, waarvan 726 in Windows (Security.NL).",
-    "CVE-2026-124194 (spoofing, Outlook) wordt volgens Microsoft actief misbruikt: een speciaal gemaakt bestand laat Outlook verbinding maken met een server van de aanvaller en de NTLMv2-hash van de gebruiker versturen.",
-    "CVE-2026-116928 (RCE, Windows Search): een bijlage naar een Exchange Server is genoeg; het lek gaat af bij het automatisch indexeren, zonder handeling van een gebruiker.",
-    "CVE-2026-119952 (RCE, Windows Schannel): één speciaal gemaakt pakket is genoeg, zonder inlog of handeling van een gebruiker; Microsoft verwacht misbruik.",
-    "Tien Office-lekken zijn ook via het voorbeeldvenster te misbruiken.",
-    "Volgens Dustin Childs (ZDI) zijn dertig van de lekken 'wormable'."
-   ],
-   "article_type": "nieuws",
-   "terms": [
-    {
-     "term": "Patch Tuesday",
-     "explanation": "De vaste maandelijkse dag (tweede dinsdag van de maand) waarop Microsoft beveiligingsupdates uitbrengt."
-    },
-    {
-     "term": "NTLM",
-     "explanation": "Een oud inlogprotocol van Windows. Het is kwetsbaarder dan het nieuwere Kerberos en wordt daarom steeds vaker uitgezet."
-    },
-    {
-     "term": "NTLMv2-hash",
-     "explanation": "De waarde die Windows bij inloggen via NTLM meestuurt in plaats van het wachtwoord. Wie hem onderschept, kan zich er soms mee aanmelden of proberen het wachtwoord eruit te kraken."
-    },
-    {
-     "term": "Schannel",
-     "explanation": "Het onderdeel van Windows dat versleutelde verbindingen (TLS) regelt, bijvoorbeeld voor websites en mailservers. Een fout daarin is vaak vanaf het netwerk bereikbaar."
-    },
-    {
-     "term": "wormable",
-     "explanation": "Een lek waarmee malware zich zelfstandig van computer naar computer kan verspreiden, zonder dat een gebruiker iets hoeft te doen."
-    },
-    {
-     "term": "SMB",
-     "explanation": "Het protocol waarmee Windows bestanden en printers deelt via het netwerk. Bij een verbinding probeert Windows vaak automatisch in te loggen."
-    }
-   ],
-   "soort": "kwetsbaarheid",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; een misbruikt lek met concrete hulp bij prioriteren."
-   },
-   "takeaway": "Een lek hoeft geen code uit te voeren om gevaarlijk te zijn: als software automatisch inlogt bij een server van de aanvaller, geeft ze de inloggegevens van de gebruiker weg. Lekken die zonder klik werken, zoals bij automatisch indexeren of het voorbeeldvenster, verdienen extra voorrang.",
-   "region": "world"
-  },
-  {
    "id": "daa356fef18a",
    "title": "SCKit Malware Turns ScreenConnect Support Sessions Into Potential MSP Attack Paths",
    "url": "https://thehackernews.com/2026/11/sckit-malware-targets-screenconnect.html",
@@ -1833,7 +1742,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -2023,7 +1932,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.13,
+    "recency": 0.12,
     "source": 0.68,
     "quality": 0.78,
     "fit": 0.05
@@ -2121,7 +2030,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -2217,7 +2126,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.8,
     "quality": 0.73,
     "fit": 0.0
@@ -2333,7 +2242,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.11,
+    "recency": 0.1,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.0
@@ -2433,7 +2342,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.11,
+    "recency": 0.1,
     "source": 0.68,
     "quality": 0.7,
     "region": 0.02,
@@ -2703,6 +2612,97 @@
    "patch_status": "patch_beschikbaar"
   },
   {
+   "id": "7bb9dcd14586",
+   "title": "Microsoft dicht ruim duizend kwetsbaarheden tijdens Patch Tuesday",
+   "url": "https://www.security.nl/posting/961158/Microsoft+dicht+ruim+duizend+kwetsbaarheden+tijdens+Patch+Tuesday?channel=rss",
+   "source_id": "security_nl",
+   "published_at": "2026-11-11T08:36:00Z",
+   "fetched_at": "2026-11-12T01:23:35.896506Z",
+   "summary": "Microsoft dichtte in november ruim duizend lekken. Eén lek in Outlook wordt al misbruikt: een bestand openen is genoeg om je NTLM-inloggegevens naar een server van de aanvaller te sturen.",
+   "personal_relevance": "Klanten vragen na zo'n enorme Patch Tuesday vaak waar ze moeten beginnen. Je kunt ze helpen prioriteren: eerst wat misbruikt wordt, dan wat zonder klik of inlog werkt, dan wat vanaf internet bereikbaar is.",
+   "limitations": [
+    "Microsoft geeft geen details over wie het Outlook-lek misbruikt, hoe vaak en tegen wie.",
+    "Andere bronnen noemen andere totalen voor deze Patch Tuesday (Cisco Talos spreekt van 1.328 kwetsbaarheden); het verschil hangt waarschijnlijk af van wat er wordt meegeteld.",
+    "Het artikel noemt geen CVSS-scores en geen technische details over hoe de Schannel- en Windows Search-lekken precies werken.",
+    "De tip over uitgaand SMB- of WebDAV-verkeer is algemene uitleg over het lekken van NTLM-hashes, niet iets wat Microsoft of Security.NL voor dit lek beschrijft."
+   ],
+   "topics": [
+    "exploited_vulnerabilities",
+    "vulnerabilities_cve",
+    "vulnerability_management",
+    "phishing_identity"
+   ],
+   "groups": [
+    "kwetsbaarheden",
+    "vm",
+    "aanvallen"
+   ],
+   "relevance_score": 79,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.11,
+    "source": 0.85,
+    "quality": 0.67,
+    "fit": 0.05
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-12T01:37:05Z",
+   "reading_minutes": 4,
+   "format_version": 2,
+   "headline": "Patch Tuesday: misbruikt Outlook-lek lekt inloggegevens naar aanvaller",
+   "story": [
+    "Microsoft heeft tijdens de Patch Tuesday van november 1.094 kwetsbaarheden verholpen, meldt Security.NL. Daarvan zitten er 726 in Windows. Het is de derde maand op rij met zo'n grote hoeveelheid updates. Eén lek, CVE-2026-124194 in Outlook, wordt volgens Microsoft al door aanvallers misbruikt. Details over die aanvallen geeft Microsoft niet.",
+    "Om dat lek te begrijpen, eerst de normale werking. Windows-computers kunnen zich bij een andere server aanmelden met NTLM, een oud inlogprotocol. Daarbij stuurt de computer niet het wachtwoord zelf mee, maar een afgeleide waarde: de NTLMv2-hash. Bij het Outlook-lek stuurt een aanvaller zonder inlog een speciaal gemaakt bestand. Opent het slachtoffer dat in een kwetsbare Outlook, dan maakt Outlook verbinding met een server van de aanvaller en geeft daar zijn NTLMv2-hash af. Met die hash kan de aanvaller zich vervolgens als die gebruiker aanmelden.",
+    "Twee andere lekken zijn vooral gevaarlijk omdat er geen klik voor nodig is. Bij CVE-2026-116928 in Windows Search hoeft een aanvaller alleen een bijlage naar een Exchange-mailserver te mailen: het lek gaat af als de server die bijlage automatisch indexeert. Bij CVE-2026-119952 in Schannel, het onderdeel dat versleutelde verbindingen regelt, is één speciaal pakket genoeg om code uit te voeren. Microsoft verwacht dat aanvallers dat lek gaan misbruiken. Bij tien Office-lekken is het voorbeeldvenster al genoeg; de gebruiker hoeft het bestand dus niet eens te openen. Dustin Childs van ZDI telt dertig lekken die 'wormable' zijn: een worm kan zich er zonder menselijke hulp mee verspreiden.",
+    "Hoe ga je hiermee om? Met ruim duizend lekken kun je niet alles tegelijk doen. Vulnerability management helpt dan door eerst te kijken naar wat al misbruikt wordt (de Outlook-fout), wat zonder klik of inlog werkt (Schannel, Windows Search op Exchange) en wat vanaf internet bereikbaar is. In de logs kun je letten op werkstations die via SMB of WebDAV contact zoeken met onbekende servers buiten het netwerk; zo lekken NTLM-hashes meestal weg. Uitgaand SMB-verkeer naar internet blokkeren is een bekende maatregel tegen dit soort lekken.",
+    "Voor organisaties betekent dit vooral: snel patchen, te beginnen bij mailservers en de werkplekken met Outlook. Updates installeren zich op de meeste systemen automatisch, maar in bedrijven duurt de uitrol vaak langer. Juist die tussenperiode is wat aanvallers proberen te benutten."
+   ],
+   "key_facts": [
+    "Microsoft verhielp in de Patch Tuesday van november 2026 1.094 kwetsbaarheden, waarvan 726 in Windows (Security.NL).",
+    "CVE-2026-124194 (spoofing, Outlook) wordt volgens Microsoft actief misbruikt: een speciaal gemaakt bestand laat Outlook verbinding maken met een server van de aanvaller en de NTLMv2-hash van de gebruiker versturen.",
+    "CVE-2026-116928 (RCE, Windows Search): een bijlage naar een Exchange Server is genoeg; het lek gaat af bij het automatisch indexeren, zonder handeling van een gebruiker.",
+    "CVE-2026-119952 (RCE, Windows Schannel): één speciaal gemaakt pakket is genoeg, zonder inlog of handeling van een gebruiker; Microsoft verwacht misbruik.",
+    "Tien Office-lekken zijn ook via het voorbeeldvenster te misbruiken.",
+    "Volgens Dustin Childs (ZDI) zijn dertig van de lekken 'wormable'."
+   ],
+   "article_type": "nieuws",
+   "terms": [
+    {
+     "term": "Patch Tuesday",
+     "explanation": "De vaste maandelijkse dag (tweede dinsdag van de maand) waarop Microsoft beveiligingsupdates uitbrengt."
+    },
+    {
+     "term": "NTLM",
+     "explanation": "Een oud inlogprotocol van Windows. Het is kwetsbaarder dan het nieuwere Kerberos en wordt daarom steeds vaker uitgezet."
+    },
+    {
+     "term": "NTLMv2-hash",
+     "explanation": "De waarde die Windows bij inloggen via NTLM meestuurt in plaats van het wachtwoord. Wie hem onderschept, kan zich er soms mee aanmelden of proberen het wachtwoord eruit te kraken."
+    },
+    {
+     "term": "Schannel",
+     "explanation": "Het onderdeel van Windows dat versleutelde verbindingen (TLS) regelt, bijvoorbeeld voor websites en mailservers. Een fout daarin is vaak vanaf het netwerk bereikbaar."
+    },
+    {
+     "term": "wormable",
+     "explanation": "Een lek waarmee malware zich zelfstandig van computer naar computer kan verspreiden, zonder dat een gebruiker iets hoeft te doen."
+    },
+    {
+     "term": "SMB",
+     "explanation": "Het protocol waarmee Windows bestanden en printers deelt via het netwerk. Bij een verbinding probeert Windows vaak automatisch in te loggen."
+    }
+   ],
+   "soort": "kwetsbaarheid",
+   "fit": {
+    "score": 0.55,
+    "why": "Nog geen duimpjes; een misbruikt lek met concrete hulp bij prioriteren."
+   },
+   "takeaway": "Een lek hoeft geen code uit te voeren om gevaarlijk te zijn: als software automatisch inlogt bij een server van de aanvaller, geeft ze de inloggegevens van de gebruiker weg. Lekken die zonder klik werken, zoals bij automatisch indexeren of het voorbeeldvenster, verdienen extra voorrang.",
+   "region": "world"
+  },
+  {
    "id": "bee0f7d9c4fe",
    "title": "Hackers plant GSocket on Linux servers for persistent access",
    "url": "https://www.bleepingcomputer.com/news/security/hackers-plant-gsocket-on-linux-servers-for-persistent-access/",
@@ -2729,7 +2729,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.68,
     "quality": 0.7,
     "fit": 0.05
@@ -2904,101 +2904,6 @@
    "patch_status": "patch_beschikbaar"
   },
   {
-   "id": "1838248a60d9",
-   "title": "Policy and Disclosure: 2026 Edition",
-   "url": "https://projectzero.google/2026/11/disclosure-policy.html",
-   "source_id": "project_zero",
-   "published_at": "2026-11-13T08:00:00Z",
-   "fetched_at": "2026-11-14T01:23:26.006906Z",
-   "summary": "Google Project Zero publiceert details van lekken voortaan een vast aantal dagen na de melding, ook als er al een patch is. Die termijn daalt stap voor stap van 90 naar 30 dagen. De reden: AI maakt vinden en misbruiken sneller.",
-   "personal_relevance": "Bij klanten die patchen in maandelijkse cycli is dit een goed gespreksonderwerp: hoe snel kunnen ze reageren als details van een lek kort na de patch openbaar zijn?",
-   "limitations": [
-    "Of andere onderzoeksteams of leveranciers hun termijnen ook inkorten, is onbekend.",
-    "Of makers echt sneller gaan patchen, of vaker deadlines laten verlopen, moet nog blijken; makers wezen zelf op dat risico.",
-    "Het is het beleid van één team van Google; het geldt niet voor lekken die anderen melden."
-   ],
-   "official_docs": [
-    {
-     "label": "Project Zero: Policy and Disclosure: 2026 Edition",
-     "url": "https://projectzero.google/2026/11/disclosure-policy.html"
-    },
-    {
-     "label": "Project Zero: huidige beleidspagina (90+30)",
-     "url": "https://projectzero.google/vulnerability-disclosure-policy.html"
-    }
-   ],
-   "topics": [
-    "vulnerability_management",
-    "vulnerabilities_cve"
-   ],
-   "groups": [
-    "vm",
-    "kwetsbaarheden"
-   ],
-   "relevance_score": 79,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.13,
-    "source": 0.8,
-    "quality": 0.68,
-    "fit": 0.0
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-14T01:36:09Z",
-   "reading_minutes": 3,
-   "format_version": 2,
-   "headline": "Project Zero maakt lekken sneller openbaar: van 90+30 naar 30 dagen",
-   "story": [
-    "Google Project Zero, het team dat lekken zoekt in software van anderen, verandert zijn regels voor openbaarmaking. Sinds 2021 kreeg een maker 90 dagen voor een fix. Kwam die er, dan volgden nog 30 dagen voor de uitrol, voordat de details openbaar werden. Nu wordt het 'Full X': de details komen X dagen na de melding naar buiten, punt. Full 90 geldt vanaf 13 november 2026, Full 60 vanaf 2 februari 2027 en Full 30 vanaf 3 januari 2028. Extra uitstel (een grace period) verdwijnt.",
-    "Hoe werkt dit normaal? Bij gecoördineerde openbaarmaking meldt een onderzoeker een lek eerst vertrouwelijk aan de maker. Die krijgt tijd om een patch te maken. Daarna komen de details openbaar, zodat verdedigers begrijpen wat er speelt en makers niet eindeloos kunnen wachten. De 30 extra dagen waren bedoeld om gebruikers tijd te geven de patch te installeren, voordat aanvallers de details kenden.",
-    "Waarom verandert dat? Volgens Project Zero maken taalmodellen het vinden en misbruiken van lekken sneller. Daardoor is de kans groter dat ook kwaadwillenden hetzelfde lek vinden. Ook kunnen aanvallers een patch sneller terugrekenen naar het lek dat hij dicht (reverse engineering). De tijd tussen een patch en de installatie, de patch gap, is daardoor gevaarlijker geworden. 'Patch soak time is no longer meaningful', schrijft het team. Bovendien vindt Project Zero nu meerdere lekken per week, te veel om per geval te onderhandelen.",
-    "Wat betekent het? Actief misbruikte lekken vallen onder het aparte, strengere beleid van Google. Voor makers wordt snel patchen belangrijker, net als tijdelijke maatregelen als een patch nog niet klaar is. Voor organisaties en vulnerability management is de les: technische details komen sneller na een patch openbaar, soms al voordat iedereen heeft geïnstalleerd. Het venster om te patchen wordt dus korter."
-   ],
-   "key_facts": [
-    "Project Zero hanteerde sinds 2021 '90+30': 90 dagen voor een fix plus 30 dagen voor uitrol voordat details openbaar werden.",
-    "Nieuw beleid 'Full X': openbaarmaking X dagen na de melding; Full 90 vanaf 13 november 2026, Full 60 vanaf 2 februari 2027, Full 30 vanaf 3 januari 2028.",
-    "De grace period en het variantbeleid vervallen; Project Zero blijft bijhouden of een lek is gedicht, maar dat bepaalt de datum niet meer.",
-    "Uitzonderingen: actief misbruikte lekken (Google-beleid voor applicatiebeveiliging), lekken die al openbaar zijn en verzoeken van de maker zelf.",
-    "Redenen volgens Project Zero: taalmodellen versnellen het vinden en misbruiken van lekken en het terugrekenen van patches; het team vindt nu meerdere lekken per week.",
-    "De invoering is geleidelijk, omdat makers waarschuwden dat een plotselinge wijziging ongedichte lekken zou blootleggen."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Het verschil in een rekenvoorbeeld. Oud: een patch op dag 47 betekende openbare details op dag 77. Nieuw (Full 30, vanaf 2028): details op dag 30, hoe snel de patch ook kwam. Wie pas na een maand patcht, loopt dan achter op de openbare details.",
-    "language": "text",
-    "code": "Oud beleid (90+30), patch op dag 47\n  dag  0  lek gemeld aan de maker\n  dag 47  patch verschijnt\n  dag 77  details openbaar (47 + 30)\n\nNieuw beleid (Full 30, vanaf 3 januari 2028), patch op dag 20\n  dag  0  lek gemeld aan de maker\n  dag 20  patch verschijnt\n  dag 30  details openbaar (vaste termijn)",
-    "note": "Het oude voorbeeld komt uit de beleidspagina van Project Zero; het nieuwe is een rekenvoorbeeld."
-   },
-   "terms": [
-    {
-     "term": "gecoördineerde openbaarmaking",
-     "explanation": "Afspraak waarbij een onderzoeker een lek eerst vertrouwelijk meldt aan de maker, en de details pas na een vaste termijn of een patch openbaar maakt (coordinated disclosure)."
-    },
-    {
-     "term": "taalmodellen",
-     "explanation": "AI-systemen die getraind zijn op grote hoeveelheden tekst en code, zoals de modellen achter chatbots. Ze kunnen ook code lezen en schrijven."
-    },
-    {
-     "term": "reverse engineering",
-     "explanation": "Uit een kant-en-klaar programma afleiden hoe het werkt. Bij een patch: vergelijken wat er veranderd is om te vinden welk lek is gedicht."
-    },
-    {
-     "term": "patch gap",
-     "explanation": "De tijd tussen het verschijnen van een patch en het moment dat systemen hem echt hebben. In die periode is het lek bekend maar nog niet overal gedicht."
-    }
-   ],
-   "learning": "Vulnerability management en prioriteren",
-   "soort": "achtergrond",
-   "fit": {
-    "score": 0.5,
-    "why": "Nog geen duimpjes; achtergrond over hoe lekken openbaar worden, nuttig voor vulnerability management."
-   },
-   "takeaway": "Een patch is ook een wegwijzer naar het lek. Hoe sneller aanvallers een patch kunnen terugrekenen, hoe korter de veilige tijd tussen het verschijnen en het installeren van die patch.",
-   "region": "world"
-  },
-  {
    "id": "e05f7a78ce38",
    "title": "PostgreSQL Patches 52 Flaws, Including 22-Year-Old Bug Enabling Authenticated RCE",
    "url": "https://thehackernews.com/2026/11/postgresql-patches-52-flaws-including.html",
@@ -3034,7 +2939,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.13,
+    "recency": 0.12,
     "source": 0.68,
     "quality": 0.72,
     "fit": 0.05
@@ -3574,7 +3479,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.11,
+    "recency": 0.1,
     "source": 0.68,
     "quality": 0.7,
     "fit": 0.05
@@ -3733,6 +3638,101 @@
    "patch_status": "workaround"
   },
   {
+   "id": "1838248a60d9",
+   "title": "Policy and Disclosure: 2026 Edition",
+   "url": "https://projectzero.google/2026/11/disclosure-policy.html",
+   "source_id": "project_zero",
+   "published_at": "2026-11-13T08:00:00Z",
+   "fetched_at": "2026-11-14T01:23:26.006906Z",
+   "summary": "Google Project Zero publiceert details van lekken voortaan een vast aantal dagen na de melding, ook als er al een patch is. Die termijn daalt stap voor stap van 90 naar 30 dagen. De reden: AI maakt vinden en misbruiken sneller.",
+   "personal_relevance": "Bij klanten die patchen in maandelijkse cycli is dit een goed gespreksonderwerp: hoe snel kunnen ze reageren als details van een lek kort na de patch openbaar zijn?",
+   "limitations": [
+    "Of andere onderzoeksteams of leveranciers hun termijnen ook inkorten, is onbekend.",
+    "Of makers echt sneller gaan patchen, of vaker deadlines laten verlopen, moet nog blijken; makers wezen zelf op dat risico.",
+    "Het is het beleid van één team van Google; het geldt niet voor lekken die anderen melden."
+   ],
+   "official_docs": [
+    {
+     "label": "Project Zero: Policy and Disclosure: 2026 Edition",
+     "url": "https://projectzero.google/2026/11/disclosure-policy.html"
+    },
+    {
+     "label": "Project Zero: huidige beleidspagina (90+30)",
+     "url": "https://projectzero.google/vulnerability-disclosure-policy.html"
+    }
+   ],
+   "topics": [
+    "vulnerability_management",
+    "vulnerabilities_cve"
+   ],
+   "groups": [
+    "vm",
+    "kwetsbaarheden"
+   ],
+   "relevance_score": 78,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.12,
+    "source": 0.8,
+    "quality": 0.68,
+    "fit": 0.0
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-14T01:36:09Z",
+   "reading_minutes": 3,
+   "format_version": 2,
+   "headline": "Project Zero maakt lekken sneller openbaar: van 90+30 naar 30 dagen",
+   "story": [
+    "Google Project Zero, het team dat lekken zoekt in software van anderen, verandert zijn regels voor openbaarmaking. Sinds 2021 kreeg een maker 90 dagen voor een fix. Kwam die er, dan volgden nog 30 dagen voor de uitrol, voordat de details openbaar werden. Nu wordt het 'Full X': de details komen X dagen na de melding naar buiten, punt. Full 90 geldt vanaf 13 november 2026, Full 60 vanaf 2 februari 2027 en Full 30 vanaf 3 januari 2028. Extra uitstel (een grace period) verdwijnt.",
+    "Hoe werkt dit normaal? Bij gecoördineerde openbaarmaking meldt een onderzoeker een lek eerst vertrouwelijk aan de maker. Die krijgt tijd om een patch te maken. Daarna komen de details openbaar, zodat verdedigers begrijpen wat er speelt en makers niet eindeloos kunnen wachten. De 30 extra dagen waren bedoeld om gebruikers tijd te geven de patch te installeren, voordat aanvallers de details kenden.",
+    "Waarom verandert dat? Volgens Project Zero maken taalmodellen het vinden en misbruiken van lekken sneller. Daardoor is de kans groter dat ook kwaadwillenden hetzelfde lek vinden. Ook kunnen aanvallers een patch sneller terugrekenen naar het lek dat hij dicht (reverse engineering). De tijd tussen een patch en de installatie, de patch gap, is daardoor gevaarlijker geworden. 'Patch soak time is no longer meaningful', schrijft het team. Bovendien vindt Project Zero nu meerdere lekken per week, te veel om per geval te onderhandelen.",
+    "Wat betekent het? Actief misbruikte lekken vallen onder het aparte, strengere beleid van Google. Voor makers wordt snel patchen belangrijker, net als tijdelijke maatregelen als een patch nog niet klaar is. Voor organisaties en vulnerability management is de les: technische details komen sneller na een patch openbaar, soms al voordat iedereen heeft geïnstalleerd. Het venster om te patchen wordt dus korter."
+   ],
+   "key_facts": [
+    "Project Zero hanteerde sinds 2021 '90+30': 90 dagen voor een fix plus 30 dagen voor uitrol voordat details openbaar werden.",
+    "Nieuw beleid 'Full X': openbaarmaking X dagen na de melding; Full 90 vanaf 13 november 2026, Full 60 vanaf 2 februari 2027, Full 30 vanaf 3 januari 2028.",
+    "De grace period en het variantbeleid vervallen; Project Zero blijft bijhouden of een lek is gedicht, maar dat bepaalt de datum niet meer.",
+    "Uitzonderingen: actief misbruikte lekken (Google-beleid voor applicatiebeveiliging), lekken die al openbaar zijn en verzoeken van de maker zelf.",
+    "Redenen volgens Project Zero: taalmodellen versnellen het vinden en misbruiken van lekken en het terugrekenen van patches; het team vindt nu meerdere lekken per week.",
+    "De invoering is geleidelijk, omdat makers waarschuwden dat een plotselinge wijziging ongedichte lekken zou blootleggen."
+   ],
+   "article_type": "nieuws",
+   "showcase": {
+    "caption": "Het verschil in een rekenvoorbeeld. Oud: een patch op dag 47 betekende openbare details op dag 77. Nieuw (Full 30, vanaf 2028): details op dag 30, hoe snel de patch ook kwam. Wie pas na een maand patcht, loopt dan achter op de openbare details.",
+    "language": "text",
+    "code": "Oud beleid (90+30), patch op dag 47\n  dag  0  lek gemeld aan de maker\n  dag 47  patch verschijnt\n  dag 77  details openbaar (47 + 30)\n\nNieuw beleid (Full 30, vanaf 3 januari 2028), patch op dag 20\n  dag  0  lek gemeld aan de maker\n  dag 20  patch verschijnt\n  dag 30  details openbaar (vaste termijn)",
+    "note": "Het oude voorbeeld komt uit de beleidspagina van Project Zero; het nieuwe is een rekenvoorbeeld."
+   },
+   "terms": [
+    {
+     "term": "gecoördineerde openbaarmaking",
+     "explanation": "Afspraak waarbij een onderzoeker een lek eerst vertrouwelijk meldt aan de maker, en de details pas na een vaste termijn of een patch openbaar maakt (coordinated disclosure)."
+    },
+    {
+     "term": "taalmodellen",
+     "explanation": "AI-systemen die getraind zijn op grote hoeveelheden tekst en code, zoals de modellen achter chatbots. Ze kunnen ook code lezen en schrijven."
+    },
+    {
+     "term": "reverse engineering",
+     "explanation": "Uit een kant-en-klaar programma afleiden hoe het werkt. Bij een patch: vergelijken wat er veranderd is om te vinden welk lek is gedicht."
+    },
+    {
+     "term": "patch gap",
+     "explanation": "De tijd tussen het verschijnen van een patch en het moment dat systemen hem echt hebben. In die periode is het lek bekend maar nog niet overal gedicht."
+    }
+   ],
+   "learning": "Vulnerability management en prioriteren",
+   "soort": "achtergrond",
+   "fit": {
+    "score": 0.5,
+    "why": "Nog geen duimpjes; achtergrond over hoe lekken openbaar worden, nuttig voor vulnerability management."
+   },
+   "takeaway": "Een patch is ook een wegwijzer naar het lek. Hoe sneller aanvallers een patch kunnen terugrekenen, hoe korter de veilige tijd tussen het verschijnen en het installeren van die patch.",
+   "region": "world"
+  },
+  {
    "id": "1c4ce65b251a",
    "title": "Camera Management Software Compromise Leads to Malware Deployment",
    "url": "https://www.huntress.com/blog/camera-management-software-compromise-malware",
@@ -3860,7 +3860,7 @@
    "relevance_score": 77,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.51,
     "quality": 0.7,
     "fit": 0.05
@@ -3964,7 +3964,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.8,
     "quality": 0.6,
     "fit": 0.0
@@ -4246,7 +4246,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.51,
     "quality": 0.7,
     "fit": 0.0
@@ -4350,7 +4350,7 @@
    "relevance_score": 75,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.68,
     "quality": 0.53,
     "region": 0.01,
@@ -4812,7 +4812,7 @@
    "relevance_score": 75,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.14,
+    "recency": 0.13,
     "source": 0.68,
     "quality": 0.57,
     "fit": 0.0
@@ -8050,14 +8050,14 @@
  ],
  "quality_report": {
   "fetched_items": 310,
-  "unique_after_dedupe": 2252,
+  "unique_after_dedupe": 2258,
   "merged_duplicates": 0,
   "shown": 44,
   "decisions": {
-   "included": 750,
-   "below_threshold": 675,
+   "included": 749,
+   "below_threshold": 683,
    "no_topic": 652,
-   "excluded": 159,
+   "excluded": 158,
    "source_cap": 16
   },
   "processing": {
@@ -8141,7 +8141,7 @@
    "api_key_present": false,
    "processed": 0,
    "failed": [],
-   "skipped_no_key": 1381
+   "skipped_no_key": 1388
   },
   "queue_size": 10,
   "invalid_enrichment": [],
@@ -8153,16 +8153,6 @@
   "threshold": 60,
   "max_per_source": 12,
   "not_shown": [
-   {
-    "title": "NCSC-2026-0596 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Photoshop",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0596",
-    "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
    {
     "title": "NCSC-2026-0600 [1.00] [M/H] Kwetsbaarheden verholpen in IBM Langflow OSS",
     "source_id": "ncsc_nl_advisories",
@@ -8202,12 +8192,14 @@
     "excluded_by": []
    },
    {
-    "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
+    "title": "NCSC-2026-0596 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Photoshop",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0596",
     "relevance_score": 87,
-    "decision": "included",
-    "excluded_by": []
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
    },
    {
     "title": "Antivirusbedrijf Trend Micro getroffen door datalek na hack van IIS-server",
@@ -8218,206 +8210,18 @@
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0593",
-    "relevance_score": 85,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0592 [1.00] [M/H] Kwetsbaarheid verholpen in Node.js",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0592",
-    "relevance_score": 85,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0591",
-    "relevance_score": 85,
+    "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
+    "relevance_score": 86,
     "decision": "included",
     "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0590 [1.00] [M/H] Kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0590",
-    "relevance_score": 85,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0589 [1.00] [M/H] Kwetsbaarheid verholpen in Ping Identity PingAM",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0589",
-    "relevance_score": 85,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
    },
    {
     "title": "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594",
     "relevance_score": 85,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0585 [1.00] [M/H] Kwetsbaarheid verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0585",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0583 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hospitality Applications",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0583",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0581 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Virtualization",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0581",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0580 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Siebel CRM",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0580",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0579 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle PeopleSoft Enterprise",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0579",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0578 [1.00] [M/H] Kwetsbaarheid verholpen in Oracle Financial Services",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0578",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0577 [1.00] [M/H] Kwetsbaarheid verholpen in JD Edwards EnterpriseOne",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0577",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0576 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Enterprise Manager",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0576",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0575 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle E-Business Suite",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0575",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0574 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Communications",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0574",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0573 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hyperion",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0573",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0572 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Commerce",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0572",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0571 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Analytics",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0571",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0570 [1.00] [H/H] Kwetsbaarheden verholpen in Oracle Database Server",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0570",
-    "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
    },
@@ -8450,20 +8254,52 @@
     ]
    },
    {
-    "title": "Palo Alto Networks waarschuwt voor misbruik van firewall-lek",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/965307/Palo+Alto+Networks+waarschuwt+voor+misbruik+van+firewall-lek?channel=rss",
+    "title": "NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0593",
+    "relevance_score": 84,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0592 [1.00] [M/H] Kwetsbaarheid verholpen in Node.js",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0592",
+    "relevance_score": 84,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0591",
     "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "Citrix meldt kritieke kwetsbaarheden in NetScaler ADC en Gateway",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/965296/Citrix+meldt+kritieke+kwetsbaarheden+in+NetScaler+ADC+en+Gateway?channel=rss",
+    "title": "NCSC-2026-0590 [1.00] [M/H] Kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0590",
     "relevance_score": 84,
-    "decision": "included",
-    "excluded_by": []
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0589 [1.00] [M/H] Kwetsbaarheid verholpen in Ping Identity PingAM",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0589",
+    "relevance_score": 84,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
    },
    {
     "title": "Defending against a critical JSON.parse vulnerability in Node.js",
@@ -8472,16 +8308,6 @@
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0566 [1.00] [M/H] Kwetsbaarheden verholpen in Citrix NetScaler Console en NetScaler Console Agent",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0566",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
    },
    {
     "title": "NCSC-2026-0568 [1.00] [M/H] Kwetsbaarheden verholpen in Trellix HX Console",
@@ -8494,17 +8320,165 @@
     ]
    },
    {
-    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+    "title": "NCSC-2026-0585 [1.00] [M/H] Kwetsbaarheid verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0585",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0583 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hospitality Applications",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0583",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0581 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Virtualization",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0581",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0580 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Siebel CRM",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0580",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0579 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle PeopleSoft Enterprise",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0579",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0578 [1.00] [M/H] Kwetsbaarheid verholpen in Oracle Financial Services",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0578",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0577 [1.00] [M/H] Kwetsbaarheid verholpen in JD Edwards EnterpriseOne",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0577",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0576 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Enterprise Manager",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0576",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0575 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle E-Business Suite",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0575",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0574 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Communications",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0574",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0573 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hyperion",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0573",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0572 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Commerce",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0572",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0571 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Analytics",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0571",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0570 [1.00] [H/H] Kwetsbaarheden verholpen in Oracle Database Server",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0570",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "title": "Palo Alto Networks waarschuwt voor misbruik van firewall-lek",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/965307/Palo+Alto+Networks+waarschuwt+voor+misbruik+van+firewall-lek?channel=rss",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Citrix meldt kritieke kwetsbaarheden in NetScaler ADC en Gateway",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/965296/Citrix+meldt+kritieke+kwetsbaarheden+in+NetScaler+ADC+en+Gateway?channel=rss",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
@@ -8526,17 +8500,33 @@
     "excluded_by": []
    },
    {
-    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
     "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0563 [1.00] [M/H] Kwetsbaarheden verholpen in SolarWinds Web Help Desk",
+    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "NCSC-2026-0566 [1.00] [M/H] Kwetsbaarheden verholpen in Citrix NetScaler Console en NetScaler Console Agent",
     "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0563",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0566",
     "relevance_score": 82,
     "decision": "excluded",
     "excluded_by": [
@@ -8544,51 +8534,9 @@
     ]
    },
    {
-    "title": "NCSC-2026-0562 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Windows componenten",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0562",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "Kan een securitybedrijf juridische gevolgen ondervinden wanneer het zich niet aan een embargo houdt?",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/967201/Kan+een+securitybedrijf+juridische+gevolgen+ondervinden+wanneer+het+zich+niet+aan+een+embargo+houdt%3F?channel=rss",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
     "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
@@ -8602,26 +8550,18 @@
     "excluded_by": []
    },
    {
-    "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-    "source_id": "securityweek",
-    "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
     "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware",
-    "source_id": "dfir_report",
-    "url": "https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/",
-    "relevance_score": 81,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
-    "source_id": "project_zero",
-    "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
-    "relevance_score": 81,
+    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
    },
@@ -8654,9 +8594,17 @@
     ]
    },
    {
-    "title": "NCSC-2026-0546 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Dynamics",
+    "title": "NCSC-2026-0560 [1.00] [H/H] Kwetsbaarheden verholpen in Citrix NetScaler",
     "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0546",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0560",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "NCSC-2026-0559 [1.00] [M/H] Kwetsbaarheden verholpen in Palo Alto Networks PAN-OS",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0559",
     "relevance_score": 81,
     "decision": "excluded",
     "excluded_by": [
@@ -8664,9 +8612,9 @@
     ]
    },
    {
-    "title": "NCSC-2026-0545 [1.01] [M/H] Kwetsbaarheden verholpen in Microsoft System Center",
+    "title": "NCSC-2026-0558 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Dreamweaver Desktop",
     "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0545",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0558",
     "relevance_score": 81,
     "decision": "excluded",
     "excluded_by": [
@@ -8674,9 +8622,9 @@
     ]
    },
    {
-    "title": "NCSC-2026-0544 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Developer Tools",
+    "title": "NCSC-2026-0556 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Experience Manager",
     "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0544",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0556",
     "relevance_score": 81,
     "decision": "excluded",
     "excluded_by": [
@@ -8684,9 +8632,9 @@
     ]
    },
    {
-    "title": "NCSC-2026-0543 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft SQL Server",
+    "title": "NCSC-2026-0554 [1.00] [M/H] Kwetsbaarheden verholpen in Drupal Webform module en andere modules",
     "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0543",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0554",
     "relevance_score": 81,
     "decision": "excluded",
     "excluded_by": [
@@ -8694,14 +8642,64 @@
     ]
    },
    {
-    "title": "NCSC-2026-0542 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Azure",
+    "title": "NCSC-2026-0553 [1.00] [H/H] Kwetsbaarheid verholpen in Cisco Secure Email Gateway",
     "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0542",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0553",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "NCSC-2026-0563 [1.00] [M/H] Kwetsbaarheden verholpen in SolarWinds Web Help Desk",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0563",
     "relevance_score": 81,
     "decision": "excluded",
     "excluded_by": [
      "ncsc_lower_likelihood"
     ]
+   },
+   {
+    "title": "NCSC-2026-0562 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Windows componenten",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0562",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0561 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft Internet Information Services (IIS)",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0561",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Kan een securitybedrijf juridische gevolgen ondervinden wanneer het zich niet aan een embargo houdt?",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/967201/Kan+een+securitybedrijf+juridische+gevolgen+ondervinden+wanneer+het+zich+niet+aan+een+embargo+houdt%3F?channel=rss",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+    "source_id": "the_record",
+    "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
    }
   ],
   "topics_without_source": []
