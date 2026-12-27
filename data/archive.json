@@ -320,14 +320,6 @@
    "fetched_at": "2026-11-03T21:07:35.533723Z",
    "excerpt": "Splunk heeft meerdere kwetsbaarheden verholpen in Splunk Enterprise. In Splunk Enterprise zijn verschillende kwetsbaarheden aanwezig in versies eerder dan 10.4.4 (en enkele andere specifieke versies). Deze omvatten onder andere:\n- onjuiste verificatie in de Data Management REST API waardoor gebruikers met bepaalde rollen toegang kunnen krijgen tot of verwijderen van SPL2 preview jobs en resultaten die zij niet bezitten\n- onvoldoende limieten in request-header parsing in de JavaScript logger endpoint die een Denial-of-Service (DoS) kan veroorzaken\n- misbruik van de REST API voor lookup table files door niet-admin gebruikers om DoS te veroorzaken\n- onvoldoende toegangscontrole op de Edge Processor package download endpoint waardoor ongeauthenticeerde gebruikers overmatig resourcegebruik kunnen veroorzaken\n- het uitvoeren van potentieel gevaarlijke SPL-commando's door gebruikers met schedule_search capability\n- toegang tot mobiele alert notificatiegegevens door laaggeprivilegieerde gebruikers via onvoldoende autorisatie in App Key Value Store REST API\n- uitvoering van willekeurige OS-commando's via onvoldoende restricties in Splunk Web Manager XML configuratie\n- onbevoegde verplaatsing van field extractions of transformations naar niet-toegestane applicaties\n- omzeilen van filterrestricties door gebruikers zonder admin of power rol via onjuiste verwerking van speciale karakters\n- onbevoegde aanpassingen van sourcetype renaming configuraties\n- uitschakeling van federated search providers door phishing van gebruikers met edit_federated_providers capability\n- het afleiden van de PostgreSQL sidecar database superuser wachtwoord door niet-admin gebruikers via blootstelling in zoekjob logs."
   },
-  "ncsc_nl_advisories:616620d2cab7": {
-   "source_id": "ncsc_nl_advisories",
-   "title": "NCSC-2026-0456 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0456",
-   "published_raw": "Tue, 27 Oct 2026 08:05:28 +0000",
-   "fetched_at": "2026-11-03T21:07:35.533723Z",
-   "excerpt": "Apple heeft kwetsbaarheden verholpen in iOS en iPadOS. De kwetsbaarheden betreffen diverse beveiligingsproblemen zoals onvoldoende validatie van symbolische links, onjuiste permissiecontroles, out-of-bounds lees- en schrijffouten, use-after-free fouten, integer overflows, race conditions, type confusion, en logische fouten in state management. Deze kunnen leiden tot ongeautoriseerde toegang tot gevoelige gebruikersdata, geheugenbeschadiging, onverwachte systeem- of applicatiecrashes, privilege escalatie, sandbox escapes, en denial-of-service condities.\n\nAanvallers kunnen deze kwetsbaarheden misbruiken door speciaal vervaardigde bestanden, netwerkverkeer, of webcontent aan te bieden, of door lokale toegang te hebben tot het apparaat. De kwetsbaarheden zijn aanwezig in verschillende versies van de genoemde Apple besturingssystemen en beïnvloeden onder andere de verwerking van afbeeldingen, video’s, audio, fonts, PDF-bestanden, webcontent, en systeemcomponenten zoals de Keychain, Bluetooth, en Thread-netwerk.\n\nEr zijn geen specifieke proof-of-concept details vermeld, maar de beschrijvingen geven aan dat misbruik mogelijk is via diverse aanvalsvectoren."
-  },
   "cisco_talos:5b0ac3b976a1": {
    "source_id": "cisco_talos",
    "title": "Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer",
@@ -367,22 +359,6 @@
    "published_raw": "Wed, 28 Oct 2026 21:32:02 GMT",
    "fetched_at": "2026-11-03T21:07:37.824805Z",
    "excerpt": "Talos has identified UAT-11473, a highly sophisticated APT, who exploited CVE-2026-20127, an authentication bypass vulnerability in Cisco SD-WAN Catalyst Controller instances to bypass authentication and gain unauthorized access to affected systems to deploy KeyDrift."
-  },
-  "cisco_talos:cd51a41d1851": {
-   "source_id": "cisco_talos",
-   "title": "From federal SOCs to Talos: Ryan Fetterman on practical security research",
-   "url": "https://blog.talosintelligence.com/from-federal-socs-to-talos-ryan-fetterman-on-practical-security-research/",
-   "published_raw": "Tue, 27 Oct 2026 10:00:21 GMT",
-   "fetched_at": "2026-11-03T21:07:37.824805Z",
-   "excerpt": "What does it mean to be \"blue collar\" for the blue team? Ryan Fetterman discusses the realities of detection engineering, and shares his philosophy on building a career in security without burning out."
-  },
-  "project_zero:843f0669e299": {
-   "source_id": "project_zero",
-   "title": "Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines",
-   "url": "https://projectzero.google/2026/10/fuzzing-v-AI.html",
-   "published_raw": "2026-10-27T00:00:00-07:00",
-   "fetched_at": "2026-11-03T21:07:37.989788Z",
-   "excerpt": "Summary Project Zero compared two automated tools used by Google to find vulnerabilities in Chrome’s JavaScript engine, V8, on a regular basis. Fuzzilli is a generative JavaScript engine fuzzer and BigSleep is an LLM-based bug finding system. In the past six months, BigSleep found more vulnerabilities than Fuzzilli (45 versus 37) with a 25% overlap in the specific bugs reported. Since this comparison methodology has a tendency to underestimate overlap, we also performed dedicated experiments to test theoretical overlap in vulnerabilities reported since 2023. These experiments estimated overlap at roughly 60%. Regardless of which value is accurate, a substantial portion of vulnerabilities were discoverable by only LLMs or only fuzzing. While it is extremely promising that LLMs have become able to find so many vulnerabilities so quickly, fuzzing and LLMs are still complementary approaches. We recommend vendors perform both fuzzing and agentic analysis of their code to maximize the number of vulnerabilities that get reported before they impact users."
   },
   "google_threat_intel:30b15a7c5706": {
    "source_id": "google_threat_intel",
@@ -519,14 +495,6 @@
    "published_raw": "2026-10-28T16:00:00Z",
    "fetched_at": "2026-11-03T21:07:40.290040Z",
    "excerpt": "Attackers abuse legitimate MDM platforms to deploy rogue RMM tools, turning device management into a pathway for remote access and persistence."
-  },
-  "huntress_blog:1c4ce65b251a": {
-   "source_id": "huntress_blog",
-   "title": "Camera Management Software Compromise Leads to Malware Deployment",
-   "url": "https://www.huntress.com/blog/camera-management-software-compromise-malware",
-   "published_raw": "2026-10-27T13:00:00Z",
-   "fetched_at": "2026-11-03T21:07:40.290040Z",
-   "excerpt": "Attackers compromised camera management software to deploy malware, establish persistence, and beacon to C2. Huntress breaks down the attack chain and IOCs."
   },
   "crowdstrike_blog:be233234ce13": {
    "source_id": "crowdstrike_blog",
@@ -18063,7 +18031,87 @@
    "published_raw": "Fri, 25 Dec 2026 12:33:46 +0000",
    "fetched_at": "2026-12-26T06:33:13.510462Z",
    "excerpt": "<p>Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.</p>\n<p>The post <a href=\"https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/\">In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
+  },
+  "security_nl:842082d39730": {
+   "source_id": "security_nl",
+   "title": "'Malafide NCSC-app fraudeert via NFC met betaalpas van slachtoffers'",
+   "url": "https://www.security.nl/posting/967518/%27Malafide+NCSC-app+fraudeert+via+NFC+met+betaalpas+van+slachtoffers%27?channel=rss",
+   "published_raw": "Sat, 26 Dec 2026 16:07:06 +0100",
+   "fetched_at": "2026-12-27T06:25:42.821924Z",
+   "excerpt": "De malafide app van het Nationaal Cyber Security Centrum (NCSC) waarvoor de Fraudehelpdesk laatst waarschuwde fraudeert via NFC ..."
+  },
+  "security_nl:60578a01cf6e": {
+   "source_id": "security_nl",
+   "title": "Apple-lek maakt zero-click-aanval via AirDrop mogelijk",
+   "url": "https://www.security.nl/posting/967512/Apple-lek+maakt+zero-click-aanval+via+AirDrop+mogelijk?channel=rss",
+   "published_raw": "Sat, 26 Dec 2026 15:39:12 +0100",
+   "fetched_at": "2026-12-27T06:25:42.821924Z",
+   "excerpt": "Een kwetsbaarheid in iOS en macOS maakt een zero-click-aanval via AirDrop mogelijk, ook als gebruikers AirDrop hebben ingesteld ..."
+  },
+  "security_nl:c75223c90d54": {
+   "source_id": "security_nl",
+   "title": "Consumentenbond: 'Verbod Meta-camerabril fantastisch nieuws voor samenleving'",
+   "url": "https://www.security.nl/posting/967509/Consumentenbond%3A+%27Verbod+Meta-camerabril+fantastisch+nieuws+voor+samenleving%27?channel=rss",
+   "published_raw": "Sat, 26 Dec 2026 15:17:28 +0100",
+   "fetched_at": "2026-12-27T06:25:42.821924Z",
+   "excerpt": "Het verbod op camerabrillen van Meta is fantastisch nieuws voor de samenleving, zo reageert de Consumentenbond op de uitspraak ..."
+  },
+  "security_nl:2b73bd0c107d": {
+   "source_id": "security_nl",
+   "title": "Coinbase meldt diefstal van 'corporate cash' via bug in platform",
+   "url": "https://www.security.nl/posting/967507/Coinbase+meldt+diefstal+van+%27corporate+cash%27+via+bug+in+platform?channel=rss",
+   "published_raw": "Sat, 26 Dec 2026 15:08:23 +0100",
+   "fetched_at": "2026-12-27T06:25:42.821924Z",
+   "excerpt": "Aanvallers zijn erin geslaagd om bij cryptobeurs Coinbase een niet nader genoemd bedrag aan 'corporate cash' te stelen. Dat ..."
+  },
+  "security_nl:c8cc2d87220b": {
+   "source_id": "security_nl",
+   "title": "Achmea, Menzis en DELA waarschuwen 350.000 klanten voor datalek",
+   "url": "https://www.security.nl/posting/967502/Achmea%2C+Menzis+en+DELA+waarschuwen+350_000+klanten+voor+datalek?channel=rss",
+   "published_raw": "Sat, 26 Dec 2026 14:50:01 +0100",
+   "fetched_at": "2026-12-27T06:25:42.821924Z",
+   "excerpt": "Verzekeringsmaatschappen Achmea, Menzis en DELA hebben 350.000 klanten gewaarschuwd voor een datalek, nadat er een hack bij ..."
+  },
+  "bleepingcomputer:a0736b3e1d47": {
+   "source_id": "bleepingcomputer",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "published_raw": "Sat, 26 Dec 2026 11:49:38 -0500",
+   "fetched_at": "2026-12-27T06:25:50.097676Z",
+   "excerpt": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]"
+  },
+  "bleepingcomputer:9b2c4d7d0ff5": {
+   "source_id": "bleepingcomputer",
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "published_raw": "Sat, 26 Dec 2026 10:32:34 -0500",
+   "fetched_at": "2026-12-27T06:25:50.097676Z",
+   "excerpt": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]"
+  },
+  "bleepingcomputer:a9693e80f52c": {
+   "source_id": "bleepingcomputer",
+   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "published_raw": "Sat, 26 Dec 2026 09:31:40 -0500",
+   "fetched_at": "2026-12-27T06:25:50.097676Z",
+   "excerpt": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]"
+  },
+  "the_hacker_news:b9394972bca7": {
+   "source_id": "the_hacker_news",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "published_raw": "Sat, 26 Dec 2026 14:17:44 +0530",
+   "fetched_at": "2026-12-27T06:25:50.602472Z",
+   "excerpt": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.\n\nThe incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details.\n\nIn a small number of cases, the breach also led"
+  },
+  "the_hacker_news:90da9cebf1c7": {
+   "source_id": "the_hacker_news",
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "published_raw": "Sat, 26 Dec 2026 12:16:11 +0530",
+   "fetched_at": "2026-12-27T06:25:50.602472Z",
+   "excerpt": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.\n\nAccording to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a"
   }
  },
- "updated_at": "2026-12-26T06:33:07.285816Z"
+ "updated_at": "2026-12-27T06:25:42.792559Z"
 }

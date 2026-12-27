@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T06:33:07.285816Z",
+ "generated_at": "2026-12-27T06:25:42.792559Z",
  "mode": "partial",
  "mode_note": "17 van 18 feeds opgehaald; zie bronstatus.",
  "last_article_added_at": "2026-11-16T05:10:00Z",
- "last_successful_update": "2026-12-26T06:33:07.285816Z",
+ "last_successful_update": "2026-12-27T06:25:42.792559Z",
  "groups": [
   {
    "id": "incidenten",
@@ -143,7 +143,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.security.nl/rss/headlines.xml",
-   "checked_at": "2026-12-26T06:33:07.327771Z"
+   "checked_at": "2026-12-27T06:25:42.821924Z"
   },
   {
    "id": "ncsc_nl_advisories",
@@ -157,7 +157,7 @@
    "status": "ok",
    "items": 25,
    "message": "25 items via https://advisories.ncsc.nl/rss/advisories",
-   "checked_at": "2026-12-26T06:33:07.811857Z"
+   "checked_at": "2026-12-27T06:25:43.582074Z"
   },
   {
    "id": "fox_it",
@@ -171,7 +171,7 @@
    "status": "failed",
    "items": 0,
    "message": "HTTP 404 bij https://blog.fox-it.com/feed/",
-   "checked_at": "2026-12-26T06:33:08.414202Z"
+   "checked_at": "2026-12-27T06:25:44.590229Z"
   },
   {
    "id": "divd",
@@ -185,7 +185,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.divd.nl/index.xml",
-   "checked_at": "2026-12-26T06:33:08.915204Z"
+   "checked_at": "2026-12-27T06:25:45.329851Z"
   },
   {
    "id": "watchtowr_labs",
@@ -199,7 +199,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://labs.watchtowr.com/rss/",
-   "checked_at": "2026-12-26T06:33:09.879922Z"
+   "checked_at": "2026-12-27T06:25:46.844154Z"
   },
   {
    "id": "dfir_report",
@@ -213,7 +213,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://thedfirreport.com/feed/",
-   "checked_at": "2026-12-26T06:33:10.078633Z"
+   "checked_at": "2026-12-27T06:25:46.995343Z"
   },
   {
    "id": "cisco_talos",
@@ -227,7 +227,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://blog.talosintelligence.com/rss/",
-   "checked_at": "2026-12-26T06:33:10.184888Z"
+   "checked_at": "2026-12-27T06:25:47.064681Z"
   },
   {
    "id": "project_zero",
@@ -241,7 +241,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://googleprojectzero.blogspot.com/feeds/posts/default",
-   "checked_at": "2026-12-26T06:33:10.286927Z"
+   "checked_at": "2026-12-27T06:25:47.145978Z"
   },
   {
    "id": "google_threat_intel",
@@ -255,7 +255,7 @@
    "status": "ok",
    "items": 20,
    "message": "20 items via https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
-   "checked_at": "2026-12-26T06:33:10.643709Z"
+   "checked_at": "2026-12-27T06:25:47.442172Z"
   },
   {
    "id": "microsoft_threat_intel",
@@ -269,7 +269,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
-   "checked_at": "2026-12-26T06:33:12.065192Z"
+   "checked_at": "2026-12-27T06:25:49.125640Z"
   },
   {
    "id": "unit42",
@@ -283,7 +283,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://unit42.paloaltonetworks.com/feed/",
-   "checked_at": "2026-12-26T06:33:12.212623Z"
+   "checked_at": "2026-12-27T06:25:49.192731Z"
   },
   {
    "id": "datadog_security_labs",
@@ -297,7 +297,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://securitylabs.datadoghq.com/rss/feed.xml",
-   "checked_at": "2026-12-26T06:33:12.372406Z"
+   "checked_at": "2026-12-27T06:25:49.269933Z"
   },
   {
    "id": "huntress_blog",
@@ -311,7 +311,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.huntress.com/blog/rss.xml",
-   "checked_at": "2026-12-26T06:33:12.446011Z"
+   "checked_at": "2026-12-27T06:25:49.357526Z"
   },
   {
    "id": "crowdstrike_blog",
@@ -325,7 +325,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.crowdstrike.com/en-us/blog/feed",
-   "checked_at": "2026-12-26T06:33:12.576671Z"
+   "checked_at": "2026-12-27T06:25:49.946047Z"
   },
   {
    "id": "bleepingcomputer",
@@ -339,7 +339,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://www.bleepingcomputer.com/feed/",
-   "checked_at": "2026-12-26T06:33:12.904800Z"
+   "checked_at": "2026-12-27T06:25:50.097676Z"
   },
   {
    "id": "the_record",
@@ -353,7 +353,7 @@
    "status": "ok",
    "items": 5,
    "message": "5 items via https://therecord.media/feed/",
-   "checked_at": "2026-12-26T06:33:12.982332Z"
+   "checked_at": "2026-12-27T06:25:50.278781Z"
   },
   {
    "id": "the_hacker_news",
@@ -367,7 +367,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://feeds.feedburner.com/TheHackersNews",
-   "checked_at": "2026-12-26T06:33:13.210317Z"
+   "checked_at": "2026-12-27T06:25:50.602472Z"
   },
   {
    "id": "securityweek",
@@ -381,7 +381,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.securityweek.com/feed/",
-   "checked_at": "2026-12-26T06:33:13.510462Z"
+   "checked_at": "2026-12-27T06:25:50.845373Z"
   }
  ],
  "daily_top": [
@@ -389,7 +389,7 @@
   "8b5f34b85bf1",
   "df100ad46108",
   "63028db311b2",
-  "f7cf57082e20"
+  "3e830a9401ea"
  ],
  "articles": [
   {
@@ -753,7 +753,7 @@
     "kwetsbaarheden",
     "aanvallen"
    ],
-   "relevance_score": 83,
+   "relevance_score": 82,
    "score_parts": {
     "topic": 1.0,
     "recency": 0.07,
@@ -969,96 +969,6 @@
    "region": "world"
   },
   {
-   "id": "f7cf57082e20",
-   "title": "Calendar Invites and Live Proxies: Inside a Google Session Hijacking Campaign",
-   "url": "https://thehackernews.com/2026/11/calendar-invites-and-live-proxies.html",
-   "source_id": "the_hacker_news",
-   "published_at": "2026-11-12T11:51:31Z",
-   "fetched_at": "2026-11-13T01:23:10.741225Z",
-   "summary": "Een phishingcampagne stuurt agenda-uitnodigingen van bekende afzenders en zet een live proxy voor de echte Google-inlogpagina. Zo pakt de aanvaller de sessie, ook als je een tweede factor gebruikt.",
-   "personal_relevance": "Klanten denken vaak dat MFA hen beschermt tegen phishing. Dit is een concreet voorbeeld om te vragen welke soort MFA ze gebruiken, en of hun SIEM de auditlogs van Google Workspace of Microsoft 365 binnenkrijgt.",
-   "limitations": [
-    "Hoeveel sessies daadwerkelijk zijn gestolen, staat niet in de bron.",
-    "Wie achter de campagne zit, is niet bekend; de verzendactiviteit volgt Amerikaanse kantooruren.",
-    "De bron zegt niet of phishingbestendige MFA, zoals passkeys of hardwaresleutels, de aanval tegenhield.",
-    "Material Security is een securityleverancier; de detectiecijfers gelden alleen voor organisaties die meededen en komen uit eigen onderzoek."
-   ],
-   "topics": [
-    "threat_intelligence",
-    "phishing_identity",
-    "cloud_attacks"
-   ],
-   "groups": [
-    "ti",
-    "aanvallen",
-    "incidenten"
-   ],
-   "relevance_score": 81,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.11,
-    "source": 0.68,
-    "quality": 0.8,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-13T01:35:30Z",
-   "reading_minutes": 3,
-   "format_version": 2,
-   "headline": "Nep-agenda-uitnodigingen stelen live Google-sessies, ondanks MFA",
-   "story": [
-    "Sinds half augustus steelt een phishingcampagne live Google-sessies van zakelijke gebruikers. Onderzoekers van Material Security ontdekten de campagne en lieten in één maand 897 domeinen van de aanvaller offline halen. Ze noemen hun aanpak Operation CloudFire. Het opvallende: elke controle waarop verdedigers normaal vertrouwen, gaf groen licht.",
-    "Zo verloopt het. Het slachtoffer krijgt een uitnodiging voor Google Agenda, vaak van een organisatie waarmee hij al mailt. Die afzenders zijn zelf gehackt. De aanleiding is alledaags: een voicemail, een offerteaanvraag, een dagvaarding of een gemiste betaling. De link loopt eerst via Google's eigen doorverwijzer. Daarna volgt een Cloudflare Turnstile-controle, die automatische scanners tegenhoudt. Pas dan komt het slachtoffer op een reverse proxy die de echte Google-inlogpagina doorgeeft.",
-    "Dat laatste is de kern: adversary-in-the-middle. Het slachtoffer ziet de echte Google-pagina en typt zijn wachtwoord en tweede factor in. De proxy geeft alles live door aan Google en houdt de sessie vast die Google teruggeeft. Volgens het artikel werkt dat ook bij een sms-code, een code uit een authenticator-app, number matching en herstel via de telefoon. Met de sessie leest de aanvaller mail en Drive, en kan hij namens het slachtoffer OAuth-toegang geven aan een app.",
-    "Waarom zagen de controles niets? De domeinen hadden een schone reputatie, de eerste link was een echte Google-link, en de phishingpagina werd pas in de browser opgebouwd door JavaScript. Scanners zagen dus niets kwaadaardigs. De domeinen waren wegwerpdomeinen, vaak een paar dagen eerder geregistreerd. De onderzoekers adviseren om niet op één signaal te vertrouwen, maar techniek, linkbestemming en de relatie met de afzender samen te wegen.",
-    "Wat kun je doen? Een overgenomen sessie laat sporen achter in de auditlogs van Google Workspace. Zorg dat je team sessies snel kan intrekken, OAuth-toegang kan inperken en accounts kan resetten, het liefst binnen een uur. Behandel agenda-uitnodigingen als een eigen aanvalsroute: een mailfilter ziet ze niet altijd. De aanvaller had ook al een versie voor Microsoft 365 klaarstaan."
-   ],
-   "key_facts": [
-    "De campagne loopt sinds half augustus 2026 en richt zich op zakelijke Google-gebruikers; ontdekt door het Threat Research-team van Material Security (Operation CloudFire).",
-    "Lokmiddel: Google Agenda-uitnodigingen, vaak van gehackte legitieme afzenders; links via Google's eigen doorverwijzer, share.google, Google Drive of Intuit-meldingen.",
-    "Een Cloudflare Turnstile-controle houdt scanners tegen; een live reverse proxy voor de echte Google-inlogpagina vangt de sessie, ook bij sms, authenticator-codes, number matching en herstel via de telefoon.",
-    "Het framework heet Nyasher en werd in februari 2026 openbaar beschreven; er lag een onafgemaakte versie voor Microsoft 365 klaar.",
-    "In één maand bij deelnemende organisaties: 68.676 berichten geblokkeerd, 2.112 kwaadaardige URL's geanalyseerd, 897 domeinen offline gehaald en 8.570 gehackte afzenderadressen op 6.354 domeinen.",
-    "De lokmiddelen zijn verschoven naar uitnodigingen om Google Drive-documenten te delen."
-   ],
-   "article_type": "nieuws",
-   "terms": [
-    {
-     "term": "reverse proxy",
-     "explanation": "Een server die vóór een webapplicatie staat en alle verzoeken eerst ontvangt en doorgeeft. Je kunt er verzoeken filteren of blokkeren voordat ze de applicatie bereiken."
-    },
-    {
-     "term": "adversary-in-the-middle",
-     "explanation": "Een aanval waarbij een nep-inlogpagina al het verkeer tussen jou en de echte dienst doorgeeft en onderweg je wachtwoord en toegangsbewijs onderschept."
-    },
-    {
-     "term": "sessie",
-     "explanation": "Een tijdelijk toegangsbewijs na het inloggen, zodat je niet bij elke klik opnieuw hoeft in te loggen. Wie het overneemt, is ingelogd als jou."
-    },
-    {
-     "term": "number matching",
-     "explanation": "Een vorm van MFA waarbij je in een app het getal intikt dat op het inlogscherm staat. Beschermt tegen blind goedkeuren, maar niet tegen een live proxy."
-    },
-    {
-     "term": "OAuth-toegang",
-     "explanation": "Toestemming die je een app geeft om namens jou bij je gegevens te mogen, zonder je wachtwoord. Na een overgenomen account moet je die toegang apart controleren en intrekken."
-    },
-    {
-     "term": "Cloudflare Turnstile",
-     "explanation": "Een controle die nagaat of er een mens achter de browser zit, zoals een CAPTCHA. Aanvallers gebruiken het om automatische scanners buiten te houden."
-    }
-   ],
-   "soort": "onderzoek",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; concrete uitleg van sessiediefstal ondanks MFA, handig voor klantgesprekken."
-   },
-   "takeaway": "Bij adversary-in-the-middle log je echt in, maar via de aanvaller. Een code die je overtypt of goedkeurt, beschermt dan niet: de aanvaller pakt de sessie die na het inloggen ontstaat.",
-   "region": "world"
-  },
-  {
    "id": "7b72d51a9df2",
    "title": "Inside KeyDrift: Analyzing historical UAT-11473 activity on Cisco SD-WAN",
    "url": "https://blog.talosintelligence.com/uat-11473-keydrift/",
@@ -1094,7 +1004,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.06,
+    "recency": 0.05,
     "source": 0.8,
     "quality": 0.77,
     "fit": 0.05
@@ -1242,7 +1152,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.68,
     "quality": 0.8,
     "fit": 0.05
@@ -1335,7 +1245,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.8,
     "quality": 0.73,
     "fit": 0.05
@@ -1642,7 +1552,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.11,
+    "recency": 0.1,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -1711,6 +1621,96 @@
    "region": "world",
    "exploitation": "actief_misbruikt",
    "patch_status": "patch_beschikbaar"
+  },
+  {
+   "id": "f7cf57082e20",
+   "title": "Calendar Invites and Live Proxies: Inside a Google Session Hijacking Campaign",
+   "url": "https://thehackernews.com/2026/11/calendar-invites-and-live-proxies.html",
+   "source_id": "the_hacker_news",
+   "published_at": "2026-11-12T11:51:31Z",
+   "fetched_at": "2026-11-13T01:23:10.741225Z",
+   "summary": "Een phishingcampagne stuurt agenda-uitnodigingen van bekende afzenders en zet een live proxy voor de echte Google-inlogpagina. Zo pakt de aanvaller de sessie, ook als je een tweede factor gebruikt.",
+   "personal_relevance": "Klanten denken vaak dat MFA hen beschermt tegen phishing. Dit is een concreet voorbeeld om te vragen welke soort MFA ze gebruiken, en of hun SIEM de auditlogs van Google Workspace of Microsoft 365 binnenkrijgt.",
+   "limitations": [
+    "Hoeveel sessies daadwerkelijk zijn gestolen, staat niet in de bron.",
+    "Wie achter de campagne zit, is niet bekend; de verzendactiviteit volgt Amerikaanse kantooruren.",
+    "De bron zegt niet of phishingbestendige MFA, zoals passkeys of hardwaresleutels, de aanval tegenhield.",
+    "Material Security is een securityleverancier; de detectiecijfers gelden alleen voor organisaties die meededen en komen uit eigen onderzoek."
+   ],
+   "topics": [
+    "threat_intelligence",
+    "phishing_identity",
+    "cloud_attacks"
+   ],
+   "groups": [
+    "ti",
+    "aanvallen",
+    "incidenten"
+   ],
+   "relevance_score": 80,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.11,
+    "source": 0.68,
+    "quality": 0.8,
+    "fit": 0.05
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-13T01:35:30Z",
+   "reading_minutes": 3,
+   "format_version": 2,
+   "headline": "Nep-agenda-uitnodigingen stelen live Google-sessies, ondanks MFA",
+   "story": [
+    "Sinds half augustus steelt een phishingcampagne live Google-sessies van zakelijke gebruikers. Onderzoekers van Material Security ontdekten de campagne en lieten in één maand 897 domeinen van de aanvaller offline halen. Ze noemen hun aanpak Operation CloudFire. Het opvallende: elke controle waarop verdedigers normaal vertrouwen, gaf groen licht.",
+    "Zo verloopt het. Het slachtoffer krijgt een uitnodiging voor Google Agenda, vaak van een organisatie waarmee hij al mailt. Die afzenders zijn zelf gehackt. De aanleiding is alledaags: een voicemail, een offerteaanvraag, een dagvaarding of een gemiste betaling. De link loopt eerst via Google's eigen doorverwijzer. Daarna volgt een Cloudflare Turnstile-controle, die automatische scanners tegenhoudt. Pas dan komt het slachtoffer op een reverse proxy die de echte Google-inlogpagina doorgeeft.",
+    "Dat laatste is de kern: adversary-in-the-middle. Het slachtoffer ziet de echte Google-pagina en typt zijn wachtwoord en tweede factor in. De proxy geeft alles live door aan Google en houdt de sessie vast die Google teruggeeft. Volgens het artikel werkt dat ook bij een sms-code, een code uit een authenticator-app, number matching en herstel via de telefoon. Met de sessie leest de aanvaller mail en Drive, en kan hij namens het slachtoffer OAuth-toegang geven aan een app.",
+    "Waarom zagen de controles niets? De domeinen hadden een schone reputatie, de eerste link was een echte Google-link, en de phishingpagina werd pas in de browser opgebouwd door JavaScript. Scanners zagen dus niets kwaadaardigs. De domeinen waren wegwerpdomeinen, vaak een paar dagen eerder geregistreerd. De onderzoekers adviseren om niet op één signaal te vertrouwen, maar techniek, linkbestemming en de relatie met de afzender samen te wegen.",
+    "Wat kun je doen? Een overgenomen sessie laat sporen achter in de auditlogs van Google Workspace. Zorg dat je team sessies snel kan intrekken, OAuth-toegang kan inperken en accounts kan resetten, het liefst binnen een uur. Behandel agenda-uitnodigingen als een eigen aanvalsroute: een mailfilter ziet ze niet altijd. De aanvaller had ook al een versie voor Microsoft 365 klaarstaan."
+   ],
+   "key_facts": [
+    "De campagne loopt sinds half augustus 2026 en richt zich op zakelijke Google-gebruikers; ontdekt door het Threat Research-team van Material Security (Operation CloudFire).",
+    "Lokmiddel: Google Agenda-uitnodigingen, vaak van gehackte legitieme afzenders; links via Google's eigen doorverwijzer, share.google, Google Drive of Intuit-meldingen.",
+    "Een Cloudflare Turnstile-controle houdt scanners tegen; een live reverse proxy voor de echte Google-inlogpagina vangt de sessie, ook bij sms, authenticator-codes, number matching en herstel via de telefoon.",
+    "Het framework heet Nyasher en werd in februari 2026 openbaar beschreven; er lag een onafgemaakte versie voor Microsoft 365 klaar.",
+    "In één maand bij deelnemende organisaties: 68.676 berichten geblokkeerd, 2.112 kwaadaardige URL's geanalyseerd, 897 domeinen offline gehaald en 8.570 gehackte afzenderadressen op 6.354 domeinen.",
+    "De lokmiddelen zijn verschoven naar uitnodigingen om Google Drive-documenten te delen."
+   ],
+   "article_type": "nieuws",
+   "terms": [
+    {
+     "term": "reverse proxy",
+     "explanation": "Een server die vóór een webapplicatie staat en alle verzoeken eerst ontvangt en doorgeeft. Je kunt er verzoeken filteren of blokkeren voordat ze de applicatie bereiken."
+    },
+    {
+     "term": "adversary-in-the-middle",
+     "explanation": "Een aanval waarbij een nep-inlogpagina al het verkeer tussen jou en de echte dienst doorgeeft en onderweg je wachtwoord en toegangsbewijs onderschept."
+    },
+    {
+     "term": "sessie",
+     "explanation": "Een tijdelijk toegangsbewijs na het inloggen, zodat je niet bij elke klik opnieuw hoeft in te loggen. Wie het overneemt, is ingelogd als jou."
+    },
+    {
+     "term": "number matching",
+     "explanation": "Een vorm van MFA waarbij je in een app het getal intikt dat op het inlogscherm staat. Beschermt tegen blind goedkeuren, maar niet tegen een live proxy."
+    },
+    {
+     "term": "OAuth-toegang",
+     "explanation": "Toestemming die je een app geeft om namens jou bij je gegevens te mogen, zonder je wachtwoord. Na een overgenomen account moet je die toegang apart controleren en intrekken."
+    },
+    {
+     "term": "Cloudflare Turnstile",
+     "explanation": "Een controle die nagaat of er een mens achter de browser zit, zoals een CAPTCHA. Aanvallers gebruiken het om automatische scanners buiten te houden."
+    }
+   ],
+   "soort": "onderzoek",
+   "fit": {
+    "score": 0.55,
+    "why": "Nog geen duimpjes; concrete uitleg van sessiediefstal ondanks MFA, handig voor klantgesprekken."
+   },
+   "takeaway": "Bij adversary-in-the-middle log je echt in, maar via de aanvaller. Een code die je overtypt of goedkeurt, beschermt dan niet: de aanvaller pakt de sessie die na het inloggen ontstaat.",
+   "region": "world"
   },
   {
    "id": "daa356fef18a",
@@ -1829,7 +1829,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -1932,7 +1932,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.68,
     "quality": 0.78,
     "fit": 0.05
@@ -2441,7 +2441,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.11,
+    "recency": 0.1,
     "source": 0.68,
     "quality": 0.73,
     "fit": 0.05
@@ -2539,7 +2539,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.11,
+    "recency": 0.1,
     "source": 0.68,
     "quality": 0.67,
     "region": 0.02,
@@ -2640,7 +2640,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.11,
+    "recency": 0.1,
     "source": 0.85,
     "quality": 0.67,
     "fit": 0.05
@@ -2703,102 +2703,6 @@
    "region": "world"
   },
   {
-   "id": "bee0f7d9c4fe",
-   "title": "Hackers plant GSocket on Linux servers for persistent access",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-plant-gsocket-on-linux-servers-for-persistent-access/",
-   "source_id": "bleepingcomputer",
-   "published_at": "2026-11-12T09:38:00Z",
-   "fetched_at": "2026-11-13T01:23:10.535365Z",
-   "summary": "Microsoft ziet dat aanvallers het open-source hulpmiddel GSocket op gehackte Linux-servers zetten. Zo blijven ze binnen, ook nadat het lek waarmee ze binnenkwamen is gepatcht.",
-   "personal_relevance": "Bij klanten met Linux-webservers is dit een goede vraag: bewaken jullie uitgaand verkeer van servers, of alleen inkomend? Het laat ook zien waarom een incident na het patchen nog niet klaar is.",
-   "limitations": [
-    "Welke lekken de aanvallers in het algemeen gebruikten om binnen te komen, staat niet in het artikel.",
-    "Het oorspronkelijke onderzoek van Microsoft kon in een eerdere run niet worden geopend; de uitleg steunt op BleepingComputer.",
-    "Wie de aanvallers zijn, wordt niet gezegd; het gaat om meerdere groepen.",
-    "De cijfers komen uit de telemetrie van één leverancier en zeggen niets over omgevingen die Microsoft niet ziet."
-   ],
-   "topics": [
-    "attack_techniques",
-    "siem_detection",
-    "incident_response"
-   ],
-   "groups": [
-    "aanvallen",
-    "detectie"
-   ],
-   "relevance_score": 79,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.11,
-    "source": 0.68,
-    "quality": 0.7,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-13T01:33:00Z",
-   "reading_minutes": 3,
-   "format_version": 2,
-   "headline": "Aanvallers houden toegang tot Linux-servers met legitiem GSocket",
-   "story": [
-    "Microsoft ziet dat meerdere groepen aanvallers GSocket op Linux-servers zetten. GSocket is een legitiem open-source hulpmiddel om computers achter een firewall te bereiken. Aanvallers gebruiken het om binnen te blijven, ook nadat het lek waarmee ze binnenkwamen is gedicht. Tussen maart en augustus steeg het aantal detecties met 356,2 procent. 87,1 procent van de gevallen ging om webapplicaties en hosting, vooral PHP-sites en cPanel.",
-    "Hoe werkt het? Normaal maak je voor beheer op afstand een verbinding naar de server, en een firewall bepaalt welke inkomende verbindingen mogen. GSocket draait dat om. Zowel de gehackte server als de aanvaller maken een uitgaande verbinding naar het Global Socket Relay Network. Dat koppelt de twee aan elkaar, met versleuteling. Vergelijk het met twee mensen die elkaar niet kunnen bellen, maar allebei dezelfde centrale bellen die hen doorverbindt. De server heeft geen open poort of publiek IP-adres nodig, en de aanvaller heeft geen eigen C2-server nodig.",
-    "Om ook na een herstart binnen te blijven (persistentie), vermommen de aanvallers GSocket als een kernel-thread: een proces dat eruitziet als een onderdeel van het besturingssysteem. Ze starten het via cron-jobs, systemd-services of de opstartbestanden van de shell. In sommige gevallen probeerden ze ook root te worden via de Linux-kernelfout Dirty Frag (CVE-2026-43284).",
-    "Hoe zie je het? Inkomende firewallregels zien niets, want al het verkeer gaat naar buiten. Wat wel helpt, volgens Microsoft: uitgaand verkeer beperken tot vaste bestemmingen (egress filtering) en uitgaande verbindingen bewaken. Controleer cron-jobs, systemd-services en opstartbestanden op onbekende regels. Verwijder GSocket, controleer dat verbindingen naar het relaynetwerk stoppen en patch CVE-2026-43284.",
-    "De les voor organisaties: patchen sluit de deur, maar niet de achterdeur die er al ligt. Na een misbruikt lek hoort altijd de vraag of de aanvaller al binnen was. Omdat GSocket een legitiem hulpmiddel is, slaat niet elke scanner er alarm op; gedrag en uitgaand verkeer zijn hier betere signalen."
-   ],
-   "key_facts": [
-    "Het onderzoek komt van Microsoft, op basis van telemetrie van Microsoft Defender for Endpoint.",
-    "GSocket-detecties stegen tussen maart en augustus 2026 met 356,2 procent.",
-    "87,1 procent van de incidenten betrof webapplicaties en hosting: PHP-webapps en cPanel 63,9 procent, Apache 24,3 procent; vooral onderwijs en onderzoek waren doelwit.",
-    "Server en aanvaller verbinden allebei naar buiten met het Global Socket Relay Network; de server heeft geen inkomende poort of publiek IP-adres nodig.",
-    "Persistentie via vermomming als kernel-thread, cron-jobs, systemd-services en shell-opstartbestanden.",
-    "In sommige gevallen probeerden aanvallers root te worden via Dirty Frag (CVE-2026-43284)."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Een vermomd proces vind je vaak aan de details. Echte kernel-threads hebben ouderproces 2 (kthreadd) en draaien als root. Een 'kworker' met ouderproces 1 die als webgebruiker www-data draait, hoort daar niet.",
-    "language": "bash",
-    "code": "$ ps -eo pid,ppid,user,cmd | grep kworker\n   57      2 root      [kworker/0:1-events]\n   88      2 root      [kworker/1:0-mm_percpu_wq]\n 4113      1 www-data  [kworker/1:2]",
-    "note": "Nagebouwd voorbeeld; de procesnummers zijn verzonnen. De bron noemt de vermomming als kernel-thread, niet deze specifieke uitvoer."
-   },
-   "terms": [
-    {
-     "term": "C2-server",
-     "explanation": "Command and control: de server waarmee een aanvaller zijn malware opdrachten geeft en gegevens terugkrijgt."
-    },
-    {
-     "term": "persistentie",
-     "explanation": "Maatregelen van een aanvaller om toegang te houden, ook na een herstart of een wachtwoordwissel (persistence)."
-    },
-    {
-     "term": "kernel-thread",
-     "explanation": "Een taak van het besturingssysteem zelf. In een proceslijst staat de naam tussen blokhaken, zoals [kworker]; aanvallers geven hun malware daarom zo'n naam."
-    },
-    {
-     "term": "cron-jobs",
-     "explanation": "Taken die Linux automatisch op vaste tijden of bij het opstarten uitvoert. Handig voor beheer, maar ook voor aanvallers die hun software steeds opnieuw willen starten."
-    },
-    {
-     "term": "systemd-services",
-     "explanation": "Diensten die Linux automatisch start en bewaakt. Een aanvaller die er een toevoegt, zorgt dat zijn programma na elke herstart weer draait."
-    },
-    {
-     "term": "egress filtering",
-     "explanation": "Uitgaand verkeer beperken tot bestemmingen die echt nodig zijn. Zo kan malware die naar buiten wil bellen, dat niet zomaar."
-    }
-   ],
-   "learning": "Aanvalstechnieken uitgelegd",
-   "soort": "onderzoek",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; praktische uitleg van persistentie en uitgaand verkeer voor detectie."
-   },
-   "takeaway": "Een verbinding die van binnen naar buiten wordt opgezet, omzeilt inkomende firewallregels. Daarom is het beperken en bewaken van uitgaand verkeer van servers net zo belangrijk als het afschermen van inkomend verkeer.",
-   "region": "world"
-  },
-  {
    "id": "4d2baf54099d",
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
    "url": "https://www.bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw/",
@@ -2836,7 +2740,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.68,
     "quality": 0.73,
     "fit": 0.05
@@ -3029,7 +2933,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.06,
+    "recency": 0.05,
     "source": 0.8,
     "quality": 0.65,
     "fit": 0.05
@@ -3385,7 +3289,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.0
@@ -3545,6 +3449,102 @@
    "patch_status": "geen_patch"
   },
   {
+   "id": "bee0f7d9c4fe",
+   "title": "Hackers plant GSocket on Linux servers for persistent access",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-plant-gsocket-on-linux-servers-for-persistent-access/",
+   "source_id": "bleepingcomputer",
+   "published_at": "2026-11-12T09:38:00Z",
+   "fetched_at": "2026-11-13T01:23:10.535365Z",
+   "summary": "Microsoft ziet dat aanvallers het open-source hulpmiddel GSocket op gehackte Linux-servers zetten. Zo blijven ze binnen, ook nadat het lek waarmee ze binnenkwamen is gepatcht.",
+   "personal_relevance": "Bij klanten met Linux-webservers is dit een goede vraag: bewaken jullie uitgaand verkeer van servers, of alleen inkomend? Het laat ook zien waarom een incident na het patchen nog niet klaar is.",
+   "limitations": [
+    "Welke lekken de aanvallers in het algemeen gebruikten om binnen te komen, staat niet in het artikel.",
+    "Het oorspronkelijke onderzoek van Microsoft kon in een eerdere run niet worden geopend; de uitleg steunt op BleepingComputer.",
+    "Wie de aanvallers zijn, wordt niet gezegd; het gaat om meerdere groepen.",
+    "De cijfers komen uit de telemetrie van één leverancier en zeggen niets over omgevingen die Microsoft niet ziet."
+   ],
+   "topics": [
+    "attack_techniques",
+    "siem_detection",
+    "incident_response"
+   ],
+   "groups": [
+    "aanvallen",
+    "detectie"
+   ],
+   "relevance_score": 78,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.11,
+    "source": 0.68,
+    "quality": 0.7,
+    "fit": 0.05
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-13T01:33:00Z",
+   "reading_minutes": 3,
+   "format_version": 2,
+   "headline": "Aanvallers houden toegang tot Linux-servers met legitiem GSocket",
+   "story": [
+    "Microsoft ziet dat meerdere groepen aanvallers GSocket op Linux-servers zetten. GSocket is een legitiem open-source hulpmiddel om computers achter een firewall te bereiken. Aanvallers gebruiken het om binnen te blijven, ook nadat het lek waarmee ze binnenkwamen is gedicht. Tussen maart en augustus steeg het aantal detecties met 356,2 procent. 87,1 procent van de gevallen ging om webapplicaties en hosting, vooral PHP-sites en cPanel.",
+    "Hoe werkt het? Normaal maak je voor beheer op afstand een verbinding naar de server, en een firewall bepaalt welke inkomende verbindingen mogen. GSocket draait dat om. Zowel de gehackte server als de aanvaller maken een uitgaande verbinding naar het Global Socket Relay Network. Dat koppelt de twee aan elkaar, met versleuteling. Vergelijk het met twee mensen die elkaar niet kunnen bellen, maar allebei dezelfde centrale bellen die hen doorverbindt. De server heeft geen open poort of publiek IP-adres nodig, en de aanvaller heeft geen eigen C2-server nodig.",
+    "Om ook na een herstart binnen te blijven (persistentie), vermommen de aanvallers GSocket als een kernel-thread: een proces dat eruitziet als een onderdeel van het besturingssysteem. Ze starten het via cron-jobs, systemd-services of de opstartbestanden van de shell. In sommige gevallen probeerden ze ook root te worden via de Linux-kernelfout Dirty Frag (CVE-2026-43284).",
+    "Hoe zie je het? Inkomende firewallregels zien niets, want al het verkeer gaat naar buiten. Wat wel helpt, volgens Microsoft: uitgaand verkeer beperken tot vaste bestemmingen (egress filtering) en uitgaande verbindingen bewaken. Controleer cron-jobs, systemd-services en opstartbestanden op onbekende regels. Verwijder GSocket, controleer dat verbindingen naar het relaynetwerk stoppen en patch CVE-2026-43284.",
+    "De les voor organisaties: patchen sluit de deur, maar niet de achterdeur die er al ligt. Na een misbruikt lek hoort altijd de vraag of de aanvaller al binnen was. Omdat GSocket een legitiem hulpmiddel is, slaat niet elke scanner er alarm op; gedrag en uitgaand verkeer zijn hier betere signalen."
+   ],
+   "key_facts": [
+    "Het onderzoek komt van Microsoft, op basis van telemetrie van Microsoft Defender for Endpoint.",
+    "GSocket-detecties stegen tussen maart en augustus 2026 met 356,2 procent.",
+    "87,1 procent van de incidenten betrof webapplicaties en hosting: PHP-webapps en cPanel 63,9 procent, Apache 24,3 procent; vooral onderwijs en onderzoek waren doelwit.",
+    "Server en aanvaller verbinden allebei naar buiten met het Global Socket Relay Network; de server heeft geen inkomende poort of publiek IP-adres nodig.",
+    "Persistentie via vermomming als kernel-thread, cron-jobs, systemd-services en shell-opstartbestanden.",
+    "In sommige gevallen probeerden aanvallers root te worden via Dirty Frag (CVE-2026-43284)."
+   ],
+   "article_type": "nieuws",
+   "showcase": {
+    "caption": "Een vermomd proces vind je vaak aan de details. Echte kernel-threads hebben ouderproces 2 (kthreadd) en draaien als root. Een 'kworker' met ouderproces 1 die als webgebruiker www-data draait, hoort daar niet.",
+    "language": "bash",
+    "code": "$ ps -eo pid,ppid,user,cmd | grep kworker\n   57      2 root      [kworker/0:1-events]\n   88      2 root      [kworker/1:0-mm_percpu_wq]\n 4113      1 www-data  [kworker/1:2]",
+    "note": "Nagebouwd voorbeeld; de procesnummers zijn verzonnen. De bron noemt de vermomming als kernel-thread, niet deze specifieke uitvoer."
+   },
+   "terms": [
+    {
+     "term": "C2-server",
+     "explanation": "Command and control: de server waarmee een aanvaller zijn malware opdrachten geeft en gegevens terugkrijgt."
+    },
+    {
+     "term": "persistentie",
+     "explanation": "Maatregelen van een aanvaller om toegang te houden, ook na een herstart of een wachtwoordwissel (persistence)."
+    },
+    {
+     "term": "kernel-thread",
+     "explanation": "Een taak van het besturingssysteem zelf. In een proceslijst staat de naam tussen blokhaken, zoals [kworker]; aanvallers geven hun malware daarom zo'n naam."
+    },
+    {
+     "term": "cron-jobs",
+     "explanation": "Taken die Linux automatisch op vaste tijden of bij het opstarten uitvoert. Handig voor beheer, maar ook voor aanvallers die hun software steeds opnieuw willen starten."
+    },
+    {
+     "term": "systemd-services",
+     "explanation": "Diensten die Linux automatisch start en bewaakt. Een aanvaller die er een toevoegt, zorgt dat zijn programma na elke herstart weer draait."
+    },
+    {
+     "term": "egress filtering",
+     "explanation": "Uitgaand verkeer beperken tot bestemmingen die echt nodig zijn. Zo kan malware die naar buiten wil bellen, dat niet zomaar."
+    }
+   ],
+   "learning": "Aanvalstechnieken uitgelegd",
+   "soort": "onderzoek",
+   "fit": {
+    "score": 0.55,
+    "why": "Nog geen duimpjes; praktische uitleg van persistentie en uitgaand verkeer voor detectie."
+   },
+   "takeaway": "Een verbinding die van binnen naar buiten wordt opgezet, omzeilt inkomende firewallregels. Daarom is het beperken en bewaken van uitgaand verkeer van servers net zo belangrijk als het afschermen van inkomend verkeer.",
+   "region": "world"
+  },
+  {
    "id": "9cb2b44a4924",
    "title": "New N-able \"4EverAble2Shell\" zero-day exploited hours after PoC released",
    "url": "https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/",
@@ -3577,7 +3577,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.68,
     "quality": 0.67,
     "fit": 0.05
@@ -3672,7 +3672,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.8,
     "quality": 0.68,
     "fit": 0.0
@@ -3730,104 +3730,6 @@
     "why": "Nog geen duimpjes; achtergrond over hoe lekken openbaar worden, nuttig voor vulnerability management."
    },
    "takeaway": "Een patch is ook een wegwijzer naar het lek. Hoe sneller aanvallers een patch kunnen terugrekenen, hoe korter de veilige tijd tussen het verschijnen en het installeren van die patch.",
-   "region": "world"
-  },
-  {
-   "id": "1c4ce65b251a",
-   "title": "Camera Management Software Compromise Leads to Malware Deployment",
-   "url": "https://www.huntress.com/blog/camera-management-software-compromise-malware",
-   "source_id": "huntress_blog",
-   "published_at": "2026-10-27T13:00:00Z",
-   "fetched_at": "2026-11-03T21:07:40.290040Z",
-   "summary": "Huntress zag in september en oktober een paar inbraken die begonnen bij software voor het beheren van beveiligingscamera's. Daarna verstopte de aanvaller zijn malware achter een echt Microsoft-programma.",
-   "personal_relevance": "Camerasystemen en andere 'facilitaire' software vallen vaak buiten het zicht van IT en security. Een goed voorbeeld om te vragen of zulke systemen in de scope van vulnerability management en monitoring zitten.",
-   "limitations": [
-    "Hoe de camerasoftware werd overgenomen, is onbekend; het is niet bevestigd dat het om een kwetsbaarheid of om gestolen wachtwoorden gaat.",
-    "Het aantal getroffen organisaties en sectoren wordt niet genoemd.",
-    "Wat de aanvaller uiteindelijk wilde, en wie het was, is onbekend."
-   ],
-   "official_docs": [
-    {
-     "label": "Huntress: Camera Management Software Compromise",
-     "url": "https://www.huntress.com/blog/camera-management-software-compromise-malware"
-    }
-   ],
-   "topics": [
-    "attack_techniques",
-    "incidents_breaches",
-    "siem_detection",
-    "malware"
-   ],
-   "groups": [
-    "aanvallen",
-    "incidenten",
-    "detectie"
-   ],
-   "relevance_score": 77,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.05,
-    "source": 0.68,
-    "quality": 0.65,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-03T21:48:00Z",
-   "reading_minutes": 3,
-   "format_version": 2,
-   "headline": "Camerabeheersoftware als ingang: aanvallers verstoppen malware achter Windows-bestand",
-   "story": [
-    "Het beveiligingsbedrijf Huntress onderzocht in september en oktober een handvol incidenten bij verschillende klanten. Volgens Huntress begonnen ze allemaal bij een gehackt systeem voor camerabeheer (CMS.exe). Hoe de aanvallers dat systeem overnamen, is onbekend: Huntress vond geen logs van de applicatie en noemt geen kwetsbaarheid.",
-    "Vanuit de camerasoftware startte de aanvaller een programma dat een reverse shell opende: een verbinding van binnen naar buiten waarmee hij opdrachten kon geven. Daarna gebruikte hij DLL-sideloading. Hij zette een echt programma van Microsoft (WpcMon.exe) in een gebruikersmap, met daarnaast twee nagemaakte DLL-bestanden. Windows laadt dan die nep-DLL's, zodat de malware meelift op een vertrouwd programma.",
-    "Om terug te komen na een herstart, zette de aanvaller WpcMon.exe in de Run-sleutel van het register. De nep-DLL's maakten daarna regelmatig contact met één server van de aanvaller.",
-    "Huntress adviseert camerabeheersoftware in kaart te brengen en de toegang ertoe te beperken, en met applicatiecontrole te voorkomen dat programma's en DLL's uit gebruikersmappen draaien. Het signaal om op te letten: een Windows-programma dat normaal in system32 staat, maar ineens vanuit een gebruikersprofiel draait."
-   ],
-   "key_facts": [
-    "Huntress zag in september en oktober 2026 een handvol incidenten bij meerdere klanten die begonnen bij camerabeheersoftware (publicatie 27 oktober 2026).",
-    "De maker van de software kon Huntress niet met zekerheid vaststellen; teksten in het programma wijzen naar een Koreaans bedrijf.",
-    "De aanvaller plaatste het echte Microsoft-programma WpcMon.exe met twee aangepaste DLL's in een gebruikersmap (DLL-sideloading).",
-    "Persistentie verliep via een Run-sleutel in het register; de DLL's maakten contact met één commandoserver.",
-    "Huntress noemt geen CVE en kon de oorzaak van de eerste inbraak niet vaststellen."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Zo kan de verdachte procesketen eruitzien in een overzicht van processen. Let op regel 3: WpcMon.exe hoort in C:\\Windows\\System32, niet in een gebruikersprofiel.",
-    "language": "text",
-    "code": "Ouderproces                                  > Kindproces\nC:\\Program Files (x86)\\CMS\\CMS.exe            > ...\\AppData\\Roaming\\CMS\\RemoteSetup\\rs.win32.exe\n...\\AppData\\Roaming\\CMS\\RemoteSetup\\rs.win32.exe > C:\\Users\\<gebruiker>\\AppData\\Local\\Microsoft\\WpcMon\\WpcMon.exe",
-    "note": "Nagebouwd voorbeeld op basis van de paden in het artikel van Huntress; het echte overzicht staat daar."
-   },
-   "terms": [
-    {
-     "term": "reverse shell",
-     "explanation": "Een verbinding die een gehackt systeem zelf naar de aanvaller opzet, waarna de aanvaller er opdrachten op kan uitvoeren. Gaat vaak langs firewalls die alleen inkomend verkeer blokkeren."
-    },
-    {
-     "term": "DLL-sideloading",
-     "explanation": "Een vertrouwd programma wordt naast een nagemaakte DLL gezet, zodat het programma de kwaadaardige code laadt en uitvoert."
-    },
-    {
-     "term": "Run-sleutel",
-     "explanation": "Een plek in het Windows-register met programma's die automatisch starten zodra een gebruiker inlogt."
-    },
-    {
-     "term": "applicatiecontrole",
-     "explanation": "Beleid dat bepaalt welke programma's en bestanden op een computer mogen draaien; alles wat niet is toegestaan, wordt geblokkeerd."
-    }
-   ],
-   "learning": "Aanvalstechnieken uitgelegd",
-   "soort": "onderzoek",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; een concrete aanvalsketen met een duidelijk detectiesignaal."
-   },
-   "customer_questions": [
-    "Wie beheert bij jullie de software voor camera's en toegangscontrole, en valt die onder dezelfde patch- en scanprocessen?",
-    "Is die software bereikbaar vanaf internet?",
-    "Zou jullie EDR of SIEM het melden als een Windows-programma vanuit een gebruikersmap draait in plaats van uit system32?"
-   ],
-   "takeaway": "Bij DLL-sideloading laat een aanvaller een echt, vertrouwd programma zijn kwaadaardige DLL laden. De naam van het programma ziet er dan goed uit; de verraderlijke aanwijzing is de map waaruit het draait.",
    "region": "world"
   },
   {
@@ -4061,7 +3963,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.51,
     "quality": 0.73,
     "fit": 0.0
@@ -4157,7 +4059,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.68,
     "quality": 0.63,
     "fit": 0.0
@@ -4451,7 +4353,7 @@
    "relevance_score": 75,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.85,
     "quality": 0.53,
     "fit": 0.0
@@ -4536,7 +4438,7 @@
    "relevance_score": 75,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.68,
     "quality": 0.55,
     "region": 0.01,
@@ -4617,7 +4519,7 @@
    "relevance_score": 75,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.68,
     "quality": 0.57,
     "region": 0.01,
@@ -4932,7 +4834,7 @@
    "relevance_score": 70,
    "score_parts": {
     "topic": 0.85,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.68,
     "quality": 0.7,
     "fit": 0.05
@@ -5574,17 +5476,6 @@
    ]
   },
   {
-   "term": "applicatiecontrole",
-   "explanation": "Beleid dat bepaalt welke programma's en bestanden op een computer mogen draaien; alles wat niet is toegestaan, wordt geblokkeerd.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "1c4ce65b251a",
-     "title": "Camerabeheersoftware als ingang: aanvallers verstoppen malware achter Windows-bestand"
-    }
-   ]
-  },
-  {
    "term": "APT",
    "explanation": "Advanced Persistent Threat: een goed georganiseerde aanvallersgroep, vaak met steun van een staat, die lang ongemerkt in een netwerk wil blijven.",
    "refs": [
@@ -5984,17 +5875,6 @@
      "kind": "a",
      "id": "2f01d2c20574",
      "title": "Lek in Red Hat Quay: aanvaller zet eigen sleutel en opent alle images"
-    }
-   ]
-  },
-  {
-   "term": "DLL-sideloading",
-   "explanation": "Een vertrouwd programma wordt naast een nagemaakte DLL gezet, zodat het programma de kwaadaardige code laadt en uitvoert.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "1c4ce65b251a",
-     "title": "Camerabeheersoftware als ingang: aanvallers verstoppen malware achter Windows-bestand"
     }
    ]
   },
@@ -6987,17 +6867,6 @@
    ]
   },
   {
-   "term": "reverse shell",
-   "explanation": "Een verbinding die een gehackt systeem zelf naar de aanvaller opzet, waarna de aanvaller er opdrachten op kan uitvoeren. Gaat vaak langs firewalls die alleen inkomend verkeer blokkeren.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "1c4ce65b251a",
-     "title": "Camerabeheersoftware als ingang: aanvallers verstoppen malware achter Windows-bestand"
-    }
-   ]
-  },
-  {
    "term": "RFC",
    "explanation": "Remote Function Call: de manier waarop SAP-systemen elkaar functies laten uitvoeren. De SAP Gateway regelt die verbindingen.",
    "refs": [
@@ -7079,17 +6948,6 @@
      "kind": "a",
      "id": "9fcf62b29cf8",
      "title": "AI-agenten zoeken op GitHub naar gelekte app-sleutels en breken in"
-    }
-   ]
-  },
-  {
-   "term": "Run-sleutel",
-   "explanation": "Een plek in het Windows-register met programma's die automatisch starten zodra een gebruiker inlogt.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "1c4ce65b251a",
-     "title": "Camerabeheersoftware als ingang: aanvallers verstoppen malware achter Windows-bestand"
     }
    ]
   },
@@ -8050,23 +7908,23 @@
  ],
  "quality_report": {
   "fetched_items": 310,
-  "unique_after_dedupe": 2258,
+  "unique_after_dedupe": 2264,
   "merged_duplicates": 0,
-  "shown": 44,
+  "shown": 43,
   "decisions": {
-   "included": 749,
-   "below_threshold": 683,
-   "no_topic": 652,
-   "excluded": 158,
+   "included": 742,
+   "below_threshold": 692,
+   "no_topic": 657,
+   "excluded": 157,
    "source_cap": 16
   },
   "processing": {
-   "enriched": 44
+   "enriched": 43
   },
   "without_date": 0,
   "per_group": {
    "kwetsbaarheden": 21,
-   "aanvallen": 6,
+   "aanvallen": 5,
    "detectie": 3,
    "ti": 4,
    "incidenten": 8,
@@ -8076,11 +7934,11 @@
    "unit42": 1,
    "google_threat_intel": 3,
    "security_nl": 3,
-   "the_hacker_news": 12,
    "cisco_talos": 2,
    "bleepingcomputer": 12,
    "datadog_security_labs": 1,
-   "huntress_blog": 3,
+   "huntress_blog": 2,
+   "the_hacker_news": 12,
    "microsoft_threat_intel": 2,
    "project_zero": 1,
    "securityweek": 3,
@@ -8141,7 +7999,7 @@
    "api_key_present": false,
    "processed": 0,
    "failed": [],
-   "skipped_no_key": 1388
+   "skipped_no_key": 1391
   },
   "queue_size": 10,
   "invalid_enrichment": [],
@@ -8157,7 +8015,7 @@
     "title": "NCSC-2026-0600 [1.00] [M/H] Kwetsbaarheden verholpen in IBM Langflow OSS",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0600",
-    "relevance_score": 88,
+    "relevance_score": 87,
     "decision": "excluded",
     "excluded_by": [
      "ncsc_lower_likelihood"
@@ -8167,7 +8025,7 @@
     "title": "NCSC-2026-0599 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0599",
-    "relevance_score": 88,
+    "relevance_score": 87,
     "decision": "excluded",
     "excluded_by": [
      "ncsc_lower_likelihood"
@@ -8177,7 +8035,7 @@
     "title": "NCSC-2026-0598 [1.00] [M/H] Kwetsbaarheden verholpen in Tanium producten",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0598",
-    "relevance_score": 88,
+    "relevance_score": 87,
     "decision": "excluded",
     "excluded_by": [
      "ncsc_lower_likelihood"
@@ -8187,7 +8045,7 @@
     "title": "NCSC-2026-0597 [1.00] [H/H] kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0597",
-    "relevance_score": 88,
+    "relevance_score": 87,
     "decision": "included",
     "excluded_by": []
    },
@@ -8195,19 +8053,11 @@
     "title": "NCSC-2026-0596 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Photoshop",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0596",
-    "relevance_score": 87,
+    "relevance_score": 86,
     "decision": "excluded",
     "excluded_by": [
      "ncsc_lower_likelihood"
     ]
-   },
-   {
-    "title": "Antivirusbedrijf Trend Micro getroffen door datalek na hack van IIS-server",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/966066/Antivirusbedrijf+Trend+Micro+getroffen+door+datalek+na+hack+van+IIS-server?channel=rss",
-    "relevance_score": 86,
-    "decision": "included",
-    "excluded_by": []
    },
    {
     "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
@@ -8218,40 +8068,12 @@
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594",
+    "title": "Antivirusbedrijf Trend Micro getroffen door datalek na hack van IIS-server",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/966066/Antivirusbedrijf+Trend+Micro+getroffen+door+datalek+na+hack+van+IIS-server?channel=rss",
     "relevance_score": 85,
     "decision": "included",
     "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0588 [1.00] [M/H] Kwetsbaarheden verholpen in PHP",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0588",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0587 [1.00] [H/H] Kwetsbaarheid verholpen in Barracuda Email Security Gateway",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0587",
-    "relevance_score": 84,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0586 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Fusion Middleware",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0586",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
    },
    {
     "title": "NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak",
@@ -8302,22 +8124,12 @@
     ]
    },
    {
-    "title": "Defending against a critical JSON.parse vulnerability in Node.js",
-    "source_id": "microsoft_threat_intel",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
-    "relevance_score": 83,
+    "title": "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594",
+    "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0568 [1.00] [M/H] Kwetsbaarheden verholpen in Trellix HX Console",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0568",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
    },
    {
     "title": "NCSC-2026-0585 [1.00] [M/H] Kwetsbaarheid verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
@@ -8468,6 +8280,34 @@
     "excluded_by": []
    },
    {
+    "title": "NCSC-2026-0588 [1.00] [M/H] Kwetsbaarheden verholpen in PHP",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0588",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0587 [1.00] [H/H] Kwetsbaarheid verholpen in Barracuda Email Security Gateway",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0587",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "NCSC-2026-0586 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Fusion Middleware",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0586",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
     "title": "Palo Alto Networks waarschuwt voor misbruik van firewall-lek",
     "source_id": "security_nl",
     "url": "https://www.security.nl/posting/965307/Palo+Alto+Networks+waarschuwt+voor+misbruik+van+firewall-lek?channel=rss",
@@ -8479,22 +8319,6 @@
     "title": "Citrix meldt kritieke kwetsbaarheden in NetScaler ADC en Gateway",
     "source_id": "security_nl",
     "url": "https://www.security.nl/posting/965296/Citrix+meldt+kritieke+kwetsbaarheden+in+NetScaler+ADC+en+Gateway?channel=rss",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
@@ -8516,10 +8340,10 @@
     "excluded_by": []
    },
    {
-    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-    "relevance_score": 83,
+    "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+    "source_id": "microsoft_threat_intel",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+    "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
    },
@@ -8534,25 +8358,35 @@
     ]
    },
    {
-    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+    "title": "NCSC-2026-0568 [1.00] [M/H] Kwetsbaarheden verholpen in Trellix HX Console",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0568",
     "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
    },
    {
     "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
     "source_id": "the_hacker_news",
     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
     "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
@@ -8566,32 +8400,12 @@
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
-    "relevance_score": 81,
+    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0549 [1.00] [M/H] Kwetsbaarheden verholpen in Ivanti IT Service Management en Virtual Traffic Manager",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0549",
-    "relevance_score": 81,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0548 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe ColdFusion",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0548",
-    "relevance_score": 81,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
    },
    {
     "title": "NCSC-2026-0560 [1.00] [H/H] Kwetsbaarheden verholpen in Citrix NetScaler",
@@ -8632,24 +8446,6 @@
     ]
    },
    {
-    "title": "NCSC-2026-0554 [1.00] [M/H] Kwetsbaarheden verholpen in Drupal Webform module en andere modules",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0554",
-    "relevance_score": 81,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0553 [1.00] [H/H] Kwetsbaarheid verholpen in Cisco Secure Email Gateway",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0553",
-    "relevance_score": 81,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
     "title": "NCSC-2026-0563 [1.00] [M/H] Kwetsbaarheden verholpen in SolarWinds Web Help Desk",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0563",
@@ -8686,18 +8482,78 @@
     "excluded_by": []
    },
    {
-    "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
     "relevance_score": 81,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
-    "source_id": "the_record",
-    "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+    "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
     "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware",
+    "source_id": "dfir_report",
+    "url": "https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/",
+    "relevance_score": 80,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+    "source_id": "project_zero",
+    "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+    "relevance_score": 80,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "NCSC-2026-0536 [1.01] [M/H] Kwetsbaarheden verholpen in Microsoft Exchange Server",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0536",
+    "relevance_score": 80,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0532 [1.00] [M/H] Kwetsbaarheden verholpen in Veeam Backup & Replication",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0532",
+    "relevance_score": 80,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
+    "relevance_score": 80,
     "decision": "included",
     "excluded_by": []
    }
