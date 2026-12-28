@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T06:25:42.792559Z",
+ "generated_at": "2026-12-28T07:19:05.482389Z",
  "instructions": "Zie taken/UITLEGGEN.md. Schrijf per artikel data/enrichment/<id>.json.",
  "items": [
   {
@@ -10,25 +10,10 @@
    "source_name": "NCSC-NL beveiligingsadviezen",
    "published_at": "2026-12-24T08:45:19Z",
    "excerpt": "IBM heeft 27 kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access. De kwetsbaarheden treffen IBM Security Verify Access versies 10.0 tot en met 10.0.9.4 Interim Fix 001 en IBM Verify Identity Access versies 11.0 tot en met 11.0.3.2 Interim Fix 001. Van de 27 kwetsbaarheden hebben er vijf een CVSS-score van 9.0 of hoger. De CVSS-scores variëren van 2.9 tot 9.8. De vijf kritieke kwetsbaarheden kunnen op afstand zonder authenticatie en zonder gebruikersinteractie worden misbruikt. IBM maakt in het beveiligingsadvies geen melding van waargenomen misbruik of pogingen daartoe. Gezien de centrale rol van IBM Security Verify Access binnen de authenticatie en toegangsbeveiliging, de mogelijkheid om de kwetsbaarheden met kenmerk CVE-2026-17205, CVE-2026-16820, CVE-2026-19495 en CVE-2026-16995 zonder authenticatie op afstand te misbruiken, en de potentiële gevolgen daarvan, acht het NCSC het aannemelijk dat kwaadwillenden pogingen tot misbruik zullen ondernemen. De meest kritieke kwetsbaarheid met kenmerk CVE-2026-17205, met CVSS-score 9.8, betreft onvoldoende authenticatie- en certificaatvalidatie in IBM Security Verify Access. Een niet-geauthenticeerde kwaadw",
-   "preliminary_score": 87,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "vulnerability_management"
-   ]
-  },
-  {
-   "id": "289f59d146a2",
-   "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
-   "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
-   "source_id": "security_nl",
-   "source_name": "Security.NL",
-   "published_at": "2026-12-17T09:33:22Z",
-   "excerpt": "Een kritieke kwetsbaarheid in de vpn-webserver van Cisco-firewalls wordt al zeker sinds november misbruikt bij aanvallen, zo ...",
    "preliminary_score": 86,
    "preliminary_topics": [
     "vulnerabilities_cve",
-    "edge_devices",
-    "web_software_security"
+    "vulnerability_management"
    ]
   },
   {
@@ -47,17 +32,16 @@
    ]
   },
   {
-   "id": "b75ed8c3d294",
-   "title": "NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0591",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-12-18T10:31:53Z",
-   "excerpt": "SonicWall heeft een kritieke kwetsbaarheid bekendgemaakt in SonicWall Secure Mobile Access (SMA) 1000 Series. De kwetsbaarheid treft de modellen 6210, 7210 en 8200v met firmwareversie 12.4.3-03670 en oudere 12.4.x-versies. SonicWall meldt vermoedelijke pogingen tot misbruik van de kwetsbaarheid. Voor succesvol misbruik moet de kwaadwillende netwerktoegang hebben tot de beheerinterface. Succesvol misbruik op systemen van klanten is vooralsnog niet bevestigd. De kwetsbaarheid met kenmerk CVE-2026-152654, met een CVSS-score van 9.8, betreft het omzeilen van authenticatie binnen de REST API van de beheerinterface. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om de configuratie uit te lezen en beveiligingsinstellingen te wijzigen. Indien SSH bereikbaar is, kan de kwaadwillende mogelijk het onderliggende besturingssysteem overnemen. Voor succesvol misbruik moet de kwaadwillende netwerktoegang hebben tot de beheerinterface.",
-   "preliminary_score": 84,
+   "id": "289f59d146a2",
+   "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
+   "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
+   "source_id": "security_nl",
+   "source_name": "Security.NL",
+   "published_at": "2026-12-17T09:33:22Z",
+   "excerpt": "Een kritieke kwetsbaarheid in de vpn-webserver van Cisco-firewalls wordt al zeker sinds november misbruikt bij aanvallen, zo ...",
+   "preliminary_score": 85,
    "preliminary_topics": [
     "vulnerabilities_cve",
-    "vulnerability_management",
     "edge_devices",
     "web_software_security"
    ]
@@ -78,17 +62,32 @@
    ]
   },
   {
-   "id": "49c6acefb6f0",
-   "title": "NCSC-2026-0570 [1.00] [H/H] Kwetsbaarheden verholpen in Oracle Database Server",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0570",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-12-16T13:42:09Z",
-   "excerpt": "Oracle heeft 3 kwetsbaarheden verholpen in Oracle Database Server, waaronder in Oracle Text & XML Database. Van de 3 kwetsbaarheden hebben er 2 een CVSS-score van 9.0 of hoger, variërend van 9.8 tot 9.9. Één van deze 2 kwetsbaarheden kan zonder authenticatie op afstand via het netwerk worden misbruikt. Op dit moment is er publieke proof-of-concept voor CVE-2026-127507. NCSC kan de werking hiervan niet verifiëren. De kwetsbaarheid met kenmerk CVE-2026-127506 heeft een CVSS-score van 9.9 en bevindt zich in Oracle Text van Oracle Database Server. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via Oracle Net misbruiken om Oracle Database Server over te nemen. De kwetsbaarheid met kenmerk CVE-2026-127507 heeft een CVSS-score van 9.8 en bevindt zich in XML Database van Oracle Database Server. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTPS misbruiken om Oracle Database Server over te nemen.",
-   "preliminary_score": 83,
+   "id": "ebbd21dbb85f",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-28T05:46:55Z",
+   "excerpt": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+   "preliminary_score": 84,
+   "preliminary_topics": [
+    "siem_detection",
+    "web_software_security"
+   ]
+  },
+  {
+   "id": "28c1c0e3862a",
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-28T04:16:20Z",
+   "excerpt": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
+   "preliminary_score": 84,
    "preliminary_topics": [
     "vulnerabilities_cve",
-    "vulnerability_management"
+    "siem_detection",
+    "web_software_security"
    ]
   },
   {
@@ -103,6 +102,22 @@
    "preliminary_topics": [
     "vulnerabilities_cve",
     "vulnerability_management"
+   ]
+  },
+  {
+   "id": "b75ed8c3d294",
+   "title": "NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0591",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-18T10:31:53Z",
+   "excerpt": "SonicWall heeft een kritieke kwetsbaarheid bekendgemaakt in SonicWall Secure Mobile Access (SMA) 1000 Series. De kwetsbaarheid treft de modellen 6210, 7210 en 8200v met firmwareversie 12.4.3-03670 en oudere 12.4.x-versies. SonicWall meldt vermoedelijke pogingen tot misbruik van de kwetsbaarheid. Voor succesvol misbruik moet de kwaadwillende netwerktoegang hebben tot de beheerinterface. Succesvol misbruik op systemen van klanten is vooralsnog niet bevestigd. De kwetsbaarheid met kenmerk CVE-2026-152654, met een CVSS-score van 9.8, betreft het omzeilen van authenticatie binnen de REST API van de beheerinterface. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om de configuratie uit te lezen en beveiligingsinstellingen te wijzigen. Indien SSH bereikbaar is, kan de kwaadwillende mogelijk het onderliggende besturingssysteem overnemen. Voor succesvol misbruik moet de kwaadwillende netwerktoegang hebben tot de beheerinterface.",
+   "preliminary_score": 83,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "vulnerability_management",
+    "edge_devices",
+    "web_software_security"
    ]
   },
   {
@@ -132,21 +147,6 @@
    "preliminary_topics": [
     "vulnerabilities_cve",
     "edge_devices"
-   ]
-  },
-  {
-   "id": "e24ba72ff7ed",
-   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-   "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-25T18:28:52Z",
-   "excerpt": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
-   "preliminary_score": 83,
-   "preliminary_topics": [
-    "threat_intelligence",
-    "edge_devices",
-    "web_software_security"
    ]
   }
  ]

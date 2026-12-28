@@ -288,38 +288,6 @@
    "fetched_at": "2026-11-03T21:07:35.533723Z",
    "excerpt": "Dell heeft meerdere kritieke kwetsbaarheden verholpen in PowerProtect Data Domain, Data Domain Virtual Edition en Data Domain Management Center. De kritieke wetsbaarheden met kenmerk CVE-2026-103780, CVE-2026-86384, CVE-2026-86397 en CVE-2026-86400 in Dell PowerProtect Data Domain, hebben een CVSS-score van 9.8. Een niet-geauthenticeerde kwaadwillende kan deze kwetsbaarheden op afstand misbruiken om willekeurige opdrachten uit te voeren, inloggegevens te verkrijgen of accounts met verhoogde rechten aan te maken. \n\nDaarnaast heeft Dell drie kritieke kwetsbaarheden verholpen in Data Domain Management Center. De kwetsbaarheden met kenmerken CVE-2026-103799 en CVE-2026-103792 hebben een CVSS-score van 9.6 en CVE-2026-90717 heeft een CVSS-score van 9.1. Een kwaadwillende met beperkte gebruikersrechten kan deze kwetsbaarheden op afstand misbruiken om ongeautoriseerde toegang tot beheerde systemen te verkrijgen, handelingen uit te voeren of verhoogde rechten te verkrijgen.\n\nDell heeft ook verschillende andere kwetsbaarheden verholpen. Misbruik hiervan kan onder andere leiden tot het uitvoeren van willekeurige opdrachten, het verkrijgen van verhoogde rechten, ongeautoriseerde toegang tot gegevens en verstoring van de dienstverlening."
   },
-  "ncsc_nl_advisories:1e412dac633b": {
-   "source_id": "ncsc_nl_advisories",
-   "title": "NCSC-2026-0455 [1.01] [M/H] Kwetsbaarheden verholpen in Apple MacOS",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0455",
-   "published_raw": "Wed, 28 Oct 2026 14:17:59 +0000",
-   "fetched_at": "2026-11-03T21:07:35.533723Z",
-   "excerpt": "Apple heeft meerdere kwetsbaarheden verholpen in macOS, met name in de versies Golden Gate 27.2, Sequoia 15.8.2, Tahoe 26.7.2 en Monterey 12.7.5. De kwetsbaarheden betroffen diverse beveiligingsaspecten binnen macOS, waaronder onvoldoende validatie van symbolische links (symlinks), onjuiste permissiecontroles, onvolledige autorisatiemechanismen, en fouten in geheugenbeheer zoals out-of-bounds reads en writes, use-after-free, buffer overflows, en race conditions. Deze fouten konden door lokale of remote aanvallers worden misbruikt om privileges te escaleren, sandbox-beperkingen te omzeilen, gevoelige gebruikersdata of kernelgeheugen te benaderen, of om denial-of-service condities te veroorzaken door onverwachte systeem- of applicatiecrashes. \n\nDaarnaast werden problemen opgelost in Gatekeeper, de beveiligingscomponent die code-integriteit en app-verificatie afdwingt, waarbij bypasses werden voorkomen. Ook werden kwetsbaarheden in de verwerking van diverse bestandstypen zoals afbeeldingen, video’s, audio, fonts, PDF’s en ZIP-archieven aangepakt om geheugenbeschadiging en ongeautoriseerde code-uitvoering te voorkomen.\n\nDe fixes omvatten verbeterde validatie van invoer, strengere toegangscontroles, verbeterde geheugenbeheer en state management, en het versterken van sandbox- en privacymechanismen. De updates zijn ook doorgevoerd in andere Apple-platforms zoals tvOS, visionOS en watchOS, waarbij consistentie in beveiligingsverbeteringen werd nagestreefd."
-  },
-  "ncsc_nl_advisories:603c6e582ca4": {
-   "source_id": "ncsc_nl_advisories",
-   "title": "NCSC-2026-0459 [1.00] [M/H] Kwetsbaarheid verholpen in Arista VeloCloud Orchestrator (VCO) on-premises",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0459",
-   "published_raw": "Wed, 28 Oct 2026 13:43:18 +0000",
-   "fetched_at": "2026-11-03T21:07:35.533723Z",
-   "excerpt": "Arista heeft een kritieke kwetsbaarheid verholpen in VeloCloud Orchestrator (VCO) On-Prem. De kwetsbaarheid met kenmerk CVE-2026-114625 heeft een CVSS-score van 9.9 en betreft SQL-injectie. Een geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om verhoogde rechten te verkrijgen en zich voor te doen als een lokale 'superuser operator'. Hierdoor kan de kwaadwillende toegang krijgen tot interne beheerfunctionaliteiten en mogelijk de vertrouwelijkheid, integriteit en beschikbaarheid van het systeem en de beheerde gegevens aantasten.\n\nVoor succesvol misbruik heeft een kwaadwillende toegang nodig tot de webinterface van VCO en een geldige gebruikerssessie. Een account met de laagste standaardrechten, Enterprise Read Only, is hiervoor voldoende. Volgens Arista is de kwetsbare functionaliteit standaard blootgesteld en kan dit niet via een configuratiewijziging worden verholpen.\n\nSuccesvol misbruik kan leiden tot het verkrijgen van administratieve rechten en toegang tot interne functionaliteiten die normaal gesproken niet op afstand bereikbaar zijn. Hierdoor kunnen ook de door VCO beheerde netwerkomgevingen risico lopen.\n\nDe kwetsbaarheid maakt het mogelijk voor elke geauthenticeerde gebruiker met minimaal een Enterprise Read Only-rol om remote code uit te voeren en privileges te escaleren naar operatorniveau. Hierdoor krijgt de gebruiker toegang tot interne superuserfuncties. Het product is standaard blootgesteld zonder configuratieopties om deze aanvalsvector te beperken. Er zijn meldingen van kwaadaardige IP-adressen die exploitatiepogingen uitvoeren, waaronder 74.82.197.86 en 38.54.50.151. Hosted VCO-instanties hebben reeds patches ontvangen om dit probleem te verhelpen.\n\nArista bevestigt dat de kwetsbaarheid actief wordt misbruikt. Het NCSC adviseert om de beveiligingsupdates met spoed toe te passen en kwetsbare systemen te onderzoeken op aanwijzingen voor eerdere compromittering."
-  },
-  "ncsc_nl_advisories:71fa0c09073f": {
-   "source_id": "ncsc_nl_advisories",
-   "title": "NCSC-2026-0458 [1.00] [M/H] Kwetsbaarheden verholpen in Cisco Secure Firewall ASA, Threat Defense en Management Center",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0458",
-   "published_raw": "Wed, 28 Oct 2026 10:28:36 +0000",
-   "fetched_at": "2026-11-03T21:07:35.533723Z",
-   "excerpt": "Cisco heeft kwetsbaarheden verholpen in Secure Firewall ASA, Threat Defense en Management Center softwareproducten. Cisco heeft de kwetsbaarheden gegroepeerd naar acht verschillende kwetsbaarheidsklassen (CWE's) en aan iedere groep één CVE-kenmerk toegekend. De kwetsbaarheden betreffen verschillende beveiligingsproblemen, waaronder onvoldoende toegangscontrole, onjuiste verwerking van invoergegevens, fouten in beveiligingsmechanismen en onjuiste afhandeling van uitzonderingssituaties. Vier van de acht CVE-registraties hebben een CVSS-score van 9.0 of hoger.\n\nDe kwetsbaarheden met kenmerk CVE-2026-20329 en CVE-2026-20330 hebben beide een CVSS-score van 9.9. Voor beide kwetsbaarheidsklassen geldt dat misbruik via het netwerk mogelijk is met beperkte gebruikersrechten en zonder gebruikersinteractie. De kwetsbaarheden met kenmerk CVE-2026-20331 en CVE-2026-20332 hebben respectievelijk een CVSS-score van 9.6 en 9.0 en betreffen tekortkomingen in beveiligingsmechanismen en toegangscontrole.\n\nCisco meldt dat twee kwetsbaarheden binnen de categorie toegangscontrole actief worden misbruikt. Het betreft de eerder afzonderlijk gepubliceerde kwetsbaarheden CVE-2026-20079 en CVE-2026-20316 in Cisco Secure FMC. De kwetsbaarheden kunnen respectievelijk leiden tot het omzeilen van authenticatie en het verkrijgen van toegang met statische inloggegevens. Het NCSC heeft voor deze kwetsbaarheden reeds advisories uitgebracht. \n\nVoor de overige kwetsbaarheden uit deze hardeningrelease meldt Cisco geen bekend actief misbruik."
-  },
-  "ncsc_nl_advisories:9ead3b4e4e95": {
-   "source_id": "ncsc_nl_advisories",
-   "title": "NCSC-2026-0457 [1.00] [M/H] Kwetsbaarheden verholpen in Splunk Enterprise",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0457",
-   "published_raw": "Wed, 28 Oct 2026 09:12:56 +0000",
-   "fetched_at": "2026-11-03T21:07:35.533723Z",
-   "excerpt": "Splunk heeft meerdere kwetsbaarheden verholpen in Splunk Enterprise. In Splunk Enterprise zijn verschillende kwetsbaarheden aanwezig in versies eerder dan 10.4.4 (en enkele andere specifieke versies). Deze omvatten onder andere:\n- onjuiste verificatie in de Data Management REST API waardoor gebruikers met bepaalde rollen toegang kunnen krijgen tot of verwijderen van SPL2 preview jobs en resultaten die zij niet bezitten\n- onvoldoende limieten in request-header parsing in de JavaScript logger endpoint die een Denial-of-Service (DoS) kan veroorzaken\n- misbruik van de REST API voor lookup table files door niet-admin gebruikers om DoS te veroorzaken\n- onvoldoende toegangscontrole op de Edge Processor package download endpoint waardoor ongeauthenticeerde gebruikers overmatig resourcegebruik kunnen veroorzaken\n- het uitvoeren van potentieel gevaarlijke SPL-commando's door gebruikers met schedule_search capability\n- toegang tot mobiele alert notificatiegegevens door laaggeprivilegieerde gebruikers via onvoldoende autorisatie in App Key Value Store REST API\n- uitvoering van willekeurige OS-commando's via onvoldoende restricties in Splunk Web Manager XML configuratie\n- onbevoegde verplaatsing van field extractions of transformations naar niet-toegestane applicaties\n- omzeilen van filterrestricties door gebruikers zonder admin of power rol via onjuiste verwerking van speciale karakters\n- onbevoegde aanpassingen van sourcetype renaming configuraties\n- uitschakeling van federated search providers door phishing van gebruikers met edit_federated_providers capability\n- het afleiden van de PostgreSQL sidecar database superuser wachtwoord door niet-admin gebruikers via blootstelling in zoekjob logs."
-  },
   "cisco_talos:5b0ac3b976a1": {
    "source_id": "cisco_talos",
    "title": "Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer",
@@ -351,14 +319,6 @@
    "published_raw": "Thu, 29 Oct 2026 10:00:00 GMT",
    "fetched_at": "2026-11-03T21:07:37.824805Z",
    "excerpt": "Cisco Talos observed a new AI-integrated command-and-control (C2) framework in the wild called “NIK C2.”"
-  },
-  "cisco_talos:7b72d51a9df2": {
-   "source_id": "cisco_talos",
-   "title": "Inside KeyDrift: Analyzing historical UAT-11473 activity on Cisco SD-WAN",
-   "url": "https://blog.talosintelligence.com/uat-11473-keydrift/",
-   "published_raw": "Wed, 28 Oct 2026 21:32:02 GMT",
-   "fetched_at": "2026-11-03T21:07:37.824805Z",
-   "excerpt": "Talos has identified UAT-11473, a highly sophisticated APT, who exploited CVE-2026-20127, an authentication bypass vulnerability in Cisco SD-WAN Catalyst Controller instances to bypass authentication and gain unauthorized access to affected systems to deploy KeyDrift."
   },
   "google_threat_intel:30b15a7c5706": {
    "source_id": "google_threat_intel",
@@ -440,22 +400,6 @@
    "fetched_at": "2026-11-03T21:07:40.082335Z",
    "excerpt": "<p>CVE-2026-109618 and CVE-2026-109619 are Critical vulnerabilities in PHP, a scripting language used globally for web servers and CMS systems.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/cve-2026-109618-cve-2026-109619/\">Threat Brief: Critical Vulnerabilities in PHP: CVE-2026-109618, CVE-2026-109619 (Updated October 29)</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>"
   },
-  "unit42:c9692a8d0f48": {
-   "source_id": "unit42",
-   "title": "Unwrapping Retail Peak Season Cyber Threats",
-   "url": "https://unit42.paloaltonetworks.com/unwrapping-retail-cyber-threats/",
-   "published_raw": "Wed, 28 Oct 2026 18:00:10 +0000",
-   "fetched_at": "2026-11-03T21:07:40.082335Z",
-   "excerpt": "<p>Unit 42 explores key peak shopping season retail cyber threats, from ransomware to AI attacks, and shares how to defend operations and customer trust.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/unwrapping-retail-cyber-threats/\">Unwrapping Retail Peak Season Cyber Threats</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>"
-  },
-  "datadog_security_labs:cd7b22559e95": {
-   "source_id": "datadog_security_labs",
-   "title": "Node2Shell: Reproducing CVE-2026-111497 in the Node.js Brotli decoder",
-   "url": "https://securitylabs.datadoghq.com/articles/node2shell-cve-2026-111497-nodejs-brotli-decoder/",
-   "published_raw": "2026-10-29T00:00:00Z",
-   "fetched_at": "2026-11-03T21:07:40.181305Z",
-   "excerpt": "We reproduced CVE-2026-111497, an out-of-bounds write in the Brotli decoder bundled with Node.js and other runtimes, and explain how to detect and remediate it."
-  },
   "huntress_blog:e808ee03c7b1": {
    "source_id": "huntress_blog",
    "title": "Huntress + Hudu Integration: Security Context in Your IT Docs",
@@ -487,14 +431,6 @@
    "published_raw": "2026-10-29T14:00:00Z",
    "fetched_at": "2026-11-03T21:07:40.290040Z",
    "excerpt": "SIEM isn't dead. Its bloated pricing model is. Discover why legacy pricing models need to go, how AI fits in, and how to build a smarter, cost-effective security logging strategy."
-  },
-  "huntress_blog:16b934704977": {
-   "source_id": "huntress_blog",
-   "title": "Managed for Malice: How Attackers Turn MDM into Remote Access",
-   "url": "https://www.huntress.com/blog/attackers-turn-mdm-into-remote-access",
-   "published_raw": "2026-10-28T16:00:00Z",
-   "fetched_at": "2026-11-03T21:07:40.290040Z",
-   "excerpt": "Attackers abuse legitimate MDM platforms to deploy rogue RMM tools, turning device management into a pathway for remote access and persistence."
   },
   "crowdstrike_blog:be233234ce13": {
    "source_id": "crowdstrike_blog",
@@ -565,14 +501,6 @@
    "title": "CrowdStrike Agent Graph Shows How Agents Act on the Endpoint",
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-agent-graph-shows-how-agents-act-on-endpoint/",
    "published_raw": "Oct 30, 2026 00:00:00-0500",
-   "fetched_at": "2026-11-03T21:07:40.640081Z",
-   "excerpt": ""
-  },
-  "crowdstrike_blog:6b8a3b780b41": {
-   "source_id": "crowdstrike_blog",
-   "title": "VAPOR PANDA Uses AI-Driven ARTEX to Scale a Global Espionage Campaign",
-   "url": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/",
-   "published_raw": "Oct 29, 2026 00:00:00-0500",
    "fetched_at": "2026-11-03T21:07:40.640081Z",
    "excerpt": ""
   },
@@ -18111,7 +18039,79 @@
    "published_raw": "Sat, 26 Dec 2026 12:16:11 +0530",
    "fetched_at": "2026-12-27T06:25:50.602472Z",
    "excerpt": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.\n\nAccording to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a"
+  },
+  "security_nl:03d8341dcd5f": {
+   "source_id": "security_nl",
+   "title": "Onderwijsplatform Blackboard wereldwijd offline wegens cyberaanval",
+   "url": "https://www.security.nl/posting/967595/Onderwijsplatform+Blackboard+wereldwijd+offline+wegens+cyberaanval?channel=rss",
+   "published_raw": "Mon, 28 Dec 2026 08:04:00 +0100",
+   "fetched_at": "2026-12-28T07:19:05.509861Z",
+   "excerpt": "Onderwijsplatform Blackboard, dat onder andere hogescholen en universiteiten gebruiken voor het aanbieden van lesmateriaal, is ..."
+  },
+  "bleepingcomputer:7838044629c9": {
+   "source_id": "bleepingcomputer",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "published_raw": "Sun, 27 Dec 2026 11:40:59 -0500",
+   "fetched_at": "2026-12-28T07:19:11.224788Z",
+   "excerpt": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]"
+  },
+  "bleepingcomputer:4668cf3b6457": {
+   "source_id": "bleepingcomputer",
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "published_raw": "Sun, 27 Dec 2026 10:37:46 -0500",
+   "fetched_at": "2026-12-28T07:19:11.224788Z",
+   "excerpt": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]"
+  },
+  "the_hacker_news:ebbd21dbb85f": {
+   "source_id": "the_hacker_news",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "published_raw": "Mon, 28 Dec 2026 11:16:55 +0530",
+   "fetched_at": "2026-12-28T07:19:11.461352Z",
+   "excerpt": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.\n\nThe advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw"
+  },
+  "the_hacker_news:b8ecf05da1d9": {
+   "source_id": "the_hacker_news",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "published_raw": "Mon, 28 Dec 2026 10:04:56 +0530",
+   "fetched_at": "2026-12-28T07:19:11.461352Z",
+   "excerpt": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.\n\nThe sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,"
+  },
+  "the_hacker_news:28c1c0e3862a": {
+   "source_id": "the_hacker_news",
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "published_raw": "Mon, 28 Dec 2026 09:46:20 +0530",
+   "fetched_at": "2026-12-28T07:19:11.461352Z",
+   "excerpt": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.\n\nThe fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages.\n\nThe vulnerability, tracked as"
+  },
+  "the_hacker_news:e0e651f89c24": {
+   "source_id": "the_hacker_news",
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "published_raw": "Mon, 28 Dec 2026 09:19:24 +0530",
+   "fetched_at": "2026-12-28T07:19:11.461352Z",
+   "excerpt": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code.\n\nHaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can"
+  },
+  "the_hacker_news:1535b36aa7ac": {
+   "source_id": "the_hacker_news",
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "published_raw": "Mon, 28 Dec 2026 08:34:29 +0530",
+   "fetched_at": "2026-12-28T07:19:11.461352Z",
+   "excerpt": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.\n\nThe editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw.\n\nThe flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the"
+  },
+  "securityweek:176a4b0bf5a2": {
+   "source_id": "securityweek",
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "published_raw": "Mon, 28 Dec 2026 05:41:08 +0000",
+   "fetched_at": "2026-12-28T07:19:11.611784Z",
+   "excerpt": "<p>Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces.</p>\n<p>The post <a href=\"https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/\">Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>"
   }
  },
- "updated_at": "2026-12-27T06:25:42.792559Z"
+ "updated_at": "2026-12-28T07:19:05.482389Z"
 }

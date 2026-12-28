@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T06:25:42.792559Z",
+ "generated_at": "2026-12-28T07:19:05.482389Z",
  "mode": "partial",
  "mode_note": "17 van 18 feeds opgehaald; zie bronstatus.",
  "last_article_added_at": "2026-11-16T05:10:00Z",
- "last_successful_update": "2026-12-27T06:25:42.792559Z",
+ "last_successful_update": "2026-12-28T07:19:05.482389Z",
  "groups": [
   {
    "id": "incidenten",
@@ -143,7 +143,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.security.nl/rss/headlines.xml",
-   "checked_at": "2026-12-27T06:25:42.821924Z"
+   "checked_at": "2026-12-28T07:19:05.509861Z"
   },
   {
    "id": "ncsc_nl_advisories",
@@ -157,7 +157,7 @@
    "status": "ok",
    "items": 25,
    "message": "25 items via https://advisories.ncsc.nl/rss/advisories",
-   "checked_at": "2026-12-27T06:25:43.582074Z"
+   "checked_at": "2026-12-28T07:19:06.071056Z"
   },
   {
    "id": "fox_it",
@@ -171,7 +171,7 @@
    "status": "failed",
    "items": 0,
    "message": "HTTP 404 bij https://blog.fox-it.com/feed/",
-   "checked_at": "2026-12-27T06:25:44.590229Z"
+   "checked_at": "2026-12-28T07:19:06.757731Z"
   },
   {
    "id": "divd",
@@ -185,7 +185,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.divd.nl/index.xml",
-   "checked_at": "2026-12-27T06:25:45.329851Z"
+   "checked_at": "2026-12-28T07:19:07.394213Z"
   },
   {
    "id": "watchtowr_labs",
@@ -199,7 +199,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://labs.watchtowr.com/rss/",
-   "checked_at": "2026-12-27T06:25:46.844154Z"
+   "checked_at": "2026-12-28T07:19:08.303663Z"
   },
   {
    "id": "dfir_report",
@@ -213,7 +213,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://thedfirreport.com/feed/",
-   "checked_at": "2026-12-27T06:25:46.995343Z"
+   "checked_at": "2026-12-28T07:19:08.429140Z"
   },
   {
    "id": "cisco_talos",
@@ -227,7 +227,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://blog.talosintelligence.com/rss/",
-   "checked_at": "2026-12-27T06:25:47.064681Z"
+   "checked_at": "2026-12-28T07:19:08.512664Z"
   },
   {
    "id": "project_zero",
@@ -241,7 +241,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://googleprojectzero.blogspot.com/feeds/posts/default",
-   "checked_at": "2026-12-27T06:25:47.145978Z"
+   "checked_at": "2026-12-28T07:19:08.593870Z"
   },
   {
    "id": "google_threat_intel",
@@ -255,7 +255,7 @@
    "status": "ok",
    "items": 20,
    "message": "20 items via https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
-   "checked_at": "2026-12-27T06:25:47.442172Z"
+   "checked_at": "2026-12-28T07:19:08.951590Z"
   },
   {
    "id": "microsoft_threat_intel",
@@ -269,7 +269,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
-   "checked_at": "2026-12-27T06:25:49.125640Z"
+   "checked_at": "2026-12-28T07:19:10.608234Z"
   },
   {
    "id": "unit42",
@@ -283,7 +283,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://unit42.paloaltonetworks.com/feed/",
-   "checked_at": "2026-12-27T06:25:49.192731Z"
+   "checked_at": "2026-12-28T07:19:10.699412Z"
   },
   {
    "id": "datadog_security_labs",
@@ -297,7 +297,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://securitylabs.datadoghq.com/rss/feed.xml",
-   "checked_at": "2026-12-27T06:25:49.269933Z"
+   "checked_at": "2026-12-28T07:19:10.850628Z"
   },
   {
    "id": "huntress_blog",
@@ -311,7 +311,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.huntress.com/blog/rss.xml",
-   "checked_at": "2026-12-27T06:25:49.357526Z"
+   "checked_at": "2026-12-28T07:19:11.001630Z"
   },
   {
    "id": "crowdstrike_blog",
@@ -325,7 +325,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.crowdstrike.com/en-us/blog/feed",
-   "checked_at": "2026-12-27T06:25:49.946047Z"
+   "checked_at": "2026-12-28T07:19:11.160366Z"
   },
   {
    "id": "bleepingcomputer",
@@ -339,7 +339,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://www.bleepingcomputer.com/feed/",
-   "checked_at": "2026-12-27T06:25:50.097676Z"
+   "checked_at": "2026-12-28T07:19:11.224788Z"
   },
   {
    "id": "the_record",
@@ -353,7 +353,7 @@
    "status": "ok",
    "items": 5,
    "message": "5 items via https://therecord.media/feed/",
-   "checked_at": "2026-12-27T06:25:50.278781Z"
+   "checked_at": "2026-12-28T07:19:11.303894Z"
   },
   {
    "id": "the_hacker_news",
@@ -367,7 +367,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://feeds.feedburner.com/TheHackersNews",
-   "checked_at": "2026-12-27T06:25:50.602472Z"
+   "checked_at": "2026-12-28T07:19:11.461352Z"
   },
   {
    "id": "securityweek",
@@ -381,7 +381,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.securityweek.com/feed/",
-   "checked_at": "2026-12-27T06:25:50.845373Z"
+   "checked_at": "2026-12-28T07:19:11.611784Z"
   }
  ],
  "daily_top": [
@@ -449,7 +449,7 @@
    "relevance_score": 83,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.06,
+    "recency": 0.05,
     "source": 0.8,
     "quality": 0.82,
     "fit": 0.15
@@ -603,10 +603,10 @@
     "detectie",
     "incidenten"
    ],
-   "relevance_score": 83,
+   "relevance_score": 82,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.06,
+    "recency": 0.05,
     "source": 0.8,
     "quality": 0.83,
     "fit": 0.1
@@ -756,7 +756,7 @@
    "relevance_score": 82,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.07,
+    "recency": 0.06,
     "source": 0.85,
     "quality": 0.8,
     "fit": 0.1
@@ -903,7 +903,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.07,
+    "recency": 0.06,
     "source": 0.8,
     "quality": 0.82,
     "fit": 0.05
@@ -967,156 +967,6 @@
    },
    "takeaway": "Een cloudsleutel is een betaalpas: wie hem heeft, kan diensten aanzetten en gebruiken op jouw rekening. Detecteer daarom ook het aanzetten van diensten en ongewone kosten, niet alleen inbraken.",
    "region": "world"
-  },
-  {
-   "id": "7b72d51a9df2",
-   "title": "Inside KeyDrift: Analyzing historical UAT-11473 activity on Cisco SD-WAN",
-   "url": "https://blog.talosintelligence.com/uat-11473-keydrift/",
-   "source_id": "cisco_talos",
-   "published_at": "2026-10-28T21:32:02Z",
-   "date_note": "Het lek is van februari 2026; Talos beschrijft eerdere activiteit zonder datums.",
-   "fetched_at": "2026-11-03T21:07:37.824805Z",
-   "summary": "Talos analyseerde malware die een spionagegroep op Cisco SD-WAN-controllers plaatste via een lek in de inlogcontrole. De malware leest het beheerverkeer mee en verzamelt sleutelmateriaal waarmee verkeer tussen vestigingen wordt versleuteld.",
-   "personal_relevance": "Netwerkapparatuur valt vaak buiten het zicht van EDR en SIEM. Dit voorbeeld helpt om met klanten te bespreken of hun netwerkkern ook logs aanlevert en wordt gescand.",
-   "limitations": [
-    "Talos geeft geen datums: onbekend is wanneer en hoe lang UAT-11473 actief was, en hoeveel organisaties getroffen zijn.",
-    "Of er echt sleutels zijn weggestuurd, en of organisaties hun IPsec-sleutels moeten vervangen, zeggen Cisco en Talos niet.",
-    "Dat het veld van 32 bytes sleutelmateriaal is, is een inschatting van Talos.",
-    "Het verband tussen UAT-11473 en de groep die het lek eerder als zero-day misbruikte, is niet duidelijk."
-   ],
-   "official_docs": [
-    {
-     "label": "Cisco-advies CVE-2026-20127",
-     "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-rpa-EHchtZk"
-    }
-   ],
-   "topics": [
-    "exploited_vulnerabilities",
-    "threat_intelligence",
-    "edge_devices",
-    "malware"
-   ],
-   "groups": [
-    "kwetsbaarheden",
-    "ti",
-    "aanvallen"
-   ],
-   "relevance_score": 80,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.05,
-    "source": 0.8,
-    "quality": 0.77,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-03T21:35:00Z",
-   "reading_minutes": 5,
-   "format_version": 2,
-   "headline": "KeyDrift: malware op Cisco SD-WAN steelt de sleutels van het netwerk",
-   "story": [
-    "Cisco Talos beschrijft hoe de groep UAT-11473 eerder een lek in Cisco Catalyst SD-WAN misbruikte: CVE-2026-20127. Daarna plaatste de groep een eigen malwareframework, KeyDrift, op de controllers die het netwerk aansturen. Talos noemt de groep een zeer geavanceerde APT. Het doelwit waren organisaties in ruimtevaart en satellietdiensten, defensie- en luchtvaarttechnologie en beleidsonderzoek.",
-    "Het lek zelf is niet nieuw: Cisco maakte het op 25 februari 2026 bekend en CISA zette het dezelfde dag op de KEV-lijst. Nieuw is de analyse van wat aanvallers ná de inbraak deden. Talos geeft geen datums voor deze activiteit."
-   ],
-   "key_facts": [
-    "CVE-2026-20127 is een inlogomzeiling in de peering-controle van Cisco Catalyst SD-WAN Controller, Manager en Validator, met CVSS-score 10,0 (Cisco).",
-    "Cisco maakte het lek bekend op 25 februari 2026; CISA nam het dezelfde dag op in de KEV-lijst.",
-    "Talos koppelt de groep UAT-11473 aan KeyDrift, met onderdelen PolyFlame (achterdeur) en LittleFilch (verzamelen van sleutelmateriaal).",
-    "Talos ziet met grote zekerheid overlap tussen de infrastructuur van UAT-11473 en die van Volt Typhoon, maar zegt niet dat het dezelfde groep is.",
-    "Doelwitten volgens Talos: ruimtevaart en satellietdiensten, defensie- en luchtvaarttechnologie en beleidsonderzoek.",
-    "Cisco werkte zijn advies op 28 oktober 2026 bij met een verwijzing naar de Talos-analyse.",
-    "Volgens The Hacker News eist CISA-richtlijn ED 26-03 dat Amerikaanse overheidsdiensten bij een inbraak de systemen opnieuw opbouwen vanaf gepatchte images."
-   ],
-   "article_type": "nieuws",
-   "terms": [
-    {
-     "term": "SD-WAN",
-     "explanation": "Software-defined WAN: een manier om vestigingen via gewone internetverbindingen tot één beveiligd netwerk te verbinden, centraal aangestuurd door controllers."
-    },
-    {
-     "term": "IPsec",
-     "explanation": "Een standaard om netwerkverkeer tussen twee punten te versleutelen. Wie de sleutels heeft, kan het verkeer in principe ontcijferen."
-    },
-    {
-     "term": "APT",
-     "explanation": "Advanced Persistent Threat: een goed georganiseerde aanvallersgroep, vaak met steun van een staat, die lang ongemerkt in een netwerk wil blijven."
-    },
-    {
-     "term": "achterdeur",
-     "explanation": "Een verborgen toegang die een aanvaller achterlaat, zodat hij later altijd weer binnen kan, buiten de normale inlog om."
-    },
-    {
-     "term": "peering",
-     "explanation": "Het opzetten van een vertrouwde verbinding tussen twee netwerkonderdelen die elkaar daarna gegevens en sleutels toesturen."
-    },
-    {
-     "term": "KEV-lijst",
-     "explanation": "Known Exploited Vulnerabilities: de lijst van CISA met kwetsbaarheden waarvan bewezen is dat ze worden misbruikt. Een goede graadmeter voor wat je als eerste moet patchen."
-    }
-   ],
-   "soort": "onderzoek",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; technische malware-analyse op netwerkapparatuur, met detectiesporen."
-   },
-   "sections": [
-    {
-     "heading": "Wat is de technologie?",
-     "paragraphs": [
-      "SD-WAN verbindt de vestigingen van een organisatie via één virtueel netwerk over gewone internetverbindingen. Het verkeer tussen vestigingen is versleuteld met IPsec. Centrale controllers bepalen hoe het verkeer loopt en delen de sleutels uit.",
-      "Bij Cisco heet dat de Catalyst SD-WAN Controller (vroeger vSmart). Daarnaast is er een Manager voor het beheer en een Validator die nieuwe apparaten toelaat. Wie de controller beheerst, beheerst dus het hele netwerk tussen de vestigingen."
-     ]
-    },
-    {
-     "heading": "Wat gaat er technisch fout?",
-     "paragraphs": [
-      "CVE-2026-20127 zit in de manier waarop SD-WAN-onderdelen elkaar herkennen (peering). Volgens Cisco werkt die controle niet goed. Een aanvaller zonder account kan zich zo voordoen als vertrouwd onderdeel en krijgt beheerrechten. CVSS-score: 10,0.",
-      "Met die rechten kan de aanvaller de configuratie van het hele SD-WAN aanpassen. Daarom is dit zo gevaarlijk: het is geen lek in één apparaat, maar in het brein van het netwerk."
-     ]
-    },
-    {
-     "heading": "Hoe kan een aanvaller dit misbruiken?",
-     "paragraphs": [
-      "Na de inbraak paste UAT-11473 de opstartscripts van normale diensten aan, zodat de malware na elke herstart terugkomt. Een hulpprogramma laadt de malware in het geheugen van vdaemon, het proces dat de beheerverbindingen tussen SD-WAN-onderdelen afhandelt.",
-      "Daarin draaien twee onderdelen. PolyFlame is een achterdeur: de aanvaller kan opdrachten uitvoeren en bestanden lezen of schrijven. De opdrachten reizen mee in het normale SD-WAN-beheerverkeer, dus er is geen apart adres van een aanvalsserver. LittleFilch leest het ontsleutelde beheerverkeer mee en haalt er IP-adressen en een veld van 32 bytes uit. Talos schat in dat dit sleutelmateriaal voor de IPsec-versleuteling is.",
-      "De malware wist ook sporen uit, bijvoorbeeld door de tijdstempels van bestanden te vervalsen. Talos zag dat het framework nog wordt doorontwikkeld."
-     ]
-    },
-    {
-     "heading": "Wat is de mogelijke impact?",
-     "paragraphs": [
-      "Bevestigd: de aanvallers hadden langdurig toegang tot controllers en konden het beheerverkeer meelezen. Volgens Talos is het doel langdurige toegang en het automatisch wegsluizen van sleutelmateriaal.",
-      "Mogelijk: met de sleutels kan een aanvaller in theorie het versleutelde verkeer tussen vestigingen ontcijferen als hij dat verkeer ook kan onderscheppen. Of er echt sleutels zijn weggestuurd, zegt Talos niet."
-     ]
-    },
-    {
-     "heading": "Hoe zie je dit?",
-     "paragraphs": [
-      "Cisco adviseert in auth.log te kijken naar SSH-inlogs op het account vmanage-admin vanaf onbekende IP-adressen. Vergelijk ook de nieuwe beheerverbindingen tussen SD-WAN-onderdelen met de geplande wijzigingen: een onbekende peer is verdacht.",
-      "Talos noemt sporen op het apparaat zelf: gewijzigde opstartscripts van sshd, onbekende bibliotheken in het vdaemon-proces en versleutelde bestanden in tijdelijke mappen. Voor het netwerk zijn er Snort-regels voor het lek en voor het verkeer van KeyDrift; volgens The Hacker News staat een deel daarvan standaard uit.",
-      "Lastig voor een SIEM: netwerkapparaten sturen vaak weinig logs door, en deze malware verstopt zich in normaal beheerverkeer."
-     ]
-    },
-    {
-     "heading": "Hoe voorkom je dit?",
-     "paragraphs": [
-      "Installeer een versie waarin het lek is gedicht en volg de hardeningsgids van Cisco. Cisco noemt geen workaround, alleen als tijdelijke maatregel: poort 22 en 830 alleen openzetten voor bekende controllers en vertrouwde adressen.",
-      "Een update haalt malware die er al zit niet weg. De Amerikaanse overheid eiste daarom dat diensten bij een vermoeden van inbraak de controllers opnieuw opbouwen vanaf schone, gepatchte images."
-     ]
-    }
-   ],
-   "customer_questions": [
-    "Gebruiken jullie Cisco Catalyst SD-WAN, en draaien de controllers een gepatchte versie?",
-    "Sturen jullie SD-WAN-controllers logs naar de SIEM, zoals SSH-inlogs en nieuwe peers?",
-    "Zijn de beheerpoorten van de controllers beperkt tot bekende adressen?",
-    "Wat is jullie plan als een netwerkapparaat mogelijk gehackt is: patchen of opnieuw opbouwen?"
-   ],
-   "takeaway": "Wie de centrale controller van een netwerk overneemt, kan zich verstoppen in het normale beheerverkeer en de sleutels van de versleuteling verzamelen. Een update dicht het lek, maar verwijdert geen malware die al is geplaatst.",
-   "region": "world",
-   "exploitation": "actief_misbruikt",
-   "patch_status": "patch_beschikbaar"
   },
   {
    "id": "0914d818aa9e",
@@ -1364,7 +1214,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -1462,7 +1312,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -1552,7 +1402,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -1650,7 +1500,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.11,
+    "recency": 0.1,
     "source": 0.68,
     "quality": 0.8,
     "fit": 0.05
@@ -1742,7 +1592,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.11,
+    "recency": 0.1,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -2242,7 +2092,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.0
@@ -2342,7 +2192,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.68,
     "quality": 0.7,
     "region": 0.02,
@@ -2843,7 +2693,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.68,
     "quality": 0.72,
     "fit": 0.05
@@ -3031,7 +2881,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.07,
+    "recency": 0.06,
     "source": 0.8,
     "quality": 0.7,
     "fit": 0.0
@@ -3168,7 +3018,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.0
@@ -3383,7 +3233,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.68,
     "quality": 0.7,
     "fit": 0.05
@@ -3475,7 +3325,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.11,
+    "recency": 0.1,
     "source": 0.68,
     "quality": 0.7,
     "fit": 0.05
@@ -3762,7 +3612,7 @@
    "relevance_score": 77,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.11,
+    "recency": 0.1,
     "source": 0.51,
     "quality": 0.7,
     "fit": 0.05
@@ -4148,7 +3998,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.11,
+    "recency": 0.1,
     "source": 0.51,
     "quality": 0.7,
     "fit": 0.0
@@ -4217,108 +4067,6 @@
    "region": "world",
    "exploitation": "geen_misbruik_bekend",
    "patch_status": "workaround"
-  },
-  {
-   "id": "62c945c0e6fb",
-   "title": "WorkOS says attacker used ARTEX AI to breach internal sales app",
-   "url": "https://www.bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app/",
-   "source_id": "bleepingcomputer",
-   "published_at": "2026-11-03T21:28:44Z",
-   "fetched_at": "2026-11-03T21:31:41.029642Z",
-   "summary": "Bij WorkOS, leverancier van inlogdiensten voor softwarebedrijven, zat een aanvaller in een interne verkoopapplicatie. Hij kon contactgegevens en samenvattingen van klantgesprekken zien. De oprichter wijst naar de AI-aanvalstool ARTEX.",
-   "personal_relevance": "Ook bij een securityleverancier staan klantgesprekken en contactgegevens in een CRM. Dit is een goed voorbeeld om met klanten te bespreken: worden interne tools net zo goed gemonitord als productie, en staan ze open naar internet?",
-   "limitations": [
-    "Hoe de aanvaller binnenkwam en hoe lang hij toegang had, is niet bekend.",
-    "Hoeveel klanten en records geraakt zijn, is nog niet bekend; WorkOS zegt getroffen klanten zelf te benaderen.",
-    "Het gebruik van ARTEX is een toeschrijving door de oprichter op basis van sporen; de bulletin van WorkOS noemt de naam niet letterlijk.",
-    "Het onderzoek loopt nog."
-   ],
-   "official_docs": [
-    {
-     "label": "WorkOS: securitybulletin 30 oktober 2026",
-     "url": "https://workos.com/security/bulletins/october-30th-2026-data-security-incident"
-    }
-   ],
-   "topics": [
-    "incidents_breaches",
-    "threat_intelligence",
-    "phishing_identity"
-   ],
-   "groups": [
-    "incidenten",
-    "ti",
-    "aanvallen"
-   ],
-   "relevance_score": 75,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.07,
-    "source": 0.68,
-    "quality": 0.53,
-    "region": 0.01,
-    "fit": 0.0
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-04T01:44:55Z",
-   "reading_minutes": 3,
-   "format_version": 2,
-   "headline": "WorkOS: aanvaller met AI-tool leest klantgesprekken in verkoopsysteem",
-   "story": [
-    "WorkOS levert inlogdiensten, zoals single sign-on, aan softwarebedrijven. Volgens de eigen website gebruiken minstens 3.000 bedrijven die diensten. Op 30 oktober ontdekte WorkOS dat een aanvaller toegang had tot een interne applicatie van het verkoop- en klantteam. Daarin stonden contactgegevens, accountgeschiedenis en samenvattingen van verkoopgesprekken, supportgesprekken en Slack-gesprekken met klanten. Volgens WorkOS zijn de productiesystemen en de gegevens in het platform zelf niet geraakt. Hoe de aanvaller binnenkwam, is nog niet bekend.",
-    "WorkOS zag dat de aanvaller een AI-agent gebruikte om automatisch te verkennen en misbruik te proberen. Zo'n agent kiest zelf de volgende stap op basis van wat het doelwit terugstuurt. Oprichter Michael Grinich noemt de tool ARTEX, een openbaar framework voor penetratietesten dat al bij meer aanvallen opdook. Onderzoekers vonden in de webverzoeken van de aanvaller de user agents \"artex-enrich/1.0\" en \"norma/0.4\".",
-    "Een user agent is het naamkaartje dat een programma bij elk webverzoek meestuurt. Een browser zegt bijvoorbeeld dat hij Chrome is; een aanvalstool kan zijn eigen naam meesturen. Daarom is het zinvol om in de logs van webservers en proxy's op zulke namen te zoeken. Let wel: een user agent is makkelijk aan te passen. Het is dus een aanwijzing, geen bewijs. WorkOS zette externe toegang tot de applicatie uit en controleert nu de toegang tot al zijn interne tools. Dat wijst erop dat de applicatie vanaf internet bereikbaar was.",
-    "Voor klanten zit het grootste risico in wat er nu kan volgen: phishing en social engineering. Een aanvaller die weet wie met wie praat en waarover, kan een heel geloofwaardige mail sturen. WorkOS waarschuwt daar zelf voor, ook als een bericht naar een echte collega of een echt supportgesprek verwijst. De les voor organisaties: een CRM of verkooptool lijkt minder belangrijk dan productie, maar bevat precies de informatie die een aanvaller voor misleiding nodig heeft."
-   ],
-   "key_facts": [
-    "WorkOS ontdekte de ongeautoriseerde toegang op 30 oktober 2026 en publiceerde op 2 november 2026 een securitybulletin.",
-    "Getroffen: contactgegevens, accountgeschiedenis, gegevens over klantrelaties en samenvattingen en fragmenten van verkoop-, support- en Slack-gesprekken met klanten.",
-    "Volgens WorkOS is er geen bewijs dat applicatiegegevens of productiediensten zijn geraakt.",
-    "WorkOS zag een AI-ondersteund aanvalsframework voor geautomatiseerde verkenning en pogingen tot misbruik; oprichter Michael Grinich noemt ARTEX.",
-    "BleepingComputer meldt de user agents \"artex-enrich/1.0\" en \"norma/0.4\" in de webverzoeken van de aanvaller.",
-    "WorkOS zette externe toegang tot de applicatie uit, huurde een extern forensisch bureau in en waarschuwt klanten voor phishing en social engineering."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Zo kan een verzoek van een aanvalstool eruitzien in het toegangslog van een webserver. Het laatste stuk tussen aanhalingstekens is de user agent: hier staat de naam van de tool in plaats van een browser.",
-    "language": "log",
-    "code": "203.0.113.10 - - [29/Oct/2026:22:14:07 +0000] \"GET /api/accounts?page=1 HTTP/1.1\" 200 4312 \"-\" \"artex-enrich/1.0\"\n203.0.113.10 - - [29/Oct/2026:22:14:08 +0000] \"GET /api/accounts?page=2 HTTP/1.1\" 200 4398 \"-\" \"artex-enrich/1.0\"",
-    "note": "Nagebouwd voorbeeld met een voorbeeldadres en verzonnen paden. Alleen de user agent komt uit de berichtgeving."
-   },
-   "terms": [
-    {
-     "term": "single sign-on",
-     "explanation": "Eén keer inloggen om toegang te krijgen tot meerdere applicaties. Een centrale dienst bevestigt wie je bent, zodat je niet overal een apart wachtwoord nodig hebt."
-    },
-    {
-     "term": "AI-agent",
-     "explanation": "Een programma dat een taalmodel zelf acties laat uitvoeren, zoals opdrachten draaien en resultaten lezen, en dan zelf de volgende stap kiest."
-    },
-    {
-     "term": "penetratietesten",
-     "explanation": "Met toestemming en met de methoden van aanvallers proberen in te breken, om zwakke plekken te vinden voordat echte aanvallers dat doen."
-    },
-    {
-     "term": "user agent",
-     "explanation": "Een stukje tekst dat een browser of programma bij elk webverzoek meestuurt om te zeggen wat het is. Het staat in de logs van de webserver, maar is makkelijk te vervalsen."
-    },
-    {
-     "term": "social engineering",
-     "explanation": "Mensen misleiden zodat ze zelf iets doen wat de aanvaller wil, zoals een wachtwoord geven of een betaling doen. De aanvaller speelt vaak een bekende of collega."
-    },
-    {
-     "term": "CRM",
-     "explanation": "Customer relationship management: software waarin een bedrijf klantgegevens, contactmomenten en verkoopkansen bijhoudt."
-    }
-   ],
-   "soort": "incident",
-   "fit": {
-    "score": 0.5,
-    "why": "Nog geen duimpjes; een incident met weinig technische details maar een duidelijke les over phishing."
-   },
-   "takeaway": "Gegevens uit een CRM zijn waardevol voor aanvallers omdat ze phishing geloofwaardig maken. Een user agent in de logs kan een aanvalstool verraden, maar is makkelijk te vervalsen.",
-   "region": "na"
   },
   {
    "id": "ce55129e00e3",
@@ -4615,7 +4363,7 @@
    "relevance_score": 75,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.68,
     "quality": 0.57,
     "region": 0.01,
@@ -4714,7 +4462,7 @@
    "relevance_score": 75,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.13,
+    "recency": 0.12,
     "source": 0.68,
     "quality": 0.57,
     "fit": 0.0
@@ -4800,6 +4548,108 @@
    },
    "takeaway": "Een AI-agent probeert systematisch alles wat bereikbaar is. Daardoor worden vergeten systemen sneller gevonden en kan een inbraak binnen uren rond zijn; snelle detectie en een volledig beeld van je aanvalsoppervlak worden belangrijker.",
    "region": "world"
+  },
+  {
+   "id": "62c945c0e6fb",
+   "title": "WorkOS says attacker used ARTEX AI to breach internal sales app",
+   "url": "https://www.bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app/",
+   "source_id": "bleepingcomputer",
+   "published_at": "2026-11-03T21:28:44Z",
+   "fetched_at": "2026-11-03T21:31:41.029642Z",
+   "summary": "Bij WorkOS, leverancier van inlogdiensten voor softwarebedrijven, zat een aanvaller in een interne verkoopapplicatie. Hij kon contactgegevens en samenvattingen van klantgesprekken zien. De oprichter wijst naar de AI-aanvalstool ARTEX.",
+   "personal_relevance": "Ook bij een securityleverancier staan klantgesprekken en contactgegevens in een CRM. Dit is een goed voorbeeld om met klanten te bespreken: worden interne tools net zo goed gemonitord als productie, en staan ze open naar internet?",
+   "limitations": [
+    "Hoe de aanvaller binnenkwam en hoe lang hij toegang had, is niet bekend.",
+    "Hoeveel klanten en records geraakt zijn, is nog niet bekend; WorkOS zegt getroffen klanten zelf te benaderen.",
+    "Het gebruik van ARTEX is een toeschrijving door de oprichter op basis van sporen; de bulletin van WorkOS noemt de naam niet letterlijk.",
+    "Het onderzoek loopt nog."
+   ],
+   "official_docs": [
+    {
+     "label": "WorkOS: securitybulletin 30 oktober 2026",
+     "url": "https://workos.com/security/bulletins/october-30th-2026-data-security-incident"
+    }
+   ],
+   "topics": [
+    "incidents_breaches",
+    "threat_intelligence",
+    "phishing_identity"
+   ],
+   "groups": [
+    "incidenten",
+    "ti",
+    "aanvallen"
+   ],
+   "relevance_score": 74,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.07,
+    "source": 0.68,
+    "quality": 0.53,
+    "region": 0.01,
+    "fit": 0.0
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-04T01:44:55Z",
+   "reading_minutes": 3,
+   "format_version": 2,
+   "headline": "WorkOS: aanvaller met AI-tool leest klantgesprekken in verkoopsysteem",
+   "story": [
+    "WorkOS levert inlogdiensten, zoals single sign-on, aan softwarebedrijven. Volgens de eigen website gebruiken minstens 3.000 bedrijven die diensten. Op 30 oktober ontdekte WorkOS dat een aanvaller toegang had tot een interne applicatie van het verkoop- en klantteam. Daarin stonden contactgegevens, accountgeschiedenis en samenvattingen van verkoopgesprekken, supportgesprekken en Slack-gesprekken met klanten. Volgens WorkOS zijn de productiesystemen en de gegevens in het platform zelf niet geraakt. Hoe de aanvaller binnenkwam, is nog niet bekend.",
+    "WorkOS zag dat de aanvaller een AI-agent gebruikte om automatisch te verkennen en misbruik te proberen. Zo'n agent kiest zelf de volgende stap op basis van wat het doelwit terugstuurt. Oprichter Michael Grinich noemt de tool ARTEX, een openbaar framework voor penetratietesten dat al bij meer aanvallen opdook. Onderzoekers vonden in de webverzoeken van de aanvaller de user agents \"artex-enrich/1.0\" en \"norma/0.4\".",
+    "Een user agent is het naamkaartje dat een programma bij elk webverzoek meestuurt. Een browser zegt bijvoorbeeld dat hij Chrome is; een aanvalstool kan zijn eigen naam meesturen. Daarom is het zinvol om in de logs van webservers en proxy's op zulke namen te zoeken. Let wel: een user agent is makkelijk aan te passen. Het is dus een aanwijzing, geen bewijs. WorkOS zette externe toegang tot de applicatie uit en controleert nu de toegang tot al zijn interne tools. Dat wijst erop dat de applicatie vanaf internet bereikbaar was.",
+    "Voor klanten zit het grootste risico in wat er nu kan volgen: phishing en social engineering. Een aanvaller die weet wie met wie praat en waarover, kan een heel geloofwaardige mail sturen. WorkOS waarschuwt daar zelf voor, ook als een bericht naar een echte collega of een echt supportgesprek verwijst. De les voor organisaties: een CRM of verkooptool lijkt minder belangrijk dan productie, maar bevat precies de informatie die een aanvaller voor misleiding nodig heeft."
+   ],
+   "key_facts": [
+    "WorkOS ontdekte de ongeautoriseerde toegang op 30 oktober 2026 en publiceerde op 2 november 2026 een securitybulletin.",
+    "Getroffen: contactgegevens, accountgeschiedenis, gegevens over klantrelaties en samenvattingen en fragmenten van verkoop-, support- en Slack-gesprekken met klanten.",
+    "Volgens WorkOS is er geen bewijs dat applicatiegegevens of productiediensten zijn geraakt.",
+    "WorkOS zag een AI-ondersteund aanvalsframework voor geautomatiseerde verkenning en pogingen tot misbruik; oprichter Michael Grinich noemt ARTEX.",
+    "BleepingComputer meldt de user agents \"artex-enrich/1.0\" en \"norma/0.4\" in de webverzoeken van de aanvaller.",
+    "WorkOS zette externe toegang tot de applicatie uit, huurde een extern forensisch bureau in en waarschuwt klanten voor phishing en social engineering."
+   ],
+   "article_type": "nieuws",
+   "showcase": {
+    "caption": "Zo kan een verzoek van een aanvalstool eruitzien in het toegangslog van een webserver. Het laatste stuk tussen aanhalingstekens is de user agent: hier staat de naam van de tool in plaats van een browser.",
+    "language": "log",
+    "code": "203.0.113.10 - - [29/Oct/2026:22:14:07 +0000] \"GET /api/accounts?page=1 HTTP/1.1\" 200 4312 \"-\" \"artex-enrich/1.0\"\n203.0.113.10 - - [29/Oct/2026:22:14:08 +0000] \"GET /api/accounts?page=2 HTTP/1.1\" 200 4398 \"-\" \"artex-enrich/1.0\"",
+    "note": "Nagebouwd voorbeeld met een voorbeeldadres en verzonnen paden. Alleen de user agent komt uit de berichtgeving."
+   },
+   "terms": [
+    {
+     "term": "single sign-on",
+     "explanation": "Eén keer inloggen om toegang te krijgen tot meerdere applicaties. Een centrale dienst bevestigt wie je bent, zodat je niet overal een apart wachtwoord nodig hebt."
+    },
+    {
+     "term": "AI-agent",
+     "explanation": "Een programma dat een taalmodel zelf acties laat uitvoeren, zoals opdrachten draaien en resultaten lezen, en dan zelf de volgende stap kiest."
+    },
+    {
+     "term": "penetratietesten",
+     "explanation": "Met toestemming en met de methoden van aanvallers proberen in te breken, om zwakke plekken te vinden voordat echte aanvallers dat doen."
+    },
+    {
+     "term": "user agent",
+     "explanation": "Een stukje tekst dat een browser of programma bij elk webverzoek meestuurt om te zeggen wat het is. Het staat in de logs van de webserver, maar is makkelijk te vervalsen."
+    },
+    {
+     "term": "social engineering",
+     "explanation": "Mensen misleiden zodat ze zelf iets doen wat de aanvaller wil, zoals een wachtwoord geven of een betaling doen. De aanvaller speelt vaak een bekende of collega."
+    },
+    {
+     "term": "CRM",
+     "explanation": "Customer relationship management: software waarin een bedrijf klantgegevens, contactmomenten en verkoopkansen bijhoudt."
+    }
+   ],
+   "soort": "incident",
+   "fit": {
+    "score": 0.5,
+    "why": "Nog geen duimpjes; een incident met weinig technische details maar een duidelijke les over phishing."
+   },
+   "takeaway": "Gegevens uit een CRM zijn waardevol voor aanvallers omdat ze phishing geloofwaardig maken. Een user agent in de logs kan een aanvalstool verraden, maar is makkelijk te vervalsen.",
+   "region": "na"
   },
   {
    "id": "94ac3c3bdec2",
@@ -5251,8 +5101,7 @@
    "article_ids": [
     "c0eea237828e",
     "ff63fc905db0",
-    "df100ad46108",
-    "7b72d51a9df2"
+    "df100ad46108"
    ],
    "generated_at": "2026-11-16T03:23:47Z"
   },
@@ -5320,17 +5169,6 @@
      "kind": "a",
      "id": "ed98e46a8b24",
      "title": "N-able haalt N-central offline na publicatie van ruim 30 lekken"
-    }
-   ]
-  },
-  {
-   "term": "achterdeur",
-   "explanation": "Een verborgen toegang die een aanvaller achterlaat, zodat hij later altijd weer binnen kan, buiten de normale inlog om.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "7b72d51a9df2",
-     "title": "KeyDrift: malware op Cisco SD-WAN steelt de sleutels van het netwerk"
     }
    ]
   },
@@ -5483,11 +5321,6 @@
      "kind": "a",
      "id": "7d35c70e6708",
      "title": "Turla verstopt spionagemalware Cereal in Exchange-servers van overheden"
-    },
-    {
-     "kind": "a",
-     "id": "7b72d51a9df2",
-     "title": "KeyDrift: malware op Cisco SD-WAN steelt de sleutels van het netwerk"
     }
    ]
   },
@@ -6221,17 +6054,6 @@
    ]
   },
   {
-   "term": "IPsec",
-   "explanation": "Een standaard om netwerkverkeer tussen twee punten te versleutelen. Wie de sleutels heeft, kan het verkeer in principe ontcijferen.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "7b72d51a9df2",
-     "title": "KeyDrift: malware op Cisco SD-WAN steelt de sleutels van het netwerk"
-    }
-   ]
-  },
-  {
    "term": "Kerberoasting",
    "explanation": "Een aanvalstechniek waarbij een aanvaller met een gewoon account versleutelde tickets van serviceaccounts opvraagt en die offline probeert te kraken.",
    "refs": [
@@ -6623,17 +6445,6 @@
    ]
   },
   {
-   "term": "peering",
-   "explanation": "Het opzetten van een vertrouwde verbinding tussen twee netwerkonderdelen die elkaar daarna gegevens en sleutels toesturen.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "7b72d51a9df2",
-     "title": "KeyDrift: malware op Cisco SD-WAN steelt de sleutels van het netwerk"
-    }
-   ]
-  },
-  {
    "term": "penetratietesten",
    "explanation": "Met toestemming proberen in te breken in systemen, zoals een aanvaller dat zou doen, om zwakke plekken te vinden voordat echte aanvallers dat doen.",
    "refs": [
@@ -7008,17 +6819,6 @@
      "kind": "a",
      "id": "d37e24abb537",
      "title": "Lege sleutel in ScreenConnect-extensie opende deur naar 48 organisaties"
-    }
-   ]
-  },
-  {
-   "term": "SD-WAN",
-   "explanation": "Software-defined WAN: een manier om vestigingen via gewone internetverbindingen tot één beveiligd netwerk te verbinden, centraal aangestuurd door controllers.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "7b72d51a9df2",
-     "title": "KeyDrift: malware op Cisco SD-WAN steelt de sleutels van het netwerk"
     }
    ]
   },
@@ -7910,20 +7710,20 @@
   "fetched_items": 310,
   "unique_after_dedupe": 2264,
   "merged_duplicates": 0,
-  "shown": 43,
+  "shown": 42,
   "decisions": {
-   "included": 742,
-   "below_threshold": 692,
-   "no_topic": 657,
-   "excluded": 157,
+   "included": 733,
+   "below_threshold": 704,
+   "no_topic": 658,
+   "excluded": 153,
    "source_cap": 16
   },
   "processing": {
-   "enriched": 43
+   "enriched": 42
   },
   "without_date": 0,
   "per_group": {
-   "kwetsbaarheden": 21,
+   "kwetsbaarheden": 20,
    "aanvallen": 5,
    "detectie": 3,
    "ti": 4,
@@ -7934,12 +7734,12 @@
    "unit42": 1,
    "google_threat_intel": 3,
    "security_nl": 3,
-   "cisco_talos": 2,
    "bleepingcomputer": 12,
    "datadog_security_labs": 1,
    "huntress_blog": 2,
    "the_hacker_news": 12,
    "microsoft_threat_intel": 2,
+   "cisco_talos": 1,
    "project_zero": 1,
    "securityweek": 3,
    "the_record": 1
@@ -7999,7 +7799,7 @@
    "api_key_present": false,
    "processed": 0,
    "failed": [],
-   "skipped_no_key": 1391
+   "skipped_no_key": 1395
   },
   "queue_size": 10,
   "invalid_enrichment": [],
@@ -8012,44 +7812,6 @@
   "max_per_source": 12,
   "not_shown": [
    {
-    "title": "NCSC-2026-0600 [1.00] [M/H] Kwetsbaarheden verholpen in IBM Langflow OSS",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0600",
-    "relevance_score": 87,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0599 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0599",
-    "relevance_score": 87,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0598 [1.00] [M/H] Kwetsbaarheden verholpen in Tanium producten",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0598",
-    "relevance_score": 87,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0597 [1.00] [H/H] kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0597",
-    "relevance_score": 87,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
     "title": "NCSC-2026-0596 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Photoshop",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0596",
@@ -8060,9 +7822,39 @@
     ]
    },
    {
-    "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
+    "title": "NCSC-2026-0600 [1.00] [M/H] Kwetsbaarheden verholpen in IBM Langflow OSS",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0600",
+    "relevance_score": 86,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0599 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0599",
+    "relevance_score": 86,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0598 [1.00] [M/H] Kwetsbaarheden verholpen in Tanium producten",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0598",
+    "relevance_score": 86,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0597 [1.00] [H/H] kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0597",
     "relevance_score": 86,
     "decision": "included",
     "excluded_by": []
@@ -8076,52 +7868,12 @@
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0593",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0592 [1.00] [M/H] Kwetsbaarheid verholpen in Node.js",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0592",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0591",
-    "relevance_score": 84,
+    "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
+    "relevance_score": 85,
     "decision": "included",
     "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0590 [1.00] [M/H] Kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0590",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0589 [1.00] [M/H] Kwetsbaarheid verholpen in Ping Identity PingAM",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0589",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
    },
    {
     "title": "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
@@ -8132,150 +7884,18 @@
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0585 [1.00] [M/H] Kwetsbaarheid verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0585",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
+    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "relevance_score": 84,
+    "decision": "included",
+    "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0583 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hospitality Applications",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0583",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0581 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Virtualization",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0581",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0580 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Siebel CRM",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0580",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0579 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle PeopleSoft Enterprise",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0579",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0578 [1.00] [M/H] Kwetsbaarheid verholpen in Oracle Financial Services",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0578",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0577 [1.00] [M/H] Kwetsbaarheid verholpen in JD Edwards EnterpriseOne",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0577",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0576 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Enterprise Manager",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0576",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0575 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle E-Business Suite",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0575",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0574 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Communications",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0574",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0573 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hyperion",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0573",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0572 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Commerce",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0572",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0571 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Analytics",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0571",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0570 [1.00] [H/H] Kwetsbaarheden verholpen in Oracle Database Server",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0570",
-    "relevance_score": 83,
+    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
    },
@@ -8308,6 +7928,54 @@
     ]
    },
    {
+    "title": "NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0593",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0592 [1.00] [M/H] Kwetsbaarheid verholpen in Node.js",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0592",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0591",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "NCSC-2026-0590 [1.00] [M/H] Kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0590",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0589 [1.00] [M/H] Kwetsbaarheid verholpen in Ping Identity PingAM",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0589",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
     "title": "Palo Alto Networks waarschuwt voor misbruik van firewall-lek",
     "source_id": "security_nl",
     "url": "https://www.security.nl/posting/965307/Palo+Alto+Networks+waarschuwt+voor+misbruik+van+firewall-lek?channel=rss",
@@ -8319,22 +7987,6 @@
     "title": "Citrix meldt kritieke kwetsbaarheden in NetScaler ADC en Gateway",
     "source_id": "security_nl",
     "url": "https://www.security.nl/posting/965296/Citrix+meldt+kritieke+kwetsbaarheden+in+NetScaler+ADC+en+Gateway?channel=rss",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
@@ -8368,33 +8020,165 @@
     ]
    },
    {
-    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "title": "NCSC-2026-0585 [1.00] [M/H] Kwetsbaarheid verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0585",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0583 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hospitality Applications",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0583",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0581 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Virtualization",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0581",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0580 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Siebel CRM",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0580",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0579 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle PeopleSoft Enterprise",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0579",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0578 [1.00] [M/H] Kwetsbaarheid verholpen in Oracle Financial Services",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0578",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0577 [1.00] [M/H] Kwetsbaarheid verholpen in JD Edwards EnterpriseOne",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0577",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0576 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Enterprise Manager",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0576",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0575 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle E-Business Suite",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0575",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0574 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Communications",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0574",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0573 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hyperion",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0573",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0572 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Commerce",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0572",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0571 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Analytics",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0571",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0570 [1.00] [H/H] Kwetsbaarheden verholpen in Oracle Database Server",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0570",
     "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
     "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
     "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
     "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
@@ -8404,96 +8188,6 @@
     "source_id": "the_hacker_news",
     "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
     "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0560 [1.00] [H/H] Kwetsbaarheden verholpen in Citrix NetScaler",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0560",
-    "relevance_score": 81,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0559 [1.00] [M/H] Kwetsbaarheden verholpen in Palo Alto Networks PAN-OS",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0559",
-    "relevance_score": 81,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0558 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Dreamweaver Desktop",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0558",
-    "relevance_score": 81,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0556 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Experience Manager",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0556",
-    "relevance_score": 81,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0563 [1.00] [M/H] Kwetsbaarheden verholpen in SolarWinds Web Help Desk",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0563",
-    "relevance_score": 81,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0562 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Windows componenten",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0562",
-    "relevance_score": 81,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0561 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft Internet Information Services (IIS)",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0561",
-    "relevance_score": 81,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Kan een securitybedrijf juridische gevolgen ondervinden wanneer het zich niet aan een embargo houdt?",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/967201/Kan+een+securitybedrijf+juridische+gevolgen+ondervinden+wanneer+het+zich+niet+aan+een+embargo+houdt%3F?channel=rss",
-    "relevance_score": 81,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-    "relevance_score": 81,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-    "relevance_score": 81,
     "decision": "included",
     "excluded_by": []
    },
@@ -8514,17 +8208,41 @@
     "excluded_by": []
    },
    {
-    "title": "CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware",
-    "source_id": "dfir_report",
-    "url": "https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/",
-    "relevance_score": 80,
+    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "relevance_score": 81,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
-    "source_id": "project_zero",
-    "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware",
+    "source_id": "dfir_report",
+    "url": "https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/",
     "relevance_score": 80,
     "decision": "included",
     "excluded_by": []
@@ -8540,9 +8258,17 @@
     ]
    },
    {
-    "title": "NCSC-2026-0532 [1.00] [M/H] Kwetsbaarheden verholpen in Veeam Backup & Replication",
+    "title": "NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
     "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0532",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
+    "relevance_score": 80,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "NCSC-2026-0549 [1.00] [M/H] Kwetsbaarheden verholpen in Ivanti IT Service Management en Virtual Traffic Manager",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0549",
     "relevance_score": 80,
     "decision": "excluded",
     "excluded_by": [
@@ -8550,12 +8276,94 @@
     ]
    },
    {
-    "title": "NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
+    "title": "NCSC-2026-0548 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe ColdFusion",
     "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0548",
     "relevance_score": 80,
-    "decision": "included",
-    "excluded_by": []
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0546 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Dynamics",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0546",
+    "relevance_score": 80,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0545 [1.01] [M/H] Kwetsbaarheden verholpen in Microsoft System Center",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0545",
+    "relevance_score": 80,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0544 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Developer Tools",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0544",
+    "relevance_score": 80,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0543 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft SQL Server",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0543",
+    "relevance_score": 80,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0542 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Azure",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0542",
+    "relevance_score": 80,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0541 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Office",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0541",
+    "relevance_score": 80,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0540 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Exchange server",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0540",
+    "relevance_score": 80,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0539 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Windows",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0539",
+    "relevance_score": 80,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
    }
   ],
   "topics_without_source": []
