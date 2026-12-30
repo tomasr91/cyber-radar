@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T07:37:30.035649Z",
+ "generated_at": "2026-12-30T07:08:59.613705Z",
  "mode": "partial",
  "mode_note": "17 van 18 feeds opgehaald; zie bronstatus.",
  "last_article_added_at": "2026-11-16T05:10:00Z",
- "last_successful_update": "2026-12-29T07:37:30.035649Z",
+ "last_successful_update": "2026-12-30T07:08:59.613705Z",
  "groups": [
   {
    "id": "incidenten",
@@ -143,7 +143,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.security.nl/rss/headlines.xml",
-   "checked_at": "2026-12-29T07:37:30.100205Z"
+   "checked_at": "2026-12-30T07:08:59.653137Z"
   },
   {
    "id": "ncsc_nl_advisories",
@@ -157,7 +157,7 @@
    "status": "ok",
    "items": 25,
    "message": "25 items via https://advisories.ncsc.nl/rss/advisories",
-   "checked_at": "2026-12-29T07:37:30.595225Z"
+   "checked_at": "2026-12-30T07:09:00.149125Z"
   },
   {
    "id": "fox_it",
@@ -171,7 +171,7 @@
    "status": "failed",
    "items": 0,
    "message": "HTTP 404 bij https://blog.fox-it.com/feed/",
-   "checked_at": "2026-12-29T07:37:31.214200Z"
+   "checked_at": "2026-12-30T07:09:00.782869Z"
   },
   {
    "id": "divd",
@@ -185,7 +185,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.divd.nl/index.xml",
-   "checked_at": "2026-12-29T07:37:31.687567Z"
+   "checked_at": "2026-12-30T07:09:01.226189Z"
   },
   {
    "id": "watchtowr_labs",
@@ -199,7 +199,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://labs.watchtowr.com/rss/",
-   "checked_at": "2026-12-29T07:37:32.516236Z"
+   "checked_at": "2026-12-30T07:09:01.965335Z"
   },
   {
    "id": "dfir_report",
@@ -213,7 +213,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://thedfirreport.com/feed/",
-   "checked_at": "2026-12-29T07:37:32.697325Z"
+   "checked_at": "2026-12-30T07:09:02.099436Z"
   },
   {
    "id": "cisco_talos",
@@ -227,7 +227,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://blog.talosintelligence.com/rss/",
-   "checked_at": "2026-12-29T07:37:32.800619Z"
+   "checked_at": "2026-12-30T07:09:02.179100Z"
   },
   {
    "id": "project_zero",
@@ -241,7 +241,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://googleprojectzero.blogspot.com/feeds/posts/default",
-   "checked_at": "2026-12-29T07:37:32.865606Z"
+   "checked_at": "2026-12-30T07:09:02.276288Z"
   },
   {
    "id": "google_threat_intel",
@@ -255,7 +255,7 @@
    "status": "ok",
    "items": 20,
    "message": "20 items via https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
-   "checked_at": "2026-12-29T07:37:33.142026Z"
+   "checked_at": "2026-12-30T07:09:02.589483Z"
   },
   {
    "id": "microsoft_threat_intel",
@@ -269,7 +269,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
-   "checked_at": "2026-12-29T07:37:34.730870Z"
+   "checked_at": "2026-12-30T07:09:04.181390Z"
   },
   {
    "id": "unit42",
@@ -283,7 +283,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://unit42.paloaltonetworks.com/feed/",
-   "checked_at": "2026-12-29T07:37:34.768753Z"
+   "checked_at": "2026-12-30T07:09:04.262998Z"
   },
   {
    "id": "datadog_security_labs",
@@ -297,7 +297,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://securitylabs.datadoghq.com/rss/feed.xml",
-   "checked_at": "2026-12-29T07:37:34.909125Z"
+   "checked_at": "2026-12-30T07:09:04.452676Z"
   },
   {
    "id": "huntress_blog",
@@ -311,7 +311,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.huntress.com/blog/rss.xml",
-   "checked_at": "2026-12-29T07:37:35.101932Z"
+   "checked_at": "2026-12-30T07:09:04.643280Z"
   },
   {
    "id": "crowdstrike_blog",
@@ -325,7 +325,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.crowdstrike.com/en-us/blog/feed",
-   "checked_at": "2026-12-29T07:37:35.187898Z"
+   "checked_at": "2026-12-30T07:09:05.076773Z"
   },
   {
    "id": "bleepingcomputer",
@@ -339,7 +339,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://www.bleepingcomputer.com/feed/",
-   "checked_at": "2026-12-29T07:37:35.319761Z"
+   "checked_at": "2026-12-30T07:09:05.144972Z"
   },
   {
    "id": "the_record",
@@ -353,7 +353,7 @@
    "status": "ok",
    "items": 5,
    "message": "5 items via https://therecord.media/feed/",
-   "checked_at": "2026-12-29T07:37:35.399874Z"
+   "checked_at": "2026-12-30T07:09:05.195346Z"
   },
   {
    "id": "the_hacker_news",
@@ -367,7 +367,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://feeds.feedburner.com/TheHackersNews",
-   "checked_at": "2026-12-29T07:37:35.576332Z"
+   "checked_at": "2026-12-30T07:09:05.313650Z"
   },
   {
    "id": "securityweek",
@@ -381,165 +381,17 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.securityweek.com/feed/",
-   "checked_at": "2026-12-29T07:37:35.720519Z"
+   "checked_at": "2026-12-30T07:09:05.482537Z"
   }
  ],
  "daily_top": [
-  "8b5f34b85bf1",
   "df100ad46108",
   "63028db311b2",
   "0914d818aa9e",
-  "3e830a9401ea"
+  "3e830a9401ea",
+  "f7cf57082e20"
  ],
  "articles": [
-  {
-   "id": "8b5f34b85bf1",
-   "title": "ARTEX and Friends: Enter Agentic Offensive Frameworks",
-   "url": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks/",
-   "source_id": "google_threat_intel",
-   "published_at": "2026-10-30T14:00:00Z",
-   "fetched_at": "2026-11-03T21:07:38.601172Z",
-   "summary": "Google en Mandiant zien sinds eind augustus aanvallers die AI-frameworks als ARTEX een groot deel van een inbraak laten uitvoeren. Dat gaat op machinesnelheid, maar laat ook veel sporen na.",
-   "personal_relevance": "Klanten gaan vragen wat AI-aanvallen voor hen betekenen. Dit stuk geeft een nuchter antwoord: sneller en grootschaliger, maar met duidelijke sporen, mits je logt en snel reageert.",
-   "limitations": [
-    "De verwachtingen over volledig zelfstandige aanvallen binnen 1 tot 6 maanden zijn een inschatting van Google.",
-    "Hoe vaak deze tools buiten de eigen onderzoeken van Google en Mandiant worden gebruikt, is onbekend.",
-    "Google zegt dat aanvallers die lang onopvallend willen blijven de openbare versies minder snel zullen gebruiken; hun werkwijze kan dus anders zijn.",
-    "Google verkoopt zelf beveiligingsdiensten en detectieregels die in het stuk worden genoemd."
-   ],
-   "official_docs": [
-    {
-     "label": "Google Threat Intelligence: ARTEX and Friends",
-     "url": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks"
-    }
-   ],
-   "topics": [
-    "attack_techniques",
-    "threat_intelligence",
-    "siem_detection",
-    "cloud_attacks"
-   ],
-   "groups": [
-    "aanvallen",
-    "ti",
-    "detectie",
-    "incidenten"
-   ],
-   "relevance_score": 82,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.05,
-    "source": 0.8,
-    "quality": 0.83,
-    "fit": 0.1
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-03T21:39:00Z",
-   "reading_minutes": 5,
-   "format_version": 2,
-   "headline": "AI-agenten voeren aanvallen uit: snel, maar luidruchtig",
-   "story": [
-    "Google Threat Intelligence en Mandiant zien sinds eind augustus 2026 in hun incidentonderzoeken aanvallers die AI-agenten inzetten. Het gaat om frameworks als ARTEX, PentAGI en CAIRN: open-source software die oorspronkelijk voor penetratietesten is gemaakt. De maker van ARTEX haalde de code in oktober offline omdat criminelen hem massaal misbruikten, maar kopieën en varianten blijven in omloop.",
-    "Het typische patroon: de aanvaller heeft al gestolen inloggegevens en laat ARTEX de rest doen. In één campagne ging het van het eerste gehackte account naar diepe toegang in ongeveer vier uur, en één keer in vijftien minuten. Google concludeert dat zulke tools aanvallen versnellen tot machinesnelheid, maar snelheid boven onopvallendheid stellen."
-   ],
-   "key_facts": [
-    "Google Threat Intelligence en Mandiant zien sinds eind augustus 2026 aanvallers die ARTEX, PentAGI, CAIRN en mogelijk eigen AI-frameworks gebruiken (publicatie 30 oktober 2026).",
-    "De maker van ARTEX haalde de oorspronkelijke code in oktober 2026 offline wegens misbruik; varianten zijn nog in omloop.",
-    "In de campagne UNC7228 ging het van eerste account naar diepe toegang in ongeveer 4 uur, en in één geval in 15 minuten.",
-    "Google zag een verkenning van 11 soorten cloudresources in 8 seconden en meer dan 110.000 opgevraagde objecten in Active Directory.",
-    "Pogingen tot laterale beweging werden in de onderzochte gevallen tegengehouden.",
-    "Google schat met grote zekerheid in dat criminelen zelfstandige aanvalstools steeds meer zullen gebruiken."
-   ],
-   "article_type": "nieuws",
-   "terms": [
-    {
-     "term": "AI-agent",
-     "explanation": "Een programma dat een taalmodel zelf acties laat uitvoeren, zoals opdrachten draaien en resultaten lezen, en dan zelf de volgende stap kiest."
-    },
-    {
-     "term": "penetratietesten",
-     "explanation": "Met toestemming en met de methoden van aanvallers proberen in te breken, om zwakke plekken te vinden voordat echte aanvallers dat doen."
-    },
-    {
-     "term": "Kerberoasting",
-     "explanation": "Een aanvalstechniek waarbij een aanvaller met een gewoon account versleutelde tickets van serviceaccounts opvraagt en die offline probeert te kraken."
-    },
-    {
-     "term": "webshell",
-     "explanation": "Een klein programma dat een aanvaller op een gehackte webserver zet. Het werkt als een achterdeur: via de browser kan hij daarna opdrachten geven aan de server."
-    },
-    {
-     "term": "CI/CD",
-     "explanation": "De automatische straat waarin software wordt gebouwd, getest en uitgerold. Wie die beheerst, kan code in productie krijgen."
-    },
-    {
-     "term": "NTLM",
-     "explanation": "Een oud inlogprotocol van Windows. Het is kwetsbaarder dan het nieuwere Kerberos en wordt daarom steeds vaker uitgezet."
-    }
-   ],
-   "learning": "Aanvalstechnieken uitgelegd",
-   "soort": "onderzoek",
-   "fit": {
-    "score": 0.6,
-    "why": "Nog geen duimpjes; een nieuwe aanvalstechniek met concrete detectiesignalen past bij wat je wilt leren."
-   },
-   "sections": [
-    {
-     "heading": "Wat is de technologie?",
-     "paragraphs": [
-      "Een AI-agent is een programma dat een taalmodel (zoals een chatbot) niet alleen laat antwoorden, maar ook zelf acties laat uitvoeren: opdrachten draaien, resultaten lezen en de volgende stap kiezen. Bij een multi-agentsysteem werken meerdere van zulke agenten samen, elk met een eigen taak.",
-      "ARTEX is zo'n systeem voor aanvallen: zes gespecialiseerde sub-agenten, aangestuurd via een webconsole. PentAGI werkt vergelijkbaar: de gebruiker geeft een doelwit en een doel, en de agenten verdelen het werk en draaien bekende hacktools."
-     ]
-    },
-    {
-     "heading": "Wat gaat er technisch fout?",
-     "paragraphs": [
-      "Hier gaat niet één ding fout; het gaat om een nieuwe manier van werken. Stappen die een menselijke aanvaller uren of dagen kosten, zoals een netwerk in kaart brengen of rechten in de cloud uitzoeken, doet een agent in seconden. Google zag een verkenning van elf soorten cloudresources in acht seconden.",
-      "Daardoor wordt de tijd tussen eerste toegang en schade veel korter. Een securityteam dat pas de volgende ochtend naar meldingen kijkt, is dan te laat."
-     ]
-    },
-    {
-     "heading": "Hoe kan een aanvaller dit misbruiken?",
-     "paragraphs": [
-      "Google beschrijft de stappen die ARTEX in waargenomen aanvallen uitvoerde. Eerst verkenning: rechten in Azure en AWS in kaart brengen en websites aftasten. Daarna rechten verhogen, bijvoorbeeld via Kerberoasting en het aanmaken van beheerdersaccounts. Dan het interne netwerk verkennen, zoals Active Directory en Exchange.",
-      "Pogingen om door te stappen naar andere systemen werden in die gevallen tegengehouden, onder meer door beperkingen op tokens, endpointbeveiliging en ingrijpende verdedigers. De aanvallers bouwden ook vaste toegang op, bijvoorbeeld met extra SSH-sleutels en eigen servers in de cloud.",
-      "De aanvaller heeft nog wel een begin nodig: meestal gestolen inloggegevens. De agent vervangt dus niet de eerste toegang, maar versnelt alles wat daarna komt."
-     ]
-    },
-    {
-     "heading": "Wat is de mogelijke impact?",
-     "paragraphs": [
-      "Bevestigd in de onderzochte gevallen: grootschalige verkenning (meer dan 110.000 objecten in Active Directory), het verzamelen van gegevens en het klaarzetten van grote opslag, waarschijnlijk om gegevens weg te sluizen. Doelwitten waren onder meer overheid, technologie, chemie en industrie.",
-      "Verwachting van Google: binnen één tot drie maanden eenvoudige aanvallen met meerdere agenten zonder of met weinig menselijke sturing, en binnen drie tot zes maanden geavanceerde volledig zelfstandige aanvallen. Dat is een inschatting, geen feit."
-     ]
-    },
-    {
-     "heading": "Hoe zie je dit?",
-     "paragraphs": [
-      "Het goede nieuws: deze aanvallen zijn luidruchtig. Google zag uitbarstingen van activiteit van 2 tot 25 seconden, zoals 27 gebeurtenissen in 23 seconden. Agenten probeerden dingen steeds opnieuw, wat honderden foutmeldingen gaf. Een webshell werd meerdere keren herschreven tot hij werkte.",
-      "Voor een SIEM betekent dat: let op snelheid en volume, niet alleen op losse handelingen. Hoeveel acties doet één account per minuut in de cloudbeheeromgeving? Google noemt ook verkeer naar diensten als webhook.site als signaal; ARTEX gebruikte honderden wisselende webhook-adressen als communicatiekanaal.",
-      "Google benadrukt wel: een aanval zien is niet hetzelfde als hem stoppen. Bij machinesnelheid moet de reactie ook snel zijn."
-     ]
-    },
-    {
-     "heading": "Hoe voorkom je dit?",
-     "paragraphs": [
-      "Google noemt vijf lagen. Bescherm de beheeromgeving van cloud en CI/CD. Gebruik kortlevende inloggegevens en zo min mogelijk rechten. Harden de configuratie, zoals segmentatie en minder gebruik van het oude NTLM-protocol. Stel limieten in op bedrijfsapplicaties, zoals hoeveel mails een app mag sturen.",
-      "De vijfde laag is detectie op gedrag en volume: leer wat normaal is, en meld afwijkingen in snelheid. Beperk ook uitgaand verkeer naar diensten die aanvallers vaak als tussenstation gebruiken."
-     ]
-    }
-   ],
-   "customer_questions": [
-    "Hoe snel reageert jullie team, of jullie MDR-partner, op een melding buiten kantoortijd?",
-    "Hebben jullie detectie op ongewoon veel acties in korte tijd, bijvoorbeeld in de cloudbeheeromgeving?",
-    "Gebruiken jullie kortlevende inloggegevens voor cloudbeheer, of vaste sleutels?",
-    "Zien jullie uitgaand verkeer naar diensten als webhook.site?"
-   ],
-   "takeaway": "AI-agenten versnellen vooral wat na de eerste toegang komt: verkennen, rechten verhogen, gegevens verzamelen. Dat maakt de reactietijd belangrijker dan ooit, maar ook detectie op snelheid en volume kansrijker.",
-   "region": "world"
-  },
   {
    "id": "df100ad46108",
    "title": "Ivanti dicht actief aangevallen lekken in Connect Secure vpn-servers",
@@ -824,7 +676,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.07,
+    "recency": 0.06,
     "source": 0.68,
     "quality": 0.8,
     "fit": 0.05
@@ -1036,7 +888,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.68,
     "quality": 0.8,
     "fit": 0.05
@@ -1128,7 +980,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -1629,7 +1481,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.68,
     "quality": 0.7,
     "region": 0.02,
@@ -2081,108 +1933,6 @@
    },
    "takeaway": "In de cloud geef je een leverancier toegang door zijn account te vertrouwen. Wordt dat account gehackt, dan erft de aanvaller dat vertrouwen bij al zijn klanten tegelijk.",
    "region": "world"
-  },
-  {
-   "id": "cd6455aacef5",
-   "title": "Cisco BroadWorks and Openwave Flaws Actively Exploited Despite Available Patches",
-   "url": "https://thehackernews.com/2026/11/cisco-broadworks-and-openwave-flaws.html",
-   "source_id": "the_hacker_news",
-   "published_at": "2026-11-11T06:04:02Z",
-   "fetched_at": "2026-11-11T07:00:36.915552Z",
-   "summary": "CISA meldt misbruik van een al in augustus gedicht lek in Cisco BroadWorks en van een lek in Openwave-webmail. Volgens één onderzoeksbureau voerde een AI-agent de aanval op een Europese telecomaanbieder grotendeels zelf uit.",
-   "personal_relevance": "Klanten vragen of ze een 'oude' kwetsbaarheid nog moeten prioriteren. Dit voorbeeld laat zien waarom de KEV-status zwaarder weegt dan de CVSS-score of de leeftijd van de patch.",
-   "limitations": [
-    "Het verband tussen Operation Snowball en de KEV-toevoeging komt uit het artikel en het onderzoek van Malbear Labs; CISA zegt niet wie de lekken misbruikt.",
-    "Welke telecomaanbieder en welke bedrijven getroffen zijn, is niet bekend gemaakt.",
-    "Hoe het Openwave-lek wordt misbruikt en door wie, staat niet in de bronnen.",
-    "Het advies van Cisco en het rapport van Malbear Labs zijn in deze run niet zelf geopend."
-   ],
-   "topics": [
-    "exploited_vulnerabilities",
-    "attack_techniques",
-    "vulnerability_management",
-    "web_software_security"
-   ],
-   "groups": [
-    "kwetsbaarheden",
-    "aanvallen",
-    "vm",
-    "web"
-   ],
-   "relevance_score": 79,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.09,
-    "source": 0.68,
-    "quality": 0.67,
-    "region": 0.02,
-    "fit": 0.0
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-12T05:10:00Z",
-   "reading_minutes": 4,
-   "format_version": 2,
-   "headline": "XXE-lek in Cisco BroadWorks misbruikt, volgens onderzoekers door AI-agent",
-   "story": [
-    "CISA zette op 10 november twee lekken op de KEV-lijst, omdat ze worden misbruikt. Het belangrijkste is CVE-2026-20320 in Cisco BroadWorks, een platform waarmee telecomaanbieders telefonie- en communicatiediensten leveren. Cisco dichtte het lek al in augustus. Het tweede lek, CVE-2026-111793, zit in de Media Transcoder van Openwave-webmail en is in oktober gedicht.",
-    "Hoe werkt het BroadWorks-lek? Programma's praten met BroadWorks via een interface die berichten in XML gebruikt. XML kent 'entiteiten': verwijzingen die de lezer van het bestand vervangt door iets anders. Een externe entiteit kan verwijzen naar een bestand op de server zelf. Bij een XXE-fout volgt de server zo'n verwijzing blind. Een aanvaller zonder account kan zo gevoelige configuratiebestanden laten uitlezen.",
-    "Het onderzoeksbureau Malbear Labs koppelt het lek aan 'Operation Snowball'. Een onbekende, Chineessprekende aanvaller gebruikte volgens Malbear een AI-agent op basis van een gekraakt taalmodel. Die drong via het lek een Europese telecomaanbieder en 13 bedrijven op diens netwerk binnen. In ongeveer twee weken stal de agent tientallen inloggegevens, privésleutels en duizenden rijen klant- en factuurgegevens. Voor blijvende toegang gebruikte hij onder meer een webshell en de tunneltool Chisel. De agent paste zich volgens de onderzoekers zelf aan verdedigingsmaatregelen aan.",
-    "Waarom urgent? Het lek vraagt geen inlog en de patch bestaat al maanden: wie hem nog niet heeft, loopt achter op aanvallers. Vulnerability management laat zien welke BroadWorks-systemen nog een oude versie draaien; de KEV-lijst zegt dat het nu moet. In de logs let je op nieuwe bestanden in webmappen en op tunnels naar buiten vanaf de server.",
-    "Voor organisaties is de les dubbel. Een oud, gedicht lek wordt pas gevaarlijk als het blijft liggen. En een AI-agent kan zo'n achterstand sneller en op grotere schaal benutten dan een mens."
-   ],
-   "key_facts": [
-    "CISA zette CVE-2026-20320 (Cisco BroadWorks) en CVE-2026-111793 (Openwave Messaging Webtop Media Transcoder) op 10 november 2026 op de KEV-lijst; Amerikaanse federale instanties moeten uiterlijk 24 november 2026 patchen.",
-    "CVE-2026-20320 (CVSS 7,5) is een XXE-fout in de OCI XML-parser van BroadWorks; een aanvaller zonder inlog kan op afstand gevoelige configuratiegegevens lezen met de rechten van de BroadWorks-gebruiker. Gedicht in augustus 2026.",
-    "CVE-2026-111793 (CVSS 4,3) laat een ingelogde gebruiker documenttypen laten omzetten die niet bedoeld zijn; via een speciaal bestand kan gevoelige informatie lekken. Gedicht in oktober 2026; volgens het Japanse JVN-advies meldt de ontwikkelaar dat misbruik is gezien.",
-    "Malbear Labs koppelt CVE-2026-20320 aan 'Operation Snowball' van een onbekende, Chineessprekende aanvaller met een autonome AI-agent op basis van een gejailbreakte versie van DeepSeek Flash; doelwit was BroadWorks XSP release 23.0.1.1075 op poort 2208.",
-    "Slachtoffers waren volgens Malbear Labs een Europese telecomaanbieder en 13 bedrijven op diens infrastructuur; in ongeveer twee weken werden honderden systemen in kaart gebracht, tientallen sets inloggegevens buitgemaakt en duizenden rijen abonnee-, factuur- en apparaatgegevens weggesluisd.",
-    "Buit en middelen volgens Malbear Labs: de privésleutel voor de systeemidentiteit, drie sets SSL-gegevens en drie andere privésleutels; tools Sliver, Chisel en de webshell Behinder."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "XXE voorkomen zit vaak in één instelling van de XML-lezer. Bovenaan een lezer die externe entiteiten volgt; onderaan dezelfde lezer met die functie uit, zodat verwijzingen naar bestanden of adressen worden genegeerd.",
-    "language": "python",
-    "code": "from lxml import etree\n\n# Kwetsbaar: de lezer vervangt entiteiten, ook als ze naar een bestand verwijzen\nonveilig = etree.XMLParser(resolve_entities=True)\n\n# Veiliger: entiteiten niet invullen en geen netwerk gebruiken\nveilig = etree.XMLParser(resolve_entities=False, no_network=True)\n\ndoc = etree.fromstring(bericht_van_buiten, parser=veilig)",
-    "note": "Leerboekvoorbeeld in Python met de bibliotheek lxml; BroadWorks zelf werkt anders en de bron toont geen code."
-   },
-   "terms": [
-    {
-     "term": "KEV-lijst",
-     "explanation": "Known Exploited Vulnerabilities: de lijst van CISA met kwetsbaarheden waarvan bewezen is dat ze worden misbruikt. Een goede graadmeter voor wat je als eerste moet patchen."
-    },
-    {
-     "term": "XML",
-     "explanation": "Een tekstformaat om gegevens gestructureerd op te slaan en uit te wisselen, met labels tussen punthaken zoals in HTML. Browsers en veel andere software lezen het automatisch in."
-    },
-    {
-     "term": "XXE",
-     "explanation": "XML External Entity: een fout waarbij een server in een XML-bestand ook verwijzingen naar andere bestanden of adressen volgt. Een aanvaller kan zo gegevens lezen of verzoeken laten doen die niet bedoeld zijn."
-    },
-    {
-     "term": "AI-agent",
-     "explanation": "Een programma dat een taalmodel zelf acties laat uitvoeren, zoals opdrachten draaien en resultaten lezen, en dan zelf de volgende stap kiest."
-    },
-    {
-     "term": "privésleutels",
-     "explanation": "Het geheime deel van een sleutelpaar waarmee een systeem bewijst wie het is of versleutelde gegevens opent. Wie de privésleutel steelt, kan zich als dat systeem voordoen."
-    },
-    {
-     "term": "webshell",
-     "explanation": "Een klein programma dat een aanvaller op een gehackte webserver zet. Het werkt als een achterdeur: via de browser kan hij daarna opdrachten geven aan de server."
-    }
-   ],
-   "learning": "Aanvalstechnieken uitgelegd",
-   "soort": "kwetsbaarheid",
-   "fit": {
-    "score": 0.5,
-    "why": "Nog geen duimpjes; misbruikt weblek met een uitgewerkte aanvalsketen."
-   },
-   "takeaway": "Bij XXE volgt een XML-lezer verwijzingen naar bestanden of adressen die een aanvaller in het bericht stopt. De oplossing is de lezer zo instellen dat hij externe entiteiten negeert, en patchen.",
-   "region": "eu",
-   "exploitation": "actief_misbruikt",
-   "patch_status": "patch_beschikbaar"
   },
   {
    "id": "7bb9dcd14586",
@@ -2864,7 +2614,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.68,
     "quality": 0.7,
     "fit": 0.05
@@ -2957,7 +2707,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.0
@@ -3029,6 +2779,108 @@
    "patch_status": "patch_beschikbaar"
   },
   {
+   "id": "cd6455aacef5",
+   "title": "Cisco BroadWorks and Openwave Flaws Actively Exploited Despite Available Patches",
+   "url": "https://thehackernews.com/2026/11/cisco-broadworks-and-openwave-flaws.html",
+   "source_id": "the_hacker_news",
+   "published_at": "2026-11-11T06:04:02Z",
+   "fetched_at": "2026-11-11T07:00:36.915552Z",
+   "summary": "CISA meldt misbruik van een al in augustus gedicht lek in Cisco BroadWorks en van een lek in Openwave-webmail. Volgens één onderzoeksbureau voerde een AI-agent de aanval op een Europese telecomaanbieder grotendeels zelf uit.",
+   "personal_relevance": "Klanten vragen of ze een 'oude' kwetsbaarheid nog moeten prioriteren. Dit voorbeeld laat zien waarom de KEV-status zwaarder weegt dan de CVSS-score of de leeftijd van de patch.",
+   "limitations": [
+    "Het verband tussen Operation Snowball en de KEV-toevoeging komt uit het artikel en het onderzoek van Malbear Labs; CISA zegt niet wie de lekken misbruikt.",
+    "Welke telecomaanbieder en welke bedrijven getroffen zijn, is niet bekend gemaakt.",
+    "Hoe het Openwave-lek wordt misbruikt en door wie, staat niet in de bronnen.",
+    "Het advies van Cisco en het rapport van Malbear Labs zijn in deze run niet zelf geopend."
+   ],
+   "topics": [
+    "exploited_vulnerabilities",
+    "attack_techniques",
+    "vulnerability_management",
+    "web_software_security"
+   ],
+   "groups": [
+    "kwetsbaarheden",
+    "aanvallen",
+    "vm",
+    "web"
+   ],
+   "relevance_score": 78,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.09,
+    "source": 0.68,
+    "quality": 0.67,
+    "region": 0.02,
+    "fit": 0.0
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-12T05:10:00Z",
+   "reading_minutes": 4,
+   "format_version": 2,
+   "headline": "XXE-lek in Cisco BroadWorks misbruikt, volgens onderzoekers door AI-agent",
+   "story": [
+    "CISA zette op 10 november twee lekken op de KEV-lijst, omdat ze worden misbruikt. Het belangrijkste is CVE-2026-20320 in Cisco BroadWorks, een platform waarmee telecomaanbieders telefonie- en communicatiediensten leveren. Cisco dichtte het lek al in augustus. Het tweede lek, CVE-2026-111793, zit in de Media Transcoder van Openwave-webmail en is in oktober gedicht.",
+    "Hoe werkt het BroadWorks-lek? Programma's praten met BroadWorks via een interface die berichten in XML gebruikt. XML kent 'entiteiten': verwijzingen die de lezer van het bestand vervangt door iets anders. Een externe entiteit kan verwijzen naar een bestand op de server zelf. Bij een XXE-fout volgt de server zo'n verwijzing blind. Een aanvaller zonder account kan zo gevoelige configuratiebestanden laten uitlezen.",
+    "Het onderzoeksbureau Malbear Labs koppelt het lek aan 'Operation Snowball'. Een onbekende, Chineessprekende aanvaller gebruikte volgens Malbear een AI-agent op basis van een gekraakt taalmodel. Die drong via het lek een Europese telecomaanbieder en 13 bedrijven op diens netwerk binnen. In ongeveer twee weken stal de agent tientallen inloggegevens, privésleutels en duizenden rijen klant- en factuurgegevens. Voor blijvende toegang gebruikte hij onder meer een webshell en de tunneltool Chisel. De agent paste zich volgens de onderzoekers zelf aan verdedigingsmaatregelen aan.",
+    "Waarom urgent? Het lek vraagt geen inlog en de patch bestaat al maanden: wie hem nog niet heeft, loopt achter op aanvallers. Vulnerability management laat zien welke BroadWorks-systemen nog een oude versie draaien; de KEV-lijst zegt dat het nu moet. In de logs let je op nieuwe bestanden in webmappen en op tunnels naar buiten vanaf de server.",
+    "Voor organisaties is de les dubbel. Een oud, gedicht lek wordt pas gevaarlijk als het blijft liggen. En een AI-agent kan zo'n achterstand sneller en op grotere schaal benutten dan een mens."
+   ],
+   "key_facts": [
+    "CISA zette CVE-2026-20320 (Cisco BroadWorks) en CVE-2026-111793 (Openwave Messaging Webtop Media Transcoder) op 10 november 2026 op de KEV-lijst; Amerikaanse federale instanties moeten uiterlijk 24 november 2026 patchen.",
+    "CVE-2026-20320 (CVSS 7,5) is een XXE-fout in de OCI XML-parser van BroadWorks; een aanvaller zonder inlog kan op afstand gevoelige configuratiegegevens lezen met de rechten van de BroadWorks-gebruiker. Gedicht in augustus 2026.",
+    "CVE-2026-111793 (CVSS 4,3) laat een ingelogde gebruiker documenttypen laten omzetten die niet bedoeld zijn; via een speciaal bestand kan gevoelige informatie lekken. Gedicht in oktober 2026; volgens het Japanse JVN-advies meldt de ontwikkelaar dat misbruik is gezien.",
+    "Malbear Labs koppelt CVE-2026-20320 aan 'Operation Snowball' van een onbekende, Chineessprekende aanvaller met een autonome AI-agent op basis van een gejailbreakte versie van DeepSeek Flash; doelwit was BroadWorks XSP release 23.0.1.1075 op poort 2208.",
+    "Slachtoffers waren volgens Malbear Labs een Europese telecomaanbieder en 13 bedrijven op diens infrastructuur; in ongeveer twee weken werden honderden systemen in kaart gebracht, tientallen sets inloggegevens buitgemaakt en duizenden rijen abonnee-, factuur- en apparaatgegevens weggesluisd.",
+    "Buit en middelen volgens Malbear Labs: de privésleutel voor de systeemidentiteit, drie sets SSL-gegevens en drie andere privésleutels; tools Sliver, Chisel en de webshell Behinder."
+   ],
+   "article_type": "nieuws",
+   "showcase": {
+    "caption": "XXE voorkomen zit vaak in één instelling van de XML-lezer. Bovenaan een lezer die externe entiteiten volgt; onderaan dezelfde lezer met die functie uit, zodat verwijzingen naar bestanden of adressen worden genegeerd.",
+    "language": "python",
+    "code": "from lxml import etree\n\n# Kwetsbaar: de lezer vervangt entiteiten, ook als ze naar een bestand verwijzen\nonveilig = etree.XMLParser(resolve_entities=True)\n\n# Veiliger: entiteiten niet invullen en geen netwerk gebruiken\nveilig = etree.XMLParser(resolve_entities=False, no_network=True)\n\ndoc = etree.fromstring(bericht_van_buiten, parser=veilig)",
+    "note": "Leerboekvoorbeeld in Python met de bibliotheek lxml; BroadWorks zelf werkt anders en de bron toont geen code."
+   },
+   "terms": [
+    {
+     "term": "KEV-lijst",
+     "explanation": "Known Exploited Vulnerabilities: de lijst van CISA met kwetsbaarheden waarvan bewezen is dat ze worden misbruikt. Een goede graadmeter voor wat je als eerste moet patchen."
+    },
+    {
+     "term": "XML",
+     "explanation": "Een tekstformaat om gegevens gestructureerd op te slaan en uit te wisselen, met labels tussen punthaken zoals in HTML. Browsers en veel andere software lezen het automatisch in."
+    },
+    {
+     "term": "XXE",
+     "explanation": "XML External Entity: een fout waarbij een server in een XML-bestand ook verwijzingen naar andere bestanden of adressen volgt. Een aanvaller kan zo gegevens lezen of verzoeken laten doen die niet bedoeld zijn."
+    },
+    {
+     "term": "AI-agent",
+     "explanation": "Een programma dat een taalmodel zelf acties laat uitvoeren, zoals opdrachten draaien en resultaten lezen, en dan zelf de volgende stap kiest."
+    },
+    {
+     "term": "privésleutels",
+     "explanation": "Het geheime deel van een sleutelpaar waarmee een systeem bewijst wie het is of versleutelde gegevens opent. Wie de privésleutel steelt, kan zich als dat systeem voordoen."
+    },
+    {
+     "term": "webshell",
+     "explanation": "Een klein programma dat een aanvaller op een gehackte webserver zet. Het werkt als een achterdeur: via de browser kan hij daarna opdrachten geven aan de server."
+    }
+   ],
+   "learning": "Aanvalstechnieken uitgelegd",
+   "soort": "kwetsbaarheid",
+   "fit": {
+    "score": 0.5,
+    "why": "Nog geen duimpjes; misbruikt weblek met een uitgewerkte aanvalsketen."
+   },
+   "takeaway": "Bij XXE volgt een XML-lezer verwijzingen naar bestanden of adressen die een aanvaller in het bericht stopt. De oplossing is de lezer zo instellen dat hij externe entiteiten negeert, en patchen.",
+   "region": "eu",
+   "exploitation": "actief_misbruikt",
+   "patch_status": "patch_beschikbaar"
+  },
+  {
    "id": "bee0f7d9c4fe",
    "title": "Hackers plant GSocket on Linux servers for persistent access",
    "url": "https://www.bleepingcomputer.com/news/security/hackers-plant-gsocket-on-linux-servers-for-persistent-access/",
@@ -3055,7 +2907,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.68,
     "quality": 0.7,
     "fit": 0.05
@@ -3342,7 +3194,7 @@
    "relevance_score": 77,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.51,
     "quality": 0.7,
     "fit": 0.05
@@ -3543,7 +3395,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.07,
+    "recency": 0.06,
     "source": 0.51,
     "quality": 0.73,
     "fit": 0.0
@@ -3639,7 +3491,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.68,
     "quality": 0.63,
     "fit": 0.0
@@ -3702,103 +3554,6 @@
    "region": "world"
   },
   {
-   "id": "2f01d2c20574",
-   "title": "Critical Red Hat Quay Vulnerability Could Expose Private Container Images",
-   "url": "https://www.securityweek.com/critical-red-hat-quay-vulnerability-could-expose-private-container-images/",
-   "source_id": "securityweek",
-   "published_at": "2026-11-12T09:23:21Z",
-   "fetched_at": "2026-11-13T01:23:10.878340Z",
-   "summary": "Een kritiek lek in de containerregistry Red Hat Quay laat een aanvaller een eigen ondertekeningssleutel installeren. Daarmee maakt hij toegangsbewijzen voor elke repository, ook privé. Misbruik is niet bekend.",
-   "personal_relevance": "Bij klanten met containers is dit een goede vraag: wie mag sleutels en tokens van de registry beheren, en wordt dat gelogd? Application security en vulnerability management moeten de registry zelf ook als kritiek systeem zien.",
-   "limitations": [
-    "Welke versies van Quay kwetsbaar zijn en welke versie de oplossing bevat, staat niet in de bron.",
-    "Hoe de zwakke plek in de sleutelrotatie precies werkt, legt Red Hat niet uit.",
-    "Of het lek ook de openbare dienst Quay.io raakt, staat niet in de bron."
-   ],
-   "topics": [
-    "vulnerabilities_cve",
-    "cloud_attacks",
-    "supply_chain"
-   ],
-   "groups": [
-    "kwetsbaarheden",
-    "incidenten",
-    "web"
-   ],
-   "relevance_score": 76,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.1,
-    "source": 0.51,
-    "quality": 0.7,
-    "fit": 0.0
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-15T01:58:00Z",
-   "reading_minutes": 3,
-   "format_version": 2,
-   "headline": "Lek in Red Hat Quay: aanvaller zet eigen sleutel en opent alle images",
-   "story": [
-    "Red Hat waarschuwt voor CVE-2026-123710 (CVSS 9,8) in Red Hat Quay. Quay is een containerregistry: een opslagplaats voor container-images, de pakketjes waarin bedrijven hun software uitrollen. Volgens Red Hat kan een aanvaller zonder inlog het ondertekenen van toegangsbewijzen overnemen. Het lek is gevonden door Dave O'Connor van Red Hat. Misbruik is niet gemeld.",
-    "Eerst de normale werking. Wie een image wil ophalen of opslaan, krijgt van de registry eerst een token: een digitaal toegangsbewijs. Daarin staat welke repositories je mag lezen of beschrijven. De registry zet er een digitale handtekening onder met een geheime sleutel. Elk token met een handtekening van een vertrouwde sleutel wordt geaccepteerd. Een aparte dienst, de service key server, beheert die sleutels en vervangt ze af en toe (sleutelrotatie).",
-    "Daar gaat het mis. Staat anonieme toegang aan, dan haalt een aanvaller zonder account een token op. Via zwakke plekken in de sleutelrotatie installeert hij daarna zijn eigen sleutel als vertrouwde sleutel. Nu ondertekent hij zelf tokens met lees- en schrijfrechten op elke repository. Hij kan privé-images stelen, inclusief wachtwoorden of sleutels die erin zitten. Hij kan ook images overschrijven die andere systemen later downloaden. Anonieme toegang uitzetten helpt niet: volgens Red Hat kan elk geldig Quay-account het lek misbruiken.",
-    "Zo'n sleutel heeft geen vervaldatum en blijft na een herstart staan. Wachtwoorden wijzigen of robot-tokens vernieuwen helpt dus niet. Red Hat adviseert de toegang tot de sleuteldienst te beperken, in de logs te zoeken naar verdachte sleutelwijzigingen en onbekende sleutels te verwijderen. Op 11 november kwamen er reparaties in de code op GitHub, maar een versie met de oplossing noemt de bron niet.",
-    "Voor organisaties raakt dit de softwareketen. Wie de registry beheerst, bepaalt welke software in productie belandt. Een overschreven image kan zo ongemerkt malware verspreiden naar alle servers die het downloaden."
-   ],
-   "key_facts": [
-    "CVE-2026-123710 in Red Hat Quay heeft een CVSS-score van 9,8 (kritiek); ontdekt door Dave O'Connor van Red Hat.",
-    "Volgens Red Hat laat een fout in de service key server een aanvaller zonder inlog het ondertekenen van registry-tokens overnemen, als anonieme toegang aan staat; anders kan elk geldig Quay-account het lek misbruiken.",
-    "Met een eigen vertrouwde sleutel kan de aanvaller tokens maken met lees- en schrijfrechten op elke repository; de sleutel kan zonder vervaldatum en blijft na een herstart bestaan.",
-    "Rotatie verwijdert als bijeffect de echte instance key, waardoor gebruikers mogelijk geen images meer kunnen uploaden of downloaden.",
-    "Reparaties zijn op 11 november 2026 in de GitHub-repository van het project gezet, samen met een fix voor CVE-2026-110697; een versie met de oplossing wordt niet genoemd.",
-    "Misbruik in de praktijk is niet gemeld."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Zo ziet de inhoud van een registry-token er ongeveer uit. Het zegt: deze gebruiker mag bedrijf/webapp ophalen (pull) en overschrijven (push). De registry gelooft dit alleen door de handtekening eronder. Wie zelf een vertrouwde sleutel heeft, kan elke inhoud ondertekenen.",
-    "language": "json",
-    "code": "{\n  \"iss\": \"quay.example.com\",\n  \"sub\": \"anoniem\",\n  \"exp\": 1763200000,\n  \"access\": [\n    {\"type\": \"repository\", \"name\": \"bedrijf/webapp\", \"actions\": [\"pull\", \"push\"]}\n  ]\n}",
-    "note": "Nagebouwd en vereenvoudigd voorbeeld van de opbouw van een registry-token; niet uit de bron."
-   },
-   "terms": [
-    {
-     "term": "containerregistry",
-     "explanation": "Een opslagplaats voor container-images. Servers halen daar de software op die ze moeten draaien, zoals een app store voor bedrijfssoftware."
-    },
-    {
-     "term": "container-images",
-     "explanation": "Kant-en-klare pakketjes met een programma en alles wat het nodig heeft om te draaien. Een server start daar containers mee."
-    },
-    {
-     "term": "token",
-     "explanation": "Een digitaal toegangsbewijs dat je na het inloggen krijgt, zodat je niet steeds opnieuw hoeft in te loggen. Wie het steelt, is ingelogd als jij."
-    },
-    {
-     "term": "digitale handtekening",
-     "explanation": "Een wiskundig zegel met een geheime sleutel. Iedereen kan controleren dat het bericht van de sleutelhouder komt en niet is veranderd."
-    },
-    {
-     "term": "sleutelrotatie",
-     "explanation": "Het regelmatig vervangen van geheime sleutels door nieuwe. Zo beperk je de schade als een oude sleutel ooit uitlekt."
-    },
-    {
-     "term": "robot-tokens",
-     "explanation": "Toegangsbewijzen in Quay voor automatische systemen, zoals een bouwstraat, in plaats van voor mensen."
-    }
-   ],
-   "soort": "kwetsbaarheid",
-   "fit": {
-    "score": 0.5,
-    "why": "Nog geen duimpjes; technische uitleg van tokens en sleutels bij een kritiek lek in cloudinfrastructuur."
-   },
-   "takeaway": "Een systeem dat handtekeningen controleert, is zo sterk als het beheer van zijn sleutels. Wie een eigen sleutel als vertrouwd kan laten registreren, kan elk toegangsbewijs vervalsen, en wachtwoorden wijzigen helpt dan niet.",
-   "region": "world",
-   "exploitation": "geen_misbruik_bekend",
-   "patch_status": "workaround"
-  },
-  {
    "id": "ce55129e00e3",
    "title": "SonicWall waarschuwt dat kritiek lek in beheersysteem GMS geen patch krijgt",
    "url": "https://www.security.nl/posting/960405/SonicWall+waarschuwt+dat+kritiek+lek+in+beheersysteem+GMS+geen+patch+krijgt?channel=rss",
@@ -3831,7 +3586,7 @@
    "relevance_score": 75,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.07,
+    "recency": 0.06,
     "source": 0.85,
     "quality": 0.53,
     "fit": 0.0
@@ -3916,7 +3671,7 @@
    "relevance_score": 75,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.07,
+    "recency": 0.06,
     "source": 0.68,
     "quality": 0.55,
     "region": 0.01,
@@ -3997,7 +3752,7 @@
    "relevance_score": 75,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.07,
+    "recency": 0.06,
     "source": 0.68,
     "quality": 0.57,
     "region": 0.01,
@@ -4093,7 +3848,7 @@
    "relevance_score": 75,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.07,
+    "recency": 0.06,
     "source": 0.68,
     "quality": 0.57,
     "region": 0.01,
@@ -4163,6 +3918,103 @@
    "region": "na"
   },
   {
+   "id": "2f01d2c20574",
+   "title": "Critical Red Hat Quay Vulnerability Could Expose Private Container Images",
+   "url": "https://www.securityweek.com/critical-red-hat-quay-vulnerability-could-expose-private-container-images/",
+   "source_id": "securityweek",
+   "published_at": "2026-11-12T09:23:21Z",
+   "fetched_at": "2026-11-13T01:23:10.878340Z",
+   "summary": "Een kritiek lek in de containerregistry Red Hat Quay laat een aanvaller een eigen ondertekeningssleutel installeren. Daarmee maakt hij toegangsbewijzen voor elke repository, ook privé. Misbruik is niet bekend.",
+   "personal_relevance": "Bij klanten met containers is dit een goede vraag: wie mag sleutels en tokens van de registry beheren, en wordt dat gelogd? Application security en vulnerability management moeten de registry zelf ook als kritiek systeem zien.",
+   "limitations": [
+    "Welke versies van Quay kwetsbaar zijn en welke versie de oplossing bevat, staat niet in de bron.",
+    "Hoe de zwakke plek in de sleutelrotatie precies werkt, legt Red Hat niet uit.",
+    "Of het lek ook de openbare dienst Quay.io raakt, staat niet in de bron."
+   ],
+   "topics": [
+    "vulnerabilities_cve",
+    "cloud_attacks",
+    "supply_chain"
+   ],
+   "groups": [
+    "kwetsbaarheden",
+    "incidenten",
+    "web"
+   ],
+   "relevance_score": 75,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.09,
+    "source": 0.51,
+    "quality": 0.7,
+    "fit": 0.0
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-15T01:58:00Z",
+   "reading_minutes": 3,
+   "format_version": 2,
+   "headline": "Lek in Red Hat Quay: aanvaller zet eigen sleutel en opent alle images",
+   "story": [
+    "Red Hat waarschuwt voor CVE-2026-123710 (CVSS 9,8) in Red Hat Quay. Quay is een containerregistry: een opslagplaats voor container-images, de pakketjes waarin bedrijven hun software uitrollen. Volgens Red Hat kan een aanvaller zonder inlog het ondertekenen van toegangsbewijzen overnemen. Het lek is gevonden door Dave O'Connor van Red Hat. Misbruik is niet gemeld.",
+    "Eerst de normale werking. Wie een image wil ophalen of opslaan, krijgt van de registry eerst een token: een digitaal toegangsbewijs. Daarin staat welke repositories je mag lezen of beschrijven. De registry zet er een digitale handtekening onder met een geheime sleutel. Elk token met een handtekening van een vertrouwde sleutel wordt geaccepteerd. Een aparte dienst, de service key server, beheert die sleutels en vervangt ze af en toe (sleutelrotatie).",
+    "Daar gaat het mis. Staat anonieme toegang aan, dan haalt een aanvaller zonder account een token op. Via zwakke plekken in de sleutelrotatie installeert hij daarna zijn eigen sleutel als vertrouwde sleutel. Nu ondertekent hij zelf tokens met lees- en schrijfrechten op elke repository. Hij kan privé-images stelen, inclusief wachtwoorden of sleutels die erin zitten. Hij kan ook images overschrijven die andere systemen later downloaden. Anonieme toegang uitzetten helpt niet: volgens Red Hat kan elk geldig Quay-account het lek misbruiken.",
+    "Zo'n sleutel heeft geen vervaldatum en blijft na een herstart staan. Wachtwoorden wijzigen of robot-tokens vernieuwen helpt dus niet. Red Hat adviseert de toegang tot de sleuteldienst te beperken, in de logs te zoeken naar verdachte sleutelwijzigingen en onbekende sleutels te verwijderen. Op 11 november kwamen er reparaties in de code op GitHub, maar een versie met de oplossing noemt de bron niet.",
+    "Voor organisaties raakt dit de softwareketen. Wie de registry beheerst, bepaalt welke software in productie belandt. Een overschreven image kan zo ongemerkt malware verspreiden naar alle servers die het downloaden."
+   ],
+   "key_facts": [
+    "CVE-2026-123710 in Red Hat Quay heeft een CVSS-score van 9,8 (kritiek); ontdekt door Dave O'Connor van Red Hat.",
+    "Volgens Red Hat laat een fout in de service key server een aanvaller zonder inlog het ondertekenen van registry-tokens overnemen, als anonieme toegang aan staat; anders kan elk geldig Quay-account het lek misbruiken.",
+    "Met een eigen vertrouwde sleutel kan de aanvaller tokens maken met lees- en schrijfrechten op elke repository; de sleutel kan zonder vervaldatum en blijft na een herstart bestaan.",
+    "Rotatie verwijdert als bijeffect de echte instance key, waardoor gebruikers mogelijk geen images meer kunnen uploaden of downloaden.",
+    "Reparaties zijn op 11 november 2026 in de GitHub-repository van het project gezet, samen met een fix voor CVE-2026-110697; een versie met de oplossing wordt niet genoemd.",
+    "Misbruik in de praktijk is niet gemeld."
+   ],
+   "article_type": "nieuws",
+   "showcase": {
+    "caption": "Zo ziet de inhoud van een registry-token er ongeveer uit. Het zegt: deze gebruiker mag bedrijf/webapp ophalen (pull) en overschrijven (push). De registry gelooft dit alleen door de handtekening eronder. Wie zelf een vertrouwde sleutel heeft, kan elke inhoud ondertekenen.",
+    "language": "json",
+    "code": "{\n  \"iss\": \"quay.example.com\",\n  \"sub\": \"anoniem\",\n  \"exp\": 1763200000,\n  \"access\": [\n    {\"type\": \"repository\", \"name\": \"bedrijf/webapp\", \"actions\": [\"pull\", \"push\"]}\n  ]\n}",
+    "note": "Nagebouwd en vereenvoudigd voorbeeld van de opbouw van een registry-token; niet uit de bron."
+   },
+   "terms": [
+    {
+     "term": "containerregistry",
+     "explanation": "Een opslagplaats voor container-images. Servers halen daar de software op die ze moeten draaien, zoals een app store voor bedrijfssoftware."
+    },
+    {
+     "term": "container-images",
+     "explanation": "Kant-en-klare pakketjes met een programma en alles wat het nodig heeft om te draaien. Een server start daar containers mee."
+    },
+    {
+     "term": "token",
+     "explanation": "Een digitaal toegangsbewijs dat je na het inloggen krijgt, zodat je niet steeds opnieuw hoeft in te loggen. Wie het steelt, is ingelogd als jij."
+    },
+    {
+     "term": "digitale handtekening",
+     "explanation": "Een wiskundig zegel met een geheime sleutel. Iedereen kan controleren dat het bericht van de sleutelhouder komt en niet is veranderd."
+    },
+    {
+     "term": "sleutelrotatie",
+     "explanation": "Het regelmatig vervangen van geheime sleutels door nieuwe. Zo beperk je de schade als een oude sleutel ooit uitlekt."
+    },
+    {
+     "term": "robot-tokens",
+     "explanation": "Toegangsbewijzen in Quay voor automatische systemen, zoals een bouwstraat, in plaats van voor mensen."
+    }
+   ],
+   "soort": "kwetsbaarheid",
+   "fit": {
+    "score": 0.5,
+    "why": "Nog geen duimpjes; technische uitleg van tokens en sleutels bij een kritiek lek in cloudinfrastructuur."
+   },
+   "takeaway": "Een systeem dat handtekeningen controleert, is zo sterk als het beheer van zijn sleutels. Wie een eigen sleutel als vertrouwd kan laten registreren, kan elk toegangsbewijs vervalsen, en wachtwoorden wijzigen helpt dan niet.",
+   "region": "world",
+   "exploitation": "geen_misbruik_bekend",
+   "patch_status": "workaround"
+  },
+  {
    "id": "29c8bcf132e2",
    "title": "FBI warns ARTEX AI hacking tool is powering global cyberattacks",
    "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
@@ -4192,7 +4044,7 @@
    "relevance_score": 75,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.12,
+    "recency": 0.11,
     "source": 0.68,
     "quality": 0.57,
     "fit": 0.0
@@ -4414,7 +4266,7 @@
    "relevance_score": 70,
    "score_parts": {
     "topic": 0.85,
-    "recency": 0.07,
+    "recency": 0.06,
     "source": 0.68,
     "quality": 0.7,
     "fit": 0.05
@@ -4813,7 +4665,6 @@
     "cd6455aacef5",
     "3e830a9401ea",
     "9fcf62b29cf8",
-    "8b5f34b85bf1",
     "62c945c0e6fb",
     "1838248a60d9"
    ],
@@ -4970,11 +4821,6 @@
      "kind": "a",
      "id": "62c945c0e6fb",
      "title": "WorkOS: aanvaller met AI-tool leest klantgesprekken in verkoopsysteem"
-    },
-    {
-     "kind": "a",
-     "id": "8b5f34b85bf1",
-     "title": "AI-agenten voeren aanvallen uit: snel, maar luidruchtig"
     }
    ]
   },
@@ -5193,11 +5039,6 @@
      "kind": "a",
      "id": "6947b84f5dbe",
      "title": "4.837 gehackte GitHub-accounts stelen geheimen uit bouwstraten"
-    },
-    {
-     "kind": "a",
-     "id": "8b5f34b85bf1",
-     "title": "AI-agenten voeren aanvallen uit: snel, maar luidruchtig"
     }
    ]
   },
@@ -5746,17 +5587,6 @@
    ]
   },
   {
-   "term": "Kerberoasting",
-   "explanation": "Een aanvalstechniek waarbij een aanvaller met een gewoon account versleutelde tickets van serviceaccounts opvraagt en die offline probeert te kraken.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "8b5f34b85bf1",
-     "title": "AI-agenten voeren aanvallen uit: snel, maar luidruchtig"
-    }
-   ]
-  },
-  {
    "term": "kernel-thread",
    "explanation": "Een taak van het besturingssysteem zelf. In een proceslijst staat de naam tussen blokhaken, zoals [kworker]; aanvallers geven hun malware daarom zo'n naam.",
    "refs": [
@@ -5964,11 +5794,6 @@
      "kind": "a",
      "id": "7bb9dcd14586",
      "title": "Patch Tuesday: misbruikt Outlook-lek lekt inloggegevens naar aanvaller"
-    },
-    {
-     "kind": "a",
-     "id": "8b5f34b85bf1",
-     "title": "AI-agenten voeren aanvallen uit: snel, maar luidruchtig"
     }
    ]
   },
@@ -6133,11 +5958,6 @@
      "kind": "a",
      "id": "62c945c0e6fb",
      "title": "WorkOS: aanvaller met AI-tool leest klantgesprekken in verkoopsysteem"
-    },
-    {
-     "kind": "a",
-     "id": "8b5f34b85bf1",
-     "title": "AI-agenten voeren aanvallen uit: snel, maar luidruchtig"
     }
    ]
   },
@@ -6932,11 +6752,6 @@
      "kind": "a",
      "id": "987ba3712202",
      "title": "DreamHost: aanvallers stalen twee maanden FTP-wachtwoorden van klanten"
-    },
-    {
-     "kind": "a",
-     "id": "8b5f34b85bf1",
-     "title": "AI-agenten voeren aanvallen uit: snel, maar luidruchtig"
     }
    ]
   },
@@ -7341,31 +7156,31 @@
  ],
  "quality_report": {
   "fetched_items": 310,
-  "unique_after_dedupe": 2297,
+  "unique_after_dedupe": 2330,
   "merged_duplicates": 0,
-  "shown": 40,
+  "shown": 39,
   "decisions": {
-   "included": 742,
-   "below_threshold": 718,
-   "no_topic": 668,
-   "excluded": 153,
+   "included": 756,
+   "below_threshold": 730,
+   "no_topic": 678,
+   "excluded": 150,
    "source_cap": 16
   },
   "processing": {
-   "enriched": 40
+   "enriched": 39
   },
   "without_date": 0,
   "per_group": {
-   "aanvallen": 5,
    "kwetsbaarheden": 19,
    "detectie": 3,
    "ti": 4,
    "incidenten": 7,
+   "aanvallen": 4,
    "vm": 2
   },
   "per_source": {
-   "google_threat_intel": 3,
    "security_nl": 3,
+   "google_threat_intel": 2,
    "bleepingcomputer": 12,
    "datadog_security_labs": 1,
    "the_hacker_news": 12,
@@ -7386,8 +7201,8 @@
    {
     "source_id": "security_nl",
     "items": 6,
-    "from": "2026-10-30T11:56:33Z",
-    "to": "2026-10-30T14:54:02Z",
+    "from": "2026-11-02T08:35:00Z",
+    "to": "2026-11-02T11:07:01Z",
     "message": "6 items binnen 3 uur gedateerd; mogelijk een herpublicatie, controleer de datum bij de bron."
    },
    {
@@ -7430,7 +7245,7 @@
    "api_key_present": false,
    "processed": 0,
    "failed": [],
-   "skipped_no_key": 1420
+   "skipped_no_key": 1447
   },
   "queue_size": 10,
   "invalid_enrichment": [],
@@ -7443,42 +7258,22 @@
   "max_per_source": 12,
   "not_shown": [
    {
-    "title": "NCSC-2026-0600 [1.00] [M/H] Kwetsbaarheden verholpen in IBM Langflow OSS",
+    "title": "NCSC-2026-0602 [1.00] [H/H] kwetsbaarheden verholpen in HaloPSA",
     "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0600",
-    "relevance_score": 86,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0599 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0599",
-    "relevance_score": 86,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0598 [1.00] [M/H] Kwetsbaarheden verholpen in Tanium producten",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0598",
-    "relevance_score": 86,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0597 [1.00] [H/H] kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0597",
-    "relevance_score": 86,
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0602",
+    "relevance_score": 88,
     "decision": "included",
     "excluded_by": []
+   },
+   {
+    "title": "NCSC-2026-0601 [1.00] [M/H] Kwetsbaarheden verholpen in PaperCut MF/NG door PaperCut",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0601",
+    "relevance_score": 88,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
    },
    {
     "title": "NCSC-2026-0596 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Photoshop",
@@ -7491,9 +7286,39 @@
     ]
    },
    {
-    "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
+    "title": "NCSC-2026-0600 [1.00] [M/H] Kwetsbaarheden verholpen in IBM Langflow OSS",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0600",
+    "relevance_score": 85,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0599 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0599",
+    "relevance_score": 85,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0598 [1.00] [M/H] Kwetsbaarheden verholpen in Tanium producten",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0598",
+    "relevance_score": 85,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0597 [1.00] [H/H] kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0597",
     "relevance_score": 85,
     "decision": "included",
     "excluded_by": []
@@ -7507,68 +7332,20 @@
     "excluded_by": []
    },
    {
-    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
     "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
     "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
     "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0593",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0592 [1.00] [M/H] Kwetsbaarheid verholpen in Node.js",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0592",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0591",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0590 [1.00] [M/H] Kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0590",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0589 [1.00] [M/H] Kwetsbaarheid verholpen in Ping Identity PingAM",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0589",
-    "relevance_score": 83,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
    },
    {
     "title": "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
@@ -7579,25 +7356,25 @@
     "excluded_by": []
    },
    {
-    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
     "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
     "source_id": "bleepingcomputer",
     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
@@ -7619,14 +7396,44 @@
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0568 [1.00] [M/H] Kwetsbaarheden verholpen in Trellix HX Console",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0568",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
    },
    {
     "title": "NCSC-2026-0585 [1.00] [M/H] Kwetsbaarheid verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
@@ -7805,6 +7612,54 @@
     ]
    },
    {
+    "title": "NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0593",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0592 [1.00] [M/H] Kwetsbaarheid verholpen in Node.js",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0592",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0591",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "NCSC-2026-0590 [1.00] [M/H] Kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0590",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0589 [1.00] [M/H] Kwetsbaarheid verholpen in Ping Identity PingAM",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0589",
+    "relevance_score": 82,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
     "title": "Palo Alto Networks waarschuwt voor misbruik van firewall-lek",
     "source_id": "security_nl",
     "url": "https://www.security.nl/posting/965307/Palo+Alto+Networks+waarschuwt+voor+misbruik+van+firewall-lek?channel=rss",
@@ -7816,6 +7671,30 @@
     "title": "Citrix meldt kritieke kwetsbaarheden in NetScaler ADC en Gateway",
     "source_id": "security_nl",
     "url": "https://www.security.nl/posting/965296/Citrix+meldt+kritieke+kwetsbaarheden+in+NetScaler+ADC+en+Gateway?channel=rss",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Red Hat Investigating Ansible Galaxy Hack",
+    "source_id": "securityweek",
+    "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
     "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
@@ -7839,28 +7718,14 @@
     ]
    },
    {
-    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "title": "NCSC-2026-0568 [1.00] [M/H] Kwetsbaarheden verholpen in Trellix HX Console",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0568",
     "relevance_score": 81,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-    "relevance_score": 81,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-    "relevance_score": 81,
-    "decision": "included",
-    "excluded_by": []
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
    },
    {
     "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
@@ -7887,42 +7752,20 @@
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
-    "relevance_score": 80,
+    "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+    "source_id": "securityweek",
+    "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+    "relevance_score": 81,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0549 [1.00] [M/H] Kwetsbaarheden verholpen in Ivanti IT Service Management en Virtual Traffic Manager",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0549",
-    "relevance_score": 80,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0548 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe ColdFusion",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0548",
-    "relevance_score": 80,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0546 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Dynamics",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0546",
-    "relevance_score": 80,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
+    "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+    "source_id": "securityweek",
+    "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
    },
    {
     "title": "NCSC-2026-0560 [1.00] [H/H] Kwetsbaarheden verholpen in Citrix NetScaler",
@@ -7946,44 +7789,6 @@
     "title": "NCSC-2026-0558 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Dreamweaver Desktop",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0558",
-    "relevance_score": 80,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0556 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Experience Manager",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0556",
-    "relevance_score": 80,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0554 [1.00] [M/H] Kwetsbaarheden verholpen in Drupal Webform module en andere modules",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0554",
-    "relevance_score": 80,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0553 [1.00] [H/H] Kwetsbaarheid verholpen in Cisco Secure Email Gateway",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0553",
-    "relevance_score": 80,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0563 [1.00] [M/H] Kwetsbaarheden verholpen in SolarWinds Web Help Desk",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0563",
     "relevance_score": 80,
     "decision": "excluded",
     "excluded_by": [

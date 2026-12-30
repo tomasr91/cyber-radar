@@ -1,7 +1,21 @@
 {
- "generated_at": "2026-12-29T07:37:30.035649Z",
+ "generated_at": "2026-12-30T07:08:59.613705Z",
  "instructions": "Zie taken/UITLEGGEN.md. Schrijf per artikel data/enrichment/<id>.json.",
  "items": [
+  {
+   "id": "584db4de14b5",
+   "title": "NCSC-2026-0602 [1.00] [H/H] kwetsbaarheden verholpen in HaloPSA",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0602",
+   "source_id": "ncsc_nl_advisories",
+   "source_name": "NCSC-NL beveiligingsadviezen",
+   "published_at": "2026-12-29T14:23:48Z",
+   "excerpt": "Halo Service Solutions heeft 2 kwetsbaarheden verholpen in HaloPSA, software die IT-dienstverleners gebruiken voor onder meer ticketafhandeling, facturatie en klantbeheer. Beide kwetsbaarheden kunnen zonder authenticatie op afstand via het netwerk worden misbruikt. Halo meldt dat alle door Halo gehoste omgevingen zijn bijgewerkt en dat daar geen aanwijzingen voor compromittering zijn gevonden. Beide kwetsbaarheden kunnen zonder authenticatie op afstand via het netwerk worden misbruikt. Halo meldt dat de kwetsbaarheid met kenmerk CVE-2026-160777, ook bekend als Halo2Shell, actief wordt misbruikt op een deel van de niet-bijgewerkte, zelf-gehoste systemen. Deze kwetsbaarheid heeft een CVSS 4.0-score van 9.3. Sinds 27 december 2026 is er publieke exploitcode beschikbaar voor CVE-2026-160777. De kwetsbaarheid met kenmerk CVE-2026-160777 bevindt zich in de API voor tickets van HaloPSA. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige code uit te voeren en zo HaloPSA over te nemen. De code wordt uitgevoerd op de onderliggende Windows-server, mogelijk met SYSTEM-rechten. De kwetsbaarheid met kenmerk CVE-2026-160778 heeft een CVSS 4.0-score ",
+   "preliminary_score": 88,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "vulnerability_management"
+   ]
+  },
   {
    "id": "c29fccc39789",
    "title": "NCSC-2026-0597 [1.00] [H/H] kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access",
@@ -10,25 +24,10 @@
    "source_name": "NCSC-NL beveiligingsadviezen",
    "published_at": "2026-12-24T08:45:19Z",
    "excerpt": "IBM heeft 27 kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access. De kwetsbaarheden treffen IBM Security Verify Access versies 10.0 tot en met 10.0.9.4 Interim Fix 001 en IBM Verify Identity Access versies 11.0 tot en met 11.0.3.2 Interim Fix 001. Van de 27 kwetsbaarheden hebben er vijf een CVSS-score van 9.0 of hoger. De CVSS-scores variëren van 2.9 tot 9.8. De vijf kritieke kwetsbaarheden kunnen op afstand zonder authenticatie en zonder gebruikersinteractie worden misbruikt. IBM maakt in het beveiligingsadvies geen melding van waargenomen misbruik of pogingen daartoe. Gezien de centrale rol van IBM Security Verify Access binnen de authenticatie en toegangsbeveiliging, de mogelijkheid om de kwetsbaarheden met kenmerk CVE-2026-17205, CVE-2026-16820, CVE-2026-19495 en CVE-2026-16995 zonder authenticatie op afstand te misbruiken, en de potentiële gevolgen daarvan, acht het NCSC het aannemelijk dat kwaadwillenden pogingen tot misbruik zullen ondernemen. De meest kritieke kwetsbaarheid met kenmerk CVE-2026-17205, met CVSS-score 9.8, betreft onvoldoende authenticatie- en certificaatvalidatie in IBM Security Verify Access. Een niet-geauthenticeerde kwaadw",
-   "preliminary_score": 86,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "vulnerability_management"
-   ]
-  },
-  {
-   "id": "289f59d146a2",
-   "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
-   "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
-   "source_id": "security_nl",
-   "source_name": "Security.NL",
-   "published_at": "2026-12-17T09:33:22Z",
-   "excerpt": "Een kritieke kwetsbaarheid in de vpn-webserver van Cisco-firewalls wordt al zeker sinds november misbruikt bij aanvallen, zo ...",
    "preliminary_score": 85,
    "preliminary_topics": [
     "vulnerabilities_cve",
-    "edge_devices",
-    "web_software_security"
+    "vulnerability_management"
    ]
   },
   {
@@ -47,49 +46,34 @@
    ]
   },
   {
-   "id": "e81137fbc70d",
-   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-29T04:18:04Z",
-   "excerpt": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
+   "id": "289f59d146a2",
+   "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
+   "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
+   "source_id": "security_nl",
+   "source_name": "Security.NL",
+   "published_at": "2026-12-17T09:33:22Z",
+   "excerpt": "Een kritieke kwetsbaarheid in de vpn-webserver van Cisco-firewalls wordt al zeker sinds november misbruikt bij aanvallen, zo ...",
    "preliminary_score": 84,
    "preliminary_topics": [
     "vulnerabilities_cve",
-    "exploited_vulnerabilities"
-   ]
-  },
-  {
-   "id": "fc5254121ab1",
-   "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-   "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-29T03:18:00Z",
-   "excerpt": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "exploited_vulnerabilities",
-    "siem_detection",
-    "threat_intelligence",
-    "edge_devices"
-   ]
-  },
-  {
-   "id": "b75ed8c3d294",
-   "title": "NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0591",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-12-18T10:31:53Z",
-   "excerpt": "SonicWall heeft een kritieke kwetsbaarheid bekendgemaakt in SonicWall Secure Mobile Access (SMA) 1000 Series. De kwetsbaarheid treft de modellen 6210, 7210 en 8200v met firmwareversie 12.4.3-03670 en oudere 12.4.x-versies. SonicWall meldt vermoedelijke pogingen tot misbruik van de kwetsbaarheid. Voor succesvol misbruik moet de kwaadwillende netwerktoegang hebben tot de beheerinterface. Succesvol misbruik op systemen van klanten is vooralsnog niet bevestigd. De kwetsbaarheid met kenmerk CVE-2026-152654, met een CVSS-score van 9.8, betreft het omzeilen van authenticatie binnen de REST API van de beheerinterface. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om de configuratie uit te lezen en beveiligingsinstellingen te wijzigen. Indien SSH bereikbaar is, kan de kwaadwillende mogelijk het onderliggende besturingssysteem overnemen. Voor succesvol misbruik moet de kwaadwillende netwerktoegang hebben tot de beheerinterface.",
-   "preliminary_score": 83,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "vulnerability_management",
     "edge_devices",
     "web_software_security"
+   ]
+  },
+  {
+   "id": "0def7276f830",
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-30T05:18:45Z",
+   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+   "preliminary_score": 84,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "exploited_vulnerabilities",
+    "incidents_breaches",
+    "vulnerability_management"
    ]
   },
   {
@@ -108,35 +92,6 @@
    ]
   },
   {
-   "id": "ebbd21dbb85f",
-   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-28T05:46:55Z",
-   "excerpt": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
-   "preliminary_score": 83,
-   "preliminary_topics": [
-    "siem_detection",
-    "web_software_security"
-   ]
-  },
-  {
-   "id": "28c1c0e3862a",
-   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-   "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-28T04:16:20Z",
-   "excerpt": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
-   "preliminary_score": 83,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "siem_detection",
-    "web_software_security"
-   ]
-  },
-  {
    "id": "4e146e6b6ff1",
    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
@@ -148,6 +103,50 @@
    "preliminary_topics": [
     "vulnerabilities_cve",
     "exploited_vulnerabilities"
+   ]
+  },
+  {
+   "id": "e81137fbc70d",
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-29T04:18:04Z",
+   "excerpt": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
+   "preliminary_score": 83,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "exploited_vulnerabilities"
+   ]
+  },
+  {
+   "id": "fc5254121ab1",
+   "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+   "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-29T03:18:00Z",
+   "excerpt": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
+   "preliminary_score": 83,
+   "preliminary_topics": [
+    "exploited_vulnerabilities",
+    "siem_detection",
+    "threat_intelligence",
+    "edge_devices"
+   ]
+  },
+  {
+   "id": "7eaa7eb58abd",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-28T17:00:39Z",
+   "excerpt": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
+   "preliminary_score": 83,
+   "preliminary_topics": [
+    "exploited_vulnerabilities",
+    "incidents_breaches"
    ]
   }
  ]
