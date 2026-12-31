@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T07:08:59.613705Z",
+ "generated_at": "2026-12-31T07:12:13.757709Z",
  "instructions": "Zie taken/UITLEGGEN.md. Schrijf per artikel data/enrichment/<id>.json.",
  "items": [
   {
@@ -61,6 +61,20 @@
    ]
   },
   {
+   "id": "dc37310b5af1",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "source_id": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "published_at": "2026-12-29T19:17:32Z",
+   "excerpt": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+   "preliminary_score": 83,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "exploited_vulnerabilities"
+   ]
+  },
+  {
    "id": "0def7276f830",
    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
@@ -68,7 +82,7 @@
    "source_name": "The Hacker News",
    "published_at": "2026-12-30T05:18:45Z",
    "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
-   "preliminary_score": 84,
+   "preliminary_score": 83,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "exploited_vulnerabilities",
@@ -77,76 +91,65 @@
    ]
   },
   {
-   "id": "e21482f6ad30",
-   "title": "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
-   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594",
-   "source_id": "ncsc_nl_advisories",
-   "source_name": "NCSC-NL beveiligingsadviezen",
-   "published_at": "2026-12-19T14:56:24Z",
-   "excerpt": "Mitel heeft meerdere kwetsbaarheden verholpen in Mitel MiCollab, specifiek in de componenten: NuPoint Unified Messaging; Audio; Web; Video Conferencing (AWV) en de MiCollab Client Service Van de vijftien kwetsbaarheden in Mitel MiCollab hebben CVE-2026-155120 en CVE-2026-155121 de hoogste CVSS 3.1-score van 10.0. Via beide kwetsbaarheden kan een aanvaller zonder authenticatie of gebruikersinteractie op afstand willekeurige commando’s uitvoeren in de voicemailcomponent NuPoint. In de conferentiedienst is dit ook mogelijk via CVE-2026-146888 als de aanvaller de identificatiecode van een actieve conferentie kent. MiVoice Business Solution Virtual Instance (MiVB SVI) is alleen getroffen door CVE-2026-146868. Via deze kwetsbaarheid in de MiCollab Client Service kan een aangemelde aanvaller een bestand uploaden en code uitvoeren met de rechten van de webserver. De herstelversies zijn MiCollab 10.3 HF1 (10.3.0.105) en MiVB SVI R2.1.0.9-6. Mitel bevestigt actief misbruik van acht kwetsbaarheden, waaronder CVE-2026-146888 en CVE-2026-146868.",
+   "id": "248e80a20b90",
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-29T16:11:48Z",
+   "excerpt": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
    "preliminary_score": 83,
    "preliminary_topics": [
     "vulnerabilities_cve",
-    "vulnerability_management",
+    "incidents_breaches",
+    "incident_response"
+   ]
+  },
+  {
+   "id": "eae6832c990f",
+   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-29T12:31:15Z",
+   "excerpt": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
+   "preliminary_score": 83,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "attack_techniques",
     "web_software_security"
    ]
   },
   {
-   "id": "4e146e6b6ff1",
-   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-   "source_id": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "published_at": "2026-12-28T19:59:35Z",
-   "excerpt": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+   "id": "5c20871dabb9",
+   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2026-12-29T12:03:05Z",
+   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
    "preliminary_score": 83,
    "preliminary_topics": [
     "vulnerabilities_cve",
-    "exploited_vulnerabilities"
-   ]
-  },
-  {
-   "id": "e81137fbc70d",
-   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-29T04:18:04Z",
-   "excerpt": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
-   "preliminary_score": 83,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "exploited_vulnerabilities"
-   ]
-  },
-  {
-   "id": "fc5254121ab1",
-   "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-   "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-29T03:18:00Z",
-   "excerpt": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
-   "preliminary_score": 83,
-   "preliminary_topics": [
     "exploited_vulnerabilities",
-    "siem_detection",
-    "threat_intelligence",
     "edge_devices"
    ]
   },
   {
-   "id": "7eaa7eb58abd",
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-   "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "id": "88041659ff8a",
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
    "source_id": "the_hacker_news",
    "source_name": "The Hacker News",
-   "published_at": "2026-12-28T17:00:39Z",
-   "excerpt": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
+   "published_at": "2026-12-30T15:18:58Z",
+   "excerpt": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
    "preliminary_score": 83,
    "preliminary_topics": [
+    "vulnerabilities_cve",
     "exploited_vulnerabilities",
-    "incidents_breaches"
+    "vulnerability_management",
+    "threat_intelligence",
+    "edge_devices"
    ]
   }
  ]

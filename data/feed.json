@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T07:08:59.613705Z",
+ "generated_at": "2026-12-31T07:12:13.757709Z",
  "mode": "partial",
  "mode_note": "17 van 18 feeds opgehaald; zie bronstatus.",
  "last_article_added_at": "2026-11-16T05:10:00Z",
- "last_successful_update": "2026-12-30T07:08:59.613705Z",
+ "last_successful_update": "2026-12-31T07:12:13.757709Z",
  "groups": [
   {
    "id": "incidenten",
@@ -143,7 +143,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.security.nl/rss/headlines.xml",
-   "checked_at": "2026-12-30T07:08:59.653137Z"
+   "checked_at": "2026-12-31T07:12:13.801571Z"
   },
   {
    "id": "ncsc_nl_advisories",
@@ -157,7 +157,7 @@
    "status": "ok",
    "items": 25,
    "message": "25 items via https://advisories.ncsc.nl/rss/advisories",
-   "checked_at": "2026-12-30T07:09:00.149125Z"
+   "checked_at": "2026-12-31T07:12:14.297619Z"
   },
   {
    "id": "fox_it",
@@ -171,7 +171,7 @@
    "status": "failed",
    "items": 0,
    "message": "HTTP 404 bij https://blog.fox-it.com/feed/",
-   "checked_at": "2026-12-30T07:09:00.782869Z"
+   "checked_at": "2026-12-31T07:12:14.923167Z"
   },
   {
    "id": "divd",
@@ -185,7 +185,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.divd.nl/index.xml",
-   "checked_at": "2026-12-30T07:09:01.226189Z"
+   "checked_at": "2026-12-31T07:12:15.424515Z"
   },
   {
    "id": "watchtowr_labs",
@@ -199,7 +199,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://labs.watchtowr.com/rss/",
-   "checked_at": "2026-12-30T07:09:01.965335Z"
+   "checked_at": "2026-12-31T07:12:16.274445Z"
   },
   {
    "id": "dfir_report",
@@ -213,7 +213,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://thedfirreport.com/feed/",
-   "checked_at": "2026-12-30T07:09:02.099436Z"
+   "checked_at": "2026-12-31T07:12:16.392701Z"
   },
   {
    "id": "cisco_talos",
@@ -227,7 +227,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://blog.talosintelligence.com/rss/",
-   "checked_at": "2026-12-30T07:09:02.179100Z"
+   "checked_at": "2026-12-31T07:12:16.456086Z"
   },
   {
    "id": "project_zero",
@@ -241,7 +241,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://googleprojectzero.blogspot.com/feeds/posts/default",
-   "checked_at": "2026-12-30T07:09:02.276288Z"
+   "checked_at": "2026-12-31T07:12:16.547097Z"
   },
   {
    "id": "google_threat_intel",
@@ -255,7 +255,7 @@
    "status": "ok",
    "items": 20,
    "message": "20 items via https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
-   "checked_at": "2026-12-30T07:09:02.589483Z"
+   "checked_at": "2026-12-31T07:12:16.855553Z"
   },
   {
    "id": "microsoft_threat_intel",
@@ -269,7 +269,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
-   "checked_at": "2026-12-30T07:09:04.181390Z"
+   "checked_at": "2026-12-31T07:12:17.923106Z"
   },
   {
    "id": "unit42",
@@ -283,7 +283,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://unit42.paloaltonetworks.com/feed/",
-   "checked_at": "2026-12-30T07:09:04.262998Z"
+   "checked_at": "2026-12-31T07:12:17.993472Z"
   },
   {
    "id": "datadog_security_labs",
@@ -297,7 +297,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://securitylabs.datadoghq.com/rss/feed.xml",
-   "checked_at": "2026-12-30T07:09:04.452676Z"
+   "checked_at": "2026-12-31T07:12:18.057049Z"
   },
   {
    "id": "huntress_blog",
@@ -311,7 +311,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.huntress.com/blog/rss.xml",
-   "checked_at": "2026-12-30T07:09:04.643280Z"
+   "checked_at": "2026-12-31T07:12:18.229992Z"
   },
   {
    "id": "crowdstrike_blog",
@@ -325,7 +325,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.crowdstrike.com/en-us/blog/feed",
-   "checked_at": "2026-12-30T07:09:05.076773Z"
+   "checked_at": "2026-12-31T07:12:18.799526Z"
   },
   {
    "id": "bleepingcomputer",
@@ -339,7 +339,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://www.bleepingcomputer.com/feed/",
-   "checked_at": "2026-12-30T07:09:05.144972Z"
+   "checked_at": "2026-12-31T07:12:18.921097Z"
   },
   {
    "id": "the_record",
@@ -353,7 +353,7 @@
    "status": "ok",
    "items": 5,
    "message": "5 items via https://therecord.media/feed/",
-   "checked_at": "2026-12-30T07:09:05.195346Z"
+   "checked_at": "2026-12-31T07:12:19.023297Z"
   },
   {
    "id": "the_hacker_news",
@@ -367,7 +367,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://feeds.feedburner.com/TheHackersNews",
-   "checked_at": "2026-12-30T07:09:05.313650Z"
+   "checked_at": "2026-12-31T07:12:19.125530Z"
   },
   {
    "id": "securityweek",
@@ -381,7 +381,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.securityweek.com/feed/",
-   "checked_at": "2026-12-30T07:09:05.482537Z"
+   "checked_at": "2026-12-31T07:12:19.281332Z"
   }
  ],
  "daily_top": [
@@ -430,7 +430,7 @@
    "relevance_score": 82,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.06,
+    "recency": 0.05,
     "source": 0.85,
     "quality": 0.8,
     "fit": 0.1
@@ -577,7 +577,7 @@
    "relevance_score": 81,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.06,
+    "recency": 0.05,
     "source": 0.8,
     "quality": 0.82,
     "fit": 0.05
@@ -951,96 +951,6 @@
    "region": "world"
   },
   {
-   "id": "daa356fef18a",
-   "title": "SCKit Malware Turns ScreenConnect Support Sessions Into Potential MSP Attack Paths",
-   "url": "https://thehackernews.com/2026/11/sckit-malware-targets-screenconnect.html",
-   "source_id": "the_hacker_news",
-   "published_at": "2026-11-12T13:08:28Z",
-   "fetched_at": "2026-11-13T01:23:10.741225Z",
-   "summary": "Aanvallers misbruiken een al gedicht lek in ScreenConnect en zetten de toolkit SCKit neer. Die probeert de technicus te besmetten die komt kijken, en met diens sessie andere klanten te bereiken.",
-   "personal_relevance": "MSP's en hun klanten gebruiken vaak ScreenConnect. Een goede vraag bij een incident: wie heeft na de melding verbinding gemaakt met de verdachte computer, en is die werkplek ook onderzocht?",
-   "limitations": [
-    "Het aantal slachtoffers is niet bekend.",
-    "Wie achter de campagne zit, staat niet in de bron.",
-    "ConnectWise had nog niet op vragen van The Hacker News gereageerd.",
-    "Blackpoint Cyber is een securityleverancier die MSP's als klant heeft."
-   ],
-   "topics": [
-    "exploited_vulnerabilities",
-    "supply_chain",
-    "incident_response",
-    "malware"
-   ],
-   "groups": [
-    "kwetsbaarheden",
-    "web",
-    "detectie",
-    "aanvallen"
-   ],
-   "relevance_score": 80,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.09,
-    "source": 0.68,
-    "quality": 0.77,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-13T01:35:00Z",
-   "reading_minutes": 3,
-   "format_version": 2,
-   "headline": "SCKit: via gehackte ScreenConnect-pc's op weg naar de IT-dienstverlener",
-   "story": [
-    "Onderzoekers van Blackpoint Cyber analyseerden SCKit, een toolkit uit een lopende campagne tegen ConnectWise ScreenConnect. Het gaat niet om een nieuw lek, maar om CVE-2026-84869 (CVSS 9,9). Dat lek is al gepatcht en staat sinds 11 september in de KEV-lijst van CISA. Volgens Blackpoint blokkeert een volledig bijgewerkte ScreenConnect-client de aanval.",
-    "Eerst de normale werking. ScreenConnect is software voor ondersteuning op afstand: een technicus, vaak van een IT-dienstverlener (MSP), maakt via een sessie verbinding met de computer van een klant. Het lek maakt het mogelijk om via een actieve sessie bestanden over te zetten en uit te voeren, zonder toestemming of bevestiging op de computer. De aanvallers gebruiken daarvoor de ingebouwde functie Run Command. Die installeert een MSI-pakket, dat via een batchscript en PowerShell de toolkit binnenhaalt. Twee eigen ScreenConnect-clients zorgen dat de aanvaller blijvend toegang heeft.",
-    "Wat SCKit bijzonder maakt: het onderdeel RelayTrap mengt zich in de sessies waarmee een technicus komt kijken. Het probeert dan de werkplek van die technicus te besmetten. Daar zoekt SCKit in de browser en het geheugen naar sessiecookies van ScreenConnect (.ASPXAUTH). Met zo'n cookie is de aanvaller ingelogd als de technicus en kan hij opdrachten sturen naar computers van andere klanten, die daar als SYSTEM draaien. Volgens Blackpoint is nog niet gezien dat dit echt is gelukt.",
-    "Hoe zie en voorkom je het? Patch de ScreenConnect-clients. Bescherm sessies van technici beter, met strengere controle en extra authenticatie voor acties op veel computers tegelijk. Onderzoek bij een verdachte computer niet alleen die computer, maar de hele beheerrelatie: onbekende ScreenConnect-installaties, de geschiedenis van beheeropdrachten, en de werkplekken en browsers van technici die verbinding maakten.",
-    "Voor organisaties is de les dat beheersoftware van een dienstverlener een brug is tussen klanten. De aanvaller richt zich hier op de technicus die het incident komt onderzoeken: de onderzoeker wordt het doelwit."
-   ],
-   "key_facts": [
-    "De campagne misbruikt CVE-2026-84869 (CVSS 9,9), een fout in rechtenbeheer en autorisatie in ConnectWise ScreenConnect; geen nieuw lek.",
-    "CISA zette het lek op 11 september 2026 in de KEV-lijst, met een patchdeadline voor federale instanties op 14 september 2026.",
-    "Onderzoek door de Adversary Pursuit Group van Blackpoint Cyber (Sam Decker en Nevan Beal); volgens hun tests blokkeert de bestaande patch de aanval.",
-    "Keten: Run Command installeert een MSI-pakket, dat een batchscript en PowerShell-onderdelen ophaalt; twee ongeautoriseerde ScreenConnect Access-clients geven blijvende toegang.",
-    "RelayTrap probeert de werkplek van een technicus te besmetten; SCKit zoekt daar naar .ASPXAUTH-sessiecookies om opdrachten naar andere klantcomputers te sturen, die als NT AUTHORITY\\SYSTEM draaien.",
-    "Er is geen bewijs van verspreiding naar een werkplek van een technicus of van omzeiling van de patch; ConnectWise schakelde uit voorzorg vijf extensies uit, zonder bekend verband met SCKit."
-   ],
-   "article_type": "nieuws",
-   "terms": [
-    {
-     "term": "KEV-lijst",
-     "explanation": "Known Exploited Vulnerabilities: de lijst van CISA met kwetsbaarheden waarvan bewezen is dat ze worden misbruikt. Een goede graadmeter voor wat je als eerste moet patchen."
-    },
-    {
-     "term": "MSP",
-     "explanation": "Managed service provider: een IT-dienstverlener die voor meerdere klanten computers en netwerken beheert, vaak op afstand."
-    },
-    {
-     "term": "Run Command",
-     "explanation": "Een functie in beheersoftware waarmee een beheerder op afstand een opdracht of script op een computer laat draaien, zonder daar zelf in te loggen."
-    },
-    {
-     "term": "MSI-pakket",
-     "explanation": "Een Windows-installatiebestand. Het kan ook stil installeren, zonder dat de gebruiker een venster ziet."
-    },
-    {
-     "term": "sessiecookies",
-     "explanation": "Kleine stukjes gegevens die een website na het inloggen in je browser zet, als bewijs dat je al bent ingelogd. Wie ze steelt, is ingelogd als jij."
-    }
-   ],
-   "soort": "onderzoek",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; aanvalsketen via beheersoftware, dicht bij het werk van MSP- en MDR-klanten."
-   },
-   "takeaway": "Een gestolen sessiecookie is net zo goed als inloggen, inclusief de tweede factor. Wie de technicus van een dienstverlener overneemt, krijgt via de beheersoftware toegang tot alle klanten van die technicus.",
-   "region": "world",
-   "exploitation": "actief_misbruikt",
-   "patch_status": "patch_beschikbaar"
-  },
-  {
    "id": "6947b84f5dbe",
    "title": "Hackers compromise 4,800 GitHub accounts to steal cloud credentials",
    "url": "https://www.bleepingcomputer.com/news/security/hackers-compromise-4-800-github-accounts-to-steal-cloud-credentials/",
@@ -1067,7 +977,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -1170,7 +1080,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.68,
     "quality": 0.78,
     "fit": 0.05
@@ -1364,7 +1274,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.07,
+    "recency": 0.06,
     "source": 0.8,
     "quality": 0.73,
     "fit": 0.0
@@ -1579,7 +1489,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -1677,7 +1587,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -1767,7 +1677,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -1866,7 +1776,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.68,
     "quality": 0.73,
     "fit": 0.05
@@ -1963,7 +1873,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.85,
     "quality": 0.67,
     "fit": 0.05
@@ -2026,6 +1936,96 @@
    "region": "world"
   },
   {
+   "id": "daa356fef18a",
+   "title": "SCKit Malware Turns ScreenConnect Support Sessions Into Potential MSP Attack Paths",
+   "url": "https://thehackernews.com/2026/11/sckit-malware-targets-screenconnect.html",
+   "source_id": "the_hacker_news",
+   "published_at": "2026-11-12T13:08:28Z",
+   "fetched_at": "2026-11-13T01:23:10.741225Z",
+   "summary": "Aanvallers misbruiken een al gedicht lek in ScreenConnect en zetten de toolkit SCKit neer. Die probeert de technicus te besmetten die komt kijken, en met diens sessie andere klanten te bereiken.",
+   "personal_relevance": "MSP's en hun klanten gebruiken vaak ScreenConnect. Een goede vraag bij een incident: wie heeft na de melding verbinding gemaakt met de verdachte computer, en is die werkplek ook onderzocht?",
+   "limitations": [
+    "Het aantal slachtoffers is niet bekend.",
+    "Wie achter de campagne zit, staat niet in de bron.",
+    "ConnectWise had nog niet op vragen van The Hacker News gereageerd.",
+    "Blackpoint Cyber is een securityleverancier die MSP's als klant heeft."
+   ],
+   "topics": [
+    "exploited_vulnerabilities",
+    "supply_chain",
+    "incident_response",
+    "malware"
+   ],
+   "groups": [
+    "kwetsbaarheden",
+    "web",
+    "detectie",
+    "aanvallen"
+   ],
+   "relevance_score": 79,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.09,
+    "source": 0.68,
+    "quality": 0.77,
+    "fit": 0.05
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-13T01:35:00Z",
+   "reading_minutes": 3,
+   "format_version": 2,
+   "headline": "SCKit: via gehackte ScreenConnect-pc's op weg naar de IT-dienstverlener",
+   "story": [
+    "Onderzoekers van Blackpoint Cyber analyseerden SCKit, een toolkit uit een lopende campagne tegen ConnectWise ScreenConnect. Het gaat niet om een nieuw lek, maar om CVE-2026-84869 (CVSS 9,9). Dat lek is al gepatcht en staat sinds 11 september in de KEV-lijst van CISA. Volgens Blackpoint blokkeert een volledig bijgewerkte ScreenConnect-client de aanval.",
+    "Eerst de normale werking. ScreenConnect is software voor ondersteuning op afstand: een technicus, vaak van een IT-dienstverlener (MSP), maakt via een sessie verbinding met de computer van een klant. Het lek maakt het mogelijk om via een actieve sessie bestanden over te zetten en uit te voeren, zonder toestemming of bevestiging op de computer. De aanvallers gebruiken daarvoor de ingebouwde functie Run Command. Die installeert een MSI-pakket, dat via een batchscript en PowerShell de toolkit binnenhaalt. Twee eigen ScreenConnect-clients zorgen dat de aanvaller blijvend toegang heeft.",
+    "Wat SCKit bijzonder maakt: het onderdeel RelayTrap mengt zich in de sessies waarmee een technicus komt kijken. Het probeert dan de werkplek van die technicus te besmetten. Daar zoekt SCKit in de browser en het geheugen naar sessiecookies van ScreenConnect (.ASPXAUTH). Met zo'n cookie is de aanvaller ingelogd als de technicus en kan hij opdrachten sturen naar computers van andere klanten, die daar als SYSTEM draaien. Volgens Blackpoint is nog niet gezien dat dit echt is gelukt.",
+    "Hoe zie en voorkom je het? Patch de ScreenConnect-clients. Bescherm sessies van technici beter, met strengere controle en extra authenticatie voor acties op veel computers tegelijk. Onderzoek bij een verdachte computer niet alleen die computer, maar de hele beheerrelatie: onbekende ScreenConnect-installaties, de geschiedenis van beheeropdrachten, en de werkplekken en browsers van technici die verbinding maakten.",
+    "Voor organisaties is de les dat beheersoftware van een dienstverlener een brug is tussen klanten. De aanvaller richt zich hier op de technicus die het incident komt onderzoeken: de onderzoeker wordt het doelwit."
+   ],
+   "key_facts": [
+    "De campagne misbruikt CVE-2026-84869 (CVSS 9,9), een fout in rechtenbeheer en autorisatie in ConnectWise ScreenConnect; geen nieuw lek.",
+    "CISA zette het lek op 11 september 2026 in de KEV-lijst, met een patchdeadline voor federale instanties op 14 september 2026.",
+    "Onderzoek door de Adversary Pursuit Group van Blackpoint Cyber (Sam Decker en Nevan Beal); volgens hun tests blokkeert de bestaande patch de aanval.",
+    "Keten: Run Command installeert een MSI-pakket, dat een batchscript en PowerShell-onderdelen ophaalt; twee ongeautoriseerde ScreenConnect Access-clients geven blijvende toegang.",
+    "RelayTrap probeert de werkplek van een technicus te besmetten; SCKit zoekt daar naar .ASPXAUTH-sessiecookies om opdrachten naar andere klantcomputers te sturen, die als NT AUTHORITY\\SYSTEM draaien.",
+    "Er is geen bewijs van verspreiding naar een werkplek van een technicus of van omzeiling van de patch; ConnectWise schakelde uit voorzorg vijf extensies uit, zonder bekend verband met SCKit."
+   ],
+   "article_type": "nieuws",
+   "terms": [
+    {
+     "term": "KEV-lijst",
+     "explanation": "Known Exploited Vulnerabilities: de lijst van CISA met kwetsbaarheden waarvan bewezen is dat ze worden misbruikt. Een goede graadmeter voor wat je als eerste moet patchen."
+    },
+    {
+     "term": "MSP",
+     "explanation": "Managed service provider: een IT-dienstverlener die voor meerdere klanten computers en netwerken beheert, vaak op afstand."
+    },
+    {
+     "term": "Run Command",
+     "explanation": "Een functie in beheersoftware waarmee een beheerder op afstand een opdracht of script op een computer laat draaien, zonder daar zelf in te loggen."
+    },
+    {
+     "term": "MSI-pakket",
+     "explanation": "Een Windows-installatiebestand. Het kan ook stil installeren, zonder dat de gebruiker een venster ziet."
+    },
+    {
+     "term": "sessiecookies",
+     "explanation": "Kleine stukjes gegevens die een website na het inloggen in je browser zet, als bewijs dat je al bent ingelogd. Wie ze steelt, is ingelogd als jij."
+    }
+   ],
+   "soort": "onderzoek",
+   "fit": {
+    "score": 0.55,
+    "why": "Nog geen duimpjes; aanvalsketen via beheersoftware, dicht bij het werk van MSP- en MDR-klanten."
+   },
+   "takeaway": "Een gestolen sessiecookie is net zo goed als inloggen, inclusief de tweede factor. Wie de technicus van een dienstverlener overneemt, krijgt via de beheersoftware toegang tot alle klanten van die technicus.",
+   "region": "world",
+   "exploitation": "actief_misbruikt",
+   "patch_status": "patch_beschikbaar"
+  },
+  {
    "id": "4d2baf54099d",
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
    "url": "https://www.bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw/",
@@ -2063,7 +2063,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.68,
     "quality": 0.73,
     "fit": 0.05
@@ -2166,7 +2166,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.68,
     "quality": 0.72,
     "fit": 0.05
@@ -2262,7 +2262,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.06,
+    "recency": 0.05,
     "source": 0.8,
     "quality": 0.7,
     "fit": 0.0
@@ -2399,7 +2399,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.07,
+    "recency": 0.06,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.0
@@ -2808,7 +2808,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.68,
     "quality": 0.67,
     "region": 0.02,
@@ -2977,99 +2977,6 @@
    "region": "world"
   },
   {
-   "id": "9cb2b44a4924",
-   "title": "New N-able \"4EverAble2Shell\" zero-day exploited hours after PoC released",
-   "url": "https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/",
-   "source_id": "bleepingcomputer",
-   "published_at": "2026-11-12T19:51:16Z",
-   "fetched_at": "2026-11-13T01:23:10.535365Z",
-   "summary": "Twee dagen na de patch voor Able2Shell publiceerde dezelfde onderzoeker nieuwe aanvalscode voor N-central. Binnen enkele uren zagen onderzoekers pogingen; het lek zit in de Legacy API, die standaard uit staat.",
-   "personal_relevance": "Veel MDR- en MSP-klanten beheren omgevingen met RMM-software. Vraag niet alleen naar de versie, maar ook welke onderdelen aan staan en of de beheerserver vanaf internet bereikbaar is.",
-   "limitations": [
-    "Het artikel van BleepingComputer kon niet worden geopend (serverfout); de uitleg steunt op het artikel van The Hacker News over dezelfde ontwikkeling. De 21 getroffen systemen komen alleen uit de samenvatting van BleepingComputer.",
-    "The Hacker News meldde op het moment van schrijven nog geen geslaagd misbruik; de bronnen geven dus een verschillend beeld, waarschijnlijk door het tijdstip.",
-    "Er is nog geen CVE-nummer en geen patch voor 4EverAble2Shell en Agent2Shell; N-able onderzoekt de claims nog.",
-    "Hoe Agent2Shell precies werkt en of daarvoor de Legacy API nodig is, staat niet in de bron."
-   ],
-   "official_docs": [
-    {
-     "label": "The Hacker News: nieuwe N-central-exploits werken tegen gepatchte servers",
-     "url": "https://thehackernews.com/2026/11/new-n-central-exploits-work-against.html"
-    }
-   ],
-   "topics": [
-    "exploited_vulnerabilities",
-    "vulnerabilities_cve",
-    "supply_chain"
-   ],
-   "groups": [
-    "kwetsbaarheden",
-    "web"
-   ],
-   "relevance_score": 78,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.1,
-    "source": 0.68,
-    "quality": 0.67,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-13T01:31:30Z",
-   "reading_minutes": 4,
-   "format_version": 2,
-   "headline": "Nieuwe N-central-exploits werken ook na de patch, aanvallen volgen",
-   "story": [
-    "N-able dichtte op 10 november de Able2Shell-lekken in zijn RMM-software N-central, met build 2026.4.1.26. Op 12 november publiceerde dezelfde onderzoeker, Sean Bales, nieuwe proof of concept-code die volgens hem ook tegen die build werkt. '4EverAble2Shell' geeft zonder inlog root op de N-central-server. 'Agent2Shell' voert opdrachten uit als SYSTEM op beheerde Windows-computers, als de aanvaller het ID van de server kent. N-able onderzoekt de claims.",
-    "Hoe werkt het? N-able zegt dat het serverprobleem alleen speelt als de Legacy API aan staat en vanaf internet bereikbaar is. Die oude koppeling staat standaard uit en wordt afgeraden. Securitybedrijf Presidian beschrijft een keten in twee stappen. Eerst voert de aanvaller code uit via CVE-2026-90436, een lek in het onderdeel Apache Axis dat op 6 november is gedicht. Dat geeft beperkte rechten. Daarna tilt 4EverAble2Shell hem naar root en downloadt de server een script van de aanvaller.",
-    "Wat is bevestigd? Presidian zag binnen enkele uren gerichte pogingen, watchTowr zag ze bij servers met de Legacy API aan. Volgens The Hacker News was er op dat moment nog geen bewijs dat ze slaagden. BleepingComputer meldt dat onderzoekers minstens 21 getroffen systemen tellen, waarvan 19 met de nieuwste update, waarop cryptominers zijn gezet. Een cryptominer gebruikt de rekenkracht van de server om cryptomunten te maken voor de aanvaller.",
-    "Wat kun je doen? Zet de Legacy API direct uit en controleer of de N-central-server niet onnodig vanaf internet bereikbaar is. Een versienummer zegt hier weinig: de configuratie bepaalt of je kwetsbaar bent. In de logs zijn uitgaande downloads vanaf de N-central-server en onverwachte processen die veel rekenkracht vragen de signalen om op te letten. De gehoste N-central-omgeving is volgens het artikel niet getroffen.",
-    "Waarom is dit belangrijk? Een RMM-server heeft macht over alle computers van alle klanten van een IT-dienstverlener. Als aanvalscode al openbaar is, volgt misbruik binnen uren. Een patch dicht dan één route, maar de onderzoeker vindt de volgende: daarom zijn het uitzetten van onnodige onderdelen en het afschermen van beheerinterfaces net zo belangrijk als patchen."
-   ],
-   "key_facts": [
-    "N-able bracht op 10 november 2026 build 2026.4.1.26 uit tegen de Able2Shell-lekken van onderzoeker Sean Bales.",
-    "Op 12 november publiceerde Bales proof of concept-code voor 4EverAble2Shell (root zonder inlog op de server) en Agent2Shell (meer dan 10 zero-days, opdrachten als NT AUTHORITY\\SYSTEM op Windows-agents als het appliance-ID bekend is); volgens hem werkt die tegen build 2026.4.1.26.",
-    "Volgens N-able speelt het serverprobleem alleen als de Legacy API aan staat en vanaf internet bereikbaar is; die staat standaard uit.",
-    "Presidian zag binnen uren gerichte pogingen en beschrijft een keten via CVE-2026-90436 (Apache Axis, CVSS 9,8, gepatcht op 6 november) gevolgd door 4EverAble2Shell; watchTowr zag ook pogingen.",
-    "BleepingComputer meldt minstens 21 getroffen systemen, waarvan 19 met de nieuwste update, met cryptominers.",
-    "Getroffen: on-premise N-central in Amerika, APAC en Europa; de gehoste omgeving niet (The Hacker News)."
-   ],
-   "article_type": "nieuws",
-   "terms": [
-    {
-     "term": "RMM",
-     "explanation": "Remote monitoring and management: software waarmee IT-beheerders computers op afstand overnemen en beheren. Aanvallers misbruiken het omdat het legitiem lijkt."
-    },
-    {
-     "term": "proof of concept",
-     "explanation": "Code die laat zien dat een kwetsbaarheid echt te misbruiken is. Zodra die openbaar is, kunnen veel meer mensen het lek aanvallen."
-    },
-    {
-     "term": "root",
-     "explanation": "De hoogste beheerder op een Linux-systeem. Wie root is, kan alles op het apparaat lezen, wijzigen en uitvoeren."
-    },
-    {
-     "term": "Legacy API",
-     "explanation": "Een oude koppeling van N-central waarmee andere software met de server kan praten. Staat standaard uit; wie hem aanzet, vergroot het aanvalsoppervlak."
-    },
-    {
-     "term": "cryptominer",
-     "explanation": "Software die de rekenkracht van een gehackt systeem gebruikt om cryptomunten te maken voor de aanvaller. Vaak te herkennen aan een hoog en aanhoudend processorgebruik."
-    }
-   ],
-   "soort": "kwetsbaarheid",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; vervolg op het N-central-verhaal met een duidelijke aanvalsketen."
-   },
-   "takeaway": "Aanvallers koppelen lekken in een keten: het eerste lek geeft een voet tussen de deur, het tweede hoge rechten. Een onderdeel dat uit staat of niet bereikbaar is, breekt zo'n keten, ook als er nog geen patch is.",
-   "region": "world",
-   "exploitation": "actief_misbruikt",
-   "patch_status": "workaround"
-  },
-  {
    "id": "1838248a60d9",
    "title": "Policy and Disclosure: 2026 Edition",
    "url": "https://projectzero.google/2026/11/disclosure-policy.html",
@@ -3104,7 +3011,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.1,
+    "recency": 0.09,
     "source": 0.8,
     "quality": 0.68,
     "fit": 0.0
@@ -3165,102 +3072,94 @@
    "region": "world"
   },
   {
-   "id": "d37e24abb537",
-   "title": "Hackers Deploy Malware in Fresh ScreenConnect Campaign",
-   "url": "https://www.securityweek.com/hackers-deploy-malware-in-fresh-screenconnect-campaign/",
-   "source_id": "securityweek",
-   "published_at": "2026-11-12T10:39:34Z",
-   "fetched_at": "2026-11-13T01:23:10.878340Z",
-   "summary": "Aanvallers misbruikten een fout in de extensie RMM+ voor ScreenConnect: een niet ingestelde sleutel stond op leeg. Zo stuurden ze opdrachten naar 288 computers bij 48 organisaties en zetten ze de toolkit SCKit neer.",
-   "personal_relevance": "Bij klanten die met een MSP werken is dit een concrete vraag: welke extensies draaien er in het beheerpaneel, en zijn hun sleutels ingesteld? Voor SIEM- en MDR-klanten: worden beheeropdrachten zonder aanmelding als afwijking gemeld?",
+   "id": "9cb2b44a4924",
+   "title": "New N-able \"4EverAble2Shell\" zero-day exploited hours after PoC released",
+   "url": "https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/",
+   "source_id": "bleepingcomputer",
+   "published_at": "2026-11-12T19:51:16Z",
+   "fetched_at": "2026-11-13T01:23:10.535365Z",
+   "summary": "Twee dagen na de patch voor Able2Shell publiceerde dezelfde onderzoeker nieuwe aanvalscode voor N-central. Binnen enkele uren zagen onderzoekers pogingen; het lek zit in de Legacy API, die standaard uit staat.",
+   "personal_relevance": "Veel MDR- en MSP-klanten beheren omgevingen met RMM-software. Vraag niet alleen naar de versie, maar ook welke onderdelen aan staan en of de beheerserver vanaf internet bereikbaar is.",
    "limitations": [
-    "Wie de extensie RMM+ maakt en of er een gerepareerde versie is, staat niet in de bron.",
-    "Wie achter de aanvallen zit, is onbekend.",
-    "Of SCKit in deze aanvallen ook echt technici heeft besmet, blijkt niet uit de bron.",
-    "Huntress is een securityleverancier met MSP's als klant."
+    "Het artikel van BleepingComputer kon niet worden geopend (serverfout); de uitleg steunt op het artikel van The Hacker News over dezelfde ontwikkeling. De 21 getroffen systemen komen alleen uit de samenvatting van BleepingComputer.",
+    "The Hacker News meldde op het moment van schrijven nog geen geslaagd misbruik; de bronnen geven dus een verschillend beeld, waarschijnlijk door het tijdstip.",
+    "Er is nog geen CVE-nummer en geen patch voor 4EverAble2Shell en Agent2Shell; N-able onderzoekt de claims nog.",
+    "Hoe Agent2Shell precies werkt en of daarvoor de Legacy API nodig is, staat niet in de bron."
+   ],
+   "official_docs": [
+    {
+     "label": "The Hacker News: nieuwe N-central-exploits werken tegen gepatchte servers",
+     "url": "https://thehackernews.com/2026/11/new-n-central-exploits-work-against.html"
+    }
    ],
    "topics": [
     "exploited_vulnerabilities",
-    "siem_detection",
-    "supply_chain",
-    "malware"
+    "vulnerabilities_cve",
+    "supply_chain"
    ],
    "groups": [
     "kwetsbaarheden",
-    "detectie",
-    "web",
-    "aanvallen"
+    "web"
    ],
    "relevance_score": 77,
    "score_parts": {
     "topic": 1.0,
     "recency": 0.09,
-    "source": 0.51,
-    "quality": 0.7,
+    "source": 0.68,
+    "quality": 0.67,
     "fit": 0.05
    },
    "decision": "included",
    "processing_status": "enriched",
    "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-15T02:05:00Z",
-   "reading_minutes": 3,
+   "processed_at": "2026-11-13T01:31:30Z",
+   "reading_minutes": 4,
    "format_version": 2,
-   "headline": "Lege sleutel in ScreenConnect-extensie opende deur naar 48 organisaties",
+   "headline": "Nieuwe N-central-exploits werken ook na de patch, aanvallen volgen",
    "story": [
-    "Onderzoekers van Huntress zagen op 11 november nieuwe aanvallen via ConnectWise ScreenConnect, software voor ondersteuning op afstand. Binnen 90 minuten werden 288 computers geraakt, bij minstens 6 IT-dienstverleners (MSP's) en 48 organisaties. Eerder schreven we over SCKit, de toolkit die hier opnieuw opduikt. Toen ging het om een bekend lek in ScreenConnect zelf. Nu kwamen de aanvallers binnen via een extensie van een andere partij.",
-    "Eerst de normale werking. Een MSP beheert vanuit een centraal ScreenConnect-paneel de computers van zijn klanten. Extensies voegen functies toe aan dat paneel. De extensie RMM+ helpt bij het beheren van sessies en heeft een eigen koppeling (API). Die is beveiligd met een gedeelde sleutel die de beheerder zelf instelt. In versie 1.0.31 en 1.0.32 stond die sleutel op leeg als niemand hem had ingesteld. Een aanvaller kon dan met een lege waarde de authenticatie omzeilen.",
-    "Via die omweg stuurden de aanvallers opdrachten naar beheerde computers, zonder in te loggen. Ze installeerden eigen ScreenConnect-clients en SCKit. SCKit wacht tot een technicus verbinding maakt met een besmette computer. Dan probeert het de werkplek van die technicus te besmetten en via diens sessies andere panelen te bereiken. Volgens Huntress is nog niet alles wat SCKit kan ook echt in aanvallen gezien; een deel komt uit analyse van de code.",
-    "Hoe zie je het? In de logs stonden opdrachten die binnen minuten op computers aankwamen, zonder inlog ervoor, en gekoppeld aan RMM+. Dat is een goed signaal voor een SIEM: een beheeractie zonder bijbehorende aanmelding. ConnectWise schakelde vijf extensies uit de RMM+-familie uit in ongeveer 400 omgevingen. Wie ScreenConnect zelf host, moet die extensies uitzetten. Huntress en ConnectWise publiceerden IOC's om mee te zoeken.",
-    "De les voor organisaties: een standaardinstelling kan een achterdeur zijn. Extensies van derden draaien met de rechten van het beheerpaneel. Hun beveiliging hoort dus bij vulnerability management, net als die van het hoofdproduct."
+    "N-able dichtte op 10 november de Able2Shell-lekken in zijn RMM-software N-central, met build 2026.4.1.26. Op 12 november publiceerde dezelfde onderzoeker, Sean Bales, nieuwe proof of concept-code die volgens hem ook tegen die build werkt. '4EverAble2Shell' geeft zonder inlog root op de N-central-server. 'Agent2Shell' voert opdrachten uit als SYSTEM op beheerde Windows-computers, als de aanvaller het ID van de server kent. N-able onderzoekt de claims.",
+    "Hoe werkt het? N-able zegt dat het serverprobleem alleen speelt als de Legacy API aan staat en vanaf internet bereikbaar is. Die oude koppeling staat standaard uit en wordt afgeraden. Securitybedrijf Presidian beschrijft een keten in twee stappen. Eerst voert de aanvaller code uit via CVE-2026-90436, een lek in het onderdeel Apache Axis dat op 6 november is gedicht. Dat geeft beperkte rechten. Daarna tilt 4EverAble2Shell hem naar root en downloadt de server een script van de aanvaller.",
+    "Wat is bevestigd? Presidian zag binnen enkele uren gerichte pogingen, watchTowr zag ze bij servers met de Legacy API aan. Volgens The Hacker News was er op dat moment nog geen bewijs dat ze slaagden. BleepingComputer meldt dat onderzoekers minstens 21 getroffen systemen tellen, waarvan 19 met de nieuwste update, waarop cryptominers zijn gezet. Een cryptominer gebruikt de rekenkracht van de server om cryptomunten te maken voor de aanvaller.",
+    "Wat kun je doen? Zet de Legacy API direct uit en controleer of de N-central-server niet onnodig vanaf internet bereikbaar is. Een versienummer zegt hier weinig: de configuratie bepaalt of je kwetsbaar bent. In de logs zijn uitgaande downloads vanaf de N-central-server en onverwachte processen die veel rekenkracht vragen de signalen om op te letten. De gehoste N-central-omgeving is volgens het artikel niet getroffen.",
+    "Waarom is dit belangrijk? Een RMM-server heeft macht over alle computers van alle klanten van een IT-dienstverlener. Als aanvalscode al openbaar is, volgt misbruik binnen uren. Een patch dicht dan één route, maar de onderzoeker vindt de volgende: daarom zijn het uitzetten van onnodige onderdelen en het afschermen van beheerinterfaces net zo belangrijk als patchen."
    ],
    "key_facts": [
-    "Huntress zag de aanvallen op 11 november 2026; SecurityWeek meldde ze op 12 november.",
-    "Getroffen: minstens 6 MSP's, 288 computers en 48 organisaties; alle 288 computers werden binnen 90 minuten geraakt.",
-    "De fout zit in de extensie RMM+ versie 1.0.31 en 1.0.32: de gedeelde toegangssleutel stond standaard op leeg als de beheerder hem niet instelde, waardoor authenticatie met een lege waarde te omzeilen was. Er wordt geen CVE genoemd.",
-    "De aanvallers installeerden ongeautoriseerde ScreenConnect-clients en SCKit, dat technici probeert te besmetten en sessiecookies onderschept.",
-    "ConnectWise schakelde vijf extensies uit (onder meer Labtech Plus, RMM Plus en RMM+ Password Link) in ongeveer 400 ScreenConnect-omgevingen; volgens ConnectWise bewijst alleen de aanwezigheid van de extensie geen besmetting.",
-    "Huntress en ConnectWise publiceerden IOC's en adviseren de extensies uit te zetten in zelf gehoste installaties."
+    "N-able bracht op 10 november 2026 build 2026.4.1.26 uit tegen de Able2Shell-lekken van onderzoeker Sean Bales.",
+    "Op 12 november publiceerde Bales proof of concept-code voor 4EverAble2Shell (root zonder inlog op de server) en Agent2Shell (meer dan 10 zero-days, opdrachten als NT AUTHORITY\\SYSTEM op Windows-agents als het appliance-ID bekend is); volgens hem werkt die tegen build 2026.4.1.26.",
+    "Volgens N-able speelt het serverprobleem alleen als de Legacy API aan staat en vanaf internet bereikbaar is; die staat standaard uit.",
+    "Presidian zag binnen uren gerichte pogingen en beschrijft een keten via CVE-2026-90436 (Apache Axis, CVSS 9,8, gepatcht op 6 november) gevolgd door 4EverAble2Shell; watchTowr zag ook pogingen.",
+    "BleepingComputer meldt minstens 21 getroffen systemen, waarvan 19 met de nieuwste update, met cryptominers.",
+    "Getroffen: on-premise N-central in Amerika, APAC en Europa; de gehoste omgeving niet (The Hacker News)."
    ],
    "article_type": "nieuws",
-   "showcase": {
-    "caption": "Zo ziet het patroon eruit in een auditlog. Bij normaal werk staat er eerst een aanmelding van een technicus (regel 1), dan pas een opdracht (regel 2). In de aanval komen opdrachten via de extensie binnen zonder aanmelding ervoor (regels 3 en 4), bij veel computers vlak na elkaar.",
-    "language": "log",
-    "code": "11-11 09:02:10 Login        gebruiker=tech.anna  bron=198.51.100.7\n11-11 09:03:45 RunCommand   gebruiker=tech.anna  doel=PC-0142\n11-11 14:21:03 RunCommand   gebruiker=-  via=extensie:RMM+  doel=PC-0007\n11-11 14:21:04 RunCommand   gebruiker=-  via=extensie:RMM+  doel=PC-0008",
-    "note": "Nagebouwd voorbeeld met verzonnen namen en een voorbeeldadres; de echte IOC's staan bij Huntress en ConnectWise."
-   },
    "terms": [
     {
-     "term": "MSP",
-     "explanation": "Managed service provider: een IT-dienstverlener die voor meerdere klanten computers en netwerken beheert, vaak op afstand."
+     "term": "RMM",
+     "explanation": "Remote monitoring and management: software waarmee IT-beheerders computers op afstand overnemen en beheren. Aanvallers misbruiken het omdat het legitiem lijkt."
     },
     {
-     "term": "extensie",
-     "explanation": "Een uitbreiding die extra functies toevoegt aan bestaande software. Vaak gemaakt door een andere partij, maar met dezelfde rechten als het programma zelf."
+     "term": "proof of concept",
+     "explanation": "Code die laat zien dat een kwetsbaarheid echt te misbruiken is. Zodra die openbaar is, kunnen veel meer mensen het lek aanvallen."
     },
     {
-     "term": "API",
-     "explanation": "Een vaste ingang waarmee programma's met elkaar praten, zonder scherm of muis. Wie de API mag gebruiken, kan alles wat die ingang toestaat."
+     "term": "root",
+     "explanation": "De hoogste beheerder op een Linux-systeem. Wie root is, kan alles op het apparaat lezen, wijzigen en uitvoeren."
     },
     {
-     "term": "gedeelde sleutel",
-     "explanation": "Eén geheime code die beide kanten kennen, als bewijs dat een verzoek mag. Staat die op leeg, dan kent iedereen hem."
+     "term": "Legacy API",
+     "explanation": "Een oude koppeling van N-central waarmee andere software met de server kan praten. Staat standaard uit; wie hem aanzet, vergroot het aanvalsoppervlak."
     },
     {
-     "term": "SCKit",
-     "explanation": "Een toolkit uit aanvallen op ScreenConnect. Hij geeft blijvende toegang, probeert technici te besmetten en steelt sessiecookies om andere klanten te bereiken."
-    },
-    {
-     "term": "IOC's",
-     "explanation": "Indicators of Compromise: sporen van een aanval, zoals IP-adressen, domeinnamen of hashes van bestanden, waarmee je in je eigen omgeving kunt zoeken."
+     "term": "cryptominer",
+     "explanation": "Software die de rekenkracht van een gehackt systeem gebruikt om cryptomunten te maken voor de aanvaller. Vaak te herkennen aan een hoog en aanhoudend processorgebruik."
     }
    ],
-   "learning": "SIEM, logs en detectie",
-   "soort": "incident",
+   "soort": "kwetsbaarheid",
    "fit": {
     "score": 0.55,
-    "why": "Nog geen duimpjes; aanval via beheersoftware van MSP's met een concreet detectiesignaal, dicht bij SIEM- en MDR-werk."
+    "why": "Nog geen duimpjes; vervolg op het N-central-verhaal met een duidelijke aanvalsketen."
    },
-   "takeaway": "Een lege of standaardsleutel is geen sleutel. Een beheeropdracht zonder bijbehorende inlog in de logs is een sterk teken dat een aanvaller een omweg langs de authenticatie gebruikt.",
+   "takeaway": "Aanvallers koppelen lekken in een keten: het eerste lek geeft een voet tussen de deur, het tweede hoge rechten. Een onderdeel dat uit staat of niet bereikbaar is, breekt zo'n keten, ook als er nog geen patch is.",
    "region": "world",
    "exploitation": "actief_misbruikt",
    "patch_status": "workaround"
@@ -3465,93 +3364,105 @@
    "region": "world"
   },
   {
-   "id": "ff63fc905db0",
-   "title": "SonicWall warns of new SSL-VPN MFA bypass flaw exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/",
-   "source_id": "bleepingcomputer",
-   "published_at": "2026-11-07T00:00:55Z",
-   "fetched_at": "2026-11-07T01:23:05.079011Z",
-   "summary": "SonicWall dicht zeven lekken in SonicOS. Eén ervan, CVE-2026-19868, wordt al misbruikt: wie geldige gegevens voor een andere inlogmethode heeft, komt langs de SAML-controle van de SSL-VPN.",
-   "personal_relevance": "Veel klanten gebruiken SonicWall-vpn's met MFA en voelen zich daardoor veilig. Een goede vraag: gebruiken jullie SAML op de SSL-VPN, staan er nog lokale accounts op de firewall en is de update al geïnstalleerd?",
+   "id": "d37e24abb537",
+   "title": "Hackers Deploy Malware in Fresh ScreenConnect Campaign",
+   "url": "https://www.securityweek.com/hackers-deploy-malware-in-fresh-screenconnect-campaign/",
+   "source_id": "securityweek",
+   "published_at": "2026-11-12T10:39:34Z",
+   "fetched_at": "2026-11-13T01:23:10.878340Z",
+   "summary": "Aanvallers misbruikten een fout in de extensie RMM+ voor ScreenConnect: een niet ingestelde sleutel stond op leeg. Zo stuurden ze opdrachten naar 288 computers bij 48 organisaties en zetten ze de toolkit SCKit neer.",
+   "personal_relevance": "Bij klanten die met een MSP werken is dit een concrete vraag: welke extensies draaien er in het beheerpaneel, en zijn hun sleutels ingesteld? Voor SIEM- en MDR-klanten: worden beheeropdrachten zonder aanmelding als afwijking gemeld?",
    "limitations": [
-    "SonicWall deelt geen details over het misbruik: niet wie, niet hoeveel organisaties en niet hoe de aanvallers aan geldige inloggegevens kwamen.",
-    "Welke 'andere inlogmethode' precies bedoeld wordt, staat niet in het artikel; de technische werking is alleen op hoofdlijnen bekend.",
-    "Het advies van SonicWall zelf kon niet worden geopend; de details komen uit BleepingComputer."
+    "Wie de extensie RMM+ maakt en of er een gerepareerde versie is, staat niet in de bron.",
+    "Wie achter de aanvallen zit, is onbekend.",
+    "Of SCKit in deze aanvallen ook echt technici heeft besmet, blijkt niet uit de bron.",
+    "Huntress is een securityleverancier met MSP's als klant."
    ],
    "topics": [
     "exploited_vulnerabilities",
-    "vulnerabilities_cve",
-    "edge_devices",
-    "phishing_identity"
+    "siem_detection",
+    "supply_chain",
+    "malware"
    ],
    "groups": [
     "kwetsbaarheden",
+    "detectie",
+    "web",
     "aanvallen"
    ],
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.07,
-    "source": 0.68,
-    "quality": 0.63,
-    "fit": 0.0
+    "recency": 0.09,
+    "source": 0.51,
+    "quality": 0.7,
+    "fit": 0.05
    },
    "decision": "included",
    "processing_status": "enriched",
    "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-07T01:30:20Z",
+   "processed_at": "2026-11-15T02:05:00Z",
    "reading_minutes": 3,
    "format_version": 2,
-   "headline": "Misbruikt lek in SonicWall-vpn omzeilt SAML-inlog en mogelijk MFA",
+   "headline": "Lege sleutel in ScreenConnect-extensie opende deur naar 48 organisaties",
    "story": [
-    "SonicWall heeft updates uitgebracht voor zeven kwetsbaarheden in SonicOS, de software van zijn firewalls. Eén lek, CVE-2026-19868, wordt al misbruikt. SonicWall onderzocht een melding van mogelijk misbruik en vraagt klanten zo snel mogelijk te updaten. CISA zette het lek op de KEV-lijst. Amerikaanse overheidsdiensten moeten het uiterlijk 20 november oplossen.",
-    "Eerst de normale werking. Via de SSL-VPN van een SonicWall-firewall loggen medewerkers van buiten in op het bedrijfsnetwerk. Veel organisaties laten die inlog via SAML lopen. Dan controleert niet de firewall zelf wie je bent, maar een centrale inlogdienst, vaak met MFA. De firewall vertrouwt op het antwoord van die dienst. Daarnaast kan een firewall nog andere inlogmethodes kennen, zoals lokale accounts.",
-    "Hier gaat het mis. Volgens SonicWall kan een aanvaller met geldige gegevens voor een andere inlogmethode langs de SAML-controle komen. Daarmee omzeilt hij mogelijk ook de MFA die via SAML wordt afgedwongen. Alleen SSL-VPN's die SAML gebruiken zijn kwetsbaar. De aanvaller heeft dus wel al een geldig wachtwoord nodig; dat verklaart de CVSS-score van 7,1. Toch is het ernstig: juist MFA moest een gestolen wachtwoord onschadelijk maken.",
-    "Er is geen tijdelijke oplossing; alleen updaten helpt. Gen7 moet naar 7.3.4-7013 of later, Gen8 naar 8.2.3-8015 of later. Algemene tips voor de logs: zoek naar vpn-inlogs die niet via SAML liepen bij gebruikers die altijd via SAML inloggen, en ruim lokale accounts op de firewall op. Bij de andere zes lekken zitten twee fouten in de beheerinterface (CVSS 8,8) waarmee iemand zonder inlog handelingen kan doen.",
-    "SonicWall-apparaten zijn een geliefd doelwit. Dit jaar werden ook de SMA1000-apparaten van SonicWall meerdere keren via zero-days aangevallen. Voor vulnerability management geldt: een randapparaat dat op internet staat en op de KEV-lijst komt, gaat voor alles. Wie wil weten of hij al geraakt is, kijkt in de logs ook terug naar de tijd vóór de update."
+    "Onderzoekers van Huntress zagen op 11 november nieuwe aanvallen via ConnectWise ScreenConnect, software voor ondersteuning op afstand. Binnen 90 minuten werden 288 computers geraakt, bij minstens 6 IT-dienstverleners (MSP's) en 48 organisaties. Eerder schreven we over SCKit, de toolkit die hier opnieuw opduikt. Toen ging het om een bekend lek in ScreenConnect zelf. Nu kwamen de aanvallers binnen via een extensie van een andere partij.",
+    "Eerst de normale werking. Een MSP beheert vanuit een centraal ScreenConnect-paneel de computers van zijn klanten. Extensies voegen functies toe aan dat paneel. De extensie RMM+ helpt bij het beheren van sessies en heeft een eigen koppeling (API). Die is beveiligd met een gedeelde sleutel die de beheerder zelf instelt. In versie 1.0.31 en 1.0.32 stond die sleutel op leeg als niemand hem had ingesteld. Een aanvaller kon dan met een lege waarde de authenticatie omzeilen.",
+    "Via die omweg stuurden de aanvallers opdrachten naar beheerde computers, zonder in te loggen. Ze installeerden eigen ScreenConnect-clients en SCKit. SCKit wacht tot een technicus verbinding maakt met een besmette computer. Dan probeert het de werkplek van die technicus te besmetten en via diens sessies andere panelen te bereiken. Volgens Huntress is nog niet alles wat SCKit kan ook echt in aanvallen gezien; een deel komt uit analyse van de code.",
+    "Hoe zie je het? In de logs stonden opdrachten die binnen minuten op computers aankwamen, zonder inlog ervoor, en gekoppeld aan RMM+. Dat is een goed signaal voor een SIEM: een beheeractie zonder bijbehorende aanmelding. ConnectWise schakelde vijf extensies uit de RMM+-familie uit in ongeveer 400 omgevingen. Wie ScreenConnect zelf host, moet die extensies uitzetten. Huntress en ConnectWise publiceerden IOC's om mee te zoeken.",
+    "De les voor organisaties: een standaardinstelling kan een achterdeur zijn. Extensies van derden draaien met de rechten van het beheerpaneel. Hun beveiliging hoort dus bij vulnerability management, net als die van het hoofdproduct."
    ],
    "key_facts": [
-    "CVE-2026-19868 (CVSS 7,1) is een omzeiling van de SSL-VPN-authenticatie: met geldige gegevens voor een andere inlogmethode kan een aanvaller de SAML-controle omzeilen, mogelijk inclusief via SAML afgedwongen MFA.",
-    "Alleen SSL-VPN-diensten die SAML gebruiken zijn getroffen; Ryan Harris van The Electronic Office meldde het lek.",
-    "SonicWall PSIRT onderzocht een melding van mogelijk misbruik; CISA zette het lek op de KEV-lijst met een deadline van 20 november 2026 voor Amerikaanse federale diensten.",
-    "Getroffen: SonicOS Gen7 7.3.3-7015 en eerder en Gen8 8.2.2-8015 en eerder; opgelost in 7.3.4-7013 en 8.2.3-8015. Er is geen workaround (advies SNWLID-2026-0014).",
-    "De update dicht zeven lekken, waaronder twee fouten in de beheerinterface (CVSS 8,8), buffer overflows vóór de inlog in SSL-VPN en TACACS+ die een storing kunnen veroorzaken, en zwakke wachtwoord-hashing in virtuele appliances.",
-    "Eerder dit jaar werden SonicWall SMA1000-apparaten aangevallen via zero-days (juli en september) en via CVE-2026-102255 (oktober)."
+    "Huntress zag de aanvallen op 11 november 2026; SecurityWeek meldde ze op 12 november.",
+    "Getroffen: minstens 6 MSP's, 288 computers en 48 organisaties; alle 288 computers werden binnen 90 minuten geraakt.",
+    "De fout zit in de extensie RMM+ versie 1.0.31 en 1.0.32: de gedeelde toegangssleutel stond standaard op leeg als de beheerder hem niet instelde, waardoor authenticatie met een lege waarde te omzeilen was. Er wordt geen CVE genoemd.",
+    "De aanvallers installeerden ongeautoriseerde ScreenConnect-clients en SCKit, dat technici probeert te besmetten en sessiecookies onderschept.",
+    "ConnectWise schakelde vijf extensies uit (onder meer Labtech Plus, RMM Plus en RMM+ Password Link) in ongeveer 400 ScreenConnect-omgevingen; volgens ConnectWise bewijst alleen de aanwezigheid van de extensie geen besmetting.",
+    "Huntress en ConnectWise publiceerden IOC's en adviseren de extensies uit te zetten in zelf gehoste installaties."
    ],
    "article_type": "nieuws",
+   "showcase": {
+    "caption": "Zo ziet het patroon eruit in een auditlog. Bij normaal werk staat er eerst een aanmelding van een technicus (regel 1), dan pas een opdracht (regel 2). In de aanval komen opdrachten via de extensie binnen zonder aanmelding ervoor (regels 3 en 4), bij veel computers vlak na elkaar.",
+    "language": "log",
+    "code": "11-11 09:02:10 Login        gebruiker=tech.anna  bron=198.51.100.7\n11-11 09:03:45 RunCommand   gebruiker=tech.anna  doel=PC-0142\n11-11 14:21:03 RunCommand   gebruiker=-  via=extensie:RMM+  doel=PC-0007\n11-11 14:21:04 RunCommand   gebruiker=-  via=extensie:RMM+  doel=PC-0008",
+    "note": "Nagebouwd voorbeeld met verzonnen namen en een voorbeeldadres; de echte IOC's staan bij Huntress en ConnectWise."
+   },
    "terms": [
     {
-     "term": "SSL-VPN",
-     "explanation": "Een vpn die via een gewone versleutelde webverbinding werkt. Medewerkers loggen er van buiten mee in om bij het interne netwerk te komen."
+     "term": "MSP",
+     "explanation": "Managed service provider: een IT-dienstverlener die voor meerdere klanten computers en netwerken beheert, vaak op afstand."
     },
     {
-     "term": "SAML",
-     "explanation": "Een standaard voor single sign-on: een centrale inlogdienst bevestigt wie je bent en stuurt een ondertekend bewijs naar de applicatie, die daarop vertrouwt."
+     "term": "extensie",
+     "explanation": "Een uitbreiding die extra functies toevoegt aan bestaande software. Vaak gemaakt door een andere partij, maar met dezelfde rechten als het programma zelf."
     },
     {
-     "term": "MFA",
-     "explanation": "Meerfactorauthenticatie: naast een wachtwoord nog een tweede bewijs, zoals een code op je telefoon of een hardwaresleutel."
+     "term": "API",
+     "explanation": "Een vaste ingang waarmee programma's met elkaar praten, zonder scherm of muis. Wie de API mag gebruiken, kan alles wat die ingang toestaat."
     },
     {
-     "term": "lokale accounts",
-     "explanation": "Accounts die direct op een apparaat zelf zijn aangemaakt, los van de centrale gebruikersadministratie. Ze vallen daardoor vaak buiten centrale regels zoals MFA."
+     "term": "gedeelde sleutel",
+     "explanation": "Eén geheime code die beide kanten kennen, als bewijs dat een verzoek mag. Staat die op leeg, dan kent iedereen hem."
     },
     {
-     "term": "KEV-lijst",
-     "explanation": "Known Exploited Vulnerabilities: de lijst van CISA met kwetsbaarheden waarvan bewezen is dat ze worden misbruikt. Een goede graadmeter voor wat je als eerste moet patchen."
+     "term": "SCKit",
+     "explanation": "Een toolkit uit aanvallen op ScreenConnect. Hij geeft blijvende toegang, probeert technici te besmetten en steelt sessiecookies om andere klanten te bereiken."
     },
     {
-     "term": "zero-days",
-     "explanation": "Kwetsbaarheden die aanvallers al misbruiken voordat de maker ervan weet of er een update voor heeft. Verdedigers hebben dus 'nul dagen' om zich voor te bereiden."
+     "term": "IOC's",
+     "explanation": "Indicators of Compromise: sporen van een aanval, zoals IP-adressen, domeinnamen of hashes van bestanden, waarmee je in je eigen omgeving kunt zoeken."
     }
    ],
-   "soort": "kwetsbaarheid",
+   "learning": "SIEM, logs en detectie",
+   "soort": "incident",
    "fit": {
-    "score": 0.5,
-    "why": "Nog geen duimpjes; een misbruikt lek in een veelgebruikte vpn met een les over MFA."
+    "score": 0.55,
+    "why": "Nog geen duimpjes; aanval via beheersoftware van MSP's met een concreet detectiesignaal, dicht bij SIEM- en MDR-werk."
    },
-   "takeaway": "MFA beschermt alleen als elke inlogroute erlangs moet. Als een systeem nog een tweede inlogmethode kent, kan een fout die route openzetten en de MFA overslaan.",
-   "region": "world"
+   "takeaway": "Een lege of standaardsleutel is geen sleutel. Een beheeropdracht zonder bijbehorende inlog in de logs is een sterk teken dat een aanvaller een omweg langs de authenticatie gebruikt.",
+   "region": "world",
+   "exploitation": "actief_misbruikt",
+   "patch_status": "workaround"
   },
   {
    "id": "ce55129e00e3",
@@ -3918,6 +3829,95 @@
    "region": "na"
   },
   {
+   "id": "ff63fc905db0",
+   "title": "SonicWall warns of new SSL-VPN MFA bypass flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/",
+   "source_id": "bleepingcomputer",
+   "published_at": "2026-11-07T00:00:55Z",
+   "fetched_at": "2026-11-07T01:23:05.079011Z",
+   "summary": "SonicWall dicht zeven lekken in SonicOS. Eén ervan, CVE-2026-19868, wordt al misbruikt: wie geldige gegevens voor een andere inlogmethode heeft, komt langs de SAML-controle van de SSL-VPN.",
+   "personal_relevance": "Veel klanten gebruiken SonicWall-vpn's met MFA en voelen zich daardoor veilig. Een goede vraag: gebruiken jullie SAML op de SSL-VPN, staan er nog lokale accounts op de firewall en is de update al geïnstalleerd?",
+   "limitations": [
+    "SonicWall deelt geen details over het misbruik: niet wie, niet hoeveel organisaties en niet hoe de aanvallers aan geldige inloggegevens kwamen.",
+    "Welke 'andere inlogmethode' precies bedoeld wordt, staat niet in het artikel; de technische werking is alleen op hoofdlijnen bekend.",
+    "Het advies van SonicWall zelf kon niet worden geopend; de details komen uit BleepingComputer."
+   ],
+   "topics": [
+    "exploited_vulnerabilities",
+    "vulnerabilities_cve",
+    "edge_devices",
+    "phishing_identity"
+   ],
+   "groups": [
+    "kwetsbaarheden",
+    "aanvallen"
+   ],
+   "relevance_score": 75,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.07,
+    "source": 0.68,
+    "quality": 0.63,
+    "fit": 0.0
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-07T01:30:20Z",
+   "reading_minutes": 3,
+   "format_version": 2,
+   "headline": "Misbruikt lek in SonicWall-vpn omzeilt SAML-inlog en mogelijk MFA",
+   "story": [
+    "SonicWall heeft updates uitgebracht voor zeven kwetsbaarheden in SonicOS, de software van zijn firewalls. Eén lek, CVE-2026-19868, wordt al misbruikt. SonicWall onderzocht een melding van mogelijk misbruik en vraagt klanten zo snel mogelijk te updaten. CISA zette het lek op de KEV-lijst. Amerikaanse overheidsdiensten moeten het uiterlijk 20 november oplossen.",
+    "Eerst de normale werking. Via de SSL-VPN van een SonicWall-firewall loggen medewerkers van buiten in op het bedrijfsnetwerk. Veel organisaties laten die inlog via SAML lopen. Dan controleert niet de firewall zelf wie je bent, maar een centrale inlogdienst, vaak met MFA. De firewall vertrouwt op het antwoord van die dienst. Daarnaast kan een firewall nog andere inlogmethodes kennen, zoals lokale accounts.",
+    "Hier gaat het mis. Volgens SonicWall kan een aanvaller met geldige gegevens voor een andere inlogmethode langs de SAML-controle komen. Daarmee omzeilt hij mogelijk ook de MFA die via SAML wordt afgedwongen. Alleen SSL-VPN's die SAML gebruiken zijn kwetsbaar. De aanvaller heeft dus wel al een geldig wachtwoord nodig; dat verklaart de CVSS-score van 7,1. Toch is het ernstig: juist MFA moest een gestolen wachtwoord onschadelijk maken.",
+    "Er is geen tijdelijke oplossing; alleen updaten helpt. Gen7 moet naar 7.3.4-7013 of later, Gen8 naar 8.2.3-8015 of later. Algemene tips voor de logs: zoek naar vpn-inlogs die niet via SAML liepen bij gebruikers die altijd via SAML inloggen, en ruim lokale accounts op de firewall op. Bij de andere zes lekken zitten twee fouten in de beheerinterface (CVSS 8,8) waarmee iemand zonder inlog handelingen kan doen.",
+    "SonicWall-apparaten zijn een geliefd doelwit. Dit jaar werden ook de SMA1000-apparaten van SonicWall meerdere keren via zero-days aangevallen. Voor vulnerability management geldt: een randapparaat dat op internet staat en op de KEV-lijst komt, gaat voor alles. Wie wil weten of hij al geraakt is, kijkt in de logs ook terug naar de tijd vóór de update."
+   ],
+   "key_facts": [
+    "CVE-2026-19868 (CVSS 7,1) is een omzeiling van de SSL-VPN-authenticatie: met geldige gegevens voor een andere inlogmethode kan een aanvaller de SAML-controle omzeilen, mogelijk inclusief via SAML afgedwongen MFA.",
+    "Alleen SSL-VPN-diensten die SAML gebruiken zijn getroffen; Ryan Harris van The Electronic Office meldde het lek.",
+    "SonicWall PSIRT onderzocht een melding van mogelijk misbruik; CISA zette het lek op de KEV-lijst met een deadline van 20 november 2026 voor Amerikaanse federale diensten.",
+    "Getroffen: SonicOS Gen7 7.3.3-7015 en eerder en Gen8 8.2.2-8015 en eerder; opgelost in 7.3.4-7013 en 8.2.3-8015. Er is geen workaround (advies SNWLID-2026-0014).",
+    "De update dicht zeven lekken, waaronder twee fouten in de beheerinterface (CVSS 8,8), buffer overflows vóór de inlog in SSL-VPN en TACACS+ die een storing kunnen veroorzaken, en zwakke wachtwoord-hashing in virtuele appliances.",
+    "Eerder dit jaar werden SonicWall SMA1000-apparaten aangevallen via zero-days (juli en september) en via CVE-2026-102255 (oktober)."
+   ],
+   "article_type": "nieuws",
+   "terms": [
+    {
+     "term": "SSL-VPN",
+     "explanation": "Een vpn die via een gewone versleutelde webverbinding werkt. Medewerkers loggen er van buiten mee in om bij het interne netwerk te komen."
+    },
+    {
+     "term": "SAML",
+     "explanation": "Een standaard voor single sign-on: een centrale inlogdienst bevestigt wie je bent en stuurt een ondertekend bewijs naar de applicatie, die daarop vertrouwt."
+    },
+    {
+     "term": "MFA",
+     "explanation": "Meerfactorauthenticatie: naast een wachtwoord nog een tweede bewijs, zoals een code op je telefoon of een hardwaresleutel."
+    },
+    {
+     "term": "lokale accounts",
+     "explanation": "Accounts die direct op een apparaat zelf zijn aangemaakt, los van de centrale gebruikersadministratie. Ze vallen daardoor vaak buiten centrale regels zoals MFA."
+    },
+    {
+     "term": "KEV-lijst",
+     "explanation": "Known Exploited Vulnerabilities: de lijst van CISA met kwetsbaarheden waarvan bewezen is dat ze worden misbruikt. Een goede graadmeter voor wat je als eerste moet patchen."
+    },
+    {
+     "term": "zero-days",
+     "explanation": "Kwetsbaarheden die aanvallers al misbruiken voordat de maker ervan weet of er een update voor heeft. Verdedigers hebben dus 'nul dagen' om zich voor te bereiden."
+    }
+   ],
+   "soort": "kwetsbaarheid",
+   "fit": {
+    "score": 0.5,
+    "why": "Nog geen duimpjes; een misbruikt lek in een veelgebruikte vpn met een les over MFA."
+   },
+   "takeaway": "MFA beschermt alleen als elke inlogroute erlangs moet. Als een systeem nog een tweede inlogmethode kent, kan een fout die route openzetten en de MFA overslaan.",
+   "region": "world"
+  },
+  {
    "id": "2f01d2c20574",
    "title": "Critical Red Hat Quay Vulnerability Could Expose Private Container Images",
    "url": "https://www.securityweek.com/critical-red-hat-quay-vulnerability-could-expose-private-container-images/",
@@ -4044,7 +4044,7 @@
    "relevance_score": 75,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.11,
+    "recency": 0.1,
     "source": 0.68,
     "quality": 0.57,
     "fit": 0.0
@@ -4263,7 +4263,7 @@
     "aanvallen",
     "web"
    ],
-   "relevance_score": 70,
+   "relevance_score": 69,
    "score_parts": {
     "topic": 0.85,
     "recency": 0.06,
@@ -7156,14 +7156,14 @@
  ],
  "quality_report": {
   "fetched_items": 310,
-  "unique_after_dedupe": 2330,
+  "unique_after_dedupe": 2373,
   "merged_duplicates": 0,
   "shown": 39,
   "decisions": {
-   "included": 756,
-   "below_threshold": 730,
-   "no_topic": 678,
-   "excluded": 150,
+   "included": 767,
+   "below_threshold": 744,
+   "no_topic": 694,
+   "excluded": 152,
    "source_cap": 16
   },
   "processing": {
@@ -7245,7 +7245,7 @@
    "api_key_present": false,
    "processed": 0,
    "failed": [],
-   "skipped_no_key": 1447
+   "skipped_no_key": 1472
   },
   "queue_size": 10,
   "invalid_enrichment": [],
@@ -7270,16 +7270,6 @@
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0601",
     "relevance_score": 88,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0596 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Photoshop",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0596",
-    "relevance_score": 85,
     "decision": "excluded",
     "excluded_by": [
      "ncsc_lower_likelihood"
@@ -7324,6 +7314,16 @@
     "excluded_by": []
    },
    {
+    "title": "NCSC-2026-0596 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Photoshop",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0596",
+    "relevance_score": 84,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
     "title": "Antivirusbedrijf Trend Micro getroffen door datalek na hack van IIS-server",
     "source_id": "security_nl",
     "url": "https://www.security.nl/posting/966066/Antivirusbedrijf+Trend+Micro+getroffen+door+datalek+na+hack+van+IIS-server?channel=rss",
@@ -7340,65 +7340,17 @@
     "excluded_by": []
    },
    {
-    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-    "relevance_score": 84,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
     "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
     "source_id": "bleepingcomputer",
     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
@@ -7428,158 +7380,34 @@
     "excluded_by": []
    },
    {
-    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
     "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0585 [1.00] [M/H] Kwetsbaarheid verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0585",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
+    "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0583 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hospitality Applications",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0583",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
+    "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0581 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Virtualization",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0581",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0580 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Siebel CRM",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0580",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0579 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle PeopleSoft Enterprise",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0579",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0578 [1.00] [M/H] Kwetsbaarheid verholpen in Oracle Financial Services",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0578",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0577 [1.00] [M/H] Kwetsbaarheid verholpen in JD Edwards EnterpriseOne",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0577",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0576 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Enterprise Manager",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0576",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0575 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle E-Business Suite",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0575",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0574 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Communications",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0574",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0573 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hyperion",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0573",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0572 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Commerce",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0572",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0571 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Analytics",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0571",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0570 [1.00] [H/H] Kwetsbaarheden verholpen in Oracle Database Server",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0570",
-    "relevance_score": 82,
+    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
    },
@@ -7660,6 +7488,14 @@
     ]
    },
    {
+    "title": "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
     "title": "Palo Alto Networks waarschuwt voor misbruik van firewall-lek",
     "source_id": "security_nl",
     "url": "https://www.security.nl/posting/965307/Palo+Alto+Networks+waarschuwt+voor+misbruik+van+firewall-lek?channel=rss",
@@ -7692,30 +7528,60 @@
     "excluded_by": []
    },
    {
-    "title": "Red Hat Investigating Ansible Galaxy Hack",
-    "source_id": "securityweek",
-    "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
     "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "Defending against a critical JSON.parse vulnerability in Node.js",
-    "source_id": "microsoft_threat_intel",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
-    "relevance_score": 81,
+    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0566 [1.00] [M/H] Kwetsbaarheden verholpen in Citrix NetScaler Console en NetScaler Console Agent",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0566",
-    "relevance_score": 81,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
+    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+    "source_id": "securityweek",
+    "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
    },
    {
     "title": "NCSC-2026-0568 [1.00] [M/H] Kwetsbaarheden verholpen in Trellix HX Console",
@@ -7728,25 +7594,157 @@
     ]
    },
    {
-    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+    "title": "NCSC-2026-0585 [1.00] [M/H] Kwetsbaarheid verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0585",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0583 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hospitality Applications",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0583",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0581 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Virtualization",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0581",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0580 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Siebel CRM",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0580",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0579 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle PeopleSoft Enterprise",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0579",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0578 [1.00] [M/H] Kwetsbaarheid verholpen in Oracle Financial Services",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0578",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0577 [1.00] [M/H] Kwetsbaarheid verholpen in JD Edwards EnterpriseOne",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0577",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0576 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Enterprise Manager",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0576",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0575 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle E-Business Suite",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0575",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0574 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Communications",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0574",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0573 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hyperion",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0573",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0572 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Commerce",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0572",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0571 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Analytics",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0571",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0570 [1.00] [H/H] Kwetsbaarheden verholpen in Oracle Database Server",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0570",
     "relevance_score": 81,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-    "relevance_score": 81,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "title": "Red Hat Investigating Ansible Galaxy Hack",
+    "source_id": "securityweek",
+    "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
     "relevance_score": 81,
     "decision": "included",
     "excluded_by": []
@@ -7768,27 +7766,25 @@
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0560 [1.00] [H/H] Kwetsbaarheden verholpen in Citrix NetScaler",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0560",
+    "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+    "source_id": "securityweek",
+    "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+    "source_id": "microsoft_threat_intel",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
     "relevance_score": 80,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0559 [1.00] [M/H] Kwetsbaarheden verholpen in Palo Alto Networks PAN-OS",
+    "title": "NCSC-2026-0563 [1.00] [M/H] Kwetsbaarheden verholpen in SolarWinds Web Help Desk",
     "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0559",
-    "relevance_score": 80,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0558 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Dreamweaver Desktop",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0558",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0563",
     "relevance_score": 80,
     "decision": "excluded",
     "excluded_by": [
