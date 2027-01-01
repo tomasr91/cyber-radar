@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T07:12:13.757709Z",
+ "generated_at": "2027-01-01T07:32:59.219798Z",
  "mode": "partial",
  "mode_note": "17 van 18 feeds opgehaald; zie bronstatus.",
  "last_article_added_at": "2026-11-16T05:10:00Z",
- "last_successful_update": "2026-12-31T07:12:13.757709Z",
+ "last_successful_update": "2027-01-01T07:32:59.219798Z",
  "groups": [
   {
    "id": "incidenten",
@@ -143,7 +143,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.security.nl/rss/headlines.xml",
-   "checked_at": "2026-12-31T07:12:13.801571Z"
+   "checked_at": "2027-01-01T07:32:59.253936Z"
   },
   {
    "id": "ncsc_nl_advisories",
@@ -157,7 +157,7 @@
    "status": "ok",
    "items": 25,
    "message": "25 items via https://advisories.ncsc.nl/rss/advisories",
-   "checked_at": "2026-12-31T07:12:14.297619Z"
+   "checked_at": "2027-01-01T07:32:59.851771Z"
   },
   {
    "id": "fox_it",
@@ -171,7 +171,7 @@
    "status": "failed",
    "items": 0,
    "message": "HTTP 404 bij https://blog.fox-it.com/feed/",
-   "checked_at": "2026-12-31T07:12:14.923167Z"
+   "checked_at": "2027-01-01T07:33:00.328779Z"
   },
   {
    "id": "divd",
@@ -185,7 +185,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.divd.nl/index.xml",
-   "checked_at": "2026-12-31T07:12:15.424515Z"
+   "checked_at": "2027-01-01T07:33:00.726096Z"
   },
   {
    "id": "watchtowr_labs",
@@ -199,7 +199,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://labs.watchtowr.com/rss/",
-   "checked_at": "2026-12-31T07:12:16.274445Z"
+   "checked_at": "2027-01-01T07:33:02.036928Z"
   },
   {
    "id": "dfir_report",
@@ -213,7 +213,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://thedfirreport.com/feed/",
-   "checked_at": "2026-12-31T07:12:16.392701Z"
+   "checked_at": "2027-01-01T07:33:02.054600Z"
   },
   {
    "id": "cisco_talos",
@@ -227,7 +227,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://blog.talosintelligence.com/rss/",
-   "checked_at": "2026-12-31T07:12:16.456086Z"
+   "checked_at": "2027-01-01T07:33:02.094462Z"
   },
   {
    "id": "project_zero",
@@ -241,7 +241,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://googleprojectzero.blogspot.com/feeds/posts/default",
-   "checked_at": "2026-12-31T07:12:16.547097Z"
+   "checked_at": "2027-01-01T07:33:02.150435Z"
   },
   {
    "id": "google_threat_intel",
@@ -255,7 +255,7 @@
    "status": "ok",
    "items": 20,
    "message": "20 items via https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
-   "checked_at": "2026-12-31T07:12:16.855553Z"
+   "checked_at": "2027-01-01T07:33:02.378270Z"
   },
   {
    "id": "microsoft_threat_intel",
@@ -269,7 +269,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
-   "checked_at": "2026-12-31T07:12:17.923106Z"
+   "checked_at": "2027-01-01T07:33:03.967512Z"
   },
   {
    "id": "unit42",
@@ -283,7 +283,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://unit42.paloaltonetworks.com/feed/",
-   "checked_at": "2026-12-31T07:12:17.993472Z"
+   "checked_at": "2027-01-01T07:33:04.000831Z"
   },
   {
    "id": "datadog_security_labs",
@@ -297,7 +297,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://securitylabs.datadoghq.com/rss/feed.xml",
-   "checked_at": "2026-12-31T07:12:18.057049Z"
+   "checked_at": "2027-01-01T07:33:04.026408Z"
   },
   {
    "id": "huntress_blog",
@@ -311,7 +311,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.huntress.com/blog/rss.xml",
-   "checked_at": "2026-12-31T07:12:18.229992Z"
+   "checked_at": "2027-01-01T07:33:04.038301Z"
   },
   {
    "id": "crowdstrike_blog",
@@ -325,7 +325,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.crowdstrike.com/en-us/blog/feed",
-   "checked_at": "2026-12-31T07:12:18.799526Z"
+   "checked_at": "2027-01-01T07:33:04.118437Z"
   },
   {
    "id": "bleepingcomputer",
@@ -339,7 +339,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://www.bleepingcomputer.com/feed/",
-   "checked_at": "2026-12-31T07:12:18.921097Z"
+   "checked_at": "2027-01-01T07:33:04.160299Z"
   },
   {
    "id": "the_record",
@@ -353,7 +353,7 @@
    "status": "ok",
    "items": 5,
    "message": "5 items via https://therecord.media/feed/",
-   "checked_at": "2026-12-31T07:12:19.023297Z"
+   "checked_at": "2027-01-01T07:33:04.188564Z"
   },
   {
    "id": "the_hacker_news",
@@ -367,7 +367,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://feeds.feedburner.com/TheHackersNews",
-   "checked_at": "2026-12-31T07:12:19.125530Z"
+   "checked_at": "2027-01-01T07:33:04.288859Z"
   },
   {
    "id": "securityweek",
@@ -381,7 +381,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.securityweek.com/feed/",
-   "checked_at": "2026-12-31T07:12:19.281332Z"
+   "checked_at": "2027-01-01T07:33:04.375792Z"
   }
  ],
  "daily_top": [
@@ -769,7 +769,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.8,
     "quality": 0.73,
     "fit": 0.05
@@ -888,7 +888,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.68,
     "quality": 0.8,
     "fit": 0.05
@@ -948,101 +948,6 @@
     "why": "Nog geen duimpjes; concrete uitleg van sessiediefstal ondanks MFA, handig voor klantgesprekken."
    },
    "takeaway": "Bij adversary-in-the-middle log je echt in, maar via de aanvaller. Een code die je overtypt of goedkeurt, beschermt dan niet: de aanvaller pakt de sessie die na het inloggen ontstaat.",
-   "region": "world"
-  },
-  {
-   "id": "6947b84f5dbe",
-   "title": "Hackers compromise 4,800 GitHub accounts to steal cloud credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-compromise-4-800-github-accounts-to-steal-cloud-credentials/",
-   "source_id": "bleepingcomputer",
-   "published_at": "2026-11-12T22:25:30Z",
-   "fetched_at": "2026-11-13T01:23:10.535365Z",
-   "summary": "Een aanvaller gebruikt duizenden overgenomen GitHub-accounts om kwaadaardige workflows in projecten te zetten. Die stelen wachtwoorden, sleutels en toegang tot AWS, Azure en Google Cloud, en wissen daarna hun sporen.",
-   "personal_relevance": "Klanten met ontwikkelteams vragen zich af of hun GitHub-projecten geraakt zijn. Goede vragen: welke geheimen en cloudrollen hebben jullie workflows, en komen GitHub-auditlogs en cloudlogs in de SIEM terecht?",
-   "limitations": [
-    "Hoe de 4.837 GitHub-accounts zijn overgenomen, is niet bekend.",
-    "Wie achter de campagne zit, is onbekend; de onderzoekers zien alleen overeenkomsten met de GhostAction-campagne uit 2025.",
-    "Niet elke afgetaste repository heeft het script echt uitgevoerd; hoeveel cloudomgevingen daadwerkelijk zijn binnengedrongen, is niet bekend.",
-    "Aikido Security is een securityleverancier; de technische details komen uit zijn eigen onderzoek."
-   ],
-   "topics": [
-    "incidents_breaches",
-    "supply_chain",
-    "cloud_attacks"
-   ],
-   "groups": [
-    "incidenten",
-    "web"
-   ],
-   "relevance_score": 80,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.09,
-    "source": 0.68,
-    "quality": 0.77,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-13T01:31:00Z",
-   "reading_minutes": 4,
-   "format_version": 2,
-   "headline": "4.837 gehackte GitHub-accounts stelen geheimen uit bouwstraten",
-   "story": [
-    "Sinds 10 november gebruikt een aanvaller 4.837 gehackte GitHub-accounts om 61.764 projecten (repositories) af te tasten. De campagne heet 'wfx-loot'. Onderzoekers van Aikido Security bevestigen dat bij minstens 1.835 doelwitten geheimen zijn gestolen. Een deel van de accounts hoort bij grote organisaties en overheden. Hoe de aanvaller die accounts zelf in handen kreeg, staat niet in het artikel.",
-    "Eerst de normale werking. GitHub Actions is de CI/CD van GitHub: bij elke wijziging in een project draait automatisch een workflow. Dat is een script dat de code bouwt, test en publiceert. Om dat te kunnen, krijgt de workflow geheimen mee, zoals API-sleutels en wachtwoorden. Vaak krijgt hij ook een OIDC-token, waarmee hij zonder vast wachtwoord tijdelijk bij AWS, Azure of Google Cloud mag inloggen. Wie een workflow kan aanpassen, krijgt dus alles wat die workflow mag.",
-    "Daar mikt de aanvaller op. Met een onschuldig ogende pull request ('docs: dependency audit notes') test hij of een account schrijfrechten heeft; 92 procent van die verzoeken staat nog open. Daarna past hij een bestaande workflow aan, zet hij een nieuwe workflow op een kortlevende branch of plant hij een installatiehook in npm. Een script van ongeveer 1.500 regels verzamelt geheimen, wisselt OIDC-tokens in voor cloudsessies en maakt waar mogelijk blijvende toegangssleutels aan of past een trust policy aan. Dat is persistentie: toegang die blijft, ook als het token verloopt. Binnen een minuut draait de aanvaller alles terug en wist hij workflow-runs en logs.",
-    "Hoe zie je het? Aikido adviseert te zoeken naar een branch met de naam 'wfx-docs', naar de test-pull request en naar gaten in de nummering van workflow-runs: gewiste runs laten een sprong in de nummers achter. Is het script gedraaid, beschouw dan alle geheimen en cloudrollen van die workflows als gestolen en vervang ze direct. In de cloudlogs (en dus in een SIEM) zijn dan nieuwe gebruikers, nieuwe toegangssleutels en gewijzigde trust policies de sporen om op te letten.",
-    "Voor organisaties is de les dat de bouwstraat van software deel is van het aanvalsoppervlak. Een workflow heeft vaak meer rechten in de cloud dan een gewone medewerker. Bovendien publiceerden een paar projecten automatisch nieuwe pakketversies met de malware erin; zo kan zo'n aanval doorschuiven naar wie die pakketten gebruikt."
-   ],
-   "key_facts": [
-    "De campagne 'wfx-loot' begon rond 10 november 2026 om 12:45 UTC.",
-    "4.837 gehackte accounts tastten 61.764 repositories af; bij minstens 1.835 doelwitten zijn geheimen bevestigd gestolen (Aikido Security).",
-    "Ongeveer 92 procent van de test-pull requests met de titel 'docs: dependency audit notes' stond nog open.",
-    "Het script wisselde GitHub OIDC-tokens in voor tijdelijke sessies bij AWS, Azure en GCP en kon waar rechten het toelieten blijvende sleutels maken of trust policies aanpassen.",
-    "De aanvaller draaide wijzigingen binnen een minuut terug en wiste workflow-runs en logs.",
-    "Via automatisch publiceren kwam de malware in een Packagist-pakket (digitalelvis/neuronai-studio 3.14.3) en een Go-module (github.com/onuragtas/docker-env v1.0.278 en v1.0.280)."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Zo kan een gat in de nummering van workflow-runs eruitzien. Runs 413 en 414 ontbreken: de aanvaller wiste ze na afloop. Juist het gat is het spoor.",
-    "language": "text",
-    "code": "Workflow-runs van 'build.yml'\n#416  push   main          geslaagd   11 nov 09:02\n#415  push   main          geslaagd   10 nov 17:40\n#412  push   main          geslaagd   10 nov 11:15\n#411  pull   feature/ui    geslaagd   09 nov 16:22",
-    "note": "Nagebouwd voorbeeld; de nummers en tijden zijn verzonnen."
-   },
-   "terms": [
-    {
-     "term": "CI/CD",
-     "explanation": "De automatische straat waarin software wordt gebouwd, getest en uitgerold. Wie die beheerst, kan code in productie krijgen."
-    },
-    {
-     "term": "workflow",
-     "explanation": "Een script in GitHub Actions dat automatisch draait bij een wijziging, bijvoorbeeld om code te bouwen, te testen of te publiceren."
-    },
-    {
-     "term": "OIDC-token",
-     "explanation": "Een kortlevend digitaal bewijs dat een workflow aan een clouddienst laat zien. De cloud vertrouwt dat bewijs en geeft tijdelijk toegang, zonder vast wachtwoord."
-    },
-    {
-     "term": "trust policy",
-     "explanation": "Een regel bij een rol in AWS die zegt welke andere accounts die rol mogen aannemen. Het is de gastenlijst van de rol."
-    },
-    {
-     "term": "persistentie",
-     "explanation": "Maatregelen van een aanvaller om toegang te houden, ook na een herstart of een wachtwoordwissel (persistence)."
-    },
-    {
-     "term": "pull request",
-     "explanation": "Een voorstel om een wijziging aan een project toe te voegen. De eigenaar kan het bekijken en goedkeuren of afwijzen."
-    }
-   ],
-   "soort": "incident",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; technische aanval op bouwstraten en cloud, met concrete sporen voor detectie."
-   },
-   "takeaway": "Een workflow in een bouwstraat draait met de geheimen en cloudrechten die hij nodig heeft. Wie de workflow kan aanpassen, krijgt die rechten erbij, ook als de toegang via kortlevende tokens loopt.",
    "region": "world"
   },
   {
@@ -1178,7 +1083,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.06,
+    "recency": 0.05,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -2131,102 +2036,99 @@
    "patch_status": "patch_beschikbaar"
   },
   {
-   "id": "e05f7a78ce38",
-   "title": "PostgreSQL Patches 52 Flaws, Including 22-Year-Old Bug Enabling Authenticated RCE",
-   "url": "https://thehackernews.com/2026/11/postgresql-patches-52-flaws-including.html",
-   "source_id": "the_hacker_news",
-   "published_at": "2026-11-13T16:53:08Z",
-   "fetched_at": "2026-11-14T01:23:29.055944Z",
-   "summary": "Via CVE-2026-6460 kan een databasegebruiker die objecten mag maken code uitvoeren op de server. De update helpt pas helemaal als ook C-extensies opnieuw worden gebouwd.",
-   "personal_relevance": "Bij klanten met PostgreSQL is de vraag niet alleen 'is er gepatcht?', maar ook 'zijn de C-extensies herbouwd?'. Dat ziet een versiescan niet.",
+   "id": "6947b84f5dbe",
+   "title": "Hackers compromise 4,800 GitHub accounts to steal cloud credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-compromise-4-800-github-accounts-to-steal-cloud-credentials/",
+   "source_id": "bleepingcomputer",
+   "published_at": "2026-11-12T22:25:30Z",
+   "fetched_at": "2026-11-13T01:23:10.535365Z",
+   "summary": "Een aanvaller gebruikt duizenden overgenomen GitHub-accounts om kwaadaardige workflows in projecten te zetten. Die stelen wachtwoorden, sleutels en toegang tot AWS, Azure en Google Cloud, en wissen daarna hun sporen.",
+   "personal_relevance": "Klanten met ontwikkelteams vragen zich af of hun GitHub-projecten geraakt zijn. Goede vragen: welke geheimen en cloudrollen hebben jullie workflows, en komen GitHub-auditlogs en cloudlogs in de SIEM terecht?",
    "limitations": [
-    "Het artikel van The Hacker News kon niet direct worden geopend; de uitleg steunt op de adviezen en release notes van PostgreSQL en een ingekorte overname van het artikel.",
-    "Welke extensies codeaanpassingen nodig hebben, staat niet in de gelezen bronnen.",
-    "De ouderdom van 22 jaar komt uit het nieuwsbericht en staat niet in het officiële advies.",
-    "Over misbruik zeggen de adviezen niets; geen misbruik bekend betekent niet dat het uitgesloten is."
-   ],
-   "official_docs": [
-    {
-     "label": "PostgreSQL: CVE-2026-6460",
-     "url": "https://www.postgresql.org/support/security/CVE-2026-6460/"
-    },
-    {
-     "label": "PostgreSQL 18.7 release notes",
-     "url": "https://www.postgresql.org/docs/release/18.7"
-    }
+    "Hoe de 4.837 GitHub-accounts zijn overgenomen, is niet bekend.",
+    "Wie achter de campagne zit, is onbekend; de onderzoekers zien alleen overeenkomsten met de GhostAction-campagne uit 2025.",
+    "Niet elke afgetaste repository heeft het script echt uitgevoerd; hoeveel cloudomgevingen daadwerkelijk zijn binnengedrongen, is niet bekend.",
+    "Aikido Security is een securityleverancier; de technische details komen uit zijn eigen onderzoek."
    ],
    "topics": [
-    "vulnerabilities_cve",
-    "vulnerability_management"
+    "incidents_breaches",
+    "supply_chain",
+    "cloud_attacks"
    ],
    "groups": [
-    "kwetsbaarheden",
-    "vm"
+    "incidenten",
+    "web"
    ],
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
     "recency": 0.09,
     "source": 0.68,
-    "quality": 0.72,
+    "quality": 0.77,
     "fit": 0.05
    },
    "decision": "included",
    "processing_status": "enriched",
    "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-14T01:36:09Z",
-   "reading_minutes": 3,
+   "processed_at": "2026-11-13T01:31:00Z",
+   "reading_minutes": 4,
    "format_version": 2,
-   "headline": "PostgreSQL dicht 52 lekken, waaronder een 22 jaar oude typefout",
+   "headline": "4.837 gehackte GitHub-accounts stelen geheimen uit bouwstraten",
    "story": [
-    "Het PostgreSQL-project bracht op 12 november updates uit voor alle ondersteunde versies: 18.7, 17.12, 16.16, 15.20 en 14.25. Ze dichten 52 beveiligingslekken. Het opvallendste is CVE-2026-6460 (CVSS 8,8). Volgens The Hacker News zit die fout al 22 jaar in de software. Tientallen andere lekken in dezelfde release hebben ook score 8,8 en kunnen eveneens tot het uitvoeren van code leiden.",
-    "Hoe werkt het? Een database bewaart gegevens met een vast type, zoals tekst of een getal. Een beheerder kan dat type later veranderen, bijvoorbeeld met ALTER ... SET DATA TYPE. Op dat moment kunnen er nog oude waarden in omloop zijn, bijvoorbeeld in variabelen van PL/pgSQL, de programmeertaal in de database. Volgens het advies hield PostgreSQL niet goed bij welk type zo'n waarde had, en een waarde zegt niet zelf wat ze is. De server leest de oude bytes dan als een ander type. Dat heet type confusion. Zo kan een gewone waarde bijvoorbeeld worden gelezen als een verwijzing naar een plek in het geheugen, en daarmee kan een aanvaller code laten uitvoeren.",
-    "Hoe urgent is het? De aanvaller moet kunnen inloggen en objecten mogen maken, zoals een tabel of een type. Hij krijgt dan de rechten van het besturingssysteemaccount waaronder de database draait. Dat is minder urgent dan een lek zonder inlog. Maar het is serieus waar veel gebruikers of applicaties een eigen databaseaccount hebben, zoals bij gedeelde databaseplatforms. De adviezen melden geen misbruik.",
-    "Wat moet je doen? Installeer de update. Een herstart met de nieuwe versie is genoeg; de database hoeft niet opnieuw te worden ingeladen. Let op een addertje: volgens de release notes vraagt volledige bescherming ook het opnieuw bouwen van C-extensies, en sommige extensies hebben codeaanpassingen nodig. Een scanner voor vulnerability management ziet wel het nieuwe versienummer, maar niet of extensies zijn herbouwd. Verder is 14.25 de laatste update van PostgreSQL 14: die versie is nu end-of-life."
+    "Sinds 10 november gebruikt een aanvaller 4.837 gehackte GitHub-accounts om 61.764 projecten (repositories) af te tasten. De campagne heet 'wfx-loot'. Onderzoekers van Aikido Security bevestigen dat bij minstens 1.835 doelwitten geheimen zijn gestolen. Een deel van de accounts hoort bij grote organisaties en overheden. Hoe de aanvaller die accounts zelf in handen kreeg, staat niet in het artikel.",
+    "Eerst de normale werking. GitHub Actions is de CI/CD van GitHub: bij elke wijziging in een project draait automatisch een workflow. Dat is een script dat de code bouwt, test en publiceert. Om dat te kunnen, krijgt de workflow geheimen mee, zoals API-sleutels en wachtwoorden. Vaak krijgt hij ook een OIDC-token, waarmee hij zonder vast wachtwoord tijdelijk bij AWS, Azure of Google Cloud mag inloggen. Wie een workflow kan aanpassen, krijgt dus alles wat die workflow mag.",
+    "Daar mikt de aanvaller op. Met een onschuldig ogende pull request ('docs: dependency audit notes') test hij of een account schrijfrechten heeft; 92 procent van die verzoeken staat nog open. Daarna past hij een bestaande workflow aan, zet hij een nieuwe workflow op een kortlevende branch of plant hij een installatiehook in npm. Een script van ongeveer 1.500 regels verzamelt geheimen, wisselt OIDC-tokens in voor cloudsessies en maakt waar mogelijk blijvende toegangssleutels aan of past een trust policy aan. Dat is persistentie: toegang die blijft, ook als het token verloopt. Binnen een minuut draait de aanvaller alles terug en wist hij workflow-runs en logs.",
+    "Hoe zie je het? Aikido adviseert te zoeken naar een branch met de naam 'wfx-docs', naar de test-pull request en naar gaten in de nummering van workflow-runs: gewiste runs laten een sprong in de nummers achter. Is het script gedraaid, beschouw dan alle geheimen en cloudrollen van die workflows als gestolen en vervang ze direct. In de cloudlogs (en dus in een SIEM) zijn dan nieuwe gebruikers, nieuwe toegangssleutels en gewijzigde trust policies de sporen om op te letten.",
+    "Voor organisaties is de les dat de bouwstraat van software deel is van het aanvalsoppervlak. Een workflow heeft vaak meer rechten in de cloud dan een gewone medewerker. Bovendien publiceerden een paar projecten automatisch nieuwe pakketversies met de malware erin; zo kan zo'n aanval doorschuiven naar wie die pakketten gebruikt."
    ],
    "key_facts": [
-    "CVE-2026-6460 (CVSS 8,8): type confusion na ALTER ... SET DATA TYPE laat een objectmaker code uitvoeren als het besturingssysteemaccount van de database (PostgreSQL-advies).",
-    "Opgelost in 18.7, 17.12, 16.16, 15.20 en 14.25, uitgebracht op 12 november 2026; de release dicht 52 beveiligingslekken.",
-    "Release notes 18.7: volledige bescherming vereist het herbouwen van C-extensies, sommige extensies vragen codewijzigingen; de nieuwe instelling composite_type_mismatch kan de controles uitzetten, met beveiligingsrisico.",
-    "Melders volgens de release notes onder meer Mehmet Ince, het OpenAI Security Research Team, het Anthropic OSS-programma en Ada Logics.",
-    "Veel andere lekken in dezelfde release (CVSS 8,8) leiden ook tot code-uitvoering, onder meer use-after-free-fouten in plperl en pltcl.",
-    "14.25 is de laatste release van PostgreSQL 14; The Hacker News noemt de fout 22 jaar oud."
+    "De campagne 'wfx-loot' begon rond 10 november 2026 om 12:45 UTC.",
+    "4.837 gehackte accounts tastten 61.764 repositories af; bij minstens 1.835 doelwitten zijn geheimen bevestigd gestolen (Aikido Security).",
+    "Ongeveer 92 procent van de test-pull requests met de titel 'docs: dependency audit notes' stond nog open.",
+    "Het script wisselde GitHub OIDC-tokens in voor tijdelijke sessies bij AWS, Azure en GCP en kon waar rechten het toelieten blijvende sleutels maken of trust policies aanpassen.",
+    "De aanvaller draaide wijzigingen binnen een minuut terug en wiste workflow-runs en logs.",
+    "Via automatisch publiceren kwam de malware in een Packagist-pakket (digitalelvis/neuronai-studio 3.14.3) en een Go-module (github.com/onuragtas/docker-env v1.0.278 en v1.0.280)."
    ],
    "article_type": "nieuws",
    "showcase": {
-    "caption": "Twee gewone beheerqueries om na de update te controleren. De eerste toont de draaiende versie (moet 18.7, 17.12, 16.16, 15.20 of 14.25 of hoger zijn). De tweede toont welke extensies geïnstalleerd zijn: dat is je lijst om na te lopen of de C-extensies zijn herbouwd.",
-    "language": "sql",
-    "code": "-- Welke versie draait er?\nSELECT version();\n\n-- Welke extensies zijn geïnstalleerd?\nSELECT extname, extversion FROM pg_extension ORDER BY extname;",
-    "note": "Deze queries lezen alleen informatie. Of een extensie in C is geschreven, staat in de documentatie van die extensie."
+    "caption": "Zo kan een gat in de nummering van workflow-runs eruitzien. Runs 413 en 414 ontbreken: de aanvaller wiste ze na afloop. Juist het gat is het spoor.",
+    "language": "text",
+    "code": "Workflow-runs van 'build.yml'\n#416  push   main          geslaagd   11 nov 09:02\n#415  push   main          geslaagd   10 nov 17:40\n#412  push   main          geslaagd   10 nov 11:15\n#411  pull   feature/ui    geslaagd   09 nov 16:22",
+    "note": "Nagebouwd voorbeeld; de nummers en tijden zijn verzonnen."
    },
    "terms": [
     {
-     "term": "PL/pgSQL",
-     "explanation": "De ingebouwde programmeertaal van PostgreSQL. Ontwikkelaars schrijven er functies mee die in de database zelf draaien."
+     "term": "CI/CD",
+     "explanation": "De automatische straat waarin software wordt gebouwd, getest en uitgerold. Wie die beheerst, kan code in productie krijgen."
     },
     {
-     "term": "type confusion",
-     "explanation": "Een fout waarbij software gegevens van het ene type leest alsof het een ander type is. Zo kan een getal per ongeluk als geheugenadres worden gebruikt, wat een aanvaller kan misbruiken."
+     "term": "workflow",
+     "explanation": "Een script in GitHub Actions dat automatisch draait bij een wijziging, bijvoorbeeld om code te bouwen, te testen of te publiceren."
     },
     {
-     "term": "C-extensies",
-     "explanation": "Uitbreidingen van PostgreSQL die in de programmeertaal C zijn geschreven en tot een programma zijn omgezet. Ze draaien in de database zelf en moeten passen bij de versie van de kern."
+     "term": "OIDC-token",
+     "explanation": "Een kortlevend digitaal bewijs dat een workflow aan een clouddienst laat zien. De cloud vertrouwt dat bewijs en geeft tijdelijk toegang, zonder vast wachtwoord."
     },
     {
-     "term": "end-of-life",
-     "explanation": "De fase waarin een maker een product niet meer ondersteunt. Er komen geen updates meer, ook niet voor nieuwe beveiligingslekken."
+     "term": "trust policy",
+     "explanation": "Een regel bij een rol in AWS die zegt welke andere accounts die rol mogen aannemen. Het is de gastenlijst van de rol."
+    },
+    {
+     "term": "persistentie",
+     "explanation": "Maatregelen van een aanvaller om toegang te houden, ook na een herstart of een wachtwoordwissel (persistence)."
+    },
+    {
+     "term": "pull request",
+     "explanation": "Een voorstel om een wijziging aan een project toe te voegen. De eigenaar kan het bekijken en goedkeuren of afwijzen."
     }
    ],
-   "learning": "Vulnerability management en prioriteren",
-   "soort": "kwetsbaarheid",
+   "soort": "incident",
    "fit": {
     "score": 0.55,
-    "why": "Nog geen duimpjes; databaselek met een concrete valkuil voor vulnerability management."
+    "why": "Nog geen duimpjes; technische aanval op bouwstraten en cloud, met concrete sporen voor detectie."
    },
-   "takeaway": "Type confusion ontstaat als software bytes leest als een ander type dan waarmee ze zijn geschreven. Een fix in de kern helpt soms pas helemaal als ook de onderdelen die erop aansluiten opnieuw worden gebouwd.",
-   "region": "world",
-   "exploitation": "geen_misbruik_bekend",
-   "patch_status": "patch_beschikbaar"
+   "takeaway": "Een workflow in een bouwstraat draait met de geheimen en cloudrechten die hij nodig heeft. Wie de workflow kan aanpassen, krijgt die rechten erbij, ook als de toegang via kortlevende tokens loopt.",
+   "region": "world"
   },
   {
    "id": "30b15a7c5706",
@@ -2520,7 +2422,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.07,
+    "recency": 0.06,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.0
@@ -2614,7 +2516,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.68,
     "quality": 0.7,
     "fit": 0.05
@@ -2907,7 +2809,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.68,
     "quality": 0.7,
     "fit": 0.05
@@ -2975,6 +2877,99 @@
    },
    "takeaway": "Een verbinding die van binnen naar buiten wordt opgezet, omzeilt inkomende firewallregels. Daarom is het beperken en bewaken van uitgaand verkeer van servers net zo belangrijk als het afschermen van inkomend verkeer.",
    "region": "world"
+  },
+  {
+   "id": "1acaa8e77a2e",
+   "title": "New SignDrop Zero-Day Exploit Turns Windows CLFS Security Feature Into SYSTEM Access",
+   "url": "https://thehackernews.com/2026/11/new-signdrop-zero-day-exploit-turns.html",
+   "source_id": "the_hacker_news",
+   "published_at": "2026-11-12T17:50:27Z",
+   "fetched_at": "2026-11-13T01:23:10.741225Z",
+   "summary": "Openbare aanvalscode laat een gewone Windows-gebruiker SYSTEM-rechten krijgen via de CLFS-driver en Microsoft Defender. Er is nog geen CVE en geen patch; misbruik is niet gemeld.",
+   "personal_relevance": "Klanten vragen bij zo'n zero-day zonder patch wat ze nu kunnen doen. Het eerlijke antwoord: het is een tweede stap, dus detectie van de eerste toegang en van plotselinge SYSTEM-rechten telt meer dan paniek over deze ene fout.",
+   "limitations": [
+    "Microsoft heeft de fout niet bevestigd; de technische beschrijving komt van de onderzoeker zelf.",
+    "De claim dat het werkt met elke antimalwaredienst met hoge rechten, is niet getest.",
+    "Of en wanneer er een patch komt, is onbekend.",
+    "De bron noemt geen concrete logkenmerken om SignDrop zelf te herkennen."
+   ],
+   "topics": [
+    "vulnerabilities_cve",
+    "attack_techniques",
+    "siem_detection"
+   ],
+   "groups": [
+    "kwetsbaarheden",
+    "aanvallen",
+    "detectie"
+   ],
+   "relevance_score": 78,
+   "score_parts": {
+    "topic": 1.0,
+    "recency": 0.09,
+    "source": 0.68,
+    "quality": 0.73,
+    "fit": 0.0
+   },
+   "decision": "included",
+   "processing_status": "enriched",
+   "processed_by": "Claude (geplande taak)",
+   "processed_at": "2026-11-13T01:32:30Z",
+   "reading_minutes": 4,
+   "format_version": 2,
+   "headline": "SignDrop: beveiliging van Windows-logbestanden wordt opstap naar SYSTEM",
+   "story": [
+    "Een onderzoeker die zich MSNightmare noemt, zette op GitHub 'SignDrop' online: proof of concept-code waarmee een gewone gebruiker op Windows SYSTEM-rechten zou krijgen. Dat gebeurde op de dag van de Windows-updates van november. Er is geen CVE-nummer en geen patch, en Microsoft heeft de fout nog niet bevestigd.",
+    "Eerst de normale werking. CLFS (Common Log File System) is een Windows-onderdeel dat logbestanden bijhoudt, met een driver in de kernel: clfs.sys. Omdat gemanipuleerde logbestanden een bekende aanvalsroute waren, voegde Microsoft in oktober 2025 een controle toe. De driver hangt een HMAC aan elk log, met een geheime sleutel per computer. Zo leest hij alleen logs die hij zelf schreef. Naast elk log maakt hij een begeleidend .cnpf-bestand met dezelfde rechten als het log.",
+    "Daar zit de zwakke plek. Een gewone gebruiker maakt een log met paden die hij zelf kiest. Opent een proces met hoge rechten dat log, dan maakt de driver het .cnpf-bestand aan namens dat proces. Met een symbolische koppeling, een soort doorverwijzing in Windows, stuurt de aanvaller die aanmaak naar een plek naar keuze. Het resultaat is een bestand dat SYSTEM aanmaakte, maar waarin de gewone gebruiker mag schrijven. In de gepubliceerde code is het proces met hoge rechten de antimalwaredienst van Microsoft Defender. Een beveiligingsfunctie wordt zo een opstap.",
+    "Hoe urgent is het? Dit is rechtenverhoging: de aanvaller moet al op de computer zijn. Het is dus de tweede stap van een aanval, niet de eerste. Volgens de onderzoeker zijn systemen kwetsbaar waar de CLFS-controle aan staat of in de leerstand, en dat is de standaard. Onderzoekers van 78researchlab bevestigen dat de exploit werkt, maar vinden hem niet betrouwbaar genoeg voor echte aanvallen. Defender moet aan staan, en de UAC-meldingen veranderen zichtbaar. SignDrop staat niet in de KEV-lijst en misbruik is niet gemeld. Wel zijn drie eerdere Defender-lekken van dezelfde onderzoeker later misbruikt.",
+    "Wat kun je doen? Beheerders kunnen de CLFS-instelling in het register controleren. De controle uitzetten haalt je buiten bereik, maar is riskant omdat je dan een beveiliging weghaalt. Volg de updates van Microsoft. Omdat SignDrop een eerste toegang nodig heeft, blijft vroege detectie van die eerste stap, bijvoorbeeld met EDR en een SIEM, de beste verdediging."
+   ],
+   "key_facts": [
+    "SignDrop is op GitHub gepubliceerd door een onderzoeker met de naam MSNightmare, op de dag van de Windows-updates van november 2026.",
+    "Er is geen CVE en geen patch; Microsoft heeft de fout niet bevestigd en noemt hem niet in de novemberupdates.",
+    "Getest op Windows 11 26H2, een experimentele build van 26H2 en Windows Server 2025 Experimental; in scope bij CLFS-authenticatiemodus 0 (afdwingen) of 1 (leren), de standaard.",
+    "Microsoft voegde de CLFS-logauthenticatie (HMAC per computer) in oktober 2025 toe aan Windows 11 25H2 en 26H1 en Windows Server 2025.",
+    "Heewon Song van 78researchlab bevestigde dat de exploit werkt, maar noemt hem niet betrouwbaar genoeg; Defender moet aan staan en UAC-meldingen veranderen zichtbaar.",
+    "SignDrop staat niet in de KEV-lijst van CISA en er zijn geen aanvallen gemeld; drie eerdere Defender-lekken van dezelfde onderzoeker zijn wel misbruikt."
+   ],
+   "article_type": "nieuws",
+   "terms": [
+    {
+     "term": "SYSTEM-rechten",
+     "explanation": "De hoogste rechten op een Windows-computer, nog boven die van een gewone beheerder."
+    },
+    {
+     "term": "driver",
+     "explanation": "Een programma dat diep in het besturingssysteem draait, met de hoogste rechten. Een fout in een driver is daarom een geliefd doelwit voor rechtenverhoging."
+    },
+    {
+     "term": "HMAC",
+     "explanation": "Een cryptografische controlecode die aan gegevens wordt gehangen. Alleen wie de geheime sleutel kent, kan een geldige code maken; zo zie je of iets is nagemaakt of aangepast."
+    },
+    {
+     "term": "symbolische koppeling",
+     "explanation": "Een verwijzing die zegt: 'dit pad is eigenlijk dat andere pad'. Wie zo'n verwijzing slim zet, kan een programma ongemerkt naar een andere plek laten schrijven."
+    },
+    {
+     "term": "rechtenverhoging",
+     "explanation": "Een aanval waarbij iemand met beperkte rechten zichzelf meer rechten geeft, bijvoorbeeld van gewone gebruiker naar beheerder (privilege escalation)."
+    },
+    {
+     "term": "UAC",
+     "explanation": "User Account Control: de Windows-melding die vraagt of een programma wijzigingen mag aanbrengen. Hij beschermt tegen ongemerkt beheerdersgebruik."
+    }
+   ],
+   "learning": "Aanvalstechnieken uitgelegd",
+   "soort": "kwetsbaarheid",
+   "fit": {
+    "score": 0.5,
+    "why": "Nog geen duimpjes; diepe uitleg van rechtenverhoging in Windows, zonder direct misbruik."
+   },
+   "takeaway": "Rechtenverhoging misbruikt vaak een proces met hoge rechten dat iets doet namens een gewone gebruiker. Kan de gebruiker bepalen wáár dat proces een bestand aanmaakt, dan kan hij de hoge rechten van dat proces lenen.",
+   "region": "world",
+   "exploitation": "poc_openbaar",
+   "patch_status": "geen_patch"
   },
   {
    "id": "1838248a60d9",
@@ -3197,7 +3192,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.06,
+    "recency": 0.05,
     "source": 0.8,
     "quality": 0.6,
     "fit": 0.0
@@ -3393,7 +3388,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.51,
     "quality": 0.7,
     "fit": 0.05
@@ -3855,7 +3850,7 @@
    "relevance_score": 75,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.07,
+    "recency": 0.06,
     "source": 0.68,
     "quality": 0.63,
     "fit": 0.0
@@ -3944,7 +3939,7 @@
    "relevance_score": 75,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.51,
     "quality": 0.7,
     "fit": 0.0
@@ -4983,17 +4978,6 @@
    ]
   },
   {
-   "term": "C-extensies",
-   "explanation": "Uitbreidingen van PostgreSQL die in de programmeertaal C zijn geschreven en tot een programma zijn omgezet. Ze draaien in de database zelf en moeten passen bij de versie van de kern.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "e05f7a78ce38",
-     "title": "PostgreSQL dicht 52 lekken, waaronder een 22 jaar oude typefout"
-    }
-   ]
-  },
-  {
    "term": "C2",
    "explanation": "Command and control: de server waarmee een aanvaller zijn malware opdrachten geeft en gegevens terugkrijgt.",
    "refs": [
@@ -5294,6 +5278,17 @@
    ]
   },
   {
+   "term": "driver",
+   "explanation": "Een programma dat diep in het besturingssysteem draait, met de hoogste rechten. Een fout in een driver is daarom een geliefd doelwit voor rechtenverhoging.",
+   "refs": [
+    {
+     "kind": "a",
+     "id": "1acaa8e77a2e",
+     "title": "SignDrop: beveiliging van Windows-logbestanden wordt opstap naar SYSTEM"
+    }
+   ]
+  },
+  {
    "term": "EdgeTransport.exe",
    "explanation": "Het Windows-proces van Exchange dat de mailstroom verwerkt: inkomende en uitgaande berichten gaan erdoorheen. Code die daarin draait, ziet dus alle mail.",
    "refs": [
@@ -5335,11 +5330,6 @@
    "term": "end-of-life",
    "explanation": "De fase waarin een maker een product niet meer ondersteunt. Er komen geen updates meer, ook niet voor nieuwe beveiligingslekken.",
    "refs": [
-    {
-     "kind": "a",
-     "id": "e05f7a78ce38",
-     "title": "PostgreSQL dicht 52 lekken, waaronder een 22 jaar oude typefout"
-    },
     {
      "kind": "a",
      "id": "ce55129e00e3",
@@ -5480,6 +5470,17 @@
      "kind": "a",
      "id": "ce0b470d4dea",
      "title": "SAP dicht vier lekken met de maximale score 10.0, inloggen niet nodig"
+    }
+   ]
+  },
+  {
+   "term": "HMAC",
+   "explanation": "Een cryptografische controlecode die aan gegevens wordt gehangen. Alleen wie de geheime sleutel kent, kan een geldige code maken; zo zie je of iets is nagemaakt of aangepast.",
+   "refs": [
+    {
+     "kind": "a",
+     "id": "1acaa8e77a2e",
+     "title": "SignDrop: beveiliging van Windows-logbestanden wordt opstap naar SYSTEM"
     }
    ]
   },
@@ -5989,17 +5990,6 @@
    ]
   },
   {
-   "term": "PL/pgSQL",
-   "explanation": "De ingebouwde programmeertaal van PostgreSQL. Ontwikkelaars schrijven er functies mee die in de database zelf draaien.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "e05f7a78ce38",
-     "title": "PostgreSQL dicht 52 lekken, waaronder een 22 jaar oude typefout"
-    }
-   ]
-  },
-  {
    "term": "plug-in",
    "explanation": "Een uitbreiding voor WordPress die extra functies toevoegt. Plug-ins draaien als PHP-code op de server, dus wie er een mag installeren, kan code laten draaien.",
    "refs": [
@@ -6105,6 +6095,11 @@
      "kind": "a",
      "id": "c0eea237828e",
      "title": "Check Point-gateways via PHP2Shell gehackt, daarna ESXi gewist"
+    },
+    {
+     "kind": "a",
+     "id": "1acaa8e77a2e",
+     "title": "SignDrop: beveiliging van Windows-logbestanden wordt opstap naar SYSTEM"
     }
    ]
   },
@@ -6517,9 +6512,25 @@
    ]
   },
   {
+   "term": "symbolische koppeling",
+   "explanation": "Een verwijzing die zegt: 'dit pad is eigenlijk dat andere pad'. Wie zo'n verwijzing slim zet, kan een programma ongemerkt naar een andere plek laten schrijven.",
+   "refs": [
+    {
+     "kind": "a",
+     "id": "1acaa8e77a2e",
+     "title": "SignDrop: beveiliging van Windows-logbestanden wordt opstap naar SYSTEM"
+    }
+   ]
+  },
+  {
    "term": "SYSTEM-rechten",
    "explanation": "De hoogste rechten op een Windows-computer, nog boven die van een gewone beheerder.",
    "refs": [
+    {
+     "kind": "a",
+     "id": "1acaa8e77a2e",
+     "title": "SignDrop: beveiliging van Windows-logbestanden wordt opstap naar SYSTEM"
+    },
     {
      "kind": "a",
      "id": "875e59480304",
@@ -6636,13 +6647,13 @@
    ]
   },
   {
-   "term": "type confusion",
-   "explanation": "Een fout waarbij software gegevens van het ene type leest alsof het een ander type is. Zo kan een getal per ongeluk als geheugenadres worden gebruikt, wat een aanvaller kan misbruiken.",
+   "term": "UAC",
+   "explanation": "User Account Control: de Windows-melding die vraagt of een programma wijzigingen mag aanbrengen. Hij beschermt tegen ongemerkt beheerdersgebruik.",
    "refs": [
     {
      "kind": "a",
-     "id": "e05f7a78ce38",
-     "title": "PostgreSQL dicht 52 lekken, waaronder een 22 jaar oude typefout"
+     "id": "1acaa8e77a2e",
+     "title": "SignDrop: beveiliging van Windows-logbestanden wordt opstap naar SYSTEM"
     }
    ]
   },
@@ -7096,6 +7107,22 @@
      "overgeslagen": 5
     }
    },
+   "uitleggen": {
+    "status": "ok",
+    "summary": "Ingehaald door de inhaalrun: 5 artikelen uitgelegd (APT29-aanval op telefoons via een gekaapt analysescript, misbruikt Barracuda-lek, kritiek Android-lek, kaping van Sogou-verkeer en het FBI-advies over ARTEX) en 5 overgeslagen, waarvan 4 als dubbel nieuws.",
+    "finished_at": "2026-11-16T05:01:13Z",
+    "problems": [
+     "Directe links moesten eerst via een zoekopdracht worden gevonden.",
+     "Het TSMC-artikel van BleepingComputer gaf twee keer een serverfout; overgeslagen op basis van een ander verslag (incident zonder technische inhoud).",
+     "Het FBI-advies over ARTEX en het onderzoek van Sekoia waren niet direct te openen; de uitleg volgt de nieuwsberichten."
+    ],
+    "counts": {
+     "uitgelegd": 5,
+     "overgeslagen": 5,
+     "overgeslagen_zonder_openen": 3,
+     "niet_te_lezen": 0
+    }
+   },
    "verdiepen": {
     "status": "ok",
     "summary": "Gisteren is geen verdieping gekozen, dus vandaag geen verdieping; 5 nieuwe keuzes klaargezet.",
@@ -7115,22 +7142,6 @@
      "trends": 3,
      "interesses_aangepast": 0,
      "begrippen_aangevuld": 0
-    }
-   },
-   "uitleggen": {
-    "status": "ok",
-    "summary": "Ingehaald door de inhaalrun: 5 artikelen uitgelegd (APT29-aanval op telefoons via een gekaapt analysescript, misbruikt Barracuda-lek, kritiek Android-lek, kaping van Sogou-verkeer en het FBI-advies over ARTEX) en 5 overgeslagen, waarvan 4 als dubbel nieuws.",
-    "finished_at": "2026-11-16T05:01:13Z",
-    "problems": [
-     "Directe links moesten eerst via een zoekopdracht worden gevonden.",
-     "Het TSMC-artikel van BleepingComputer gaf twee keer een serverfout; overgeslagen op basis van een ander verslag (incident zonder technische inhoud).",
-     "Het FBI-advies over ARTEX en het onderzoek van Sekoia waren niet direct te openen; de uitleg volgt de nieuwsberichten."
-    ],
-    "counts": {
-     "uitgelegd": 5,
-     "overgeslagen": 5,
-     "overgeslagen_zonder_openen": 3,
-     "niet_te_lezen": 0
     }
    }
   }
@@ -7156,13 +7167,13 @@
  ],
  "quality_report": {
   "fetched_items": 310,
-  "unique_after_dedupe": 2373,
+  "unique_after_dedupe": 2408,
   "merged_duplicates": 0,
   "shown": 39,
   "decisions": {
-   "included": 767,
-   "below_threshold": 744,
-   "no_topic": 694,
+   "included": 778,
+   "below_threshold": 756,
+   "no_topic": 706,
    "excluded": 152,
    "source_cap": 16
   },
@@ -7174,8 +7185,8 @@
    "kwetsbaarheden": 19,
    "detectie": 3,
    "ti": 4,
-   "incidenten": 7,
    "aanvallen": 4,
+   "incidenten": 7,
    "vm": 2
   },
   "per_source": {
@@ -7245,7 +7256,7 @@
    "api_key_present": false,
    "processed": 0,
    "failed": [],
-   "skipped_no_key": 1472
+   "skipped_no_key": 1495
   },
   "queue_size": 10,
   "invalid_enrichment": [],
@@ -7261,7 +7272,7 @@
     "title": "NCSC-2026-0602 [1.00] [H/H] kwetsbaarheden verholpen in HaloPSA",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0602",
-    "relevance_score": 88,
+    "relevance_score": 87,
     "decision": "included",
     "excluded_by": []
    },
@@ -7269,47 +7280,17 @@
     "title": "NCSC-2026-0601 [1.00] [M/H] Kwetsbaarheden verholpen in PaperCut MF/NG door PaperCut",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0601",
-    "relevance_score": 88,
+    "relevance_score": 87,
     "decision": "excluded",
     "excluded_by": [
      "ncsc_lower_likelihood"
     ]
    },
    {
-    "title": "NCSC-2026-0600 [1.00] [M/H] Kwetsbaarheden verholpen in IBM Langflow OSS",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0600",
-    "relevance_score": 85,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0599 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0599",
-    "relevance_score": 85,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0598 [1.00] [M/H] Kwetsbaarheden verholpen in Tanium producten",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0598",
-    "relevance_score": 85,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0597 [1.00] [H/H] kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0597",
-    "relevance_score": 85,
+    "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+    "source_id": "unit42",
+    "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+    "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
    },
@@ -7324,9 +7305,39 @@
     ]
    },
    {
-    "title": "Antivirusbedrijf Trend Micro getroffen door datalek na hack van IIS-server",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/966066/Antivirusbedrijf+Trend+Micro+getroffen+door+datalek+na+hack+van+IIS-server?channel=rss",
+    "title": "NCSC-2026-0600 [1.00] [M/H] Kwetsbaarheden verholpen in IBM Langflow OSS",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0600",
+    "relevance_score": 84,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0599 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0599",
+    "relevance_score": 84,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0598 [1.00] [M/H] Kwetsbaarheden verholpen in Tanium producten",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0598",
+    "relevance_score": 84,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0597 [1.00] [H/H] kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0597",
     "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
@@ -7340,41 +7351,41 @@
     "excluded_by": []
    },
    {
-    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-    "relevance_score": 83,
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
     "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-    "relevance_score": 83,
+    "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
     "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-    "relevance_score": 83,
+    "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
     "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-    "relevance_score": 83,
+    "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+    "title": "Antivirusbedrijf Trend Micro getroffen door datalek na hack van IIS-server",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/966066/Antivirusbedrijf+Trend+Micro+getroffen+door+datalek+na+hack+van+IIS-server?channel=rss",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
@@ -7404,40 +7415,52 @@
     "excluded_by": []
    },
    {
-    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0588 [1.00] [M/H] Kwetsbaarheden verholpen in PHP",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0588",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0587 [1.00] [H/H] Kwetsbaarheid verholpen in Barracuda Email Security Gateway",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0587",
-    "relevance_score": 82,
+    "title": "Zoho confirms data breach after hackers compromise employee accounts",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0586 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Fusion Middleware",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0586",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
+    "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+    "source_id": "the_record",
+    "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
    },
    {
     "title": "NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak",
@@ -7512,30 +7535,6 @@
     "excluded_by": []
    },
    {
-    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
     "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
     "source_id": "the_hacker_news",
     "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
@@ -7552,17 +7551,41 @@
     "excluded_by": []
    },
    {
-    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
     "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
     "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
     "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
@@ -7576,9 +7599,9 @@
     "excluded_by": []
    },
    {
-    "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
-    "source_id": "securityweek",
-    "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
     "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
@@ -7742,54 +7765,40 @@
     "excluded_by": []
    },
    {
-    "title": "Red Hat Investigating Ansible Galaxy Hack",
-    "source_id": "securityweek",
-    "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-    "relevance_score": 81,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-    "source_id": "securityweek",
-    "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-    "relevance_score": 81,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-    "source_id": "securityweek",
-    "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
-    "relevance_score": 81,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
-    "source_id": "securityweek",
-    "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
-    "relevance_score": 81,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Defending against a critical JSON.parse vulnerability in Node.js",
-    "source_id": "microsoft_threat_intel",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
-    "relevance_score": 80,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0563 [1.00] [M/H] Kwetsbaarheden verholpen in SolarWinds Web Help Desk",
+    "title": "NCSC-2026-0588 [1.00] [M/H] Kwetsbaarheden verholpen in PHP",
     "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0563",
-    "relevance_score": 80,
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0588",
+    "relevance_score": 81,
     "decision": "excluded",
     "excluded_by": [
      "ncsc_lower_likelihood"
     ]
+   },
+   {
+    "title": "NCSC-2026-0587 [1.00] [H/H] Kwetsbaarheid verholpen in Barracuda Email Security Gateway",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0587",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "NCSC-2026-0586 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Fusion Middleware",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0586",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
    }
   ],
   "topics_without_source": []
