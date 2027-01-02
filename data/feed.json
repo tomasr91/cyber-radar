@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T07:32:59.219798Z",
+ "generated_at": "2027-01-02T06:59:22.848928Z",
  "mode": "partial",
  "mode_note": "17 van 18 feeds opgehaald; zie bronstatus.",
  "last_article_added_at": "2026-11-16T05:10:00Z",
- "last_successful_update": "2027-01-01T07:32:59.219798Z",
+ "last_successful_update": "2027-01-02T06:59:22.848928Z",
  "groups": [
   {
    "id": "incidenten",
@@ -143,7 +143,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.security.nl/rss/headlines.xml",
-   "checked_at": "2027-01-01T07:32:59.253936Z"
+   "checked_at": "2027-01-02T06:59:22.907913Z"
   },
   {
    "id": "ncsc_nl_advisories",
@@ -157,7 +157,7 @@
    "status": "ok",
    "items": 25,
    "message": "25 items via https://advisories.ncsc.nl/rss/advisories",
-   "checked_at": "2027-01-01T07:32:59.851771Z"
+   "checked_at": "2027-01-02T06:59:23.365857Z"
   },
   {
    "id": "fox_it",
@@ -171,7 +171,7 @@
    "status": "failed",
    "items": 0,
    "message": "HTTP 404 bij https://blog.fox-it.com/feed/",
-   "checked_at": "2027-01-01T07:33:00.328779Z"
+   "checked_at": "2027-01-02T06:59:23.924587Z"
   },
   {
    "id": "divd",
@@ -185,7 +185,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.divd.nl/index.xml",
-   "checked_at": "2027-01-01T07:33:00.726096Z"
+   "checked_at": "2027-01-02T06:59:24.344434Z"
   },
   {
    "id": "watchtowr_labs",
@@ -199,7 +199,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://labs.watchtowr.com/rss/",
-   "checked_at": "2027-01-01T07:33:02.036928Z"
+   "checked_at": "2027-01-02T06:59:25.115117Z"
   },
   {
    "id": "dfir_report",
@@ -213,7 +213,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://thedfirreport.com/feed/",
-   "checked_at": "2027-01-01T07:33:02.054600Z"
+   "checked_at": "2027-01-02T06:59:25.244329Z"
   },
   {
    "id": "cisco_talos",
@@ -227,7 +227,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://blog.talosintelligence.com/rss/",
-   "checked_at": "2027-01-01T07:33:02.094462Z"
+   "checked_at": "2027-01-02T06:59:25.318526Z"
   },
   {
    "id": "project_zero",
@@ -241,7 +241,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://googleprojectzero.blogspot.com/feeds/posts/default",
-   "checked_at": "2027-01-01T07:33:02.150435Z"
+   "checked_at": "2027-01-02T06:59:25.367724Z"
   },
   {
    "id": "google_threat_intel",
@@ -255,7 +255,7 @@
    "status": "ok",
    "items": 20,
    "message": "20 items via https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
-   "checked_at": "2027-01-01T07:33:02.378270Z"
+   "checked_at": "2027-01-02T06:59:25.577874Z"
   },
   {
    "id": "microsoft_threat_intel",
@@ -269,7 +269,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
-   "checked_at": "2027-01-01T07:33:03.967512Z"
+   "checked_at": "2027-01-02T06:59:26.987689Z"
   },
   {
    "id": "unit42",
@@ -283,7 +283,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://unit42.paloaltonetworks.com/feed/",
-   "checked_at": "2027-01-01T07:33:04.000831Z"
+   "checked_at": "2027-01-02T06:59:27.146684Z"
   },
   {
    "id": "datadog_security_labs",
@@ -297,7 +297,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://securitylabs.datadoghq.com/rss/feed.xml",
-   "checked_at": "2027-01-01T07:33:04.026408Z"
+   "checked_at": "2027-01-02T06:59:27.186850Z"
   },
   {
    "id": "huntress_blog",
@@ -311,7 +311,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://www.huntress.com/blog/rss.xml",
-   "checked_at": "2027-01-01T07:33:04.038301Z"
+   "checked_at": "2027-01-02T06:59:27.274861Z"
   },
   {
    "id": "crowdstrike_blog",
@@ -325,7 +325,7 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.crowdstrike.com/en-us/blog/feed",
-   "checked_at": "2027-01-01T07:33:04.118437Z"
+   "checked_at": "2027-01-02T06:59:27.609436Z"
   },
   {
    "id": "bleepingcomputer",
@@ -339,7 +339,7 @@
    "status": "ok",
    "items": 15,
    "message": "15 items via https://www.bleepingcomputer.com/feed/",
-   "checked_at": "2027-01-01T07:33:04.160299Z"
+   "checked_at": "2027-01-02T06:59:27.772175Z"
   },
   {
    "id": "the_record",
@@ -353,7 +353,7 @@
    "status": "ok",
    "items": 5,
    "message": "5 items via https://therecord.media/feed/",
-   "checked_at": "2027-01-01T07:33:04.188564Z"
+   "checked_at": "2027-01-02T06:59:27.834257Z"
   },
   {
    "id": "the_hacker_news",
@@ -367,7 +367,7 @@
    "status": "ok",
    "items": 30,
    "message": "30 items via https://feeds.feedburner.com/TheHackersNews",
-   "checked_at": "2027-01-01T07:33:04.288859Z"
+   "checked_at": "2027-01-02T06:59:27.990934Z"
   },
   {
    "id": "securityweek",
@@ -381,267 +381,17 @@
    "status": "ok",
    "items": 10,
    "message": "10 items via https://www.securityweek.com/feed/",
-   "checked_at": "2027-01-01T07:33:04.375792Z"
+   "checked_at": "2027-01-02T06:59:28.121068Z"
   }
  ],
  "daily_top": [
-  "df100ad46108",
-  "63028db311b2",
   "0914d818aa9e",
   "3e830a9401ea",
-  "f7cf57082e20"
+  "f7cf57082e20",
+  "c0eea237828e",
+  "9fcf62b29cf8"
  ],
  "articles": [
-  {
-   "id": "df100ad46108",
-   "title": "Ivanti dicht actief aangevallen lekken in Connect Secure vpn-servers",
-   "url": "https://www.security.nl/posting/959931/Ivanti+dicht+actief+aangevallen+lekken+in+Connect+Secure+vpn-servers?channel=rss",
-   "source_id": "security_nl",
-   "published_at": "2026-11-02T08:35:00Z",
-   "fetched_at": "2026-11-03T21:07:34.951566Z",
-   "summary": "Ivanti heeft twee nieuwe lekken in Connect Secure gedicht. Aanvallers combineerden die met een eerder lek om vpn-servers volledig over te nemen en het netwerk erachter te verkennen.",
-   "personal_relevance": "Vpn-servers zijn een vaste ingang voor aanvallers. Dit is een goed voorbeeld om met klanten te bespreken dat patchen alleen niet genoeg is als een apparaat mogelijk al gehackt was.",
-   "limitations": [
-    "Bronnen verschillen over welk CVE-nummer bij welke stap hoort en over de scores: een andere site noemt voor CVE-2026-104935 een CVSS van 8,6 en voor CVE-2026-118527 een score van 4,3; het NCSC geeft voor CVE-2026-118527 geen score.",
-    "De precieze lijst met veilige versies staat in het advies van Ivanti; dat advies konden we niet zelf openen.",
-    "Onbekend is hoeveel organisaties zijn getroffen en wie de aanvaller is. Volexity denkt met lage zekerheid aan criminelen, niet aan spionage.",
-    "Volexity zag geen daadwerkelijke laterale beweging; het uiteindelijke doel van de aanval is niet bekend."
-   ],
-   "official_docs": [
-    {
-     "label": "NCSC-2026-0416 (versie 1.0.1)",
-     "url": "https://advisories.ncsc.nl/2026/ncsc-2026-0416.html"
-    },
-    {
-     "label": "Volexity: analyse van de aanvalsketen",
-     "url": "https://www.volexity.com/blog/2026/10/13/a-series-of-unauthenticated-events-chained-exploitation-of-ivanti-connect-secure-zero-days/"
-    }
-   ],
-   "topics": [
-    "exploited_vulnerabilities",
-    "vulnerabilities_cve",
-    "attack_techniques",
-    "edge_devices"
-   ],
-   "groups": [
-    "kwetsbaarheden",
-    "aanvallen"
-   ],
-   "relevance_score": 82,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.05,
-    "source": 0.85,
-    "quality": 0.8,
-    "fit": 0.1
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-03T21:31:00Z",
-   "reading_minutes": 6,
-   "format_version": 2,
-   "headline": "Drie zero-days in Ivanti-vpn samen gebruikt om root te worden",
-   "story": [
-    "Ivanti heeft updates uitgebracht voor twee actief aangevallen kwetsbaarheden in Connect Secure: CVE-2026-111357 en CVE-2026-118527. Aanvallers gebruikten die samen met CVE-2026-104935, een lek dat Ivanti op 13 oktober al dichtte. Het NCSC werkte zijn advies op 3 november bij. Versies die na 13 oktober als veilig golden, zijn nog kwetsbaar voor de twee nieuwe lekken.",
-    "Het beveiligingsbedrijf Volexity ontdekte de aanval begin oktober bij een klant. De aanval begon op 3 oktober. De vpn-server had toen alle updates. Alle drie de lekken waren dus een zero-day: niemand kende ze nog, ook Ivanti niet."
-   ],
-   "key_facts": [
-    "Ivanti bracht updates uit voor CVE-2026-111357 en CVE-2026-118527 in Connect Secure; beide zijn actief misbruikt (Security.NL, NCSC-2026-0416 versie 1.0.1 van 3 november 2026).",
-    "Aanvallers combineerden deze lekken met CVE-2026-104935, dat Ivanti op 13 oktober 2026 dichtte.",
-    "Het NCSC geeft CVE-2026-104935 een CVSS-score van 10,0 en CVE-2026-111357 een score van 7,0.",
-    "Volgens het NCSC zijn versies 25.1.1.2 en 22.8R2.5, eerder als veilig gezien voor CVE-2026-104935, nog kwetsbaar voor de twee nieuwe lekken.",
-    "Volexity: de aanval begon op 3 oktober 2026 op een apparaat met versie 22.8R2.4 dat alle updates had; de aanvaller (UTA0576) stal inloggegevens en zocht in Active Directory naar LAPS-wachtwoorden en BitLocker-herstelinformatie.",
-    "CISA nam de twee nieuwe lekken op in de lijst van actief misbruikte kwetsbaarheden en gaf Amerikaanse overheidsdiensten drie dagen om te patchen (Security.NL)."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Zo kan een verdacht verzoek eruitzien in een log met headers. Het gevraagde pad is welcome.cgi, maar de interne header wijst naar een ander script. Dat verschil is het signaal dat Volexity noemt.",
-    "language": "log",
-    "code": "203.0.113.10 - - [03/Oct/2026:09:14:22 +0000] \"POST /dana-na/auth/url_default/welcome.cgi HTTP/1.1\" 200 512 x-dscgi-path=\"<ander script>\"\n203.0.113.10 - - [03/Oct/2026:09:14:22 +0000] \"POST /dana-na/auth/url_default/welcome.cgi HTTP/1.1\" 200 512 x-dscgi-path=\"<ander script>\"\n203.0.113.10 - - [03/Oct/2026:09:14:23 +0000] \"POST /dana-na/auth/url_default/welcome.cgi HTTP/1.1\" 200 498 x-dscgi-path=\"<ander script>\"",
-    "note": "Nagebouwd voorbeeld met een voorbeeldadres; de headerwaarde is bewust weggelaten. De echte kenmerken staan in de analyse van Volexity."
-   },
-   "terms": [
-    {
-     "term": "zero-day",
-     "explanation": "Een kwetsbaarheid die aanvallers al misbruiken voordat de maker ervan weet of er een update voor heeft. Verdedigers hebben dus 'nul dagen' om zich voor te bereiden."
-    },
-    {
-     "term": "LDAP",
-     "explanation": "Een protocol om gegevens op te vragen uit een gebruikersadministratie zoals Active Directory, bijvoorbeeld wie er bestaat en in welke groep zit."
-    },
-    {
-     "term": "root",
-     "explanation": "De hoogste beheerder op een Linux-systeem. Wie root is, kan alles op het apparaat lezen, wijzigen en uitvoeren."
-    },
-    {
-     "term": "password spraying",
-     "explanation": "Eén of enkele veelgebruikte wachtwoorden proberen op heel veel accounts. Zo blijft de aanvaller onder de grens waarbij een account wordt geblokkeerd."
-    },
-    {
-     "term": "laterale beweging",
-     "explanation": "Vanaf het eerste gehackte systeem doorstappen naar andere systemen in hetzelfde netwerk, bijvoorbeeld met gestolen wachtwoorden."
-    },
-    {
-     "term": "CVSS-score",
-     "explanation": "Een cijfer van 0 tot 10 dat aangeeft hoe ernstig een kwetsbaarheid technisch is. Het zegt niets over of het lek al wordt misbruikt."
-    }
-   ],
-   "soort": "kwetsbaarheid",
-   "fit": {
-    "score": 0.6,
-    "why": "Nog geen duimpjes; een actief misbruikt lek in een vpn-server past bij je interesse in kwetsbaarheden en aanvalsketens."
-   },
-   "sections": [
-    {
-     "heading": "Wat is de technologie?",
-     "paragraphs": [
-      "Ivanti Connect Secure is een vpn-server. Medewerkers loggen er van buitenaf op in en komen zo veilig in het bedrijfsnetwerk. Zo'n apparaat staat daarom altijd open naar internet.",
-      "Een vpn-server is ook gekoppeld aan de gebruikersadministratie van het bedrijf, vaak Active Directory. Hij praat daarmee via LDAP om te controleren wie mag inloggen. Daarvoor heeft het apparaat een eigen account met rechten in dat netwerk."
-     ]
-    },
-    {
-     "heading": "Wat gaat er technisch fout?",
-     "paragraphs": [
-      "Volgens Volexity bestond de aanval uit drie stappen. Eerst omzeilt de aanvaller de inlog: zijn verzoek bereikt een intern script dat alleen voor ingelogde gebruikers bedoeld is. Daarna laat hij via een uploadfunctie code uitvoeren. Tot slot verhoogt hij zijn rechten (privilege escalation) tot root, de hoogste beheerder op het apparaat.",
-      "Elk lek los is minder erg dan de keten. Een rechtenlek dat alleen lokaal werkt, lijkt beperkt. Gecombineerd met een inlogomzeiling wordt het een volledige overname zonder wachtwoord. Daarom geeft het NCSC CVE-2026-104935 een CVSS-score van 10,0, terwijl CVE-2026-111357 alleen 7,0 krijgt."
-     ]
-    },
-    {
-     "heading": "Hoe kan een aanvaller dit misbruiken?",
-     "paragraphs": [
-      "De aanvaller heeft alleen nodig dat de vpn-server bereikbaar is via internet. Een account is niet nodig. Volexity zag dat de aanvaller zijn opdrachten en de resultaten via dezelfde versleutelde webverzoeken heen en weer stuurde. Hij plaatste geen webshell of achterdeur, en werkte grotendeels in het geheugen.",
-      "Daarna gebruikte hij het apparaat als springplank. Hij haalde inloggegevens van het apparaat, waaronder het domeinaccount voor LDAP. Met dat account zocht hij in Active Directory naar lokale beheerderswachtwoorden (LAPS) en herstelinformatie van BitLocker, de schijfversleuteling van Windows. Hij zette ook een netwerksniffer aan om wachtwoorden uit het verkeer te vissen, en probeerde veelgebruikte wachtwoorden op veel accounts (password spraying).",
-      "Volexity schat met middelmatige zekerheid in dat de aanvaller taalmodellen (AI) gebruikte om de aanval en de scripts te bouwen. Dat is een inschatting, geen vaststaand feit."
-     ]
-    },
-    {
-     "heading": "Wat is de mogelijke impact?",
-     "paragraphs": [
-      "Bevestigd: de aanvaller had volledige controle over de vpn-server en stal inloggegevens. Volexity zag voorbereiding op een sprong naar andere systemen (laterale beweging), maar die zelf niet. De aanval werd volgens Volexity verstoord voordat het doel duidelijk was.",
-      "Mogelijk, afhankelijk van de omgeving: met domeinaccounts, beheerderswachtwoorden en BitLocker-sleutels kan een aanvaller veel verder komen. Denk aan inloggen op werkplekken en servers, of het uitlezen van versleutelde laptops."
-     ]
-    },
-    {
-     "heading": "Hoe zie je dit?",
-     "paragraphs": [
-      "Volexity noemt sporen in de weblogs: opvallend veel verzoeken naar welcome.cgi, en een verschil tussen het gevraagde pad en een interne header die naar een ander script wijst. Die header staat niet altijd in de standaardlogs. Soms zie je hem alleen in een proxy of WAF.",
-      "De aanvaller knipte stukken uit het debuglog en het auditlog van het apparaat. Gaten in de logs zijn dus zelf een signaal. Ivanti's eigen controletool (Integrity Checker Tool) zag deze aanval niet, omdat de wijzigingen alleen in het geheugen zaten. Een schone uitslag is dus geen bewijs dat er niets is gebeurd.",
-      "Voor een SIEM is het verkeer vanaf de vpn-server naar binnen interessant: LDAP-zoekopdrachten naar LAPS- of BitLocker-gegevens, Kerberos-verzoeken en mislukte inlogpogingen op veel accounts tegelijk."
-     ]
-    },
-    {
-     "heading": "Hoe voorkom je dit?",
-     "paragraphs": [
-      "Installeer de nieuwste update van Ivanti. Een apparaat dat alleen de update van 13 oktober heeft, is volgens het NCSC nog kwetsbaar. CISA gaf Amerikaanse overheidsdiensten drie dagen om te patchen.",
-      "Patchen haalt een aanvaller die al binnen is er niet uit. Bij twijfel helpt alleen onderzoek van geheugen, schijf en netwerkverkeer. Vervang daarna de wachtwoorden die het apparaat kon zien, zoals het LDAP-serviceaccount.",
-      "Geef het serviceaccount van de vpn-server zo min mogelijk rechten in Active Directory. Dan kan een aanvaller via dat account ook minder uitlezen."
-     ]
-    }
-   ],
-   "customer_questions": [
-    "Draaien jullie Ivanti Connect Secure, en welke versie staat er nu op?",
-    "Komen de logs van jullie vpn-server in de SIEM terecht, en zou je merken als er stukken uit verdwijnen?",
-    "Welke rechten heeft het serviceaccount van de vpn-server in Active Directory?",
-    "Zien jullie het als de vpn-server ineens LDAP-zoekopdrachten naar BitLocker- of LAPS-gegevens doet?"
-   ],
-   "takeaway": "Een keten van lekken kan samen veel gevaarlijker zijn dan elk lek apart. En een apparaat aan de rand van het netwerk geeft een aanvaller ook de sleutels die dat apparaat zelf heeft, zoals zijn account in Active Directory.",
-   "region": "world",
-   "exploitation": "actief_misbruikt",
-   "patch_status": "patch_beschikbaar"
-  },
-  {
-   "id": "63028db311b2",
-   "title": "The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources",
-   "url": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/",
-   "source_id": "google_threat_intel",
-   "published_at": "2026-11-02T14:00:00Z",
-   "fetched_at": "2026-11-03T21:07:38.601172Z",
-   "summary": "Mandiant zag in 2026 meerdere incidenten waarin aanvallers met gestolen cloudsleutels de AI-modellen van bedrijven gebruikten en doorverkochten. De rekening liep op tot 1 miljoen dollar.",
-   "personal_relevance": "Klanten die AI-diensten in de cloud gebruiken, kennen dit risico vaak nog niet. Vragen als 'wie mag AI-diensten aanzetten?' en 'krijgt het securityteam een melding bij een kostenpiek?' maken het gesprek concreet.",
-   "limitations": [
-    "Mandiant noemt geen slachtoffers en zegt niet om hoeveel incidenten het gaat.",
-    "Dat UNC6993 toegang verkoopt via ondergrondse winkels en dat Jet Night op gestolen sleutels draait, is een inschatting van Google.",
-    "Google verkoopt zelf clouddiensten en beveiligingsproducten."
-   ],
-   "topics": [
-    "siem_detection",
-    "threat_intelligence",
-    "cloud_attacks"
-   ],
-   "groups": [
-    "detectie",
-    "ti",
-    "incidenten"
-   ],
-   "relevance_score": 81,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.05,
-    "source": 0.8,
-    "quality": 0.82,
-    "fit": 0.05
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-05T01:41:39Z",
-   "reading_minutes": 3,
-   "format_version": 2,
-   "headline": "LLMJacking: aanvallers gebruiken de AI-modellen van bedrijven op hun kosten",
-   "story": [
-    "Mandiant hielp in 2026 bij meerdere incidenten waarin aanvallers de AI-toegang van bedrijven kaapten. Dat heet LLMJacking. De aanvaller gebruikt de taalmodellen van het slachtoffer in de cloud, en het slachtoffer krijgt de rekening. Die liep soms op tot meer dan 100.000 dollar op één dag, en tot 1 miljoen dollar in totaal. Slachtoffers zaten onder meer in de financiële sector, retail, technologie en transport.",
-    "Hoe werkt het normaal? Een bedrijf dat AI-modellen gebruikt bij AWS, Azure of Google Cloud, praat met die modellen via een API. Elk verzoek wordt afgerekend, en toegang loopt via sleutels. Wie zo'n sleutel heeft, kan dus namens het bedrijf modellen gebruiken. Volgens Mandiant kwamen aanvallers vooral binnen met gestolen of gelekte sleutels: sleutels van serviceaccounts, GitHub-tokens en AI-sleutels die openbaar op GitHub stonden. Eén aanvaller testte gevonden sleutels met piepkleine verzoeken, zodat ze in de logs nauwelijks opvielen.",
-    "Daarna breidden de aanvallers hun toegang uit. Ze maakten eigen beheerdersaccounts en SSH-sleutels aan, en zetten AI-diensten aan die het bedrijf nog niet gebruikte. Een tweede groep misbruikte een lek in de AI-gateway LiteLLM (CVE-2026-40217) om een gewone sleutel tot beheerderssleutel te maken. De toegang werd doorverkocht via zogeheten LLM-mixers: diensten die gestolen sleutels bundelen en goedkope abonnementen verkopen. Via één zo'n dienst kwam bij één slachtoffer bijna 1 miljoen dollar aan kosten terecht.",
-    "Waar zie je het? In de auditlogs van de cloud. Let op AI-diensten die ineens aangezet worden, nieuwe modeltoegang, uitgezette logging en plotselinge pieken in modelverzoeken. Mandiant waarschuwt dat bij Google Cloud de logs van modelverzoeken standaard uit staan. Bescherming volgens Mandiant: geen geheimen in code, sleutels beperken per model, uitgavenlimieten en budgetwaarschuwingen instellen, en LiteLLM bijwerken.",
-    "Voor organisaties is de les dat een gelekte cloudsleutel nu ook direct geld kost, niet alleen gegevens. Een budgetwaarschuwing is daarmee ook een beveiligingsmelding."
-   ],
-   "key_facts": [
-    "Mandiant reageerde in 2026 op meerdere LLMJacking-incidenten in Noord-Amerika, Zuid-Amerika en Azië-Pacific, bij financiële dienstverleners, retail, technologie en transport.",
-    "Kosten in afzonderlijke incidenten: meer dan 100.000 dollar op één dag en tot 1 miljoen dollar in totaal.",
-    "Belangrijkste ingang: gestolen of blootgestelde cloudidentiteiten (IAM-gegevens, sleutels van serviceaccounts, GitHub-tokens, sessietokens) en openbaar gelekte LLM-API-sleutels; één aanvaller testte sleutels met verzoeken van max_tokens=1.",
-    "Een vervolggroep misbruikte CVE-2026-40217 in LiteLLM (/key/regenerate) om gewone sleutels tot PROXY_ADMIN-sleutels te maken.",
-    "Doorverkoop via 'LLM-mixers'; de dienst Jet Night bracht één slachtoffer bijna 1 miljoen dollar aan kosten en deed meer dan 500.000 API-verzoeken in minder dan acht uur.",
-    "Bij Google Cloud staan de Data Access-logs voor modelverzoeken standaard uit; in meerdere incidenten waren AI-diensten nog niet aangezet en zette de aanvaller ze aan."
-   ],
-   "article_type": "nieuws",
-   "showcase": {
-    "caption": "Zo kan een LLMJacking-aanval eruitzien in AWS CloudTrail. Eerst verkent de aanvaller welke modellen er zijn. Dan ontgrendelt hij modeltoegang en zet hij de logging van modelverzoeken uit. Daarna volgen duizenden verzoeken vanaf een serviceaccount dat dat nooit eerder deed.",
-    "language": "log",
-    "code": "01:12:03 source=bedrock.amazonaws.com event=ListFoundationModels user=svc-build ip=203.0.113.50\n01:12:41 source=bedrock.amazonaws.com event=PutUseCaseForModelAccess user=svc-build ip=203.0.113.50\n01:13:05 source=bedrock.amazonaws.com event=CreateFoundationModelAgreement user=svc-build ip=203.0.113.50\n01:13:30 source=bedrock.amazonaws.com event=DeleteModelInvocationLoggingConfiguration user=svc-build ip=203.0.113.50\n01:14:00-01:24:00 source=bedrock.amazonaws.com event=InvokeModel user=svc-build ip=203.0.113.50 count=4812",
-    "note": "Nagebouwd voorbeeld met een voorbeeldadres; de namen van de gebeurtenissen komen uit het onderzoek van Mandiant."
-   },
-   "terms": [
-    {
-     "term": "LLMJacking",
-     "explanation": "Het kapen van de toegang van een organisatie tot AI-taalmodellen in de cloud, zodat de aanvaller ze gebruikt of doorverkoopt en het slachtoffer betaalt."
-    },
-    {
-     "term": "API",
-     "explanation": "Application programming interface: een vaste manier waarop software met andere software praat, bijvoorbeeld om een vraag naar een AI-model te sturen."
-    },
-    {
-     "term": "serviceaccounts",
-     "explanation": "Accounts voor software in plaats van mensen. Een programma logt ermee in om bij clouddiensten te komen, vaak met een sleutel in plaats van een wachtwoord."
-    },
-    {
-     "term": "AI-gateway",
-     "explanation": "Een tussenstation dat verzoeken naar verschillende AI-modellen doorstuurt en sleutels, rechten en kosten beheert."
-    },
-    {
-     "term": "auditlogs",
-     "explanation": "Logs die vastleggen wie wat deed in een systeem, zoals wie een dienst aanzette of een instelling wijzigde."
-    }
-   ],
-   "learning": "SIEM, logs en detectie",
-   "soort": "onderzoek",
-   "fit": {
-    "score": 0.55,
-    "why": "Nog geen duimpjes; een nieuw aanvalspatroon in de cloud met concrete logsignalen past bij je leerdoelen."
-   },
-   "takeaway": "Een cloudsleutel is een betaalpas: wie hem heeft, kan diensten aanzetten en gebruiken op jouw rekening. Detecteer daarom ook het aanzetten van diensten en ongewone kosten, niet alleen inbraken.",
-   "region": "world"
-  },
   {
    "id": "0914d818aa9e",
    "title": "CISA flags WordPress RCE flaw as actively exploited in attacks",
@@ -676,7 +426,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.06,
+    "recency": 0.05,
     "source": 0.68,
     "quality": 0.8,
     "fit": 0.05
@@ -985,7 +735,7 @@
    "relevance_score": 80,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.68,
     "quality": 0.78,
     "fit": 0.05
@@ -1296,7 +1046,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.68,
     "quality": 0.7,
     "region": 0.02,
@@ -1394,7 +1144,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -1492,7 +1242,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -1582,7 +1332,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -1681,7 +1431,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.68,
     "quality": 0.73,
     "fit": 0.05
@@ -1870,7 +1620,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -1968,7 +1718,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.68,
     "quality": 0.73,
     "fit": 0.05
@@ -2062,7 +1812,7 @@
    "relevance_score": 79,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.05
@@ -2128,149 +1878,6 @@
     "why": "Nog geen duimpjes; technische aanval op bouwstraten en cloud, met concrete sporen voor detectie."
    },
    "takeaway": "Een workflow in een bouwstraat draait met de geheimen en cloudrechten die hij nodig heeft. Wie de workflow kan aanpassen, krijgt die rechten erbij, ook als de toegang via kortlevende tokens loopt.",
-   "region": "world"
-  },
-  {
-   "id": "30b15a7c5706",
-   "title": "Shutting the Door on the XCPE Botnet",
-   "url": "https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet/",
-   "source_id": "google_threat_intel",
-   "published_at": "2026-11-02T14:00:00Z",
-   "fetched_at": "2026-11-03T21:07:38.601172Z",
-   "summary": "Google en partners hebben het XCPE-botnet ontmanteld. Volgens Google zat de achterdeur al in de fabriekssoftware van Android-tv-kastjes en zette de fabrikant die er zelf in om geld te verdienen.",
-   "personal_relevance": "Niet elk risico komt via een lek of een phishingmail: soms zit het al in het apparaat. Een goed voorbeeld om met klanten te praten over wat er onbeheerd in hun netwerk hangt.",
-   "limitations": [
-    "Google noemt geen merken, modellen of verdeling per land; onbekend is of er ook in Nederland apparaten besmet zijn.",
-    "Het getal van 10 miljoen extra apparaten is een schatting van Google.",
-    "Een reactie van Videostrong staat niet in de bron.",
-    "De precieze datum van de actie en de rechtbank worden niet genoemd."
-   ],
-   "official_docs": [
-    {
-     "label": "Google Threat Intelligence: Shutting the Door on the XCPE Botnet",
-     "url": "https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet"
-    }
-   ],
-   "topics": [
-    "threat_intelligence",
-    "supply_chain",
-    "malware"
-   ],
-   "groups": [
-    "ti",
-    "web",
-    "aanvallen"
-   ],
-   "relevance_score": 78,
-   "score_parts": {
-    "topic": 1.0,
-    "recency": 0.05,
-    "source": 0.8,
-    "quality": 0.7,
-    "fit": 0.0
-   },
-   "decision": "included",
-   "processing_status": "enriched",
-   "processed_by": "Claude (geplande taak)",
-   "processed_at": "2026-11-03T21:37:00Z",
-   "reading_minutes": 5,
-   "format_version": 2,
-   "headline": "Fabrikant bouwde achterdeur in 1,3 miljoen tv-kastjes, zegt Google",
-   "story": [
-    "Google en partners hebben eind oktober de XCPE-achterdeur uitgeschakeld. Die had ruim 1,3 miljoen apparaten in een botnet opgenomen, vooral Android-tv-kastjes, maar ook digitale reclameborden en karaoke-apparaten. Door ook de infrastructuur van andere criminelen aan te pakken, verliezen die volgens Google de toegang tot nog minstens 10 miljoen besmette apparaten.",
-    "Google schat met grote zekerheid in dat de fabrikant Videostrong de achterdeur zelf heeft ontwikkeld en gebruikt om geld te verdienen. Volgens Google ging het niet om één kwaadwillende medewerker of een vergissing. Google heeft de banden met Videostrong verbroken."
-   ],
-   "key_facts": [
-    "Google en partners ontmantelden eind oktober 2026 de XCPE-achterdeur, die ruim 1,3 miljoen apparaten in een botnet had opgenomen (Google Threat Intelligence, 2 november 2026).",
-    "Volgens Google verliezen andere criminelen hierdoor de toegang tot naar schatting minstens 10 miljoen extra besmette apparaten.",
-    "Google schat met grote zekerheid in dat Videostrong Technology Co. de achterdeur bewust ontwikkelde en gebruikte voor geldelijk gewin.",
-    "De achterdeur zat voorgeïnstalleerd in de systeempartitie van de firmware en laadde de kwaadaardige code pas na de eerste keer opstarten.",
-    "Partners waren onder meer de Japanse nationale politie, Lumen, HUMAN Security, Plume, Synthient en TrendAI.",
-    "Google verbrak de banden met Videostrong en sloot het bedrijf uit van het maken van gecertificeerde Android-apparaten."
-   ],
-   "article_type": "nieuws",
-   "terms": [
-    {
-     "term": "botnet",
-     "explanation": "Een netwerk van besmette apparaten die een aanvaller op afstand samen aanstuurt, bijvoorbeeld voor fraude of aanvallen."
-    },
-    {
-     "term": "firmware",
-     "explanation": "De basissoftware die vast in een apparaat zit en het apparaat laat werken. Gebruikers kunnen die meestal niet zelf aanpassen."
-    },
-    {
-     "term": "supply chain",
-     "explanation": "De toeleveringsketen. Bij een supply-chain-aanval wordt software of hardware al besmet voordat die bij de klant aankomt."
-    },
-    {
-     "term": "residential proxy",
-     "explanation": "Een dienst die internetverkeer van anderen via gewone thuisaansluitingen stuurt. Zo lijkt het verkeer van een normaal huishouden te komen."
-    },
-    {
-     "term": "C2",
-     "explanation": "Command and control: de server waarmee een aanvaller zijn malware opdrachten geeft en gegevens terugkrijgt."
-    },
-    {
-     "term": "IOC's",
-     "explanation": "Indicators of Compromise: sporen van een aanval, zoals IP-adressen, domeinnamen of hashes van bestanden, waarmee je in je eigen omgeving kunt zoeken."
-    }
-   ],
-   "soort": "onderzoek",
-   "fit": {
-    "score": 0.5,
-    "why": "Nog geen duimpjes; onderzoek naar malware via de toeleveringsketen, minder over bedrijfssoftware."
-   },
-   "sections": [
-    {
-     "heading": "Wat is de technologie?",
-     "paragraphs": [
-      "Veel goedkope Android-apparaten worden niet door het merk zelf gemaakt, maar door een ontwerper en fabrikant op de achtergrond (een ODM). Die levert ook de firmware: de basissoftware die al op het apparaat staat als je het uitpakt.",
-      "Google test zulke apparaten voordat ze als gecertificeerd Android-apparaat mogen worden verkocht. Videostrong gebruikte volgens Google verhullingstechnieken om een gat in die tests te benutten: de kwaadaardige code werd pas geladen nadat het apparaat de eerste keer was opgestart."
-     ]
-    },
-    {
-     "heading": "Wat gaat er technisch fout?",
-     "paragraphs": [
-      "Hier is geen lek misbruikt. De achterdeur zat al in de systeempartitie van de firmware, met systeemrechten. Dit is een aanval via de toeleveringsketen (supply chain): het product is al besmet voordat de klant het koopt.",
-      "Dat maakt het zo lastig. De gebruiker kan de achterdeur niet verwijderen: na het wissen zet het apparaat hem bij de volgende herstart terug uit een beschermde map. Sinds augustus 2026 zag Google ook varianten die zich via een debugverbinding diep in het systeem nestelen en hun tijdstempels vervalsen."
-     ]
-    },
-    {
-     "heading": "Hoe kan een aanvaller dit misbruiken?",
-     "paragraphs": [
-      "De achterdeur werkt in drie stappen. Eerst neemt hij contact op met een commandoserver (C2) en houdt die verbinding open. Dan laadt een tweede onderdeel opdrachten en modules binnen. De derde stap zijn de modules die geld opleveren.",
-      "Volgens Google kon de achterdeur stilletjes apps installeren, de beveiligingscontrole Play Protect uitzetten, opdrachten uitvoeren, het scherm vastleggen en het lokale netwerk scannen. Hij verzamelde ook account- en apparaatgegevens.",
-      "Het geld kwam vooral uit twee bronnen. Het apparaat werd een residential proxy: anderen stuurden hun internetverkeer via jouw thuisaansluiting. En het apparaat deed advertentiefraude. Toegang tot de apparaten werd ook doorverkocht aan andere criminelen."
-     ]
-    },
-    {
-     "heading": "Wat is de mogelijke impact?",
-     "paragraphs": [
-      "Voor de eigenaar: zijn internetaansluiting wordt gebruikt door onbekenden, en het apparaat kan zijn thuis- of bedrijfsnetwerk verkennen. Kwaadaardig verkeer lijkt dan van zijn adres te komen.",
-      "Voor organisaties: zulke apparaten staan ook op kantoren, in wachtkamers en als reclamescherm. Een besmet apparaat in het bedrijfsnetwerk is een onbewaakt startpunt, want er draait geen EDR op."
-     ]
-    },
-    {
-     "heading": "Hoe zie je dit?",
-     "paragraphs": [
-      "Google noemt netwerksignalen: een vaste verbinding via het berichtenprotocol MQTT op ongebruikelijke poorten (3885 tot 3887) en HTTP-verkeer naar poort 8000. Dat is in firewall- of netwerklogs te zien, ook als het apparaat zelf niets logt.",
-      "Op het apparaat zelf: een app die terugkomt na verwijderen, uitgeschakelde Play Protect-controle en nieuwe bestanden in systeemmappen. Google publiceerde ook indicatoren (IOC's) zoals hashes en domeinen."
-     ]
-    },
-    {
-     "heading": "Hoe voorkom je dit?",
-     "paragraphs": [
-      "Koop apparaten van bekende fabrikanten; Google houdt een lijst met Android TV-partners bij. Laat Play Protect aanstaan en wees wantrouwig bij apps die geld bieden voor je 'ongebruikte bandbreedte'.",
-      "Zet slimme apparaten zoals schermen en mediaspelers in een apart netwerksegment, zonder toegang tot werkplekken en servers. Dan kan een besmet apparaat weinig kwaad in het bedrijfsnetwerk."
-     ]
-    }
-   ],
-   "customer_questions": [
-    "Weten jullie welke slimme apparaten (schermen, mediaspelers, camera's) in jullie netwerk hangen?",
-    "Staan die apparaten in een apart netwerksegment?",
-    "Ziet jullie monitoring het als een apparaat een vaste verbinding opzet naar een onbekende server op een ongebruikelijke poort?"
-   ],
-   "takeaway": "Bij een supply-chain-aanval is het product al besmet vóór de koop, en kan de gebruiker de malware niet verwijderen. Netwerksegmentatie en het bekijken van uitgaand verkeer zijn dan de belangrijkste verdediging.",
    "region": "world"
   },
   {
@@ -2609,7 +2216,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.08,
+    "recency": 0.07,
     "source": 0.68,
     "quality": 0.77,
     "fit": 0.0
@@ -2906,7 +2513,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.68,
     "quality": 0.73,
     "fit": 0.0
@@ -3006,7 +2613,7 @@
    "relevance_score": 78,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.8,
     "quality": 0.68,
     "fit": 0.0
@@ -3099,7 +2706,7 @@
    "relevance_score": 77,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.09,
+    "recency": 0.08,
     "source": 0.68,
     "quality": 0.67,
     "fit": 0.05
@@ -3289,7 +2896,7 @@
    "relevance_score": 76,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.06,
+    "recency": 0.05,
     "source": 0.51,
     "quality": 0.73,
     "fit": 0.0
@@ -3492,7 +3099,7 @@
    "relevance_score": 75,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.06,
+    "recency": 0.05,
     "source": 0.85,
     "quality": 0.53,
     "fit": 0.0
@@ -3577,7 +3184,7 @@
    "relevance_score": 75,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.06,
+    "recency": 0.05,
     "source": 0.68,
     "quality": 0.55,
     "region": 0.01,
@@ -4160,7 +3767,7 @@
    "relevance_score": 74,
    "score_parts": {
     "topic": 1.0,
-    "recency": 0.06,
+    "recency": 0.05,
     "source": 0.68,
     "quality": 0.53,
     "region": 0.01,
@@ -4666,22 +4273,6 @@
    "generated_at": "2026-11-16T03:23:47Z"
   },
   {
-   "id": "lekken-vpn-en-randapparaten",
-   "title": "Lekken in vpn-servers, firewalls en SD-WAN aan de rand van netwerken misbruikt",
-   "summary": "Onderzoekers beschreven de afgelopen weken aanvallen via lekken in vpn-servers van Ivanti en SonicWall, in Cisco SD-WAN-controllers en nu ook in Check Point-firewalls. Steeds staat het apparaat aan internet en komt de aanvaller binnen zonder geldige inlog of langs de normale inlogcontrole, om daarna sleutels of configuraties te stelen of verder het netwerk in te gaan; bij Check Point wiste hij bij een deel van de slachtoffers zelfs bestanden op VMware ESXi-servers. Patchen is niet altijd genoeg: bij Ivanti bleken versies die als veilig golden opnieuw kwetsbaar.",
-   "topics": [
-    "edge_devices",
-    "exploited_vulnerabilities",
-    "vulnerability_management"
-   ],
-   "article_ids": [
-    "c0eea237828e",
-    "ff63fc905db0",
-    "df100ad46108"
-   ],
-   "generated_at": "2026-11-16T03:23:47Z"
-  },
-  {
    "id": "beheersoftware-msp-aangevallen",
    "title": "Aanvallers mikken op beheersoftware van IT-dienstverleners en hun klanten",
    "summary": "Voor N-central, de RMM-software van N-able, verscheen binnen enkele dagen twee keer openbare aanvalscode; na de tweede keer zagen onderzoekers binnen uren aanvalspogingen. Bij ScreenConnect duikt de toolkit SCKit steeds weer op: eerst via een al gedicht lek in ScreenConnect zelf, en op 11 november via een lege standaardsleutel in de extensie RMM+, waarmee binnen 90 minuten 288 computers bij minstens 6 IT-dienstverleners en 48 organisaties werden geraakt. De gemeenschappelijke lijn: wie de beheersoftware van een dienstverlener of een extensie daarvan overneemt, kan bij al diens klanten komen.",
@@ -4836,17 +4427,6 @@
    ]
   },
   {
-   "term": "AI-gateway",
-   "explanation": "Een tussenstation dat verzoeken naar verschillende AI-modellen doorstuurt en sleutels, rechten en kosten beheert.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "63028db311b2",
-     "title": "LLMJacking: aanvallers gebruiken de AI-modellen van bedrijven op hun kosten"
-    }
-   ]
-  },
-  {
    "term": "allowlist",
    "explanation": "Een lijst van wat expliciet is toegestaan, bijvoorbeeld bepaalde IP-adressen. Alles wat niet op de lijst staat, wordt geweigerd.",
    "refs": [
@@ -4865,11 +4445,6 @@
      "kind": "a",
      "id": "d37e24abb537",
      "title": "Lege sleutel in ScreenConnect-extensie opende deur naar 48 organisaties"
-    },
-    {
-     "kind": "a",
-     "id": "63028db311b2",
-     "title": "LLMJacking: aanvallers gebruiken de AI-modellen van bedrijven op hun kosten"
     }
    ]
   },
@@ -4914,11 +4489,6 @@
      "kind": "a",
      "id": "ed98e46a8b24",
      "title": "N-able haalt N-central offline na publicatie van ruim 30 lekken"
-    },
-    {
-     "kind": "a",
-     "id": "63028db311b2",
-     "title": "LLMJacking: aanvallers gebruiken de AI-modellen van bedrijven op hun kosten"
     }
    ]
   },
@@ -4956,17 +4526,6 @@
    ]
   },
   {
-   "term": "botnet",
-   "explanation": "Een netwerk van besmette apparaten die een aanvaller op afstand samen aanstuurt, bijvoorbeeld voor fraude of aanvallen.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "30b15a7c5706",
-     "title": "Fabrikant bouwde achterdeur in 1,3 miljoen tv-kastjes, zegt Google"
-    }
-   ]
-  },
-  {
    "term": "buffer overflow",
    "explanation": "Een fout waarbij een programma meer gegevens in een stuk geheugen schrijft dan erin past. Het teveel overschrijft wat ernaast staat, soms zelfs instructies van het programma.",
    "refs": [
@@ -4985,11 +4544,6 @@
      "kind": "a",
      "id": "7d35c70e6708",
      "title": "Turla verstopt spionagemalware Cereal in Exchange-servers van overheden"
-    },
-    {
-     "kind": "a",
-     "id": "30b15a7c5706",
-     "title": "Fabrikant bouwde achterdeur in 1,3 miljoen tv-kastjes, zegt Google"
     }
    ]
   },
@@ -5214,11 +4768,6 @@
      "kind": "v",
      "id": "cve-cvss-epss-kev",
      "title": "CVE, CVSS, EPSS en KEV: vier vragen over één lek"
-    },
-    {
-     "kind": "a",
-     "id": "df100ad46108",
-     "title": "Drie zero-days in Ivanti-vpn samen gebruikt om root te worden"
     }
    ]
   },
@@ -5367,17 +4916,6 @@
      "kind": "a",
      "id": "d37e24abb537",
      "title": "Lege sleutel in ScreenConnect-extensie opende deur naar 48 organisaties"
-    }
-   ]
-  },
-  {
-   "term": "firmware",
-   "explanation": "De basissoftware die vast in een apparaat zit en het apparaat laat werken. Gebruikers kunnen die meestal niet zelf aanpassen.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "30b15a7c5706",
-     "title": "Fabrikant bouwde achterdeur in 1,3 miljoen tv-kastjes, zegt Google"
     }
    ]
   },
@@ -5579,11 +5117,6 @@
      "kind": "a",
      "id": "d37e24abb537",
      "title": "Lege sleutel in ScreenConnect-extensie opende deur naar 48 organisaties"
-    },
-    {
-     "kind": "a",
-     "id": "30b15a7c5706",
-     "title": "Fabrikant bouwde achterdeur in 1,3 miljoen tv-kastjes, zegt Google"
     }
    ]
   },
@@ -5659,22 +5192,6 @@
      "kind": "a",
      "id": "11515cc0259f",
      "title": "ClickFix wordt volwassen: van nep-CAPTCHA tot de domeincontroller"
-    },
-    {
-     "kind": "a",
-     "id": "df100ad46108",
-     "title": "Drie zero-days in Ivanti-vpn samen gebruikt om root te worden"
-    }
-   ]
-  },
-  {
-   "term": "LDAP",
-   "explanation": "Een protocol om gegevens op te vragen uit een gebruikersadministratie zoals Active Directory, bijvoorbeeld wie er bestaat en in welke groep zit.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "df100ad46108",
-     "title": "Drie zero-days in Ivanti-vpn samen gebruikt om root te worden"
     }
    ]
   },
@@ -5686,17 +5203,6 @@
      "kind": "a",
      "id": "9cb2b44a4924",
      "title": "Nieuwe N-central-exploits werken ook na de patch, aanvallen volgen"
-    }
-   ]
-  },
-  {
-   "term": "LLMJacking",
-   "explanation": "Het kapen van de toegang van een organisatie tot AI-taalmodellen in de cloud, zodat de aanvaller ze gebruikt of doorverkoopt en het slachtoffer betaalt.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "63028db311b2",
-     "title": "LLMJacking: aanvallers gebruiken de AI-modellen van bedrijven op hun kosten"
     }
    ]
   },
@@ -5914,17 +5420,6 @@
    ]
   },
   {
-   "term": "password spraying",
-   "explanation": "Eén of enkele veelgebruikte wachtwoorden proberen op heel veel accounts. Zo blijft de aanvaller onder de grens waarbij een account wordt geblokkeerd.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "df100ad46108",
-     "title": "Drie zero-days in Ivanti-vpn samen gebruikt om root te worden"
-    }
-   ]
-  },
-  {
    "term": "patch gap",
    "explanation": "De tijd tussen het verschijnen van een patch en het moment dat systemen hem echt hebben. In die periode is het lek bekend maar nog niet overal gedicht.",
    "refs": [
@@ -6115,17 +5610,6 @@
    ]
   },
   {
-   "term": "residential proxy",
-   "explanation": "Een dienst die internetverkeer van anderen via gewone thuisaansluitingen stuurt. Zo lijkt het verkeer van een normaal huishouden te komen.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "30b15a7c5706",
-     "title": "Fabrikant bouwde achterdeur in 1,3 miljoen tv-kastjes, zegt Google"
-    }
-   ]
-  },
-  {
    "term": "resource hijacking",
    "explanation": "Het stiekem gebruiken van de rekenkracht, schijf of internetverbinding van een andermans computer, bijvoorbeeld om geld te verdienen.",
    "refs": [
@@ -6219,11 +5703,6 @@
      "kind": "a",
      "id": "a665869d02d2",
      "title": "Patch voor misbruikt lek in Zyxel-switches hielp niet; nu Patch 3"
-    },
-    {
-     "kind": "a",
-     "id": "df100ad46108",
-     "title": "Drie zero-days in Ivanti-vpn samen gebruikt om root te worden"
     }
    ]
   },
@@ -6322,17 +5801,6 @@
      "kind": "a",
      "id": "9fcf62b29cf8",
      "title": "AI-agenten zoeken op GitHub naar gelekte app-sleutels en breken in"
-    }
-   ]
-  },
-  {
-   "term": "serviceaccounts",
-   "explanation": "Accounts voor software in plaats van mensen. Een programma logt ermee in om bij clouddiensten te komen, vaak met een sleutel in plaats van een wachtwoord.",
-   "refs": [
-    {
-     "kind": "a",
-     "id": "63028db311b2",
-     "title": "LLMJacking: aanvallers gebruiken de AI-modellen van bedrijven op hun kosten"
     }
    ]
   },
@@ -6492,11 +5960,6 @@
      "kind": "a",
      "id": "27d0d882d07e",
      "title": "Via gehackt account van Qubole bij tientallen AWS-klanten binnen"
-    },
-    {
-     "kind": "a",
-     "id": "30b15a7c5706",
-     "title": "Fabrikant bouwde achterdeur in 1,3 miljoen tv-kastjes, zegt Google"
     }
    ]
   },
@@ -6872,11 +6335,6 @@
      "kind": "a",
      "id": "842bc764ab47",
      "title": "Binance-roof van 6 miljard begon bij laptops van drie engineers"
-    },
-    {
-     "kind": "a",
-     "id": "df100ad46108",
-     "title": "Drie zero-days in Ivanti-vpn samen gebruikt om root te worden"
     }
    ]
   },
@@ -7096,6 +6554,16 @@
  "runs": {
   "date": "2026-11-16",
   "tasks": {
+   "verdiepen": {
+    "status": "ok",
+    "summary": "Gisteren is geen verdieping gekozen, dus vandaag geen verdieping; 5 nieuwe keuzes klaargezet.",
+    "finished_at": "2026-11-16T02:23:57Z",
+    "problems": [],
+    "counts": {
+     "verdiepingen": 0,
+     "keuzes": 5
+    }
+   },
    "inhalen": {
     "status": "ok",
     "summary": "Uitleggen ontbrak vannacht en is ingehaald: 5 artikelen uitgelegd en 5 overgeslagen; verdiepen en overzicht waren al klaar.",
@@ -7105,6 +6573,17 @@
      "ingehaald": 1,
      "uitgelegd": 5,
      "overgeslagen": 5
+    }
+   },
+   "overzicht": {
+    "status": "ok",
+    "summary": "Geen nieuwe artikelen sinds gisteren, dus de 3 trends (AI-agenten bij inbraken, lekken in vpn-servers en firewalls, aanvallen op beheersoftware van IT-dienstverleners) zijn ongewijzigd gebleven; geen verzoeken voor de interesses en alle stukken hadden al begrippen.",
+    "finished_at": "2026-11-16T03:23:59Z",
+    "problems": [],
+    "counts": {
+     "trends": 3,
+     "interesses_aangepast": 0,
+     "begrippen_aangevuld": 0
     }
    },
    "uitleggen": {
@@ -7121,27 +6600,6 @@
      "overgeslagen": 5,
      "overgeslagen_zonder_openen": 3,
      "niet_te_lezen": 0
-    }
-   },
-   "verdiepen": {
-    "status": "ok",
-    "summary": "Gisteren is geen verdieping gekozen, dus vandaag geen verdieping; 5 nieuwe keuzes klaargezet.",
-    "finished_at": "2026-11-16T02:23:57Z",
-    "problems": [],
-    "counts": {
-     "verdiepingen": 0,
-     "keuzes": 5
-    }
-   },
-   "overzicht": {
-    "status": "ok",
-    "summary": "Geen nieuwe artikelen sinds gisteren, dus de 3 trends (AI-agenten bij inbraken, lekken in vpn-servers en firewalls, aanvallen op beheersoftware van IT-dienstverleners) zijn ongewijzigd gebleven; geen verzoeken voor de interesses en alle stukken hadden al begrippen.",
-    "finished_at": "2026-11-16T03:23:59Z",
-    "problems": [],
-    "counts": {
-     "trends": 3,
-     "interesses_aangepast": 0,
-     "begrippen_aangevuld": 0
     }
    }
   }
@@ -7167,36 +6625,35 @@
  ],
  "quality_report": {
   "fetched_items": 310,
-  "unique_after_dedupe": 2408,
+  "unique_after_dedupe": 2391,
   "merged_duplicates": 0,
-  "shown": 39,
+  "shown": 36,
   "decisions": {
-   "included": 778,
-   "below_threshold": 756,
-   "no_topic": 706,
-   "excluded": 152,
+   "included": 770,
+   "below_threshold": 753,
+   "no_topic": 701,
+   "excluded": 151,
    "source_cap": 16
   },
   "processing": {
-   "enriched": 39
+   "enriched": 36
   },
   "without_date": 0,
   "per_group": {
-   "kwetsbaarheden": 19,
-   "detectie": 3,
-   "ti": 4,
+   "kwetsbaarheden": 18,
+   "detectie": 2,
+   "ti": 3,
    "aanvallen": 4,
    "incidenten": 7,
    "vm": 2
   },
   "per_source": {
-   "security_nl": 3,
-   "google_threat_intel": 2,
    "bleepingcomputer": 12,
    "datadog_security_labs": 1,
    "the_hacker_news": 12,
    "microsoft_threat_intel": 2,
    "huntress_blog": 2,
+   "security_nl": 2,
    "project_zero": 1,
    "securityweek": 3,
    "the_record": 1
@@ -7212,8 +6669,8 @@
    {
     "source_id": "security_nl",
     "items": 6,
-    "from": "2026-11-02T08:35:00Z",
-    "to": "2026-11-02T11:07:01Z",
+    "from": "2026-11-03T08:39:46Z",
+    "to": "2026-11-03T11:37:08Z",
     "message": "6 items binnen 3 uur gedateerd; mogelijk een herpublicatie, controleer de datum bij de bron."
    },
    {
@@ -7256,7 +6713,7 @@
    "api_key_present": false,
    "processed": 0,
    "failed": [],
-   "skipped_no_key": 1495
+   "skipped_no_key": 1487
   },
   "queue_size": 10,
   "invalid_enrichment": [],
@@ -7272,7 +6729,7 @@
     "title": "NCSC-2026-0602 [1.00] [H/H] kwetsbaarheden verholpen in HaloPSA",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0602",
-    "relevance_score": 87,
+    "relevance_score": 86,
     "decision": "included",
     "excluded_by": []
    },
@@ -7280,7 +6737,7 @@
     "title": "NCSC-2026-0601 [1.00] [M/H] Kwetsbaarheden verholpen in PaperCut MF/NG door PaperCut",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0601",
-    "relevance_score": 87,
+    "relevance_score": 86,
     "decision": "excluded",
     "excluded_by": [
      "ncsc_lower_likelihood"
@@ -7293,16 +6750,6 @@
     "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0596 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Photoshop",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0596",
-    "relevance_score": 84,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
    },
    {
     "title": "NCSC-2026-0600 [1.00] [M/H] Kwetsbaarheden verholpen in IBM Langflow OSS",
@@ -7343,44 +6790,22 @@
     "excluded_by": []
    },
    {
-    "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
+    "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
     "relevance_score": 84,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-    "relevance_score": 84,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-    "relevance_score": 84,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
-    "relevance_score": 84,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-    "relevance_score": 84,
-    "decision": "included",
-    "excluded_by": []
+    "title": "NCSC-2026-0596 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Photoshop",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0596",
+    "relevance_score": 83,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
    },
    {
     "title": "Antivirusbedrijf Trend Micro getroffen door datalek na hack van IIS-server",
@@ -7391,25 +6816,9 @@
     "excluded_by": []
    },
    {
-    "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+    "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
@@ -7439,6 +6848,38 @@
     "excluded_by": []
    },
    {
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "relevance_score": 83,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
     "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
     "source_id": "the_hacker_news",
     "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
@@ -7447,113 +6888,17 @@
     "excluded_by": []
    },
    {
-    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
     "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
     "relevance_score": 83,
     "decision": "included",
     "excluded_by": []
-   },
-   {
-    "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-    "relevance_score": 83,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0593",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0592 [1.00] [M/H] Kwetsbaarheid verholpen in Node.js",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0592",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0591",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "NCSC-2026-0590 [1.00] [M/H] Kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0590",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
-   },
-   {
-    "title": "NCSC-2026-0589 [1.00] [M/H] Kwetsbaarheid verholpen in Ping Identity PingAM",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0589",
-    "relevance_score": 82,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
    },
    {
     "title": "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
     "source_id": "ncsc_nl_advisories",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Palo Alto Networks waarschuwt voor misbruik van firewall-lek",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/965307/Palo+Alto+Networks+waarschuwt+voor+misbruik+van+firewall-lek?channel=rss",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Citrix meldt kritieke kwetsbaarheden in NetScaler ADC en Gateway",
-    "source_id": "security_nl",
-    "url": "https://www.security.nl/posting/965296/Citrix+meldt+kritieke+kwetsbaarheden+in+NetScaler+ADC+en+Gateway?channel=rss",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-    "source_id": "bleepingcomputer",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
     "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
@@ -7567,33 +6912,25 @@
     "excluded_by": []
    },
    {
-    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
     "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
     "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+    "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
     "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+    "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
     "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
    },
    {
-    "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+    "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
     "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-    "relevance_score": 82,
-    "decision": "included",
-    "excluded_by": []
-   },
-   {
-    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-    "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
     "relevance_score": 82,
     "decision": "included",
     "excluded_by": []
@@ -7607,14 +6944,20 @@
     "excluded_by": []
    },
    {
-    "title": "NCSC-2026-0568 [1.00] [M/H] Kwetsbaarheden verholpen in Trellix HX Console",
-    "source_id": "ncsc_nl_advisories",
-    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0568",
-    "relevance_score": 81,
-    "decision": "excluded",
-    "excluded_by": [
-     "ncsc_lower_likelihood"
-    ]
+    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "relevance_score": 82,
+    "decision": "included",
+    "excluded_by": []
    },
    {
     "title": "NCSC-2026-0585 [1.00] [M/H] Kwetsbaarheid verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
@@ -7793,9 +7136,121 @@
     ]
    },
    {
-    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "title": "NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0593",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0592 [1.00] [M/H] Kwetsbaarheid verholpen in Node.js",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0592",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0591",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "NCSC-2026-0590 [1.00] [M/H] Kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0590",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "NCSC-2026-0589 [1.00] [M/H] Kwetsbaarheid verholpen in Ping Identity PingAM",
+    "source_id": "ncsc_nl_advisories",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0589",
+    "relevance_score": 81,
+    "decision": "excluded",
+    "excluded_by": [
+     "ncsc_lower_likelihood"
+    ]
+   },
+   {
+    "title": "Palo Alto Networks waarschuwt voor misbruik van firewall-lek",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/965307/Palo+Alto+Networks+waarschuwt+voor+misbruik+van+firewall-lek?channel=rss",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Citrix meldt kritieke kwetsbaarheden in NetScaler ADC en Gateway",
+    "source_id": "security_nl",
+    "url": "https://www.security.nl/posting/965296/Citrix+meldt+kritieke+kwetsbaarheden+in+NetScaler+ADC+en+Gateway?channel=rss",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
     "source_id": "the_hacker_news",
-    "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "source_id": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "relevance_score": 81,
+    "decision": "included",
+    "excluded_by": []
+   },
+   {
+    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "source_id": "the_hacker_news",
+    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
     "relevance_score": 81,
     "decision": "included",
     "excluded_by": []

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T07:32:59.219798Z",
+ "generated_at": "2027-01-02T06:59:22.848928Z",
  "instructions": "Zie taken/UITLEGGEN.md. Schrijf per artikel data/enrichment/<id>.json.",
  "items": [
   {
@@ -10,7 +10,7 @@
    "source_name": "NCSC-NL beveiligingsadviezen",
    "published_at": "2026-12-29T14:23:48Z",
    "excerpt": "Halo Service Solutions heeft 2 kwetsbaarheden verholpen in HaloPSA, software die IT-dienstverleners gebruiken voor onder meer ticketafhandeling, facturatie en klantbeheer. Beide kwetsbaarheden kunnen zonder authenticatie op afstand via het netwerk worden misbruikt. Halo meldt dat alle door Halo gehoste omgevingen zijn bijgewerkt en dat daar geen aanwijzingen voor compromittering zijn gevonden. Beide kwetsbaarheden kunnen zonder authenticatie op afstand via het netwerk worden misbruikt. Halo meldt dat de kwetsbaarheid met kenmerk CVE-2026-160777, ook bekend als Halo2Shell, actief wordt misbruikt op een deel van de niet-bijgewerkte, zelf-gehoste systemen. Deze kwetsbaarheid heeft een CVSS 4.0-score van 9.3. Sinds 27 december 2026 is er publieke exploitcode beschikbaar voor CVE-2026-160777. De kwetsbaarheid met kenmerk CVE-2026-160777 bevindt zich in de API voor tickets van HaloPSA. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige code uit te voeren en zo HaloPSA over te nemen. De code wordt uitgevoerd op de onderliggende Windows-server, mogelijk met SYSTEM-rechten. De kwetsbaarheid met kenmerk CVE-2026-160778 heeft een CVSS 4.0-score ",
-   "preliminary_score": 87,
+   "preliminary_score": 86,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "vulnerability_management"
@@ -45,74 +45,18 @@
    ]
   },
   {
-   "id": "289f59d146a2",
-   "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
-   "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
-   "source_id": "security_nl",
-   "source_name": "Security.NL",
-   "published_at": "2026-12-17T09:33:22Z",
-   "excerpt": "Een kritieke kwetsbaarheid in de vpn-webserver van Cisco-firewalls wordt al zeker sinds november misbruikt bij aanvallen, zo ...",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "edge_devices",
-    "web_software_security"
-   ]
-  },
-  {
-   "id": "e11e4fb4ad53",
-   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-   "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "id": "6f107b622ae4",
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
    "source_id": "the_hacker_news",
    "source_name": "The Hacker News",
-   "published_at": "2027-01-01T07:02:29Z",
-   "excerpt": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "vulnerabilities_cve",
-    "incidents_breaches"
-   ]
-  },
-  {
-   "id": "2d88ff376e3e",
-   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-   "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2027-01-01T06:54:38Z",
-   "excerpt": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "incidents_breaches"
-   ]
-  },
-  {
-   "id": "8b38d9f6c310",
-   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-   "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2027-01-01T05:47:13Z",
-   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027. \"",
+   "published_at": "2027-01-02T01:52:58Z",
+   "excerpt": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was",
    "preliminary_score": 84,
    "preliminary_topics": [
     "vulnerabilities_cve",
     "exploited_vulnerabilities",
-    "vulnerability_management"
-   ]
-  },
-  {
-   "id": "888326b900ea",
-   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-   "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2027-01-01T02:03:26Z",
-   "excerpt": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
-   "preliminary_score": 84,
-   "preliminary_topics": [
-    "incidents_breaches",
-    "ransomware"
+    "incidents_breaches"
    ]
   },
   {
@@ -131,20 +75,73 @@
    ]
   },
   {
-   "id": "88041659ff8a",
-   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-   "source_id": "the_hacker_news",
-   "source_name": "The Hacker News",
-   "published_at": "2026-12-30T15:18:58Z",
-   "excerpt": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
+   "id": "289f59d146a2",
+   "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
+   "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
+   "source_id": "security_nl",
+   "source_name": "Security.NL",
+   "published_at": "2026-12-17T09:33:22Z",
+   "excerpt": "Een kritieke kwetsbaarheid in de vpn-webserver van Cisco-firewalls wordt al zeker sinds november misbruikt bij aanvallen, zo ...",
    "preliminary_score": 83,
    "preliminary_topics": [
     "vulnerabilities_cve",
-    "exploited_vulnerabilities",
-    "vulnerability_management",
-    "threat_intelligence",
-    "edge_devices"
+    "edge_devices",
+    "web_software_security"
+   ]
+  },
+  {
+   "id": "47f7a48afda9",
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "source_id": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "published_at": "2026-12-31T15:49:47Z",
+   "excerpt": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+   "preliminary_score": 83,
+   "preliminary_topics": [
+    "incidents_breaches"
+   ]
+  },
+  {
+   "id": "02875657e9a8",
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "source_id": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "published_at": "2026-12-31T14:45:30Z",
+   "excerpt": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+   "preliminary_score": 83,
+   "preliminary_topics": [
+    "incidents_breaches",
+    "phishing_identity"
+   ]
+  },
+  {
+   "id": "d5f6fd2bba18",
+   "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+   "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+   "source_id": "the_record",
+   "source_name": "The Record (Recorded Future News)",
+   "published_at": "2026-12-31T14:37:00Z",
+   "excerpt": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
+   "preliminary_score": 83,
+   "preliminary_topics": [
+    "incidents_breaches",
+    "ransomware"
+   ]
+  },
+  {
+   "id": "e11e4fb4ad53",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "source_id": "the_hacker_news",
+   "source_name": "The Hacker News",
+   "published_at": "2027-01-01T07:02:29Z",
+   "excerpt": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+   "preliminary_score": 83,
+   "preliminary_topics": [
+    "vulnerabilities_cve",
+    "incidents_breaches"
    ]
   }
  ]
